@@ -612,3 +612,4 @@ Bloc ajouté aux consignes de produire, contrôler, contrôler-droit, réparer, 
 | 2026-11-28 14:04 | questionner | arnaud | RIEN À FAIRE : chaque fiche servie (997) porte déjà au moins 2 questions de plus ; aucune fiche touchée |
 | 2026-11-28 14:34 | relire | arnaud | rien à faire (0 brouillon décidable, 2 en attente de contrôle) |
 | 2026-11-28 16:25 | controle-en | arnaud | RIEN À FAIRE : 5 fiches à vérifier, toutes droit_* (voie de Vincent, non touchées) ; 0 fiche hors droit |
+| 2026-11-28 18:05 | reparer | arnaud | 4 fiches revalidées (hist-luther-phrase-apocryphe-worms-1521, hist-mansa-musa-pelerinage-or-1324, hist-mot-schabowski-mur-1989, hist-synode-du-cadavre-897) : affirmations non soutenues retirées ou ramenées aux sources (Britannica en 403, non rouverte), quiz réécrits, versions EN mises à jour ; 5 fiches attendent le passage suivant |
