@@ -124,11 +124,11 @@
       "explication": "Le poème, publié en 1985 dans l'article scientifique original, est repris dix-huit ans plus tard dans la description du contexte technique du brevet américain n°7 339 900, déposé en 2003."
     }
   ],
-  "statut": "valide",
+  "statut": "en_retouche",
   "date_publication_prevue": null,
   "validation": {
-    "decide_par": "routine-reparation",
-    "decide_le": "2026-11-28T19:16:48.047Z",
+    "decide_par": "routine-controle",
+    "decide_le": "2026-11-28T21:10:00.000Z",
     "historique": [
       {
         "action": "valider",
@@ -153,15 +153,23 @@
         "par": "routine-reparation",
         "le": "2026-11-28T19:16:48.047Z",
         "note": "Point signalé corrigé : le poème Algorhyme compte six distiques (douze vers), pas dix-huit vers — corps et punch de la carte corrigés. Vérification directe du brevet US7339900B2 impossible dans cette session (patents.google.com hors du réseau autorisé), mais recherche web de corroboration menée (plusieurs synthèses indépendantes confirment 'about twelve lines'), cohérente avec le compte donné par le contrôle. Deuxième point signalé : la mention 'le calcul converge en un temps proportionnel au diamètre du réseau' n'est soutenue par aucune source de la fiche (dl.acm.org, patents.google.com, invent.org, siliconvalleywatcher.com tous hors du réseau autorisé de cette session, non rouvrables ; une synthèse de recherche web évoque cette propriété comme figurant dans le résumé de l'article SIGCOMM 1985 mais sans lecture directe du texte, donc non vérifiable avec certitude) — la phrase a été retirée du corps plutôt que maintenue sans preuve consultée. Reste de la fiche (titre, accroche, citation, sources, carte, quiz) non re-modifié : déjà revérifié point par point lors de la réparation du 2026-08-08, rien de nouveau signalé par ce contrôle à son sujet."
+      },
+      {
+        "action": "retoucher",
+        "de": "valide",
+        "vers": "en_retouche",
+        "par": "routine-controle",
+        "le": "2026-11-28T21:10:00.000Z",
+        "note": "Signalé par le contrôle : « mère d'Internet » attribué en 2011 (faux) ; citation du poème à comparer à l'article de 1985."
       }
     ]
   },
   "controle": {
     "fait_le": "2026-11-28",
     "verdict": "a_revoir",
-    "empreinte": "c888ce33bcda3ccc",
+    "empreinte": "8eb57e14d6bc1164",
     "notes": [
-      "Le poème Algorhyme compte 12 vers (6 distiques) dans le texte du brevet US7339900, pas dix-huit : corriger « dix-huit vers » (contenu et punch de la carte). Le temps de convergence « proportionnel au diamètre » n'est dans aucune source de la fiche. Le reste (poème, brevet 2003, 802.1D, citations 2011) est soutenu."
+      "Interview 2011 rouverte : Perlman dit que le surnom lui a été donné par un journaliste, l'interview date de 2011 mais le surnom est antérieur : « attribué en 2011 » est faux. Citation : la version publiée dans l'interview porte « First, the root must be selected. By ID, it is elected. Least-cost paths from root are traced. In the tree, these paths are placed. » ; la fiche écrit « Root », sans virgules ni trait d'union : à comparer à l'article de 1985 (DOI non rouvert). Poème 12 vers et brevet 2003 confirmés."
     ]
   },
   "meta": {

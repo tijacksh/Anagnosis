@@ -100,11 +100,11 @@
       "explication": "À la différence des Spartiates et des Thespiens, qui se battent jusqu'au dernier homme, les Thébains se rendent avant l'assaut final, et seuls quelques-uns sont tués avant que leur reddition ne soit acceptée."
     }
   ],
-  "statut": "valide",
+  "statut": "en_retouche",
   "date_publication_prevue": null,
   "validation": {
-    "decide_par": "routine-reparation",
-    "decide_le": "2026-11-28T19:13:11.489Z",
+    "decide_par": "routine-controle",
+    "decide_le": "2026-11-28T21:10:00.000Z",
     "historique": [
       {
         "action": "valider",
@@ -121,15 +121,23 @@
         "par": "routine-reparation",
         "le": "2026-11-28T19:13:11.489Z",
         "note": "Point signalé corrigé : Hérodote donne 2,6 millions de combattants PLUS un nombre égal de personnel de soutien (confirmé par Wikipédia EN, rouverte), pas 2,6 millions personnel de soutien compris — corps reformulé. Fourchette moderne harmonisée à 120 000-300 000 (Wikipédia, rouverte et vérifiée en détail : effectif initial ~7000, composition de l'arrière-garde 300+700+400, reddition des Thébains, rôle d'Éphialtès, tout confirmé) : la fiche abandonne le chiffre de 70 000 jusqu'ici attribué à Britannica, dont l'article reste inaccessible dans cet environnement (HTTP 403 persistant, politique réseau de la session, déjà constaté lors de la réparation précédente) — note de la source Britannica mise à jour en conséquence pour ne plus revendiquer ce chiffre non revérifié. Reste de la fiche (titre, accroche, repère, carte, quiz et quiz supplémentaires) revérifié dans le même mouvement : conforme à ce que Wikipédia soutient."
+      },
+      {
+        "action": "retoucher",
+        "de": "valide",
+        "vers": "en_retouche",
+        "par": "routine-controle",
+        "le": "2026-11-28T21:10:00.000Z",
+        "note": "Signalé par le contrôle : 7 000 hommes attribués à Hérodote (addition moderne ; Hérodote : 5 200) ; Thébains « retenus de force » contesté."
       }
     ]
   },
   "controle": {
-    "fait_le": "2026-11-27",
+    "fait_le": "2026-11-28",
     "verdict": "a_revoir",
-    "empreinte": "e8ba2ff39182834a",
+    "empreinte": "9e03e38245cb9cd0",
     "notes": [
-      "Contenu : « 2,6 millions de combattants perses, personnel de soutien compris » : selon Wikipédia, Hérodote donne 2,6 millions de militaires PLUS autant de personnel de soutien. Fourchette moderne : 70 000-300 000 dans la fiche (Britannica, 403, non rouverte) contre 120 000-300 000 dans Wikipédia : harmoniser."
+      "Wikipédia EN rouverte : le total d'environ 7 000 hommes est une addition d'historiens modernes (Hérodote donne 5 200 + 1 000 Spartiates + 900 hilotes), la fiche l'attribue à Hérodote : reformuler. Les Thébains « retenus de force » : thèse d'Hérodote (otages) que Plutarque et Wikipédia contestent (plutôt loyalistes volontaires) : nuancer le « les sources disent »."
     ]
   },
   "controle_juridique": null,
