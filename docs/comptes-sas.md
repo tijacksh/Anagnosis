@@ -31,3 +31,7 @@ Apple n'accepte que la dénomination juridique exacte : pas de nom de marque, pa
 ## Ce qui reste personnel à Arnaud
 
 L'identifiant Apple et le compte Google, les mots de passe, les codes de vérification, les coordonnées bancaires, l'appel de vérification d'Apple.
+
+## Dès que le D-U-N-S est obtenu (feu vert du 2026-11-28)
+
+Conversion Apple et Google Play en organisation ; renommer les comptes (vendeur Apple, nom de développeur Play, adresse, contact, statut de professionnel Play, échéance février 2027) ; repasser sur les fiches des autres apps (Caarnet, Reprisal, JarvAway, WKHYT : copyright, vendeur, URLs) ; retirer des pages légales la phrase « en cours de transfert ». Vincent est invité sur les deux consoles (Apple Admin, Play administrateur) depuis le 2026-11-28.
