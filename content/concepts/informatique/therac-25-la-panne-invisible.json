@@ -110,7 +110,7 @@
       "explication": "L'épisode devient un cas d'école du génie logiciel : la fiabilité ne se loge pas dans un seul étage, mais dans le fait qu'aucune erreur unique ne puisse traverser tous les étages à la fois."
     }
   ],
-  "statut": "valide",
+  "statut": "en_retouche",
   "date_publication_prevue": null,
   "validation": {
     "decide_par": "arnaud@louvigny.pro",
@@ -127,11 +127,11 @@
     ]
   },
   "controle": {
-    "fait_le": "2026-07-31",
-    "verdict": "ok",
-    "empreinte": "b808f976ada35af9",
+    "fait_le": "2026-11-28",
+    "verdict": "a_revoir",
+    "empreinte": "63ff0e33429308ef",
     "notes": [
-      "Re-contrôle : seul quiz.statut avait changé (brouillon→valide lors de la validation en lot du 31/07), empreinte périmée pour cette seule raison administrative. Sondage : texte MIT/Leveson & Turner reconfirme la race condition et la comparaison Therac-20/Therac-25. Rien de plus à vérifier."
+      "Section « vitesse d'un geste habile » : « faisceau rayons X sans filtre atténuateur » non soutenu par MIT 6.033 Therac_2 (saisie x corrigée en e, drapeau de fin de saisie levé, routine des aimants n'examine plus les modifications, collimation incohérente) ; reformuler le mécanisme. « Même bug » que le Therac-20 à adoucir en « bug similaire » (corps, carte, quiz) ; quiz supplémentaire 2 à aligner. Citation, dates, décès, DOI confirmés."
     ]
   },
   "meta": {

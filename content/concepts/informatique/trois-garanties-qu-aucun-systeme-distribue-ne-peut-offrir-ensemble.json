@@ -10,7 +10,7 @@
   "duree_lecture_min": 4,
   "contenu_vulgarise": "Une base de données distribuée sur plusieurs centres de données doit répondre aux requêtes de millions d'utilisateurs, en gardant les mêmes informations synchronisées sur chaque copie. Un jour, le câble réseau qui relie deux de ces centres est coupé. Chaque moitié du système continue de recevoir des requêtes, mais elles ne peuvent plus se parler entre elles. Faut-il répondre quand même, au risque de donner des réponses différentes selon le centre interrogé ? Ou refuser de répondre, le temps que la liaison revienne, quitte à rendre le service indisponible ? En juillet 2000, l'informaticien Eric Brewer pose cette alternative comme un principe général, dans une conférence donnée au Symposium on Principles of Distributed Computing, à Portland.\n\n## Trois garanties, deux au maximum\n\nBrewer nomme trois propriétés qu'un système de données distribué voudrait offrir en même temps. La cohérence (consistency) : toute lecture renvoie la dernière écriture, quel que soit le nœud interrogé. La disponibilité (availability) : toute requête reçoit une réponse, sans erreur ni délai infini. La tolérance aux partitions (partition tolerance) : le système continue de fonctionner même quand des messages se perdent ou que le réseau se scinde en plusieurs morceaux. Sa conjecture, présentée en ouverture de la conférence, tient en une phrase : un système ne peut garantir les trois à la fois.\n\nDeux ans plus tard, les chercheurs Seth Gilbert et Nancy Lynch, du MIT, en donnent une démonstration rigoureuse dans un article de l'ACM SIGACT News. Leur raisonnement porte sur ce qui se passe précisément pendant une partition réseau : un nœud coupé du reste du système doit choisir entre deux mauvaises options. Répondre immédiatement à une requête, au risque de renvoyer une donnée périmée qu'il n'a pas pu vérifier auprès des autres nœuds, ce qui rompt la cohérence. Ou attendre que la communication soit rétablie avant de répondre, ce qui rompt la disponibilité. Comme un réseau étendu ne peut jamais garantir qu'aucun message ne se perdra, la tolérance aux partitions n'est pas un choix. C'est une contrainte de fait. La vraie décision, celle qui reste ouverte à la conception, se joue donc entre cohérence et disponibilité.\n\n## Ce que Brewer corrige lui-même, douze ans après\n\nLa formule « deux propriétés sur trois » a été reprise, simplifiée, brandie comme argument commercial par le mouvement NoSQL des années 2000, souvent comme si un système devait choisir une bonne fois pour toutes entre cohérence et disponibilité. En 2012, Brewer republie un article, CAP Twelve Years Later, pour corriger cette lecture qu'il juge lui-même trompeuse. D'abord, les partitions restent rares : le reste du temps, rien n'empêche un système d'offrir les deux propriétés à la fois. Ensuite, le choix ne porte pas sur le système entier : deux opérations différentes, ou deux sous-systèmes différents, peuvent trancher chacun de son côté, selon ce qui importe le plus pour eux à cet instant. Cohérence et disponibilité sont d'ailleurs des degrés, pas des cases binaires : un système peut viser une cohérence presque totale plutôt que parfaite, ou une disponibilité élevée plutôt qu'absolue. Le théorème CAP ne dicte donc pas un compromis figé une fois pour toutes ; il fixe la seule vraie limite, celle du moment précis où le réseau casse.",
   "citation": {
-    "texte": "The CAP theorem asserts that any networked shared-data system can have only two of three desirable properties. However, by explicitly handling partitions, designers can optimize consistency and availability, thereby achieving some tradeoff of all three.",
+    "texte": "The CAP theorem asserts that any networked shared-data system can have only two of three desirable properties. However, by explicitly handling partitions, designers can optimize consistency and availability, thereby achieving some trade-off of all three.",
     "auteur": "Eric Brewer",
     "source": "« CAP Twelve Years Later: How the \"Rules\" Have Changed », Computer (IEEE Computer Society), vol. 45, n°2, 2012, p. 23",
     "url": "https://doi.org/10.1109/MC.2012.37"
@@ -54,7 +54,7 @@
     {
       "titre": "Julian Browne — Brewer's CAP Theorem",
       "url": "https://www.julianbrowne.com/article/brewers-cap-theorem",
-      "note": "Explication de référence, largement citée dans la communauté des systèmes distribués."
+      "note": "Explication pédagogique de CAP (J. Browne, 2009)."
     }
   ],
   "illustration": {
@@ -127,11 +127,11 @@
     ]
   },
   "controle": {
-    "fait_le": "2026-08-08",
-    "verdict": "ok",
-    "empreinte": "fbf5ea013777fc0d",
+    "fait_le": "2026-11-28",
+    "verdict": "corrige",
+    "empreinte": "72ce2cbf03ea4869",
     "notes": [
-      "Sources rouvertes : Crossref confirme le résumé PODC'00 de Brewer (Portland, Oregon, 16 juillet 2000, UC Berkeley/Inktomi) et Gilbert & Lynch, ACM SIGACT News 33(2), 2002, pagination 51-59 conforme à la fiche. L'article de 2012 (InfoQ, republication autorisée par IEEE Computer Society) confirme mot pour mot la citation en exergue (résumé de l'article) et les trois nuances apportées par Brewer douze ans après : partitions rares donc C+A possibles hors partition, choix par opération/sous-système plutôt que pour le système entier, cohérence et disponibilité comme degrés plutôt que cases binaires — tout le §3 du corps est conforme."
+      "citation : trade-off (graphie de l'article) ; note de source non vérifiable remplacée. Non traité (sens) : punch « fiable » vs cohérent, attribution NoSQL non sourcée."
     ]
   },
   "meta": {
