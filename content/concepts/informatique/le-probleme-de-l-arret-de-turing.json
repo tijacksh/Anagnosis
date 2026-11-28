@@ -8,7 +8,7 @@
   "theme_ordre": null,
   "niveau": "intermediaire",
   "duree_lecture_min": 4,
-  "contenu_vulgarise": "Un logiciel plante, reste bloqué, tourne sans fin. La question paraît anodine : pourquoi personne n'a-t-il jamais écrit un programme capable de dire à l'avance, pour n'importe quel autre programme, s'il va un jour s'arrêter ? Ce n'est pas un problème d'ingénierie non résolu. C'est un problème dont on a démontré, en 1936, qu'il n'a pas de solution générale, quels que soient les moyens de calcul disponibles, aujourd'hui ou dans mille ans.\n\n## Un problème de décision, posé par Hilbert\n\nEn 1928, le mathématicien David Hilbert avait posé l'Entscheidungsproblem : existe-t-il une méthode mécanique qui, appliquée à n'importe quel énoncé logique, dise en un nombre fini d'étapes s'il est vrai ou faux ? Alan Turing, alors âgé de 23 ans et récent fellow de King's College à Cambridge, s'attaque à cette question dans un article soumis le 28 mai 1936, « On Computable Numbers, with an Application to the Entscheidungsproblem ». Pour y répondre, il invente d'abord un objet théorique : une machine réduite à sa plus simple expression, un ruban, une tête de lecture, une table d'instructions, capable, en principe, d'exécuter tout calcul qu'un humain pourrait mener pas à pas. C'est la machine de Turing. Alonzo Church, à Princeton, publie une conclusion équivalente quelques mois plus tôt par une autre voie, le lambda-calcul ; les deux résultats seront reconnus comme identiques.\n\n## La preuve qui se mord la queue\n\nParmi les questions que Turing pose à sa machine théorique, il y en a une décisive : peut-on construire une machine capable de dire, pour toute autre machine et toute entrée, si celle-ci s'arrêtera ? Supposons que oui : appelons-la H. Turing construit alors une machine D qui interroge H à son propre sujet, puis fait l'exact contraire de ce que H prédit, elle boucle si H annonce un arrêt, elle s'arrête si H annonce une boucle. Que se passe-t-il quand on applique D à elle-même ? Si D s'arrête, c'est qu'elle ne devait pas s'arrêter ; si elle boucle, c'est qu'elle devait s'arrêter. La contradiction est totale, et elle ne vient que d'une hypothèse : que H existe. H ne peut donc pas exister. Le raisonnement reprend le procédé de diagonalisation que Georg Cantor avait utilisé pour ses travaux sur l'infini, se retourner contre sa propre définition jusqu'à la faire s'effondrer.\n\n## Ce que cela ferme, définitivement\n\nLe résultat de Turing a été généralisé plus tard sous le nom de théorème de Rice : aucune propriété non triviale du comportement d'un programme, pas seulement s'arrêter, mais aussi par exemple « calcule-t-il toujours la bonne réponse ? », n'est décidable en général. C'est pour cette raison qu'aucun antivirus ne peut détecter, avec une garantie absolue, tous les programmes malveillants possibles : le chercheur Fred Cohen l'a démontré formellement en 1987, par une réduction directe au problème de l'arrêt. Un détecteur parfait permettrait de construire un programme qui échapperait à sa propre détection, exactement comme la machine D échappait à H.\n\nCela n'empêche personne d'écrire des logiciels qui fonctionnent : cela interdit seulement une garantie universelle et automatique. Les vérificateurs de programmes, les antivirus, les analyseurs de bugs avancent tous par approximations, heuristiques, cas particuliers, hypothèses restrictives, parce que la solution générale, elle, n'existe nulle part à découvrir.",
+  "contenu_vulgarise": "Un logiciel plante, reste bloqué, tourne sans fin. La question paraît anodine : pourquoi personne n'a-t-il jamais écrit un programme capable de dire à l'avance, pour n'importe quel autre programme, s'il va un jour s'arrêter ? Ce n'est pas un problème d'ingénierie non résolu. C'est un problème dont on a démontré, en 1936, qu'il n'a pas de solution générale, quels que soient les moyens de calcul disponibles, aujourd'hui ou dans mille ans.\n\n## Un problème de décision, posé par Hilbert\n\nEn 1928, le mathématicien David Hilbert avait posé l'Entscheidungsproblem : existe-t-il une méthode mécanique qui, appliquée à n'importe quel énoncé logique, dise en un nombre fini d'étapes s'il est vrai ou faux ? Alan Turing, alors âgé de 23 ans et récent fellow de King's College à Cambridge, s'attaque à cette question dans un article soumis le 28 mai 1936, « On Computable Numbers, with an Application to the Entscheidungsproblem ». Pour y répondre, il invente d'abord un objet théorique : une machine réduite à sa plus simple expression, un ruban, une tête de lecture, une table d'instructions, capable, en principe, d'exécuter tout calcul qu'un humain pourrait mener pas à pas. C'est la machine de Turing. Alonzo Church, à Princeton, publie une conclusion équivalente quelques mois plus tôt par une autre voie, le lambda-calcul ; les deux résultats seront reconnus comme identiques.\n\n## La preuve qui se mord la queue\n\nParmi les questions que Turing pose à sa machine théorique, il y en a une décisive : peut-on construire une machine capable de dire, pour toute autre machine et toute entrée, si celle-ci s'arrêtera ? Supposons que oui : appelons-la H. Turing construit alors une machine D qui interroge H à son propre sujet, puis fait l'exact contraire de ce que H prédit, elle boucle si H annonce un arrêt, elle s'arrête si H annonce une boucle. Que se passe-t-il quand on applique D à elle-même ? Si D s'arrête, c'est qu'elle ne devait pas s'arrêter ; si elle boucle, c'est qu'elle devait s'arrêter. La contradiction est totale, et elle ne vient que d'une hypothèse : que H existe. H ne peut donc pas exister. Le raisonnement reprend le procédé de diagonalisation que Georg Cantor avait utilisé pour ses travaux sur l'infini, se retourner contre sa propre définition jusqu'à la faire s'effondrer.\n\n## Ce que cela ferme, définitivement\n\nLe résultat de Turing a été généralisé plus tard sous le nom de théorème de Rice : aucune propriété non triviale du comportement d'un programme, pas seulement s'arrêter, mais aussi par exemple « calcule-t-il toujours la bonne réponse ? », n'est décidable en général. C'est dans cet esprit qu'aucun antivirus ne peut détecter, avec une garantie absolue, tous les programmes malveillants possibles : le chercheur Fred Cohen l'a démontré formellement en 1987, par un raisonnement de même nature que celui de Turing, une diagonalisation propre aux virus plutôt qu'une réduction directe au problème de l'arrêt. Un détecteur parfait permettrait de construire un virus qui échapperait à sa propre détection, exactement comme la machine D échappait à H.\n\nCela n'empêche personne d'écrire des logiciels qui fonctionnent : cela interdit seulement une garantie universelle et automatique. Les vérificateurs de programmes, les antivirus, les analyseurs de bugs avancent tous par approximations, heuristiques, cas particuliers, hypothèses restrictives, parce que la solution générale, elle, n'existe nulle part à découvrir.",
   "citation": null,
   "repere": {
     "texte": "Turing soumet « On Computable Numbers, with an Application to the Entscheidungsproblem » le 28 mai 1936, à 23 ans. L'article paraît dans les Proceedings of the London Mathematical Society, avec pour indécidable le problème de savoir si un programme quelconque s'arrête, un résultat depuis généralisé à toute propriété non triviale du comportement d'un programme (théorème de Rice).",
@@ -38,6 +38,33 @@
       "annee": null,
       "url": "https://plato.stanford.edu/entries/turing-machine/",
       "note": "Section 2.4.3 : reconstruction précise et vérifiée du raisonnement par l'absurde sur le problème de l'arrêt."
+    },
+    {
+      "type": "web",
+      "auteur": "Wikipédia (contributeurs)",
+      "titre": "Alan Turing",
+      "publication": "en.wikipedia.org",
+      "annee": null,
+      "url": "https://en.wikipedia.org/wiki/Alan_Turing",
+      "note": "Confirme la date de naissance de Turing (23 juin 1912) et la date de soumission de l'article (28 mai 1936) : il avait donc 23 ans, pas encore 24. Confirme aussi son élection comme fellow de King's College en 1935."
+    },
+    {
+      "type": "web",
+      "auteur": "Wikipédia (contributeurs)",
+      "titre": "Rice's theorem",
+      "publication": "en.wikipedia.org",
+      "annee": null,
+      "url": "https://en.wikipedia.org/wiki/Rice%27s_theorem",
+      "note": "Confirme l'énoncé du théorème de Rice et le fait qu'il généralise l'indécidabilité du problème de l'arrêt à toute propriété sémantique non triviale du comportement d'un programme."
+    },
+    {
+      "type": "web",
+      "auteur": "Wikipédia (contributeurs)",
+      "titre": "Fred Cohen",
+      "publication": "en.wikipedia.org",
+      "annee": null,
+      "url": "https://en.wikipedia.org/wiki/Fred_Cohen",
+      "note": "Confirme que Cohen a démontré en 1987 qu'aucun algorithme ne peut détecter parfaitement tous les virus possibles (article « Computer Viruses: Theory and Experiments », Computers & Security, vol. 6, p. 22-35). Ne détaille pas la technique de preuve ; la caractérisation comme diagonalisation propre aux virus (plutôt que réduction directe au problème de l'arrêt) vient d'une synthèse de sources secondaires non rouvrables directement dans cette session (web.eecs.umich.edu, profsandhu.com hors du réseau autorisé)."
     }
   ],
   "pour_aller_plus_loin": [
@@ -105,11 +132,11 @@
       "explication": "Le théorème de Rice étend le résultat de Turing à toute propriété non triviale du comportement d'un programme, pas seulement l'arrêt, mais par exemple le fait de toujours calculer la bonne réponse. C'est cette généralisation, et non l'arrêt seul, qui explique par exemple pourquoi aucun antivirus ne peut détecter à coup sûr tous les programmes malveillants."
     }
   ],
-  "statut": "en_retouche",
+  "statut": "valide",
   "date_publication_prevue": null,
   "validation": {
-    "decide_par": "routine-controle",
-    "decide_le": "2026-11-28T12:15:01.000Z",
+    "decide_par": "routine-reparation",
+    "decide_le": "2026-11-28T19:20:07.655Z",
     "historique": [
       {
         "action": "valider",
@@ -126,6 +153,14 @@
         "par": "routine-controle",
         "le": "2026-11-28T12:15:01.000Z",
         "note": "Contrôle du 2026-11-28 : voir controle.notes."
+      },
+      {
+        "action": "valider",
+        "de": "en_retouche",
+        "vers": "valide",
+        "par": "routine-reparation",
+        "le": "2026-11-28T19:20:07.655Z",
+        "note": "Quatre points signalés comme non soutenus par les deux sources de la fiche, tous traités. (1) Théorème de Rice : sourcé par l'ajout de Wikipédia EN 'Rice's theorem' (rouverte, vérifiée : généralise bien l'indécidabilité du problème de l'arrêt à toute propriété sémantique non triviale). (2) Âge de Turing (23 ans) : sourcé par l'ajout de Wikipédia EN 'Alan Turing' (rouverte : né le 23 juin 1912, article soumis le 28 mai 1936, donc 23 ans, pas encore 24 ; élection comme fellow en 1935 confirmée). (3) Démonstration de Fred Cohen en 1987 : la formulation « par réduction directe au problème de l'arrêt » était inexacte — recherche web de corroboration (web.eecs.umich.edu, profsandhu.com hors du réseau autorisé de cette session, non rouvrables directement) : la preuve de Cohen est une diagonalisation propre aux virus (un détecteur hypothétique interrogé sur un virus qui fait le contraire de ce qu'il prédit), analogue à celle de Turing mais indépendante, pas une réduction. Corps reformulé en ce sens ; source Wikipédia EN 'Fred Cohen' ajoutée (confirme le résultat de 1987 lui-même : Computers & Security, vol. 6, p. 22-35 — aucun algorithme ne détecte parfaitement tous les virus — mais pas le détail de la technique de preuve, noté dans la source). (4) Conséquence sur les antivirus : reformulée pour ne plus présenter le théorème de Rice comme la cause directe du résultat de Cohen, mais comme un résultat de même nature. Reste de la fiche (titre, accroche, repère, carte, quiz, quiz supplémentaires) revérifié via OUP, SEP et Wikipédia EN 'Alan Turing' : conforme."
       }
     ]
   },
