@@ -63,7 +63,7 @@
     ],
     "bonne_reponse": 0,
     "explication": "L'orthographe se fixe avec l'arrivée de l'imprimerie de William Caxton en 1476, en plein milieu du grand changement vocalique (XVe-XVIIe siècle) : les imprimeurs figent des graphies qui correspondaient à la prononciation de l'époque, mais les voyelles longues ont continué de se déplacer ensuite, sans que l'orthographe ne soit retouchée. L'emprunt au français a bien influencé le vocabulaire anglais, mais n'explique pas ce décalage précis sur les voyelles longues ; il existe au contraire une orthographe de fait très normalisée, née justement de l'imprimerie ; et le phénomène concerne l'ensemble des variétés d'anglais, pas des usages régionaux non unifiés.",
-    "statut": "valide"
+    "statut": "en_retouche"
   },
   "quiz_supplementaire": [
     {
@@ -100,11 +100,11 @@
       "explication": "Caxton installe en 1476 la première presse à imprimer d'Angleterre et fixe, à partir de son propre dialecte, une orthographe commune, alors que la prononciation continue de changer sous elle."
     }
   ],
-  "statut": "valide",
+  "statut": "en_retouche",
   "date_publication_prevue": null,
   "validation": {
-    "decide_par": "routine-relecture",
-    "decide_le": "2026-08-09T10:20:51.502Z",
+    "decide_par": "routine-controle",
+    "decide_le": "2026-11-29T08:15:44.104Z",
     "historique": [
       {
         "action": "valider",
@@ -113,15 +113,23 @@
         "par": "routine-relecture",
         "le": "2026-08-09T10:20:51.502Z",
         "note": "Archive.org (modernenglishgra0001jesp) : accès au texte intégral bloqué (401, restriction d'emprunt bibliothèque numérique — non contournée) ; métadonnées confirmées (Jespersen, Sounds and Spellings, vol. 1). Le terme et la datation ('the great vowel-shift', 1909, chapitre dédié dans A Modern English Grammar on Historical Principles) sont recoupés indépendamment par deux sources distinctes : Wikipedia Great Vowel Shift ('Jespersen... a produit le premier diagramme... et a forgé le terme dans sa grammaire historique de 1909') et la page Wikipedia dédiée à l'ouvrage lui-même, qui liste 'The Great Vowel Shift' parmi les chapitres de la Part I. Source dictionary.com rouverte et confirmée mot pour mot : rôle de Caxton, fixation sur son propre dialecte ('East Midland'), orthographe 'frozen in Middle English'. Wikipedia Great Vowel Shift confirme la période (XVe-XVIIe s.) et le mécanisme en chaîne de poussée (voyelles mi-fermées qui montent, voyelles fermées qui diphtonguent). Contenu, repere, carte et quiz conformes aux sources."
+      },
+      {
+        "action": "retoucher",
+        "de": "valide",
+        "vers": "en_retouche",
+        "par": "routine-controle",
+        "le": "2026-11-29T08:15:44.104Z",
+        "note": "Contrôle du 2026-11-29 : voir controle.notes."
       }
     ]
   },
   "controle": {
-    "fait_le": "2026-08-09",
-    "verdict": "ok",
-    "empreinte": "4c9690187898becb",
+    "fait_le": "2026-11-29",
+    "verdict": "a_revoir",
+    "empreinte": "e887aeb6bd1fbce8",
     "notes": [
-      "Terme et datation de Jespersen (1909, chapitre 'the great vowel-shift', p. 231-247) confirmés par recoupement indépendant (Wikipedia Great Vowel Shift + recherche complémentaire), le PDF archive.org ne restituant que les métadonnées via WebFetch. Source dictionary.com rouverte : rôle de Caxton et fixation de l'orthographe sur son propre dialecte confirmés mot pour mot ('frozen in Middle English'). Wikipedia Great Vowel Shift confirme la période et le mécanisme en chaîne. Contenu, repere, carte et quiz conformes."
+      "Wikipedia Great Vowel Shift : Ellis (1869-1889), Sweet (1874), Luick (1892, 1896) ont décrit le phénomène avant Jespersen ; Jespersen a le premier dessiné un diagramme et forgé le terme en 1909. Le corps (« est le premier à décrire cette mécanique dans son ensemble »), le repère (« décrit et nomme ») et le quiz supplémentaire 1 (« qui a le premier décrit et nommé ») attribuent donc trop à Jespersen : à reformuler en « nomme » seulement. Reste confirmé : période XVe-XVIIe, Caxton 1476, mécanisme en chaîne, dictionary.com."
     ]
   },
   "meta": {
