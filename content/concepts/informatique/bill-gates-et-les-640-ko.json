@@ -1,0 +1,84 @@
+{
+  "id": "inf-bill-gates-et-les-640-ko",
+  "slug": "bill-gates-et-les-640-ko",
+  "titre": "Bill Gates n'a jamais dit que 640 Ko suffiraient",
+  "accroche": "Une phrase lui colle depuis 1981. Il la dément depuis tout aussi longtemps, et personne n'a jamais retrouvé qui l'a dite le premier.",
+  "discipline": "informatique",
+  "theme": null,
+  "theme_ordre": null,
+  "niveau": "introductif",
+  "duree_lecture_min": 3,
+  "contenu_vulgarise": "En 1981, l'IBM PC arrive avec MS-DOS et une limite précise : six cent quarante kilooctets de mémoire utilisables par les programmes. Une phrase a fini par coller à ce chiffre, prêtée à Bill Gates : « 640 Ko de mémoire, ça devrait suffire pour n'importe qui. » Elle circule depuis des décennies dans les conférences, les articles et les manuels d'histoire de l'informatique. Gates, lui, la dément depuis tout aussi longtemps.\n\n## Pourquoi 640 Ko, précisément\n\nLe microprocesseur de l'IBM PC, l'Intel 8088, dispose de vingt lignes d'adresse : il peut donc désigner jusqu'à un mégaoctet de mémoire, pas un octet de plus. Ce mégaoctet n'est pas réservé tout entier aux programmes. IBM en découpe les six cent quarante premiers kilooctets pour la mémoire de travail, dite « mémoire conventionnelle ». Les trois cent quatre-vingt-quatre kilooctets restants, en haut de cet espace d'adressage, sont occupés par le matériel : la mémoire d'écran des cartes vidéo, les ROM d'extension des cartes et des disques, et le BIOS de la carte mère lui-même, qui doit se trouver tout en haut de l'espace adressable parce que le processeur démarre toujours à cette adresse fixe après une réinitialisation.\n\nCe découpage n'a rien à voir avec MS-DOS. Tim Paterson, qui a écrit le système d'exploitation vendu ensuite par Microsoft sous ce nom, l'a résumé ainsi : la limite tient à l'espace réservé pour la vidéo et pour les ROM de démarrage, et elle n'a « rien à voir avec DOS ». Elle vient d'un choix de câblage matériel pris par les ingénieurs d'IBM, pas d'une décision logicielle de Microsoft, et encore moins d'une prédiction sur l'avenir de la mémoire.\n\n## Une phrase sans auteur retrouvé\n\nReste la citation elle-même. Aucune source primaire ne l'a jamais confirmée : ni enregistrement, ni article d'époque, ni témoin ne l'attribue à Bill Gates avec certitude. Lui-même la nie catégoriquement depuis qu'elle lui est attribuée. Le magazine Scientific American, qui l'a rangée parmi les prédictions technologiques les plus citées et les plus douteuses de l'histoire, note qu'il n'existe aucune preuve qu'il l'ait prononcée, et que Gates le dément avec insistance.\n\nL'idée que Gates ait personnellement plafonné la mémoire de MS-DOS tombe donc d'elle-même : la limite venait du câblage de l'IBM PC, un choix qu'il n'a pas fait, et la phrase qui la résume n'a pas de source qu'on puisse rouvrir. Ce qui reste vrai, en revanche, c'est que la limite de 640 Ko a bel et bien existé, qu'elle a façonné une génération de logiciels obligés de jongler avec des blocs de mémoire étendue ou expansée pour la contourner, et qu'elle a survécu bien après que les processeurs suivants, capables d'adresser des mégaoctets entiers, l'aient rendue inutile. Une architecture matérielle s'est maintenue par simple habitude de compatibilité, longtemps après que la raison technique de son premier jour ait disparu.",
+  "citation": null,
+  "repere": {
+    "texte": "Aucune source primaire ne confirme que Bill Gates ait prononcé cette phrase. Il la dément depuis qu'elle lui est attribuée, et Scientific American la classe parmi les citations technologiques les plus répétées sans preuve : « there's no evidence that he ever actually said that (and he emphatically denies that he did) ».",
+    "source": "David Pogue, « The Worst Tech Predictions of All Time », Scientific American, 18 janvier 2012",
+    "url": "https://www.scientificamerican.com/article/pogue-all-time-worst-tech-predictions/"
+  },
+  "carte": {
+    "punch": "Bill Gates n'a jamais dit que 640 Ko de mémoire suffiraient pour toujours.",
+    "idee": "Le PC IBM de 1981 limitait la mémoire utilisable à 640 Ko parce qu'IBM réservait le reste du mégaoctet adressable à la vidéo et au BIOS, pas par choix de Microsoft. La phrase prêtée à Gates n'a jamais été retrouvée, et il la dément depuis toujours.",
+    "source_courte": "Scientific American, 2012"
+  },
+  "sources": [
+    {
+      "type": "web",
+      "auteur": "Wikipédia (contributeurs)",
+      "titre": "Conventional memory",
+      "publication": "Wikipedia (en)",
+      "annee": null,
+      "url": "https://en.wikipedia.org/wiki/Conventional_memory",
+      "note": "Confirme l'adressage sur vingt lignes du 8088 (un mégaoctet), le découpage entre mémoire conventionnelle (640 Ko) et zone haute réservée au matériel, et cite Tim Paterson expliquant que la limite « had nothing to do with DOS »."
+    },
+    {
+      "type": "web",
+      "auteur": "Wikipédia (contributeurs)",
+      "titre": "DOS memory management",
+      "publication": "Wikipedia (en)",
+      "annee": null,
+      "url": "https://en.wikipedia.org/wiki/DOS_memory_management",
+      "note": "Détaille le découpage précis de la zone haute (0xA0000-0xFFFFF) entre mémoire vidéo, ROM d'extension et BIOS système, propre à l'architecture de l'IBM PC et de ses compatibles."
+    },
+    {
+      "type": "article",
+      "auteur": "Pogue, David",
+      "titre": "Use It Better: The Worst Tech Predictions of All Time",
+      "publication": "Scientific American",
+      "annee": 2012,
+      "url": "https://www.scientificamerican.com/article/pogue-all-time-worst-tech-predictions/",
+      "note": "Classe la citation parmi les prédictions technologiques les plus citées et les plus apocryphes : aucune preuve que Gates l'ait prononcée, et il la dément catégoriquement."
+    }
+  ],
+  "pour_aller_plus_loin": [
+    {
+      "titre": "IBM Personal Computer, configuration mémoire d'origine (Wikipédia)",
+      "url": "https://en.wikipedia.org/wiki/IBM_Personal_Computer",
+      "note": "Détaille la configuration mémoire du PC IBM original de 1981 et sa limite usuelle de 640 Ko de RAM."
+    }
+  ],
+  "illustration": {
+    "prompt": "Une barre rectangulaire horizontale pleine, divisée par une ligne verticale nette en deux segments inégaux : un grand segment à gauche (environ les deux tiers) et un petit segment à droite, rempli d'un motif de petits rectangles empilés et serrés comme des tiroirs pleins. Aplat bleu cyan saturé (#5EC8E5) pour le grand segment, noir pour les petits rectangles du segment étroit, papier crème, léger hors-repérage sur le cyan uniquement. Aucune inscription, aucun symbole numérique, aucune figure humaine.",
+    "alt": "Une barre divisée en deux segments inégaux, le plus petit rempli de rectangles serrés comme des tiroirs pleins",
+    "url": null,
+    "statut": "a_generer"
+  },
+  "quiz": {
+    "question": "Pourquoi l'IBM PC de 1981 ne réservait-il que 640 Ko de mémoire aux programmes, sur le mégaoctet que son processeur pouvait adresser ?",
+    "choix": [
+      "Parce que le processeur 8088 ne pouvait physiquement adresser que 640 Ko de mémoire",
+      "Parce que Microsoft avait fixé cette limite dans MS-DOS pour économiser la mémoire",
+      "Parce qu'IBM réservait les 384 Ko restants du mégaoctet à la mémoire vidéo, aux ROM d'extension et au BIOS",
+      "Parce que les puces de mémoire vendues en 1981 ne permettaient pas de dépasser 640 Ko"
+    ],
+    "bonne_reponse": 2,
+    "explication": "Le 8088 adressait un mégaoctet entier grâce à ses vingt lignes d'adresse, la limite ne venait donc pas du processeur. Elle ne venait pas non plus de MS-DOS, selon son propre auteur Tim Paterson, ni d'une limite des puces : IBM réservait le reste de l'espace adressable au matériel.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": [],
+  "statut": "brouillon",
+  "date_publication_prevue": null,
+  "validation": { "decide_par": null, "decide_le": null, "historique": [] },
+  "controle": null,
+  "controle_juridique": null,
+  "meta": { "genere_le": "2026-11-29", "genere_par": "claude-code", "version": 1 }
+}

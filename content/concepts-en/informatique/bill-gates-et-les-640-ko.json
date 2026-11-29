@@ -1,0 +1,50 @@
+{
+  "id": "inf-bill-gates-et-les-640-ko",
+  "slug": "bill-gates-et-les-640-ko",
+  "langue": "en",
+  "empreinte_fr": "36daad1691c9502e",
+  "traduit_le": "2026-11-29",
+  "moteur": "claude-code",
+  "relu": false,
+  "drapeaux": [
+    {
+      "chemin": "repere.texte",
+      "type": "citation-originale-anglaise",
+      "note": "Citation de David Pogue / Scientific American recopiée mot pour mot depuis la source anglaise originale, plutôt que traduite."
+    }
+  ],
+  "titre": "Bill Gates Never Said 640 KB Would Be Enough",
+  "accroche": "A line has stuck to him since 1981. He has denied it for just as long, and no one has ever traced who said it first.",
+  "contenu_vulgarise": "In 1981, the IBM PC arrives with MS-DOS and one precise limit: six hundred and forty kilobytes of memory available to programs. A line has stuck to that number, attributed to Bill Gates: “640 KB of memory ought to be enough for anybody.” It has circulated for decades in talks, articles, and computing history books. Gates himself has denied it for just as long.\n\n## Why 640 KB, precisely\n\nThe IBM PC's microprocessor, the Intel 8088, has twenty address lines: it can therefore address up to one megabyte of memory, not one byte more. That megabyte is not entirely reserved for programs. IBM carves out the first six hundred and forty kilobytes for working memory, called “conventional memory.” The remaining three hundred and eighty-four kilobytes, at the top of that address space, are occupied by hardware: the screen memory of video cards, the expansion ROMs of cards and disks, and the motherboard's own BIOS, which has to sit at the very top of the addressable space because the processor always starts at that fixed address after a reset.\n\nThis split has nothing to do with MS-DOS. Tim Paterson, who wrote the operating system Microsoft later sold under that name, summed it up this way: the limit comes from the space reserved for video and boot ROMs, and it “had nothing to do with DOS.” It came from a hardware wiring choice made by IBM's engineers, not a software decision by Microsoft, and even less from a prediction about the future of memory.\n\n## A line with no author ever found\n\nThat leaves the quotation itself. No primary source has ever confirmed it: no recording, no period article, no witness attributes it to Bill Gates with any certainty. He himself has flatly denied it ever since it was first attributed to him. Scientific American magazine, which ranked it among history's most quoted and most doubtful tech predictions, notes that there's no evidence that he ever actually said that, and that he emphatically denies that he did.\n\nThe idea that Gates personally capped MS-DOS's memory therefore falls apart on its own: the limit came from the IBM PC's wiring, a choice he did not make, and the sentence that sums it up has no source anyone can reopen. What does remain true is that the 640 KB limit genuinely existed, that it shaped a generation of software forced to juggle extended or expanded memory blocks to work around it, and that it survived long after later processors, able to address whole megabytes, had made it pointless. A piece of hardware architecture stuck around out of sheer compatibility habit, long after the technical reason for its first day had disappeared.",
+  "citation": null,
+  "repere": {
+    "texte": "No primary source confirms that Bill Gates ever said this line. He has denied it ever since it was attributed to him, and Scientific American ranks it among the most repeated unproven tech quotations: “there's no evidence that he ever actually said that (and he emphatically denies that he did).”",
+    "source": "David Pogue, “Use It Better: The Worst Tech Predictions of All Time,” Scientific American, January 18, 2012",
+    "url": "https://www.scientificamerican.com/article/pogue-all-time-worst-tech-predictions/"
+  },
+  "carte": {
+    "punch": "Bill Gates never said 640 KB of memory would always be enough.",
+    "idee": "The 1981 IBM PC capped usable memory at 640 KB because IBM reserved the rest of its addressable megabyte for video and the BIOS, not because of a Microsoft choice. The line attributed to Gates has never been traced, and he has always denied it.",
+    "source_courte": "Scientific American, 2012"
+  },
+  "pour_aller_plus_loin": [
+    {
+      "titre": "IBM Personal Computer, original memory configuration (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/IBM_Personal_Computer",
+      "note": "Details the original 1981 IBM PC's memory configuration and its usual 640 KB RAM limit."
+    }
+  ],
+  "quiz": {
+    "question": "Why did the 1981 IBM PC reserve only 640 KB of memory for programs, out of the one megabyte its processor could address?",
+    "choix": [
+      "Because the 8088 processor could physically address only 640 KB of memory",
+      "Because Microsoft had set that limit in MS-DOS to save memory",
+      "Because IBM reserved the remaining 384 KB of the megabyte for video memory, expansion ROMs, and the BIOS",
+      "Because the memory chips sold in 1981 could not go beyond 640 KB"
+    ],
+    "bonne_reponse": 2,
+    "explication": "The 8088 addressed a full megabyte through its twenty address lines, so the limit did not come from the processor. It did not come from MS-DOS either, according to its own author Tim Paterson, nor from a chip limit: IBM reserved the rest of the address space for hardware.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": []
+}
