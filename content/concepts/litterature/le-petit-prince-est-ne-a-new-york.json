@@ -57,7 +57,7 @@
     ],
     "bonne_reponse": 3,
     "explication": "Gallimard n'a pas délocalisé ses presses : il a simplement attendu 1946 pour publier sa propre édition. Le livre ne se déroule pas à New York, et Saint-Exupéry ne s'y est jamais installé après 1943. Il y a écrit et publié Le Petit Prince en exil, entre 1940 et 1943, avant de repartir combattre et de disparaître en 1944.",
-    "statut": "valide"
+    "statut": "en_retouche"
   },
   "quiz_supplementaire": [
     {
@@ -94,11 +94,11 @@
       "explication": "Le manuscrit reste entre les mains de Silvia Hamilton, devenue Reinhardt, jusqu'à ce qu'elle en vende l'essentiel à la Morgan Library en 1968, un quart de siècle après la nuit d'écriture à sa table."
     }
   ],
-  "statut": "valide",
+  "statut": "en_retouche",
   "date_publication_prevue": null,
   "validation": {
-    "decide_par": "routine-relecture",
-    "decide_le": "2026-08-11T10:33:06.326Z",
+    "decide_par": "routine-controle",
+    "decide_le": "2026-11-29T21:16:10.770Z",
     "historique": [
       {
         "action": "valider",
@@ -107,15 +107,23 @@
         "par": "routine-relecture",
         "le": "2026-08-11T10:33:06.326Z",
         "note": "Sources rouvertes : Morgan Library (via navigateur, Cloudflare contourné après attente — 403 en accès direct comme au contrôle) et Hyperallergic. Chaque affirmation du corps confirmée mot pour mot sur la page Morgan : 140 pages, 35 dessins pleine page, maison louée à Long Island été 1942, caniche noir et poupée (« mop-top doll ») chez Silvia Hamilton comme modèles, avril 1943 Reynal & Hitchcock en anglais et français à 2 dollars, seule fois où l'éditeur publie Saint-Exupéry en français, traduction Katherine Woods ~17 000 mots (3000 de plus que le français), redéploiement militaire puis départ pour l'Afrique du Nord avec l'unique exemplaire français, disparition le 31 juillet 1944 au-dessus du sud de la France, édition Gallimard 1946 (Saint-Exupéry n'a jamais vu son livre publié en France), sac en papier froissé laissé chez Silvia Hamilton, vente à la Morgan en 1968. Hyperallergic confirme l'installation à New York en 1940 et les taches de café / brûlures de cigarette. Repère, carte et quiz cohérents avec ces faits ; distracteurs du quiz vérifiés faux. Rien à corriger."
+      },
+      {
+        "action": "retoucher",
+        "de": "valide",
+        "vers": "en_retouche",
+        "par": "routine-controle",
+        "le": "2026-11-29T21:16:10.770Z",
+        "note": "Controle des sources : chiffres (140 pages, 35 dessins, 17 000 mots, deux dollars, jamais illustre) non retrouves, date Gallimard 1945/1946 a trancher. Voir controle.notes."
       }
     ]
   },
   "controle": {
-    "fait_le": "2026-08-09",
-    "verdict": "ok",
-    "empreinte": "507af541d928b00e",
+    "fait_le": "2026-11-29",
+    "verdict": "a_revoir",
+    "empreinte": "9c0a85e60517d0d7",
     "notes": [
-      "Sources rouvertes : Morgan Library (via navigateur, 403 en WebFetch direct) confirme mot pour mot chaque détail — 140 pages/35 dessins, caniche noir et poupée comme modèles, avril 1943 Reynal & Hitchcock, 17 000 mots (Katherine Woods) contre 3000 de moins en français, 31 juillet 1944, édition Gallimard 1946, vente à la Morgan en 1968, sac en papier froissé. Hyperallergic confirme l'installation 1940 et les taches de café/brûlures de cigarette. Rien à signaler."
+      "Morgan Library en 403 (non rouvert) et Hyperallergic tronqué : repère (140 pages, 35 dessins, sac en papier, soir de 1943), 17 000 mots d'une traduction de 3 000 mots de plus, deux dollars, « jamais illustré de livre auparavant » et exemplaire unique emporté ne se retrouvent dans aucune source ouverte. Wikipedia en donne 30 000 mots pour le manuscrit. Accroche, carte et quiz disent Gallimard 1946 : Wikipedia note un premier tirage Gallimard le 30 novembre 1945 et que 1946 est la date de mise en vente déclarée par Gallimard. À trancher : formulation 1945/1946 et chiffres non sourcés."
     ]
   },
   "meta": {
