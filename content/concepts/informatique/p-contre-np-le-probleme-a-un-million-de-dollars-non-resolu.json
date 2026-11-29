@@ -1,0 +1,94 @@
+{
+  "id": "inf-p-contre-np-le-probleme-a-un-million-de-dollars-non-resolu",
+  "slug": "p-contre-np-le-probleme-a-un-million-de-dollars-non-resolu",
+  "titre": "P contre NP, le problème à un million de dollars toujours ouvert",
+  "accroche": "Résoudre un sudoku difficile peut prendre une heure ; le vérifier, quelques secondes. Personne n'a jamais prouvé si ces deux difficultés diffèrent vraiment.",
+  "discipline": "informatique",
+  "theme": null,
+  "theme_ordre": null,
+  "niveau": "intermediaire",
+  "duree_lecture_min": 3,
+  "contenu_vulgarise": "Un sudoku difficile peut demander une heure de réflexion. Vérifier qu'une grille remplie est correcte prend quelques secondes : il suffit de relire les lignes, les colonnes et les carrés. Cette différence entre trouver et vérifier porte un nom en informatique théorique, et personne n'a jamais réussi à démontrer si elle est réelle ou seulement apparente.\n\n## Le mécanisme\n\nEn 1971, dans un article présenté au Symposium annuel de l'ACM sur la théorie du calcul (« The Complexity of Theorem-Proving Procedures »), l'informaticien Stephen Cook formalise deux classes de problèmes. P réunit ceux qu'un ordinateur peut résoudre en un temps qui croît raisonnablement avec la taille de l'entrée, dit temps polynomial. NP réunit ceux dont une solution proposée peut être vérifiée dans ce même temps raisonnable, qu'elle soit facile à trouver ou non. Tout problème de P appartient de fait à NP : s'il est facile à résoudre, il est facile à vérifier. La question inverse, elle, reste ouverte depuis plus de cinquante ans : tout problème de NP appartient-il aussi à P ? Le mathématicien soviétique Leonid Levin formule indépendamment le même résultat, publié en 1973 ; la paternité commune leur vaut aujourd'hui le nom de théorème de Cook-Levin.\n\n## Ce que ça déplace\n\nLa quasi-totalité des chercheurs du domaine pense que P et NP sont deux classes distinctes, mais une intuition largement partagée n'est pas une preuve. Le Clay Mathematics Institute l'a inscrit, lors d'une séance tenue le 24 mai 2000 au Collège de France à Paris, parmi ses sept problèmes du prix du millénaire, avec un fonds de sept millions de dollars réparti entre eux, sans limite de temps, pour qui apporterait une démonstration rigoureuse, dans un sens ou dans l'autre.\n\nLa question n'est pas qu'un exercice d'école. La factorisation d'un grand nombre en facteurs premiers, le problème que la sécurité du chiffrement RSA suppose difficile, appartient à NP : une fois les facteurs proposés, les multiplier pour vérifier prend un instant. Si quelqu'un démontrait que P égale NP, et que cette démonstration fournissait en plus une méthode de calcul réellement utilisable (ce que l'égalité des deux classes ne garantit pas en elle-même), la factorisation deviendrait soluble aussi vite qu'elle se vérifie, et une bonne partie du chiffrement qui protège les échanges en ligne cesserait d'être sûre du jour au lendemain. Un seul des sept problèmes du millénaire a été résolu à ce jour, la conjecture de Poincaré ; celui-ci n'en fait pas partie.",
+  "citation": null,
+  "repere": {
+    "texte": "Le Clay Mathematics Institute annonce le 24 mai 2000, au Collège de France à Paris, un fonds de sept millions de dollars pour sept problèmes, dont P contre NP, sans limite de temps pour les résoudre. La question avait été formalisée par Stephen Cook en 1971, puis indépendamment par Leonid Levin, publié en 1973.",
+    "source": "Clay Mathematics Institute, Millennium Prize Problems",
+    "url": "https://www.claymath.org/millennium-problems"
+  },
+  "carte": {
+    "punch": "Vérifier une solution est facile ; la trouver, peut-être pas. Personne ne l'a jamais prouvé.",
+    "idee": "Depuis 1971, la question P contre NP demande si tout problème dont une solution se vérifie vite peut aussi se résoudre vite. Le Clay Mathematics Institute offre un million de dollars pour une preuve, dans un sens ou dans l'autre, toujours non réclamée.",
+    "source_courte": "Clay Mathematics Institute ; Cook, STOC 1971"
+  },
+  "sources": [
+    {
+      "type": "institution",
+      "auteur": "Clay Mathematics Institute",
+      "titre": "P vs NP Problem",
+      "publication": "claymath.org, Millennium Prize Problems",
+      "annee": 2000,
+      "url": "https://www.claymath.org/millennium-problems",
+      "note": "Page institutionnelle ouverte : liste des sept problèmes du millénaire, annonce du 24 mai 2000 au Collège de France, fonds de sept millions de dollars, énoncé officiel de P contre NP rédigé par Stephen Cook."
+    },
+    {
+      "type": "article",
+      "auteur": "Cook, Stephen A.",
+      "titre": "The Complexity of Theorem-Proving Procedures",
+      "publication": "Proceedings of the 3rd Annual ACM Symposium on Theory of Computing (STOC 1971), p. 151-158",
+      "annee": 1971,
+      "url": "https://www.cs.umd.edu/~gasarch/COURSES/452/F14/cookpaper.pdf",
+      "note": "Reproduction universitaire de l'article original ouverte : formalisation de NP-complet et preuve que SAT en est un exemple."
+    },
+    {
+      "type": "institution",
+      "auteur": "Association for Computing Machinery (ACM)",
+      "titre": "Stephen A. Cook — A.M. Turing Award",
+      "publication": "amturing.acm.org",
+      "annee": null,
+      "url": "https://amturing.acm.org/award_winners/cook_n991950.cfm",
+      "note": "Page institutionnelle ouverte : citation du prix Turing 1982 de Cook pour ses travaux fondateurs sur la NP-complétude."
+    },
+    {
+      "type": "web",
+      "auteur": "Wikipedia (contributeurs)",
+      "titre": "Cook-Levin theorem",
+      "publication": "Wikipedia",
+      "annee": null,
+      "url": "https://en.wikipedia.org/wiki/Cook%E2%80%93Levin_theorem",
+      "note": "Article ouvert : confirme la formulation indépendante de Leonid Levin, publiée en 1973, et l'attribution conjointe du théorème."
+    }
+  ],
+  "pour_aller_plus_loin": [
+    {
+      "titre": "Clay Mathematics Institute — les sept problèmes du millénaire",
+      "url": "https://www.claymath.org/millennium-problems",
+      "note": "La liste complète des sept problèmes, dont un seul a été résolu à ce jour."
+    }
+  ],
+  "illustration": {
+    "prompt": "Deux chemins géométriques partant d'un même point : l'un, court et direct, l'autre, long et sinueux, convergeant tous deux vers une même forme pleine à l'arrivée. Aplats saturés, deux encres, aucun dégradé, aucune figure humaine.",
+    "alt": "Deux chemins géométriques, un court et un sinueux, convergeant vers la même forme",
+    "url": null,
+    "statut": "a_generer"
+  },
+  "quiz": {
+    "question": "Qu'est-ce que la question « P contre NP » demande exactement ?",
+    "choix": [
+      "Si les ordinateurs quantiques peuvent résoudre plus vite que les ordinateurs classiques",
+      "Si tout problème dont une solution se vérifie rapidement peut aussi se résoudre rapidement",
+      "Si une solution unique existe toujours pour chaque problème mathématique",
+      "Si deux programmes peuvent produire exactement le même résultat"
+    ],
+    "bonne_reponse": 1,
+    "explication": "P contre NP demande si tout problème dont une solution proposée se vérifie en temps raisonnable peut aussi être résolu en temps raisonnable depuis zéro ; ni le calcul quantique ni l'unicité des solutions n'entrent dans cette question.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": [],
+  "statut": "brouillon",
+  "date_publication_prevue": null,
+  "meta": {
+    "genere_le": "2026-11-29",
+    "genere_par": "claude-code",
+    "version": 1
+  }
+}

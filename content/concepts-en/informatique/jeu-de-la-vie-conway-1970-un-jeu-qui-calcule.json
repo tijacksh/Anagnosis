@@ -1,0 +1,43 @@
+{
+  "id": "inf-jeu-de-la-vie-conway-1970-un-jeu-qui-calcule",
+  "slug": "jeu-de-la-vie-conway-1970-un-jeu-qui-calcule",
+  "langue": "en",
+  "empreinte_fr": "0631185620944a99",
+  "traduit_le": "2026-11-29",
+  "moteur": "claude-code",
+  "relu": false,
+  "drapeaux": [],
+  "titre": "Conway's Game of Life (1970) Is, Without Meaning To, a Computer",
+  "accroche": "In 1970, John Conway invented a game of cells that switch on or off. It can, it turns out, compute any program at all.",
+  "contenu_vulgarise": "In October 1970, the “Mathematical Games” column in Scientific American introduces the general public to a game invented by mathematician John Horton Conway. No dice, no opponent: a grid of cells, each alive or dead, evolving on its own according to four rules, generation after generation. Martin Gardner, the column's author, has no idea yet that this game will occupy researchers for more than half a century.\n\n## The mechanism\n\nThe rules fit in two sentences. A living cell with two or three living neighbors, out of the eight surrounding it, survives to the next generation; otherwise it dies, of loneliness or overcrowding. A dead cell with exactly three living neighbors comes to life in turn. You pick a starting configuration, and then leave it alone: everything else follows, with no further input. Conway was trying to simplify John von Neumann's self-reproducing automaton, which required twenty-nine different states per cell, into a game with only two states, rich enough neither to die out nor to explode every time. In his column, Gardner relays a conjecture of Conway's: he believes no starting configuration can make the number of living cells grow forever. He offers fifty dollars to whoever proves or disproves it before the end of the year. The following month, in November 1970, an MIT team led by Bill Gosper builds the glider gun: a fixed pattern that fires, every thirty generations, a small moving pattern, never stopping. The population grows forever. Conway's conjecture falls, and Gosper wins the prize.\n\n## What this displaces\n\nA game whose rules fit on the corner of a napkin turned out to be capable of far more than producing patterns that move or blink. In their book *Winning Ways*, published in 1982, Elwyn Berlekamp, Conway himself, and Richard Guy sketch a proof that the Game of Life can build a universal computer, in principle capable of running any program. The explicit, complete construction, an actual Turing machine built cell by cell, only arrives decades later, in 2015, in Paul Rendell's book.\n\nThe consequence goes beyond mathematical trivia. A system capable of simulating any computation also inherits every computation's limits: knowing, in general, whether a given starting configuration will eventually die out completely is a question no program can answer for every case, the same limit as the halting problem Alan Turing proved in 1936. The game Gardner presented as a solitary pastime shares, without meaning to, the boundary of what a computer can know about itself.",
+  "repere": {
+    "texte": "In October 1970, Scientific American (vol. 223, no. 4, pp. 120-123) presents Conway's game and his conjecture: no configuration can grow forever, fifty dollars to whoever proves or disproves it before the end of the year. In November 1970, Bill Gosper's team at MIT discovers the glider gun, an infinitely growing configuration, and wins the prize.",
+    "source": "Gardner, Martin, “The fantastic combinations of John Conway's new solitaire game 'life',” Scientific American, October 1970",
+    "url": "https://web.stanford.edu/class/sts129/Alife/html/Life.htm"
+  },
+  "carte": {
+    "punch": "A game whose rules fit on a napkin turned out to be able to compute anything.",
+    "idee": "In 1970, John Conway invents a game of cells that come alive or die based on their neighbors. Researchers have since shown it can simulate any computer, and so inherits the same unanswerable questions as computation itself.",
+    "source_courte": "Scientific American, Oct. 1970; Rendell, 2015"
+  },
+  "pour_aller_plus_loin": [
+    {
+      "titre": "ConwayLife — Gosper's glider gun",
+      "url": "https://conwaylife.com/wiki/Gosper_glider_gun",
+      "note": "The configuration that disproved Conway's conjecture in November 1970."
+    }
+  ],
+  "quiz": {
+    "question": "Why does the discovery of the glider gun, in November 1970, matter?",
+    "choix": [
+      "Because it disproves Conway's conjecture that no configuration can grow forever",
+      "Because it proves the Game of Life can never die out, whatever the starting configuration",
+      "Because it fixed an error in the rules Gardner had published in 1970",
+      "Because it shows von Neumann was wrong about self-reproducing automata"
+    ],
+    "bonne_reponse": 0,
+    "explication": "Gosper and his MIT team build a pattern that endlessly produces new gliders, proving the population can grow without limit, the opposite of what Conway had conjectured in Gardner's column.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": []
+}

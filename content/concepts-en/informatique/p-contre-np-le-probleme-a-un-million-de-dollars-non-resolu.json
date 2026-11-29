@@ -1,0 +1,43 @@
+{
+  "id": "inf-p-contre-np-le-probleme-a-un-million-de-dollars-non-resolu",
+  "slug": "p-contre-np-le-probleme-a-un-million-de-dollars-non-resolu",
+  "langue": "en",
+  "empreinte_fr": "04504ba4d769e42c",
+  "traduit_le": "2026-11-29",
+  "moteur": "claude-code",
+  "relu": false,
+  "drapeaux": [],
+  "titre": "P versus NP, the Million-Dollar Problem That's Still Open",
+  "accroche": "Solving a hard sudoku can take an hour; checking it takes seconds. No one has ever proven whether these two kinds of difficulty really differ.",
+  "contenu_vulgarise": "A hard sudoku can take an hour of thought. Checking that a filled grid is correct takes a few seconds: it only takes rereading the rows, columns, and boxes. This difference between finding and checking has a name in theoretical computer science, and no one has ever managed to prove whether it is real or only apparent.\n\n## The mechanism\n\nIn 1971, in a paper presented at the ACM's annual Symposium on Theory of Computing (“The Complexity of Theorem-Proving Procedures”), computer scientist Stephen Cook formalizes two classes of problems. P gathers those a computer can solve in a time that grows reasonably with the size of the input, called polynomial time. NP gathers those whose proposed solution can be checked within that same reasonable time, whether finding it is easy or not. Every problem in P in fact belongs to NP: if it is easy to solve, it is easy to check. The reverse question, though, has stayed open for more than fifty years: does every problem in NP also belong to P? Soviet mathematician Leonid Levin independently formulates the same result, published in 1973; this shared authorship is why the result is now called the Cook-Levin theorem.\n\n## What this displaces\n\nNearly every researcher in the field believes P and NP are two distinct classes, but a widely shared intuition is not a proof. The Clay Mathematics Institute listed it, at a session held on May 24, 2000 at the Collège de France in Paris, among its seven Millennium Prize Problems, backed by a seven-million-dollar fund split between them, with no time limit, for whoever produced a rigorous proof either way.\n\nThis question is not just a classroom exercise. Factoring a large number into its prime factors, the problem RSA encryption's security assumes to be hard, belongs to NP: once the factors are proposed, multiplying them to check takes an instant. If someone proved that P equals NP, and that proof also yielded a genuinely usable method of computation (which the equality of the two classes does not guarantee by itself), factoring would become as solvable as it is checkable, and much of the encryption that protects online exchanges would stop being safe overnight. Only one of the seven Millennium Problems has been solved so far, the Poincaré conjecture; this is not it.",
+  "repere": {
+    "texte": "On May 24, 2000, at the Collège de France in Paris, the Clay Mathematics Institute announces a seven-million-dollar fund for seven problems, including P versus NP, with no time limit for solving them. The question had been formalized by Stephen Cook in 1971, then independently by Leonid Levin, published in 1973.",
+    "source": "Clay Mathematics Institute, Millennium Prize Problems",
+    "url": "https://www.claymath.org/millennium-problems"
+  },
+  "carte": {
+    "punch": "Checking a solution is easy; finding it might not be. No one has ever proven it.",
+    "idee": "Since 1971, the P versus NP question asks whether every problem whose solution checks quickly can also be solved quickly. The Clay Mathematics Institute offers a million dollars for a proof, in either direction, still unclaimed.",
+    "source_courte": "Clay Mathematics Institute; Cook, STOC 1971"
+  },
+  "pour_aller_plus_loin": [
+    {
+      "titre": "Clay Mathematics Institute — the seven Millennium Problems",
+      "url": "https://www.claymath.org/millennium-problems",
+      "note": "The full list of the seven problems, of which only one has been solved so far."
+    }
+  ],
+  "quiz": {
+    "question": "What exactly does the “P versus NP” question ask?",
+    "choix": [
+      "Whether quantum computers can solve problems faster than classical ones",
+      "Whether every problem whose solution checks quickly can also be solved quickly",
+      "Whether a unique solution always exists for every mathematical problem",
+      "Whether two programs can produce exactly the same result"
+    ],
+    "bonne_reponse": 1,
+    "explication": "P versus NP asks whether every problem whose proposed solution can be checked in reasonable time can also be solved from scratch in reasonable time; neither quantum computing nor the uniqueness of solutions is part of this question.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": []
+}

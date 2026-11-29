@@ -1,0 +1,43 @@
+{
+  "id": "inf-hello-world-kernighan-1973-cinq-ans-avant-le-livre-de-c",
+  "slug": "hello-world-kernighan-1973-cinq-ans-avant-le-livre-de-c",
+  "langue": "en",
+  "empreinte_fr": "b7b71f4354d30a91",
+  "traduit_le": "2026-11-29",
+  "moteur": "claude-code",
+  "relu": false,
+  "drapeaux": [],
+  "titre": "“Hello, World” Existed Five Years Before the Book That Made It Famous",
+  "accroche": "“Hello, world” wasn't born in Kernighan and Ritchie's 1978 book: it already appears five years earlier, in a now-forgotten language.",
+  "contenu_vulgarise": "Millions of programmers have typed their first lines of code from a single example: `printf(\"hello, world\\n\");`. It comes from Brian Kernighan and Dennis Ritchie's reference book, *The C Programming Language*, published in 1978. The example is so memorable that it is often assumed to have been invented for that book.\n\n## The mechanism\n\nYet it exists five years earlier, in a language almost no one uses anymore today. In January 1973, Kernighan writes, with S. C. Johnson, a Bell Laboratories technical report titled *The Programming Language B*, a tutorial for B, the language Ken Thompson designed just before C and from which C descends directly. B has no type for character strings: several letters are packed into a single variable, then printed one at a time with the `putchar` function. The tutorial's example declares three external variables, `a`, `b`, and `c`, holding the letters “hell,” “o, w,” and “orld” respectively, and prints them in sequence. The result on screen: “hello, world.” A year later, rewriting his tutorial for the brand-new C language, Kernighan reuses the same example in a simpler form, `printf(\"hello, world\\n\")`, the one the 1978 book will make famous worldwide.\n\n## What this displaces\n\nThe “hello, world” program was therefore not born with C, but with its nearly forgotten predecessor. Even this correction carries its own uncertainty, acknowledged rather than papered over: the Jargon File, hacker culture's reference glossary, attributes an even earlier origin, 1967, to Martin Richards's BCPL language at Cambridge. But no one has, to date, gotten hold of a period BCPL manual that actually contains this example; the claim has circulated for decades without any primary source confirming it, and the article reporting it flags it as doubtful itself. What can be dated with certainty remains Kernighan's B tutorial, in January 1973: the oldest written trace that can actually be found and read.\n\nThe anecdote matters less for its date than for what it says about the craft. Kernighan wrote this example to illustrate one specific point, the use of external variables, not to make history. It was its reuse, from one tutorial to the next, then in a book read by entire generations, that turned it into a universal rite of passage, long after its author had thought of it as just one classroom example among others.",
+  "repere": {
+    "texte": "In January 1973, Brian Kernighan writes, for the B language, an example that packs the letters “hell,” “o, w,” and “orld” into three variables and prints them in sequence. A year later, the same example becomes, for the C language, `printf(\"hello, world\\n\")`, reused in 1978 in Kernighan and Ritchie's book.",
+    "source": "Kernighan, B. W., A Tutorial Introduction to the Language B, Bell Laboratories, 1973",
+    "url": "https://www.bell-labs.com/usr/dmr/www/btut.html"
+  },
+  "carte": {
+    "punch": "“Hello, world” existed five years before the book that made it famous.",
+    "idee": "In January 1973, Brian Kernighan already writes the “hello, world” example, for the B language, C's predecessor. The Kernighan and Ritchie book that will make it famous worldwide only appears five years later, in 1978.",
+    "source_courte": "Bell Labs, 1973; Kernighan and Ritchie, 1978"
+  },
+  "pour_aller_plus_loin": [
+    {
+      "titre": "Bell Labs — A Tutorial Introduction to the Language B (Kernighan, 1973)",
+      "url": "https://www.bell-labs.com/usr/dmr/www/btut.html",
+      "note": "The full tutorial, with the original example in the B language."
+    }
+  ],
+  "quiz": {
+    "question": "Why isn't the “hello, world” program in Kernighan and Ritchie's book (1978) its first appearance?",
+    "choix": [
+      "Because Dennis Ritchie had published it alone, in 1969",
+      "Because it is actually a standard FORTRAN example",
+      "Because the 1978 book doesn't actually contain any such example",
+      "Because it already appears in a Kernighan tutorial on the B language, in 1973"
+    ],
+    "bonne_reponse": 3,
+    "explication": "Kernighan had already written this example, adapted for the B language, in a tutorial from January 1973; the 1978 book reuses it for C, five years later, without inventing it.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": []
+}

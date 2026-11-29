@@ -1,0 +1,94 @@
+{
+  "id": "inf-jeu-de-la-vie-conway-1970-un-jeu-qui-calcule",
+  "slug": "jeu-de-la-vie-conway-1970-un-jeu-qui-calcule",
+  "titre": "Le jeu de la vie de Conway (1970) est, sans le vouloir, un ordinateur",
+  "accroche": "En 1970, John Conway invente un jeu de cases qui s'allument ou s'éteignent. Il peut, on le découvrira, calculer n'importe quel programme.",
+  "discipline": "informatique",
+  "theme": null,
+  "theme_ordre": null,
+  "niveau": "intermediaire",
+  "duree_lecture_min": 3,
+  "contenu_vulgarise": "En octobre 1970, la chronique « Mathematical Games » du magazine Scientific American présente au grand public un jeu inventé par le mathématicien John Horton Conway. Pas de dés, pas d'adversaire : une grille de cases, chacune vivante ou morte, qui évolue seule selon quatre règles, génération après génération. Martin Gardner, l'auteur de la chronique, ne se doute pas encore que ce jeu va occuper des chercheurs pendant plus d'un demi-siècle.\n\n## Le mécanisme\n\nLes règles tiennent en deux phrases. Une case vivante qui compte deux ou trois voisines vivantes, sur les huit qui l'entourent, survit à la génération suivante ; sinon, elle meurt, de solitude ou de surpopulation. Une case morte qui compte exactement trois voisines vivantes naît à son tour. On choisit une configuration de départ, et on n'y touche plus : tout le reste suit, sans intervention. Conway cherchait à simplifier l'automate auto-reproducteur de John von Neumann, qui demandait vingt-neuf états différents par case, en un jeu à deux états seulement, assez riche pour ne s'éteindre ni exploser systématiquement. Dans sa chronique, Gardner relaie une conjecture de Conway : aucune configuration de départ, pense-t-il, ne peut faire croître le nombre de cases vivantes indéfiniment. Il offre 50 dollars à qui le prouverait ou le réfuterait avant la fin de l'année. Le mois suivant, en novembre 1970, une équipe du MIT dirigée par Bill Gosper construit le canon à planeurs : un motif fixe qui tire, toutes les trente générations, un petit motif mobile, sans jamais s'arrêter. La population croît pour toujours. La conjecture de Conway tombe, et Gosper remporte le prix.\n\n## Ce que ça déplace\n\nUn jeu dont les règles tiennent sur un coin de nappe s'est révélé capable de bien plus qu'engendrer des motifs qui se déplacent ou clignotent. Dans leur ouvrage *Winning Ways*, publié en 1982, Elwyn Berlekamp, Conway lui-même et Richard Guy esquissent la preuve que le jeu de la vie peut construire un ordinateur universel, capable en principe d'exécuter n'importe quel programme. La construction explicite et complète, un véritable calculateur de Turing bâti cellule par cellule, n'arrive que des décennies plus tard, en 2015, dans l'ouvrage de Paul Rendell.\n\nLa conséquence dépasse l'anecdote mathématique. Un système capable de simuler n'importe quel calcul hérite aussi des limites de tout calcul : savoir, en général, si une configuration de départ donnée finira par s'éteindre complètement est une question à laquelle aucun programme ne peut répondre pour tous les cas, la même limite que le problème de l'arrêt démontré par Alan Turing en 1936. Le jeu que Gardner présentait comme un passe-temps solitaire partage, sans le vouloir, la frontière de ce qu'un ordinateur peut savoir de lui-même.",
+  "citation": null,
+  "repere": {
+    "texte": "En octobre 1970, Scientific American (vol. 223, n°4, p. 120-123) présente le jeu de Conway et sa conjecture : aucune configuration ne peut croître indéfiniment, 50 dollars à qui le prouve ou le réfute avant la fin de l'année. En novembre 1970, l'équipe de Bill Gosper, au MIT, découvre le canon à planeurs, une configuration à croissance infinie, et remporte le prix.",
+    "source": "Gardner, Martin, « The fantastic combinations of John Conway's new solitaire game 'life' », Scientific American, octobre 1970",
+    "url": "https://web.stanford.edu/class/sts129/Alife/html/Life.htm"
+  },
+  "carte": {
+    "punch": "Un jeu aux règles tenant sur un coin de nappe s'est révélé capable de calculer n'importe quoi.",
+    "idee": "En 1970, John Conway invente un jeu de cases qui naissent ou meurent selon leurs voisines. Des chercheurs ont depuis montré qu'il peut simuler n'importe quel ordinateur, et qu'il hérite donc des mêmes questions sans réponse générale que le calcul.",
+    "source_courte": "Scientific American, oct. 1970 ; Rendell, 2015"
+  },
+  "sources": [
+    {
+      "type": "institution",
+      "auteur": "Université Stanford (cours STS 129)",
+      "titre": "The Game of Life",
+      "publication": "web.stanford.edu",
+      "annee": null,
+      "url": "https://web.stanford.edu/class/sts129/Alife/html/Life.htm",
+      "note": "Page universitaire ouverte : citation exacte de l'article de Gardner (Scientific American, octobre 1970, p. 120-123), règles du jeu, contexte de la conjecture de croissance."
+    },
+    {
+      "type": "web",
+      "auteur": "ConwayLife (contributeurs)",
+      "titre": "Conway's Game of Life",
+      "publication": "conwaylife.com/wiki",
+      "annee": null,
+      "url": "https://conwaylife.com/wiki/Conway%27s_Game_of_Life",
+      "note": "Page ouverte : chronique de Gardner, prix de 50 dollars, découverte du canon à planeurs par l'équipe de Gosper en novembre 1970."
+    },
+    {
+      "type": "web",
+      "auteur": "Wolfram Research",
+      "titre": "Game of Life",
+      "publication": "MathWorld",
+      "annee": null,
+      "url": "https://mathworld.wolfram.com/GameofLife.html",
+      "note": "Page ouverte : référence à l'esquisse de preuve d'universalité de Berlekamp, Conway et Guy (Winning Ways, 1982)."
+    },
+    {
+      "type": "institution",
+      "auteur": "Rendell, Paul",
+      "titre": "Turing Machine Universality of the Game of Life",
+      "publication": "Springer, collection Emergence, Complexity and Computation",
+      "annee": 2015,
+      "url": "https://link.springer.com/book/9783319198415",
+      "note": "Page de l'éditeur ouverte : présentation de la construction explicite et complète d'une machine de Turing universelle à partir de motifs du jeu de la vie."
+    }
+  ],
+  "pour_aller_plus_loin": [
+    {
+      "titre": "ConwayLife — le canon à planeurs de Gosper",
+      "url": "https://conwaylife.com/wiki/Gosper_glider_gun",
+      "note": "La configuration qui a réfuté la conjecture de Conway en novembre 1970."
+    }
+  ],
+  "illustration": {
+    "prompt": "Une grille régulière de petits carrés, certains pleins et alignés en diagonale comme en plein envol vers un coin du cadre, d'autres vides. Aplats saturés, deux encres, aucun dégradé, aucune figure humaine.",
+    "alt": "Une grille de petits carrés, certains pleins alignés en diagonale vers un coin",
+    "url": null,
+    "statut": "a_generer"
+  },
+  "quiz": {
+    "question": "Pourquoi la découverte du canon à planeurs, en novembre 1970, est-elle importante ?",
+    "choix": [
+      "Parce qu'elle réfute la conjecture de Conway selon laquelle aucune configuration ne peut croître indéfiniment",
+      "Parce qu'elle prouve que le jeu de la vie ne peut jamais s'éteindre, quelle que soit la configuration de départ",
+      "Parce qu'elle a permis de corriger une erreur dans les règles publiées par Gardner en 1970",
+      "Parce qu'elle démontre que von Neumann avait tort sur l'auto-reproduction des automates"
+    ],
+    "bonne_reponse": 0,
+    "explication": "Gosper et son équipe du MIT construisent un motif qui produit indéfiniment de nouveaux planeurs, ce qui prouve que la population peut croître sans limite, à l'inverse de ce que Conway avait conjecturé dans la chronique de Gardner.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": [],
+  "statut": "brouillon",
+  "date_publication_prevue": null,
+  "meta": {
+    "genere_le": "2026-11-29",
+    "genere_par": "claude-code",
+    "version": 1
+  }
+}
