@@ -1,0 +1,44 @@
+{
+  "id": "inf-les-philosophes-a-table-ne-sont-pas-tous-de-dijkstra",
+  "slug": "les-philosophes-a-table-ne-sont-pas-tous-de-dijkstra",
+  "langue": "en",
+  "empreinte_fr": "29e6849c5ee40f07",
+  "traduit_le": "2026-11-29",
+  "moteur": "claude-code",
+  "relu": false,
+  "drapeaux": [],
+  "titre": "The dining philosophers were not all Dijkstra's idea",
+  "accroche": "Five forks, five philosophers, nobody eats: the scene did not spring fully formed from Dijkstra's head",
+  "contenu_vulgarise": "Five philosophers sit around a round table, one fork placed between each plate. To eat their spaghetti, each one needs the two forks on either side, the one on the left and the one on the right. The rule is simple: pick up the left fork first, then the right one. If all five philosophers follow it at the same moment, each grabs the left fork at once. All five forks are now taken, and no philosopher can pick up the right one: it already belongs to a neighbor. Nobody eats, nobody lets go, and the scene stays frozen.\n\n## A lock, not a breakdown\n\nThis freeze has a name: deadlock. It comes from no computing error: each philosopher does exactly what was asked. The trouble lies in the order in which shared resources, here the forks, are claimed. When several processes compete for the same resources in a symmetric order, each one can end up holding part of what it needs while waiting for the rest from a neighbor who, in turn, waits for the same thing in return. The waiting loop closes on itself, and nothing breaks it from the inside.\n\nThree families of fixes exist. The first breaks the symmetry by numbering the resources: each philosopher always picks up the lower-numbered fork before the other one. Whoever holds the higher-numbered fork has necessarily already taken the lower one, so the loop can no longer close. The second hands the decision to a central arbiter, a server that allows only one philosopher at a time to claim both forks: no more direct competition between neighbors, but a single point of passage that limits parallelism. The third keeps the left-then-right order for almost everyone, except one “left-handed” philosopher, who picks up the right fork first: this single reversal is enough to stop all five hands from closing on all five forks at the same moment.\n\n## Who actually set the scene\n\nDijkstra's name covers the whole story, but not quite all of it. In 1965, Dijkstra formulated a related problem for his students: computers competing for access to magnetic tape drives, shared resources just like forks, but without philosophers or a table. The staging that made the problem memorable, five diners, five forks, a meal that never comes, is due to Tony Hoare, who gave it its present form soon after. It is this version that Dijkstra himself reused in 1971, in “Hierarchical ordering of sequential processes,” the paper where he illustrates deadlock with the dining philosophers problem, and where the concept, popularized ever since, takes its definitive form.\n\nCrediting Dijkstra with the whole thing is not wrong on the substance: he did pose the underlying synchronization problem as early as 1965, and he did publish the philosophers version in 1971. It only erases one step: in between, someone else came up with the idea of the table.",
+  "citation": null,
+  "repere": {
+    "texte": "The problem was formulated in 1965 by Edsger Dijkstra as an exercise for his students, in the form of computers competing for magnetic tape drives. Tony Hoare later gave it its present form, with philosophers and forks; it is this staging that Dijkstra himself reused in his 1971 paper, “Hierarchical ordering of sequential processes.”",
+    "source": "Dining philosophers problem, Wikipedia (English edition)",
+    "url": "https://en.wikipedia.org/wiki/Dining_philosophers_problem"
+  },
+  "carte": {
+    "punch": "The dining philosophers problem was not born fully formed with Dijkstra",
+    "idee": "In 1965, Dijkstra posed a problem of shared resources between computers, with no philosophers or forks involved. It was Tony Hoare who invented the staging with diners, which Dijkstra himself reused in his 1971 paper.",
+    "source_courte": "Acta Informatica, 1971 (EWD310)"
+  },
+  "pour_aller_plus_loin": [
+    {
+      "titre": "MIT OpenCourseWare — 6.004 Computation Structures: the dining philosophers problem and deadlock",
+      "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c19/c19s1/",
+      "note": "Details the four conditions for deadlock and the global resource-numbering fix, using the same example of five philosophers and five chopsticks."
+    }
+  ],
+  "quiz": {
+    "question": "Why can the algorithm where each philosopher picks up the left fork first, then the right one, lock all five philosophers at once?",
+    "choix": [
+      "Because the forks wear out and eventually break after several meals",
+      "Because if all five pick up their left fork together, each one waits for a right fork already held by a neighbor",
+      "Because only one philosopher is allowed to approach the table at the same time as the others",
+      "Because the philosophers forget which order they are supposed to eat their spaghetti in each day"
+    ],
+    "bonne_reponse": 1,
+    "explication": "The lock comes from the symmetric order in which resources are claimed, not from a hardware failure or a rule about the number of diners: each philosopher holds one fork while waiting for the other, held by a neighbor, which closes the waiting loop on itself.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": []
+}

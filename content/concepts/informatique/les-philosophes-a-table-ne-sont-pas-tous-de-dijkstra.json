@@ -1,0 +1,84 @@
+{
+  "id": "inf-les-philosophes-a-table-ne-sont-pas-tous-de-dijkstra",
+  "slug": "les-philosophes-a-table-ne-sont-pas-tous-de-dijkstra",
+  "titre": "Les philosophes à table ne sont pas tous de Dijkstra",
+  "accroche": "Cinq fourchettes, cinq philosophes, personne ne mange : la scène n'est pas sortie toute armée de la tête de Dijkstra",
+  "discipline": "informatique",
+  "theme": null,
+  "theme_ordre": null,
+  "niveau": "intermediaire",
+  "duree_lecture_min": 3,
+  "contenu_vulgarise": "Cinq philosophes sont assis autour d'une table ronde, une fourchette posée entre chaque assiette. Pour manger ses spaghettis, chacun a besoin des deux fourchettes qui l'entourent, celle de gauche et celle de droite. La règle est simple : prendre d'abord la fourchette de gauche, puis celle de droite. Si les cinq philosophes la suivent en même temps, chacun saisit sa fourchette de gauche au même instant. Les cinq fourchettes sont alors toutes occupées, et plus aucun philosophe ne peut prendre celle de droite : elle appartient déjà à son voisin. Personne ne mange, personne ne lâche rien, et la scène reste figée.\n\n## Un blocage, pas une panne\n\nCe blocage porte un nom, le verrou mortel, ou deadlock. Il ne vient d'aucune erreur de calcul : chaque philosophe fait exactement ce qu'on lui a demandé. Le problème tient à l'ordre dans lequel les ressources partagées, ici les fourchettes, sont réclamées. Quand plusieurs processus se disputent les mêmes ressources en suivant un ordre symétrique, chacun peut finir par détenir une partie de ce qu'il lui faut et attendre le reste auprès d'un voisin qui, lui, attend la même chose en retour. La boucle d'attente se referme sur elle-même, et rien ne la rompt de l'intérieur.\n\nTrois familles de parades existent. La première casse la symétrie en numérotant les ressources : chaque philosophe prend toujours la fourchette de plus petit numéro avant l'autre. Celui qui tient la fourchette portant le plus grand numéro a nécessairement déjà pris la plus petite, et la boucle ne peut plus se fermer. La deuxième confie la décision à un arbitre central, un serveur qui n'autorise qu'un philosophe à la fois à réclamer ses deux fourchettes : plus de concurrence directe entre voisins, mais un point de passage unique qui limite le parallélisme. La troisième garde l'ordre gauche-puis-droite pour presque tout le monde, sauf un philosophe « gaucher », qui prend sa fourchette de droite en premier : cette seule inversion suffit à empêcher que les cinq mains se referment en même temps sur les cinq fourchettes.\n\n## Qui a réellement posé la scène\n\nLe nom de Dijkstra couvre toute l'histoire, mais il ne couvre pas tout. En 1965, Dijkstra formule un problème voisin pour ses étudiants : des ordinateurs qui se disputent l'accès à des lecteurs de bande magnétique, des ressources partagées comme les fourchettes, mais sans philosophes ni table. La mise en scène qui a rendu le problème mémorable, cinq convives, cinq fourchettes, un repas qui ne vient jamais, est due à Tony Hoare, qui lui donne sa forme actuelle peu après. C'est cette version que Dijkstra reprend lui-même en 1971, dans « Hierarchical ordering of sequential processes », l'article où il illustre le verrou mortel par le problème des philosophes, et où le concept, popularisé depuis, trouve sa forme définitive.\n\nL'attribution complète à Dijkstra n'est donc pas fausse sur le fond : il a bien posé le problème de synchronisation sous-jacent dès 1965, et il a bien publié la version avec les philosophes en 1971. Elle efface seulement une étape : entre les deux, quelqu'un d'autre a eu l'idée de la table.",
+  "citation": null,
+  "repere": {
+    "texte": "Le problème a été formulé en 1965 par Edsger Dijkstra comme exercice pour ses étudiants, sous la forme d'ordinateurs se disputant des lecteurs de bande magnétique. Tony Hoare lui a ensuite donné sa forme actuelle, avec des philosophes et des fourchettes ; c'est cette mise en scène que Dijkstra reprend lui-même dans son article de 1971, « Hierarchical ordering of sequential processes ».",
+    "source": "Dining philosophers problem, Wikipédia (édition anglaise)",
+    "url": "https://en.wikipedia.org/wiki/Dining_philosophers_problem"
+  },
+  "carte": {
+    "punch": "Le problème des philosophes à table n'est pas né tout armé chez Dijkstra",
+    "idee": "En 1965, Dijkstra pose un problème de ressources partagées entre ordinateurs, sans philosophes ni fourchettes. C'est Tony Hoare qui invente la mise en scène des convives, reprise par Dijkstra lui-même dans son article de 1971.",
+    "source_courte": "Acta Informatica, 1971 (EWD310)"
+  },
+  "sources": [
+    {
+      "type": "article",
+      "auteur": "Apt, Krzysztof R.",
+      "titre": "Edsger Wybe Dijkstra (1930-2002): A Portrait of a Genius",
+      "publication": "arXiv:cs/0210001 (à paraître dans Formal Aspects of Computing)",
+      "annee": 2002,
+      "url": "https://arxiv.org/abs/cs/0210001",
+      "note": "Confirme que Dijkstra illustre le verrou mortel par « the dining philosophers problem » (cinq philosophes, cinq fourchettes, pour manger des spaghettis) dans un article de 1971, et que le concept de moniteur qui en découle est dû à Per Brinch Hansen et Tony Hoare."
+    },
+    {
+      "type": "web",
+      "auteur": "Wikipédia, contributeurs",
+      "titre": "Dining philosophers problem",
+      "publication": "Wikipedia (édition anglaise)",
+      "annee": null,
+      "url": "https://en.wikipedia.org/wiki/Dining_philosophers_problem",
+      "note": "Détaille l'origine 1965 (exercice d'examen de Dijkstra, ordinateurs et lecteurs de bande), indique que Tony Hoare a ensuite donné au problème sa forme actuelle (philosophes et fourchettes) reprise par Dijkstra en 1971, et décrit les solutions par hiérarchie des ressources, par arbitre, et par un philosophe « gaucher » à l'acquisition inversée."
+    },
+    {
+      "type": "web",
+      "auteur": "Wikipédia, contributeurs",
+      "titre": "Edsger W. Dijkstra",
+      "publication": "Wikipedia (édition anglaise)",
+      "annee": null,
+      "url": "https://en.wikipedia.org/wiki/Edsger_W._Dijkstra",
+      "note": "Donne la référence bibliographique exacte de l'article de 1971 : « Hierarchical Ordering of Sequential Processes », Acta Informatica, vol. 1, n° 2, p. 115-138."
+    }
+  ],
+  "pour_aller_plus_loin": [
+    {
+      "titre": "MIT OpenCourseWare — 6.004 Computation Structures : le problème des philosophes et le verrou mortel",
+      "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c19/c19s1/",
+      "note": "Détaille les quatre conditions du verrou mortel et la solution par numérotation globale des ressources, avec le même exemple des cinq philosophes et cinq baguettes."
+    }
+  ],
+  "illustration": {
+    "prompt": "Cinq segments identiques et épais, disposés en cercle, chacun touchant presque son voisin par les extrémités, sans jamais refermer complètement la boucle : un seul segment reste décalé, empêchant le cercle de se fermer. Aplat plein en encre cyan #5EC8E5 sur papier crème, léger hors-registre uniquement sur le cyan. Aucune figure humaine, aucun visage, aucun symbole reconnaissable.",
+    "alt": "Cinq segments disposés en cercle qui se touchent presque sans jamais refermer complètement la boucle",
+    "url": null,
+    "statut": "a_generer"
+  },
+  "quiz": {
+    "question": "Pourquoi l'algorithme où chaque philosophe prend d'abord sa fourchette de gauche, puis celle de droite, peut-il bloquer les cinq philosophes à la fois ?",
+    "choix": [
+      "Parce que les fourchettes s'usent et finissent par se briser après plusieurs repas successifs",
+      "Parce que si les cinq prennent leur fourchette de gauche ensemble, chacun attend une fourchette de droite déjà tenue par son voisin",
+      "Parce qu'un seul philosophe a le droit de s'approcher de la table en même temps que les autres",
+      "Parce que les philosophes oublient dans quel ordre ils doivent manger leurs spaghettis chaque jour"
+    ],
+    "bonne_reponse": 1,
+    "explication": "Le blocage vient de l'ordre symétrique dans lequel les ressources sont réclamées, pas d'une panne matérielle ni d'une règle sur le nombre de convives : chaque philosophe retient une fourchette en attendant l'autre, détenue par son voisin, ce qui referme la boucle d'attente sur elle-même.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": [],
+  "statut": "brouillon",
+  "date_publication_prevue": null,
+  "validation": { "decide_par": null, "decide_le": null, "historique": [] },
+  "controle": null,
+  "controle_juridique": null,
+  "meta": { "genere_le": "2026-11-29", "genere_par": "claude-code", "version": 1 }
+}
