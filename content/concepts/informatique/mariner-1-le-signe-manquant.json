@@ -8,7 +8,7 @@
   "theme_ordre": null,
   "niveau": "intermediaire",
   "duree_lecture_min": 4,
-  "contenu_vulgarise": "Le 22 juillet 1962, la fusée Atlas-Agena qui doit envoyer la sonde Mariner 1 vers Vénus décolle de Cape Canaveral. Moins de cinq minutes plus tard, sa trajectoire devient si erratique que l'officier de sécurité des vols n'a plus le choix : il déclenche l'autodestruction, six secondes seulement avant que la sonde ne se sépare du dernier étage. L'échec est devenu, dans la culture informatique, l'exemple ultime du détail qui coûte une fusée entière, résumé depuis des décennies par une formule reprise partout : « un simple trait d'union manquant dans le code ».\n\nLa NASA, elle, dément noir sur blanc cette version sur sa propre page d'histoire officielle : « It should be noted the omission was not a hyphen, as sometimes erroneously reported. »\n\n## Ce qui a vraiment manqué\n\nLa cause réelle est plus subtile qu'un caractère de ponctuation, et plus instructive. L'équation de guidage, rédigée à la main, comportait une variable notée avec une barre horizontale au-dessus d'une lettre, un signe mathématique appelé overbar, qui indique une valeur lissée, moyennée dans le temps, plutôt qu'une mesure brute et instantanée. Lors de la retranscription de cette formule manuscrite vers les instructions du programme de guidage au sol, cette barre a disparu.\n\nTant que tout se déroulait normalement, l'absence de ce signe ne changeait rien : les données radar brutes et les données lissées restaient proches. Mais un incident indépendant est venu tout précipiter : une antenne de poursuite de l'étage Atlas a brièvement perdu le contact avec le sol, un problème mineur, généralement sans conséquence. Privé de ses données habituelles, le système de guidage est passé sur les mesures radar de secours, précisément celles que le logiciel, faute du signe de lissage, ne savait plus traiter correctement. Chaque minuscule fluctuation brute a alors été interprétée comme un écart de trajectoire réel et urgent, déclenchant des corrections de cap de plus en plus violentes, jusqu'à rendre la fusée incontrôlable.\n\n## Ce que la simplification a effacé\n\nRaconter l'histoire comme « un trait d'union oublié » a un mérite : elle tient en une phrase, et elle frappe. Elle a aussi un défaut, qui est le sujet même de cette fiche : elle fait passer pour une négligence de frappe ce qui était en réalité une perte d'information lors du passage d'une notation mathématique manuscrite à un programme codé, un problème qui n'a rien perdu de son actualité, à l'heure où des formules et des spécifications continuent d'être retranscrites d'un format à un autre. Un écrivain, Arthur C. Clarke, aurait qualifié l'incident du « trait d'union le plus cher de l'histoire » dans un livre publié en 1968 ; la formule est largement reprise, même si son texte exact n'a pas pu être retrouvé mot pour mot dans l'ouvrage original. Le coût de l'échec, souvent chiffré à 18,5 millions de dollars de l'époque, ne figure d'ailleurs sur aucune page officielle de la NASA consultée pour cette fiche, un rappel que même un chiffre répété partout mérite d'être retracé jusqu'à sa source avant d'être tenu pour acquis.",
+  "contenu_vulgarise": "Le 22 juillet 1962, la fusée Atlas-Agena qui doit envoyer la sonde Mariner 1 vers Vénus décolle de Cape Canaveral. Moins de cinq minutes plus tard, sa trajectoire devient si erratique que l'officier de sécurité des vols n'a plus le choix : il déclenche l'autodestruction, six secondes seulement avant que l'Agena et la sonde ne se séparent de l'Atlas. L'échec est devenu, dans la culture informatique, l'exemple ultime du détail qui coûte une fusée entière, résumé depuis des décennies par une formule reprise partout : « un simple trait d'union manquant dans le code ».\n\nLa NASA, elle, dément noir sur blanc cette version sur sa propre page d'histoire officielle : « It should be noted the omission was not a hyphen, as sometimes erroneously reported. »\n\n## Ce qui a vraiment manqué\n\nLa cause réelle est plus subtile qu'un caractère de ponctuation, et plus instructive. Dans une équation du programme de guidage, il manquait un signe mathématique appelé overbar, une barre horizontale au-dessus d'un symbole : celle du R de « rayon », écrit R au lieu de R̅. Selon Vice, cette barre indiquait la valeur lissée de la dérivée du rayon par rapport au temps. Lors de la transcription à la main du code du programme de guidage, un ingénieur resté inconnu l'a laissée passer.\n\nDeux problèmes se sont conjugués, précise la NASA. Le premier est connu et se corrige d'ordinaire de lui-même : une antenne de l'Atlas a perdu le contact avec le sol. Normalement, la fusée poursuit alors sa trajectoire préprogrammée jusqu'à le retrouver. Mais l'erreur de logiciel a empêché le programme de réagir comme prévu. D'après Vice, faute de lissage, le logiciel a pris de petites variations normales de vitesse pour des variations sérieuses, ce qui a provoqué des corrections erronées et envoyé la fusée hors trajectoire. Les sources consultées ne détaillent pas davantage la façon dont les deux problèmes se sont enchaînés.\n\n## Ce que la simplification a effacé\n\nRaconter l'histoire comme « un trait d'union oublié » a un mérite : elle tient en une phrase, et elle frappe. Elle a aussi un défaut, qui est le sujet même de cette fiche : elle fait passer pour une négligence de frappe ce qui était en réalité une perte d'information lors du passage d'une notation mathématique manuscrite à un programme codé, un problème qui n'a rien perdu de son actualité, à l'heure où des formules et des spécifications continuent d'être retranscrites d'un format à un autre. Selon Vice, Arthur C. Clarke aurait qualifié l'incident de « trait d'union le plus cher de l'histoire » ; l'article cite la formule sans en donner ni l'ouvrage ni la date, et nous n'avons pas pu les retrouver. Le coût de l'échec, souvent chiffré à 18,5 millions de dollars de l'époque, ne figure d'ailleurs sur aucune page officielle de la NASA consultée pour cette fiche, un rappel que même un chiffre répété partout mérite d'être retracé jusqu'à sa source avant d'être tenu pour acquis.",
   "citation": null,
   "repere": {
     "texte": "L'échec de Mariner 1, le 22 juillet 1962, a été causé par l'omission d'une barre de lissage (overbar) au-dessus d'une variable dans une équation de guidage retranscrite du manuscrit vers le programme, pas par un trait d'union, comme la NASA le précise elle-même.",
@@ -62,49 +62,49 @@
       "L'omission d'un signe de lissage mathématique dans une équation de guidage recopiée à la main, combinée à une panne d'antenne"
     ],
     "bonne_reponse": 3,
-    "explication": "La NASA dément explicitement la version du trait d'union : c'est l'absence d'une barre de lissage (overbar) au-dessus d'une variable, perdue lors de la retranscription d'une formule manuscrite, qui a fait traiter chaque fluctuation radar brute comme un écart de trajectoire réel, un effet resté sans gravité jusqu'à ce qu'une panne d'antenne y expose brutalement le système de guidage.",
+    "explication": "La NASA dément explicitement la version du trait d'union : c'est l'omission d'une barre (overbar) au-dessus du symbole R dans une équation, perdue lors de la transcription à la main du programme de guidage, qui a empêché le programme de réagir comme prévu lorsqu'une antenne de l'Atlas a perdu le contact avec le sol.",
     "statut": "valide"
   },
   "quiz_supplementaire": [
     {
       "question": "Combien de temps après le décollage l'officier de sécurité des vols déclenche-t-il l'autodestruction de Mariner 1 ?",
       "choix": [
-        "Moins de cinq minutes après le décollage, six secondes avant la séparation du dernier étage",
+        "Moins de cinq minutes après le décollage, six secondes avant la séparation d'avec l'Atlas",
         "Environ une heure après le décollage, alors que la sonde entrait dans l'atmosphère de Vénus",
         "Quelques secondes seulement après l'allumage des moteurs, avant même que la fusée ne décolle",
         "Le lendemain du lancement, après analyse des données de télémétrie récupérées"
       ],
       "bonne_reponse": 0,
-      "explication": "La trajectoire devient si erratique que l'officier de sécurité déclenche l'autodestruction moins de cinq minutes après le décollage, six secondes seulement avant la séparation prévue du dernier étage."
+      "explication": "La trajectoire devient si erratique que l'officier de sécurité déclenche l'autodestruction 293 secondes après le décollage, six secondes seulement avant que l'Agena et la sonde ne se séparent de l'Atlas."
     },
     {
-      "question": "Quel incident indépendant a précipité la catastrophe, en privant le système de guidage de ses données habituelles ?",
+      "question": "Quel incident, d'ordinaire sans gravité, s'est conjugué à l'erreur de logiciel dans l'échec de Mariner 1 ?",
       "choix": [
         "Une erreur de saisie du personnel au sol, qui a inversé deux lignes du programme",
         "Une tempête solaire qui a brouillé les communications radio ce jour-là",
-        "Une antenne de poursuite de l'étage Atlas qui a brièvement perdu le contact avec le sol",
+        "Une antenne de l'étage Atlas qui a perdu le contact avec le sol",
         "Une panne électrique généralisée au centre de contrôle de Cape Canaveral"
       ],
       "bonne_reponse": 2,
-      "explication": "Une antenne de poursuite de l'étage Atlas a brièvement perdu le contact avec le sol, un incident mineur en soi, mais qui a forcé le système à basculer sur des données que le logiciel traitait mal."
+      "explication": "Une antenne de l'Atlas a perdu le contact avec le sol, un problème connu et qui se corrige d'ordinaire de lui-même. Combiné à l'omission de l'overbar dans le programme, il a causé l'échec."
     },
     {
-      "question": "Selon la fiche, qu'est-ce qui reste incertain concernant la formule attribuée à Arthur C. Clarke sur le trait d'union le plus cher de l'histoire ?",
+      "question": "Que dit l'article de Vice de la formule attribuée à Arthur C. Clarke sur le « trait d'union le plus cher de l'histoire » ?",
       "choix": [
-        "Que Clarke ait un jour évoqué l'incident, ce que plusieurs historiens contestent",
-        "Que son texte exact figure mot pour mot dans l'ouvrage original de 1968",
-        "Que ce livre ait réellement été publié en 1968 plutôt qu'en 1972",
-        "Que Clarke ait un lien quelconque avec le programme spatial américain"
+        "Qu'elle figure dans le rapport officiel de la NASA sur l'échec",
+        "Qu'elle est citée sans que l'ouvrage ni la date ne soient donnés",
+        "Qu'elle a été prononcée lors de la conférence de presse qui a suivi l'échec",
+        "Qu'elle visait l'échec de Mariner 2 et non celui de Mariner 1"
       ],
       "bonne_reponse": 1,
-      "explication": "La fiche précise que la formule est largement reprise, même si son texte exact n'a pas pu être retrouvé mot pour mot dans l'ouvrage original de 1968 attribué à Arthur C. Clarke."
+      "explication": "Vice écrit seulement que Clarke l'aurait qualifié de « most expensive hyphen in history », sans indiquer l'ouvrage ni la date. La fiche ne la tient donc pas pour établie."
     }
   ],
-  "statut": "en_retouche",
+  "statut": "valide",
   "date_publication_prevue": null,
   "validation": {
-    "decide_par": "routine-controle",
-    "decide_le": "2026-11-28T12:15:01.000Z",
+    "decide_par": "routine-reparation",
+    "decide_le": "2026-11-29T05:00:50.175Z",
     "historique": [
       {
         "action": "valider",
@@ -121,6 +121,14 @@
         "par": "routine-controle",
         "le": "2026-11-28T12:15:01.000Z",
         "note": "Contrôle du 2026-11-28 : voir controle.notes."
+      },
+      {
+        "action": "valider",
+        "de": "en_retouche",
+        "vers": "valide",
+        "par": "routine-reparation",
+        "le": "2026-11-29T05:00:50.175Z",
+        "note": "Sources rouvertes le 2026-11-29 : NASA History (overbar sur R, pas un trait d'union, antenne de l'Atlas, 293 s, six secondes avant séparation Agena/Atlas), NASA Science (page mission, même mise au point), Vice (overbar sur la dérivée lissée du rayon, transcription à la main, Clarke cité sans ouvrage ni date). Retirés : basculement sur « mesures radar de secours », lien causal détaillé antenne/lissage, « livre de 1968 » pour Clarke, « au sol », « brièvement », « dernier étage » (corrigé en séparation d'avec l'Atlas). Quiz et quiz supplémentaires alignés."
       }
     ]
   },

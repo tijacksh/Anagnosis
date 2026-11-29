@@ -87,7 +87,7 @@
     ],
     "bonne_reponse": 2,
     "explication": "Le lien est seulement mis en veille, pas supprimé : c'est ce qui permet au réseau de retrouver aussitôt un chemin complet si une liaison active tombe en panne, sans reconfiguration manuelle. Le supprimer ferait perdre la redondance que les ponts étaient justement connectés pour préserver.",
-    "statut": "valide"
+    "statut": "rejete"
   },
   "quiz_supplementaire": [
     {
@@ -124,11 +124,11 @@
       "explication": "Le poème, publié en 1985 dans l'article scientifique original, est repris dix-huit ans plus tard dans la description du contexte technique du brevet américain n°7 339 900, déposé en 2003."
     }
   ],
-  "statut": "en_retouche",
+  "statut": "rejete",
   "date_publication_prevue": null,
   "validation": {
-    "decide_par": "routine-controle",
-    "decide_le": "2026-11-28T21:10:00.000Z",
+    "decide_par": "routine-reparation",
+    "decide_le": "2026-11-29T05:00:50.481Z",
     "historique": [
       {
         "action": "valider",
@@ -161,6 +161,14 @@
         "par": "routine-controle",
         "le": "2026-11-28T21:10:00.000Z",
         "note": "Signalé par le contrôle : « mère d'Internet » attribué en 2011 (faux) ; citation du poème à comparer à l'article de 1985."
+      },
+      {
+        "action": "rejeter",
+        "de": "en_retouche",
+        "vers": "rejete",
+        "par": "routine-reparation",
+        "le": "2026-11-29T05:00:50.481Z",
+        "note": "Déjà réparée deux fois et revenue en retouche : rejet selon la règle. Reproches restants : surnom attribué « en 2011 » (date de l'interview, pas du surnom) et citation de la fiche différente de la version publiée de l'interview."
       }
     ]
   },

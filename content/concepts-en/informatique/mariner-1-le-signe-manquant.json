@@ -2,8 +2,8 @@
  "id": "inf-mariner-1-le-signe-manquant",
  "slug": "mariner-1-le-signe-manquant",
  "langue": "en",
- "empreinte_fr": "c4a1f458e77b36f8",
- "traduit_le": "2026-11-16",
+ "empreinte_fr": "9ce4e2a130d6115d",
+ "traduit_le": "2026-11-29",
  "moteur": "claude-sonnet-5-5",
  "relu": false,
  "drapeaux": [
@@ -14,13 +14,13 @@
   },
   {
    "chemin": "contenu_vulgarise",
-   "type": "citation-traduite",
-   "note": "Clarke's phrase (\"most expensive hyphen in history\") is given as quoted in English Wikipedia, \"Mariner 1\" (checked in the page text), not in the text of his 1968 book (The Promise of Space), which was not retrieved; the French entry itself says the exact wording was not found word for word."
+   "type": "citation-originale-anglaise",
+   "note": "Clarke's phrase (\"most expensive hyphen in history\") is copied word for word from the English text of the Vice article at the url in the French entry's sources, which attributes it to Clarke without giving the work or date."
   }
  ],
  "titre": "Mariner 1 Did Not Blow Up Because of a Hyphen",
  "accroche": "On July 22, 1962, a probe bound for Venus is destroyed in flight, 293 seconds after liftoff. The exact cause is not the one the legend holds.",
- "contenu_vulgarise": "On July 22, 1962, the Atlas-Agena rocket that is to send the Mariner 1 probe to Venus lifts off from Cape Canaveral. Less than five minutes later, its trajectory becomes so erratic that the range safety officer has no choice: he triggers the self-destruct, only six seconds before the probe would have separated from the final stage. The failure has become, in computing culture, the ultimate example of the detail that costs an entire rocket, summed up for decades by a line repeated everywhere: “a simple missing hyphen in the code.”\n\nNASA, for its part, flatly denies this version on its own official history page: “It should be noted the omission was not a hyphen, as sometimes erroneously reported.”\n\n## What Was Really Missing\n\nThe real cause is subtler than a punctuation mark, and more instructive. The guidance equation, written by hand, contained a variable written with a horizontal bar over a letter, a mathematical sign called an overbar, which indicates a smoothed value, averaged over time, rather than a raw, instantaneous measurement. When this handwritten formula was transcribed into the instructions of the ground guidance program, this bar disappeared.\n\nAs long as everything went normally, the absence of this sign changed nothing: the raw radar data and the smoothed data stayed close. But an unrelated incident set everything off: a tracking antenna on the Atlas stage briefly lost contact with the ground, a minor problem, generally without consequence. Deprived of its usual data, the guidance system switched to the backup radar measurements, precisely those that the software, lacking the smoothing sign, could no longer process correctly. Each tiny raw fluctuation was then interpreted as a real and urgent trajectory deviation, triggering ever more violent course corrections, until the rocket was out of control.\n\n## What the Simplification Erased\n\nTelling the story as “a forgotten hyphen” has one merit: it fits in a sentence, and it strikes. It also has a flaw, which is the very subject of this entry: it passes off as a typing oversight what was really a loss of information in the passage from a handwritten mathematical notation to a coded program, a problem that has lost none of its relevance, now that formulas and specifications continue to be transcribed from one format to another. A writer, Arthur C. Clarke, is said to have called the incident the “most expensive hyphen in history” in a book published in 1968; the phrase is widely repeated, even though its exact text could not be found word for word in the original work. The cost of the failure, often put at $18.5 million at the time, appears moreover on no official NASA page consulted for this entry, a reminder that even a figure repeated everywhere deserves to be traced back to its source before being taken for granted.",
+ "contenu_vulgarise": "On July 22, 1962, the Atlas-Agena rocket that is to send the Mariner 1 probe to Venus lifts off from Cape Canaveral. Less than five minutes later, its trajectory becomes so erratic that the range safety officer has no choice: he triggers the self-destruct, only six seconds before the Agena and the probe would have separated from the Atlas. The failure has become, in computing culture, the ultimate example of the detail that costs an entire rocket, summed up for decades by a line repeated everywhere: “a simple missing hyphen in the code.”\n\nNASA, for its part, flatly denies this version on its own official history page: “It should be noted the omission was not a hyphen, as sometimes erroneously reported.”\n\n## What Was Really Missing\n\nThe real cause is subtler than a punctuation mark, and more instructive. In an equation of the guidance program, a mathematical sign called an overbar, a horizontal bar over a symbol, was missing: the one over the R for “radius,” written R instead of R̅. According to Vice, that bar indicated the smoothed value of the time derivative of the radius. When the code of the guidance program was transcribed by hand, an engineer who remains unknown let it slip through.\n\nTwo problems conspired, NASA specifies. The first is known and usually corrects itself: an antenna on the Atlas lost contact with the ground. Normally, the rocket would then continue on its preprogrammed trajectory until it regained contact. But the software error kept the program from responding as planned. According to Vice, without smoothing, the software treated small, normal variations in velocity as if they were serious, which caused erroneous corrections and sent the rocket off course. The sources consulted do not detail further how the two problems chained together.\n\n## What the Simplification Erased\n\nTelling the story as “a forgotten hyphen” has one merit: it fits in a sentence, and it strikes. It also has a flaw, which is the very subject of this entry: it passes off as a typing oversight what was really a loss of information in the passage from a handwritten mathematical notation to a coded program, a problem that has lost none of its relevance, now that formulas and specifications continue to be transcribed from one format to another. According to Vice, Arthur C. Clarke would have called the incident the “most expensive hyphen in history”; the article quotes the phrase without giving the work or the date, and we could not find them. The cost of the failure, often put at $18.5 million at the time, appears moreover on no official NASA page consulted for this entry, a reminder that even a figure repeated everywhere deserves to be traced back to its source before being taken for granted.",
  "repere": {
   "texte": "The failure of Mariner 1, on July 22, 1962, was caused by the omission of a smoothing bar (overbar) over a variable in a guidance equation transcribed from the manuscript into the program, not by a hyphen, as NASA itself states.",
   "source": "NASA History Office, “60 Years Ago: Mariner 1 Launch Attempt to Venus”",
@@ -47,42 +47,42 @@
    "The omission of a mathematical smoothing sign in a hand-copied guidance equation, combined with an antenna failure"
   ],
   "bonne_reponse": 3,
-  "explication": "NASA explicitly denies the hyphen version: it was the absence of a smoothing bar (overbar) over a variable, lost in the transcription of a handwritten formula, that caused every raw radar fluctuation to be treated as a real trajectory deviation, an effect that was harmless until an antenna failure suddenly exposed the guidance system to it.",
+  "explication": "NASA explicitly denies the hyphen version: it was the omission of a bar (overbar) over the symbol R in an equation, lost when the guidance program was transcribed by hand, that kept the program from responding as planned when an antenna on the Atlas lost contact with the ground.",
   "statut": "valide"
  },
  "quiz_supplementaire": [
   {
    "question": "How long after liftoff does the range safety officer trigger Mariner 1's self-destruct?",
    "choix": [
-    "Less than five minutes after liftoff, six seconds before separation of the final stage",
+    "Less than five minutes after liftoff, six seconds before separation from the Atlas",
     "About an hour after liftoff, as the probe was entering Venus's atmosphere",
     "Only seconds after engine ignition, before the rocket had even lifted off",
     "The day after launch, after analysis of the recovered telemetry data"
    ],
    "bonne_reponse": 0,
-   "explication": "The trajectory becomes so erratic that the safety officer triggers the self-destruct less than five minutes after liftoff, only six seconds before the planned separation of the final stage."
+   "explication": "The trajectory becomes so erratic that the safety officer triggers the self-destruct 293 seconds after liftoff, only six seconds before the Agena and the probe separate from the Atlas."
   },
   {
-   "question": "What unrelated incident set off the catastrophe, by depriving the guidance system of its usual data?",
+   "question": "What incident, usually harmless, combined with the software error in the failure of Mariner 1?",
    "choix": [
     "A data-entry error by ground personnel, who swapped two lines of the program",
     "A solar storm that jammed radio communications that day",
-    "A tracking antenna on the Atlas stage that briefly lost contact with the ground",
+    "An antenna on the Atlas stage that lost contact with the ground",
     "A widespread power failure at the Cape Canaveral control center"
    ],
    "bonne_reponse": 2,
-   "explication": "A tracking antenna on the Atlas stage briefly lost contact with the ground, a minor incident in itself, but one that forced the system to switch to data that the software handled poorly."
+   "explication": "An antenna on the Atlas lost contact with the ground, a known problem that usually corrects itself. Combined with the omitted overbar in the program, it caused the failure."
   },
   {
-   "question": "According to the entry, what remains uncertain about the line attributed to Arthur C. Clarke on the most expensive hyphen in history?",
+   "question": "What does the Vice article say about the line attributed to Arthur C. Clarke on the “most expensive hyphen in history”?",
    "choix": [
-    "That Clarke ever mentioned the incident, which several historians dispute",
-    "That its exact text appears word for word in the original 1968 work",
-    "That this book was actually published in 1968 rather than 1972",
-    "That Clarke has any connection whatsoever to the American space program"
+    "That it appears in NASA's official report on the failure",
+    "That it is quoted without the work or the date being given",
+    "That it was spoken at the press conference that followed the failure",
+    "That it referred to the failure of Mariner 2, not Mariner 1"
    ],
    "bonne_reponse": 1,
-   "explication": "The entry specifies that the phrase is widely repeated, even though its exact text could not be found word for word in the original 1968 work attributed to Arthur C. Clarke."
+   "explication": "Vice writes only that Clarke would have called it the “most expensive hyphen in history,” without indicating the work or the date. The entry therefore does not treat it as established."
   }
  ]
 }
