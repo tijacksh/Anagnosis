@@ -1,0 +1,75 @@
+{
+  "id": "inf-la-cafetiere-de-la-trojan-room",
+  "slug": "la-cafetiere-de-la-trojan-room",
+  "titre": "La cafetière de Cambridge, première webcam de l'histoire",
+  "accroche": "Des chercheurs montaient l'escalier plusieurs fois par jour pour vérifier si la cafetière était vide. Une caméra a réglé le problème à leur place",
+  "discipline": "informatique",
+  "theme": null,
+  "theme_ordre": null,
+  "niveau": "introductif",
+  "duree_lecture_min": 3,
+  "contenu_vulgarise": "Au début des années 1990, dans le laboratoire d'informatique de l'université de Cambridge, des chercheurs se partagent une seule cafetière, installée dans un couloir du bâtiment que tout le monde appelle la « Trojan Room ». Pour savoir si elle contient encore du café, il faut quitter son bureau, marcher jusqu'au couloir, et découvrir parfois qu'elle est vide. Le trajet se répète plusieurs fois par jour, pour rien.\n\n## Une caméra contre un escalier\n\nDeux chercheurs du laboratoire, Quentin Stafford-Fraser et Paul Jardetzky, décident de régler le problème autrement qu'à pied. Ils installent une caméra pointée vers la cafetière et la relient à un ordinateur du réseau local. Jardetzky écrit le programme serveur qui capture l'image. Stafford-Fraser écrit le programme client, baptisé **XCoffee**, qui l'affiche sur l'écran de n'importe quelle station de travail reliée au réseau du bâtiment. L'image est en niveaux de gris, à une résolution de 128 par 128 pixels, et se rafraîchit plusieurs fois par minute : assez pour savoir si le détour vaut le coup, pas assez pour regarder autre chose qu'une cafetière.\n\nLe dispositif tourne depuis 1991, mais il reste interne : seul le réseau du laboratoire y a accès, depuis les stations de travail qui font tourner le logiciel client. Le changement vient de deux autres chercheurs du même laboratoire, Daniel Gordon et Martyn Johnson, qui adaptent le système pour qu'il diffuse ses images par le protocole HTTP. En novembre 1993, au moment où les premiers navigateurs commencent à savoir afficher une image directement dans une page, la cafetière rejoint le World Wide Web. Elle devient consultable depuis n'importe quel ordinateur connecté, où qu'il se trouve dans le monde.\n\n## Caméra sur un réseau, ou webcam\n\nLa cafetière de la Trojan Room est aujourd'hui présentée, y compris par l'université de Cambridge elle-même, comme la première webcam de l'histoire. La formule mérite un arrêt : en 1991, l'appareil est une caméra reliée à un réseau local, pas encore à ce que l'on appellera le web. Ce n'est qu'en 1993, deux ans plus tard, qu'elle devient accessible depuis l'extérieur, par navigateur, comme n'importe quelle page. Ce que l'anecdote montre, c'est que « webcam » désigne moins un appareil qu'un geste : rendre une image consultable par n'importe qui, sans compte à créer ni logiciel particulier à installer, depuis n'importe quel point du réseau mondial. Sans ce second temps, la cafetière de Cambridge resterait une curiosité de couloir, comparable à des dizaines d'autres caméras internes installées dans des laboratoires à la même époque.\n\nLe laboratoire déménage en 2001 dans un nouveau bâtiment, le William Gates Building. La caméra s'éteint le 22 août de cette année-là, à 9h54 (temps universel). La cafetière elle-même, une machine de marque Krups, est ensuite vendue aux enchères sur eBay : l'édition en ligne du magazine allemand *Der Spiegel* l'achète pour 3 350 livres sterling. Des employés de Krups la remettent en état gratuitement, et elle reprend du service dans les locaux du magazine, avant d'être prêtée, depuis 2016, au Heinz Nixdorf MuseumsForum, un musée de l'informatique installé à Paderborn, en Allemagne. La caméra a disparu avec le déménagement ; la cafetière, elle, continue d'exister ailleurs.",
+  "citation": null,
+  "repere": {
+    "texte": "La cafetière Krups de la Trojan Room a été vendue aux enchères sur eBay pour 3 350 livres sterling ; l'acheteuse en a été l'édition en ligne du magazine allemand Der Spiegel, qui l'a remise en service dans ses locaux avant de la prêter, depuis l'été 2016, au Heinz Nixdorf MuseumsForum de Paderborn.",
+    "source": "Wikipédia, « Trojan Room coffee pot »",
+    "url": "https://en.wikipedia.org/wiki/Trojan_Room_coffee_pot"
+  },
+  "carte": {
+    "punch": "La première webcam de l'histoire ne regardait pas le monde : elle regardait une cafetière",
+    "idee": "En 1991, deux chercheurs de Cambridge relient une caméra à leur réseau local pour éviter des trajets inutiles vers une cafetière souvent vide. Elle ne rejoint le web mondial qu'en 1993, et s'éteint en 2001.",
+    "source_courte": "Wikipédia, « Trojan Room coffee pot »"
+  },
+  "sources": [
+    {
+      "type": "web",
+      "auteur": "Contributeurs de Wikipédia",
+      "titre": "Trojan Room coffee pot",
+      "publication": "Wikipedia (édition anglaise)",
+      "annee": null,
+      "url": "https://en.wikipedia.org/wiki/Trojan_Room_coffee_pot",
+      "note": "Page consultée directement : installation en 1991, rôles de Stafford-Fraser (client XCoffee) et Jardetzky (serveur), résolution 128×128 en niveaux de gris, passage sur le web par HTTP grâce à Daniel Gordon et Martyn Johnson en novembre 1993, extinction le 22 août 2001 à 9h54 UTC au moment du déménagement du laboratoire dans le William Gates Building, vente aux enchères pour 3 350 £ à Der Spiegel, puis prêt au Heinz Nixdorf MuseumsForum depuis 2016."
+    },
+    {
+      "type": "web",
+      "auteur": "Contributeurs de Wikipédia",
+      "titre": "Quentin Stafford-Fraser",
+      "publication": "Wikipedia (édition anglaise)",
+      "annee": null,
+      "url": "https://en.wikipedia.org/wiki/Quentin_Stafford-Fraser",
+      "note": "Page consultée directement : confirme l'appartenance de Stafford-Fraser à l'équipe créatrice de la cafetière et l'écriture du programme client XCoffee, puis la bascule du système vers une diffusion par HTTP."
+    }
+  ],
+  "pour_aller_plus_loin": [
+    {
+      "titre": "Wikipédia (édition anglaise) — « Webcam », section sur les débuts (début des années 1990)",
+      "url": "https://en.wikipedia.org/wiki/Webcam",
+      "note": "Situe la cafetière de la Trojan Room dans l'histoire plus large de la webcam, et cite FogCam, en service continu depuis 1994 à l'université d'État de San Francisco, comme un autre jalon disputé du même débat sur ce qui compte comme « première » webcam."
+    }
+  ],
+  "illustration": {
+    "prompt": "Un unique disque plein, légèrement ovale (la cafetière vue de dessus, stylisée, jamais figurative) encadré par un rectangle fin aux coins arrondis (l'écran qui l'affiche). Au centre du disque, un petit cercle vide (l'œil de la caméra, abstrait). Aplat bleu cyan #5EC8E5 saturé sur papier crème, léger hors-repérage sur le cyan uniquement. Aucune inscription, aucun symbole, aucun visage humain, aucune forme figurative reconnaissable.",
+    "alt": "Un disque plein encadré par un rectangle fin, avec un petit cercle vide à son centre",
+    "url": null,
+    "statut": "a_generer"
+  },
+  "quiz": {
+    "question": "Pourquoi peut-on discuter le fait d'appeler la caméra installée en 1991 à Cambridge une « webcam », malgré ce que dit son surnom aujourd'hui ?",
+    "choix": [
+      "Parce que l'image n'était rafraîchie qu'une seule fois par jour, toujours à la même heure fixe",
+      "Parce que la caméra ne produisait qu'un signal analogique, sans aucune image numérique réelle",
+      "Parce que le laboratoire a longtemps nié publiquement être à l'origine de ce dispositif précis",
+      "Parce qu'en 1991 l'image ne circulait que sur le réseau local, avant de rejoindre le web en 1993"
+    ],
+    "bonne_reponse": 3,
+    "explication": "En 1991, la caméra n'était consultable que depuis le réseau interne du laboratoire ; elle n'est devenue accessible depuis l'extérieur, par navigateur et protocole HTTP, qu'en novembre 1993. L'image était bien numérique et se rafraîchissait plusieurs fois par minute, et le laboratoire a toujours revendiqué le dispositif, qu'il présente lui-même comme la première webcam.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": [],
+  "statut": "brouillon",
+  "date_publication_prevue": null,
+  "validation": { "decide_par": null, "decide_le": null, "historique": [] },
+  "controle": null,
+  "controle_juridique": null,
+  "meta": { "genere_le": "2026-11-29", "genere_par": "claude-code", "version": 1 }
+}

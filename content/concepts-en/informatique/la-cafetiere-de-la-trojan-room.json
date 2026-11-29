@@ -1,0 +1,43 @@
+{
+ "id": "inf-la-cafetiere-de-la-trojan-room",
+ "slug": "la-cafetiere-de-la-trojan-room",
+ "langue": "en",
+ "empreinte_fr": "8ac03a8e3d7fc20c",
+ "traduit_le": "2026-11-29",
+ "moteur": "claude-code",
+ "relu": false,
+ "drapeaux": [],
+ "titre": "The Cambridge Coffee Pot, the First Webcam in History",
+ "accroche": "Researchers climbed the stairs several times a day just to check whether the coffee pot was empty. A camera solved the problem for them",
+ "contenu_vulgarise": "In the early 1990s, in the Computer Laboratory of the University of Cambridge, researchers shared a single coffee pot, kept in a corridor everyone called the “Trojan Room.” To find out whether it still held any coffee, you had to leave your desk, walk over to the corridor, and sometimes find it empty. The trip repeated itself several times a day, for nothing.\n\n## A camera against a staircase\n\nTwo researchers in the lab, Quentin Stafford-Fraser and Paul Jardetzky, decided to solve the problem without walking. They set up a camera pointed at the coffee pot and connected it to a computer on the local network. Jardetzky wrote the server program that captured the image. Stafford-Fraser wrote the client program, named **XCoffee**, which displayed it on the screen of any workstation connected to the building's network. The image was grayscale, at a resolution of 128 by 128 pixels, and refreshed several times a minute: enough to know whether the detour was worth it, not enough to watch anything other than a coffee pot.\n\nThe setup had been running since 1991, but it stayed internal: only the lab's own network could reach it, from the workstations running the client software. The change came from two other researchers in the same lab, Daniel Gordon and Martyn Johnson, who adapted the system to serve its images over the HTTP protocol. In November 1993, just as the first web browsers were learning to display an image directly inside a page, the coffee pot joined the World Wide Web. It became viewable from any connected computer, anywhere in the world.\n\n## A camera on a network, or a webcam\n\nThe Trojan Room coffee pot is presented today, including by the University of Cambridge itself, as the first webcam in history. The phrase deserves a pause: in 1991, the device was a camera connected to a local network, not yet to what would be called the web. Only in 1993, two years later, did it become reachable from the outside, through a browser, like any other page. What the anecdote shows is that “webcam” names less a piece of equipment than a gesture: making an image viewable by anyone, with no account to create and no particular software to install, from any point on the global network. Without that second step, the Cambridge coffee pot would remain a corridor curiosity, comparable to dozens of other internal cameras installed in laboratories around the same time.\n\nThe lab moved in 2001 into a new building, the William Gates Building. The camera was switched off on August 22 of that year, at 9:54 a.m. (Coordinated Universal Time). The coffee pot itself, a Krups machine, was then sold at auction on eBay: the online edition of the German magazine *Der Spiegel* bought it for £3,350. Krups employees restored it free of charge, and it went back into service in the magazine's offices, before being loaned, since 2016, to the Heinz Nixdorf MuseumsForum, a computing museum in Paderborn, Germany. The camera disappeared with the move; the coffee pot, for its part, is still around elsewhere.",
+ "repere": {
+  "texte": "The Trojan Room's Krups coffee pot was sold at auction on eBay for £3,350; the buyer was the online edition of the German magazine Der Spiegel, which put it back into service in its own offices before loaning it, from the summer of 2016, to the Heinz Nixdorf MuseumsForum in Paderborn.",
+  "source": "Wikipedia, “Trojan Room coffee pot”",
+  "url": "https://en.wikipedia.org/wiki/Trojan_Room_coffee_pot"
+ },
+ "carte": {
+  "punch": "The first webcam in history wasn't watching the world: it was watching a coffee pot",
+  "idee": "In 1991, two Cambridge researchers wired a camera to their local network to avoid pointless trips to a coffee pot that was often empty. It only joined the world's web in 1993, and went dark in 2001.",
+  "source_courte": "Wikipedia, “Trojan Room coffee pot”"
+ },
+ "pour_aller_plus_loin": [
+  {
+   "titre": "Wikipedia — “Webcam,” on its early development (early 1990s)",
+   "url": "https://en.wikipedia.org/wiki/Webcam",
+   "note": "Places the Trojan Room coffee pot within the broader history of the webcam, and cites FogCam, running continuously since 1994 at San Francisco State University, as another contested milestone in the same debate over what counts as the “first” webcam."
+  }
+ ],
+ "quiz": {
+  "question": "Why can the camera installed in Cambridge in 1991 reasonably be questioned as a “webcam,” despite what its nickname says today?",
+  "choix": [
+   "Because the image was refreshed only once a day, always at the same fixed hour",
+   "Because the camera produced only an analog signal, with no real digital image at all",
+   "Because the laboratory long publicly denied being behind this particular setup",
+   "Because in 1991 the image stayed only on the local network, before joining the web in 1993"
+  ],
+  "bonne_reponse": 3,
+  "explication": "In 1991, the camera could only be viewed from the lab's internal network; it only became reachable from outside, through a browser and the HTTP protocol, in November 1993. The image was genuinely digital and refreshed several times a minute, and the lab has always claimed the device, which it itself presents as the first webcam.",
+  "statut": "valide"
+ },
+ "quiz_supplementaire": []
+}
