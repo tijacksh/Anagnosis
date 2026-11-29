@@ -1,0 +1,103 @@
+{
+  "id": "inf-le-defi-rsa-129",
+  "slug": "le-defi-rsa-129",
+  "titre": "Le défi RSA-129 a tenu dix-sept ans, pas quarante quadrillions d'années",
+  "accroche": "En 1977, Scientific American lance un défi dit insoluble pour des ères. Il tombe en 1994, pour cent dollars de récompense.",
+  "discipline": "informatique",
+  "theme": null,
+  "theme_ordre": null,
+  "niveau": "intermediaire",
+  "duree_lecture_min": 3,
+  "contenu_vulgarise": "En août 1977, Martin Gardner consacre sa chronique « Mathematical Games », dans Scientific American, à un objet tout neuf : le chiffrement à clé publique RSA, que ses inventeurs Ron Rivest, Adi Shamir et Leonard Adleman viennent de décrire. L'article s'intitule « A new kind of cipher that would take millions of years to break », et Gardner y écrit : « In principle these new ciphers can be broken, but only by computer programs that run for millions of years! » Il publie un message chiffré avec ce système et lance un défi : retrouver les deux nombres premiers qui, multipliés entre eux, forment RSA-129, un nombre de 129 chiffres, produit d'un premier de 64 chiffres et d'un premier de 65 chiffres. Rivest, Shamir et Adleman, alors au MIT, offrent eux-mêmes cent dollars à qui décodera le message. Ils évaluent la difficulté : avec le meilleur algorithme et les ordinateurs les plus rapides de l'époque, factoriser un semi-premier de cette taille demanderait environ quarante quadrillions d'années.\n\n## Pourquoi factoriser est difficile, et pourquoi l'estimation s'est effondrée\n\nMultiplier deux grands nombres premiers est rapide. Remonter aux deux facteurs à partir de leur produit est une opération différente : aucune méthode connue ne fait mieux, pour un grand nombre quelconque, que de tester un très grand nombre de candidats. Cette asymétrie, facile dans un sens et coûteuse dans l'autre, est le fondement même de la sécurité de RSA.\n\nL'estimation de 1977 n'était pas absurde : elle mesurait correctement ce qu'auraient coûté les méthodes de factorisation et la puissance de calcul disponibles cette année-là. Mais deux choses ont changé en dix-sept ans, et elles se sont multipliées plutôt qu'additionnées. Du côté de l'algorithme, le crible quadratique, mis au point par Carl Pomerance en 1981, repère en lot les nombres utiles au calcul plutôt qu'un par un, et réduit fortement le nombre d'opérations nécessaires. Du côté de la machine, au lieu d'un seul ordinateur, une équipe coordonnée par Derek Atkins, Michael Graff, Arjen Lenstra et Paul Leyland a réparti le crible, via Internet, sur plus de six cents volontaires faisant tourner leurs machines personnelles, environ mille six cents en tout, dont deux télécopieurs. L'effort a duré plus de six mois. En avril 1994, la factorisation est achevée. Le message déchiffré disait, dans l'original en anglais : « THE MAGIC WORDS ARE SQUEAMISH OSSIFRAGE », une phrase choisie pour sa mémorabilité plutôt que pour son sens. Les cent dollars promis en 1977 ont été reversés à la Free Software Foundation.\n\n## Ce que cet écart déplace\n\nDix-sept ans séparent un défi présenté comme hors de portée pour des millions d'années de sa résolution par des volontaires, sur leurs propres machines. L'écart ne vient pas d'ordinateurs devenus des quadrillions de fois plus rapides : il vient de deux progrès indépendants qui se combinent, un algorithme meilleur et une manière de calculer à plusieurs plutôt que seul.\n\nC'est ce que toute estimation de sécurité cryptographique mesure, sans toujours le dire : la résistance d'un chiffrement aux techniques connues à la date où on l'évalue, pas une garantie qui traverse le temps. Une estimation vraie en 1977 peut devenir fausse sans qu'aucun fait nouveau ne la contredise directement, simplement parce qu'une méthode plus courte apparaît, ou qu'une façon de répartir le travail entre davantage de machines se généralise. C'est pour cette raison que les tailles de clés recommandées aujourd'hui dépassent largement les 426 bits de RSA-129, et qu'elles sont revues à la hausse plutôt que fixées une fois pour toutes.",
+  "citation": {
+    "texte": "In principle these new ciphers can be broken, but only by computer programs that run for millions of years!",
+    "auteur": "Martin Gardner",
+    "source": "« Mathematical Games », Scientific American, août 1977 (« A new kind of cipher that would take millions of years to break »)",
+    "url": "https://en.wikipedia.org/wiki/Martin_Gardner"
+  },
+  "repere": {
+    "texte": "Le message chiffré pour le défi RSA-129 disait, une fois déchiffré, dans l'original en anglais : « THE MAGIC WORDS ARE SQUEAMISH OSSIFRAGE ». Les cent dollars promis par Rivest, Shamir et Adleman en 1977 ont été reversés par l'équipe gagnante à la Free Software Foundation.",
+    "source": "« The Magic Words are Squeamish Ossifrage », Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/The_Magic_Words_are_Squeamish_Ossifrage"
+  },
+  "carte": {
+    "punch": "RSA-129 devait résister quarante quadrillions d'années. Il a tenu dix-sept ans.",
+    "idee": "En 1977, Scientific American lance un défi : factoriser un nombre de 129 chiffres chiffrant un message, pour cent dollars. Rivest, Shamir et Adleman l'estiment hors de portée pour des ères. En 1994, un algorithme plus efficace et six cents volontaires le résolvent en quelques mois.",
+    "source_courte": "Wikipédia ; Scientific American"
+  },
+  "sources": [
+    {
+      "type": "web",
+      "auteur": "Wikipédia (contributeurs)",
+      "titre": "The Magic Words are Squeamish Ossifrage",
+      "publication": "Wikipédia (en anglais)",
+      "annee": null,
+      "url": "https://en.wikipedia.org/wiki/The_Magic_Words_are_Squeamish_Ossifrage",
+      "note": "Confirme la chronique d'août 1977 de Martin Gardner, l'estimation de Rivest (quarante quadrillions d'années pour un semi-premier de 125 chiffres), le nombre de volontaires (plus de 600) et de machines (environ 1600, dont deux télécopieurs) sur plus de six mois, le texte exact du message déchiffré, et le don des cent dollars à la Free Software Foundation."
+    },
+    {
+      "type": "web",
+      "auteur": "Wikipédia (contributeurs)",
+      "titre": "RSA Factoring Challenge",
+      "publication": "Wikipédia (en anglais)",
+      "annee": null,
+      "url": "https://en.wikipedia.org/wiki/RSA_Factoring_Challenge",
+      "note": "Distingue RSA-129, lié à la chronique de Martin Gardner, du défi RSA Factoring Challenge officiel lancé en 1991 ; donne la date de factorisation (avril 1994) et les quatre noms de l'équipe : Derek Atkins, Michael Graff, Arjen Lenstra, Paul Leyland."
+    },
+    {
+      "type": "web",
+      "auteur": "Matson, John",
+      "titre": "Record 232-Digit Number From Cryptography Challenge Factored",
+      "publication": "Scientific American, blog Observations",
+      "annee": 2010,
+      "url": "https://www.scientificamerican.com/blog/observations/record-232-digit-number-from-cryptography-challenge-factored/",
+      "note": "Publié par Scientific American lui-même : confirme que Rivest, Shamir et Adleman, alors au MIT, ont offert eux-mêmes les cent dollars de récompense en 1977, et redonne les tailles exactes des deux facteurs premiers (64 et 65 chiffres)."
+    },
+    {
+      "type": "web",
+      "auteur": "Wikipédia (contributeurs)",
+      "titre": "Quadratic sieve",
+      "publication": "Wikipédia (en anglais)",
+      "annee": null,
+      "url": "https://en.wikipedia.org/wiki/Quadratic_sieve",
+      "note": "Détaille l'algorithme du crible quadratique, inventé par Carl Pomerance en 1981, et son usage pour RSA-129 : base de 524 339 nombres premiers, environ 5000 MIPS-années de collecte distribuée sur Internet, et 45 heures de traitement final sur un ordinateur MasPar de Bellcore."
+    }
+  ],
+  "pour_aller_plus_loin": [
+    {
+      "titre": "RSA (cryptosystem) — Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/RSA_(cryptosystem)",
+      "note": "Rappelle le titre exact de la chronique originale de Martin Gardner, en août 1977 : « A new kind of cipher that would take millions of years to break »."
+    },
+    {
+      "titre": "Martin Gardner — Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Martin_Gardner",
+      "note": "Cite la phrase exacte de Gardner sur des programmes qui tourneraient des millions d'années, et situe sa chronique d'août 1977 dans l'ensemble de son œuvre de vulgarisation mathématique."
+    }
+  ],
+  "illustration": {
+    "prompt": "Un grand rectangle plein qui se scinde en deux parties nettement inégales, séparées par une ligne irrégulière plutôt que droite, comme une fracture. Une trame régulière de petits carrés identiques progresse sur l'une des deux parties, en recouvrant une portion croissante vers le bord du cadre. Aplat noir sur encre bleu cyan #5EC8E5, papier crème, léger hors-repérage sur l'aplat cyan uniquement. Composition entièrement abstraite, sans aucun signe reconnaissable ni figure humaine.",
+    "alt": "Un rectangle scindé par une ligne irrégulière en deux parties inégales, l'une en partie recouverte d'une trame régulière de petits carrés",
+    "url": null,
+    "statut": "a_generer"
+  },
+  "quiz": {
+    "question": "Pourquoi l'estimation de 1977, quarante quadrillions d'années pour factoriser RSA-129, s'est-elle effondrée en seulement dix-sept ans ?",
+    "choix": [
+      "Un algorithme plus efficace et un calcul réparti sur des centaines de machines se sont combinés, pas seulement des ordinateurs plus rapides",
+      "Les ordinateurs de 1994 étaient, à eux seuls, des quadrillions de fois plus rapides que ceux de 1977",
+      "Rivest, Shamir et Adleman avaient délibérément sous-estimé la difficulté pour rendre le défi plus attractif",
+      "Le nombre RSA-129 contenait une erreur qui le rendait plus facile à factoriser que prévu"
+    ],
+    "bonne_reponse": 0,
+    "explication": "L'estimation de 1977 mesurait les méthodes et les ordinateurs disponibles cette année-là. Entre 1977 et 1994, le crible quadratique, bien plus efficace, et le calcul distribué sur plus de six cents volontaires ont réduit le temps nécessaire, sans que les machines seules soient devenues des quadrillions de fois plus rapides. RSA-129 n'avait pas d'erreur, et l'estimation n'était pas une sous-estimation volontaire.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": [],
+  "statut": "brouillon",
+  "date_publication_prevue": null,
+  "validation": { "decide_par": null, "decide_le": null, "historique": [] },
+  "controle": null,
+  "controle_juridique": null,
+  "meta": { "genere_le": "2026-11-29", "genere_par": "claude-code", "version": 1 }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "inf-le-defi-rsa-129",
+  "slug": "le-defi-rsa-129",
+  "langue": "en",
+  "empreinte_fr": "814e1d8be3a6bb76",
+  "traduit_le": "2026-11-29",
+  "moteur": "claude-code",
+  "relu": false,
+  "drapeaux": ["citation-originale-anglaise", "texte-officiel-anglais"],
+  "titre": "The RSA-129 Challenge Lasted Seventeen Years, Not Forty Quadrillion",
+  "accroche": "In 1977, Scientific American launches a challenge called unsolvable for ages. It falls in 1994, for a hundred-dollar reward.",
+  "contenu_vulgarise": "In August 1977, Martin Gardner devotes his “Mathematical Games” column, in Scientific American, to something brand new: the RSA public-key cipher, which its inventors Ron Rivest, Adi Shamir, and Leonard Adleman have just described. The article is titled “A New Kind of Cipher That Would Take Millions of Years to Break,” and Gardner writes: “In principle these new ciphers can be broken, but only by computer programs that run for millions of years!” He publishes a message encrypted with this system and issues a challenge: find the two prime numbers that, multiplied together, form RSA-129, a 129-digit number, the product of a 64-digit prime and a 65-digit prime. Rivest, Shamir, and Adleman, then at MIT, themselves offer a hundred dollars to whoever decodes the message. They assess the difficulty: with the best algorithm and the fastest computers of the time, factoring a semiprime of this size would take roughly forty quadrillion years.\n\n## Why factoring is hard, and why the estimate collapsed\n\nMultiplying two large prime numbers is fast. Working backward from their product to the two factors is a different operation: no known method does better, for an arbitrary large number, than testing a very large number of candidates. This asymmetry, easy in one direction and costly in the other, is the very foundation of RSA's security.\n\nThe 1977 estimate was not absurd: it correctly measured what the factoring methods and the computing power available that year would have cost. But two things changed over seventeen years, and they multiplied rather than added. On the algorithm side, the quadratic sieve, developed by Carl Pomerance in 1981, spots the numbers useful to the calculation in batches rather than one at a time, sharply cutting the number of operations needed. On the machine side, instead of a single computer, a team coordinated by Derek Atkins, Michael Graff, Arjen Lenstra, and Paul Leyland split the sieve, over the Internet, across more than six hundred volunteers running their personal machines, about sixteen hundred in all, two of them fax machines. The effort lasted more than six months. In April 1994, the factorization was completed. The decrypted message read, in the original English: “THE MAGIC WORDS ARE SQUEAMISH OSSIFRAGE,” a phrase chosen for memorability rather than meaning. The hundred dollars promised in 1977 were donated to the Free Software Foundation.\n\n## What this gap shifts\n\nSeventeen years separate a challenge presented as beyond reach for millions of years from its solution by volunteers, on their own machines. The gap does not come from computers becoming quadrillions of times faster: it comes from two independent advances combining, a better algorithm and a way of computing with many machines instead of one.\n\nThis is what every cryptographic security estimate measures, without always saying so: a cipher's resistance to known techniques on the date it is assessed, not a guarantee that lasts through time. An estimate true in 1977 can become false without any new fact directly contradicting it, simply because a shorter method appears, or a way of splitting the work across more machines becomes common. This is why the key sizes recommended today far exceed RSA-129's 426 bits, and why they are revised upward rather than fixed once and for all.",
+  "citation": {
+    "texte": "In principle these new ciphers can be broken, but only by computer programs that run for millions of years!",
+    "auteur": "Martin Gardner",
+    "source": "“Mathematical Games,” Scientific American, August 1977 (“A New Kind of Cipher That Would Take Millions of Years to Break”)",
+    "url": "https://en.wikipedia.org/wiki/Martin_Gardner"
+  },
+  "repere": {
+    "texte": "The encrypted message for the RSA-129 challenge read, once decrypted, in the original English: “THE MAGIC WORDS ARE SQUEAMISH OSSIFRAGE.” The hundred dollars promised by Rivest, Shamir, and Adleman in 1977 were donated by the winning team to the Free Software Foundation.",
+    "source": "“The Magic Words are Squeamish Ossifrage,” Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/The_Magic_Words_are_Squeamish_Ossifrage"
+  },
+  "carte": {
+    "punch": "RSA-129 was supposed to resist for forty quadrillion years. It held for seventeen.",
+    "idee": "In 1977, Scientific American launches a challenge: factor a 129-digit number encrypting a message, for a hundred dollars. Rivest, Shamir, and Adleman call it beyond reach for ages. In 1994, a better algorithm and six hundred volunteers solve it in months.",
+    "source_courte": "Wikipedia; Scientific American"
+  },
+  "pour_aller_plus_loin": [
+    {
+      "titre": "RSA (cryptosystem) — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/RSA_(cryptosystem)",
+      "note": "Recalls the exact title of Martin Gardner's original August 1977 column: “A New Kind of Cipher That Would Take Millions of Years to Break.”"
+    },
+    {
+      "titre": "Martin Gardner — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Martin_Gardner",
+      "note": "Quotes Gardner's exact line about programs that would run for millions of years, and places his August 1977 column within his broader body of mathematical popularization."
+    }
+  ],
+  "quiz": {
+    "question": "Why did the 1977 estimate of forty quadrillion years to factor RSA-129 collapse in just seventeen years?",
+    "choix": [
+      "A more efficient algorithm and a calculation spread across hundreds of machines combined, not just faster computers",
+      "Computers in 1994 were, on their own, quadrillions of times faster than those of 1977",
+      "Rivest, Shamir, and Adleman had deliberately underestimated the difficulty to make the challenge more appealing",
+      "The RSA-129 number contained an error that made it easier to factor than expected"
+    ],
+    "bonne_reponse": 0,
+    "explication": "The 1977 estimate measured the methods and computers available that year. Between 1977 and 1994, the quadratic sieve, far more efficient, and distributed computing across more than six hundred volunteers cut the time needed, without the machines alone becoming quadrillions of times faster. RSA-129 had no error, and the estimate was not a deliberate underestimate.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": []
+}
