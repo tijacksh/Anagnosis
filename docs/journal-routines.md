@@ -632,3 +632,4 @@ Bloc ajouté aux consignes de produire, contrôler, contrôler-droit, réparer, 
 | 2026-11-29 14:04 | questionner | arnaud | RIEN À FAIRE : 1003 fiches servies, chacune porte au moins 2 questions de plus ; aucune fiche touchée (rattrapage terminé) |
 | 2026-11-29 14:34 | relire | arnaud | rien à faire (0 brouillon décidable, 2 en attente de contrôle) |
 | 2026-11-29 16:25 | controle-en | arnaud | rien à faire : les 5 fiches à vérifier sont toutes en droit_* (voie de Vincent : droit_pi_ia 1, droit_preuve 3, droit_social 1), aucune touchée |
+| 2026-11-29 17:59 | reparer | arnaud | 1 fiche réparée et revalidée : lin-william-stokoe-langue-des-signes (« centaines de langues des signes » non sourcé, remplacé par l'adaptation de la notation à la BSL 1985 et aux langues aborigènes australiennes 1988 ; sources Wikipedia et Gallaudet Press rouvertes, Britannica et DOI bloqués 403). Version EN mise à jour. |
