@@ -651,3 +651,4 @@ Bloc ajouté aux consignes de produire, contrôler, contrôler-droit, réparer, 
 | 2026-11-30 12:26 | corriger-cartes | arnaud | liste terminée : 147 fiches de la liste d'audit déjà au suivi, rien à traiter ; routine désactivée |
 | 2026-11-30 13:14 | controler | arnaud | 8 fiches contrôlées : 6 ok (mat-paradoxe-de-russell, mat-paradoxe-des-anniversaires, mat-ponts-de-konigsberg, mat-theoreme-d-incompletude, mat-poincare-prix-oscar-ii-1889-erreur-et-chaos, mat-projet-de-loi-246-indiana-pi-1897), 1 corrigée (mat-perelman-refuse-le-prix : « Millennium », EN à jour), 1 signalée en retouche (mat-probleme-de-monty-hall : libellé de la lettre de Selvin 1975, boîtes/clés, non confirmé) |
 | 2026-11-30 14:04 | questionner | arnaud | rien à faire : 1003 fiches servies, toutes portent au moins 2 questions de plus ; aucune fiche touchée |
+| 2026-11-30 14:35 | relire | arnaud | rien à faire (0 brouillon décidable, 2 en attente de contrôle) |
