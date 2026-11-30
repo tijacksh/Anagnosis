@@ -1,0 +1,125 @@
+{
+  "id": "inf-apollo-11-1969-alarmes-1202-logiciel-hamilton",
+  "slug": "apollo-11-1969-alarmes-1202-logiciel-hamilton",
+  "discipline": "informatique",
+  "theme": null,
+  "theme_ordre": null,
+  "niveau": "intermediaire",
+  "duree_lecture_min": 3,
+  "titre": "Apollo 11 : le logiciel n'a pas été sauvé en urgence, il a tenu bon",
+  "accroche": "Cinq alarmes en sept minutes pendant l'alunissage de 1969. Le récit d'une panne évitée de justesse cache une histoire plus intéressante.",
+  "contenu_vulgarise": "Le 20 juillet 1969, alors que le module lunaire Eagle amorce sa descente vers la mer de la Tranquillité, cinq alarmes s'allument au tableau de bord en moins de sept minutes : quatre fois le code 1202, une fois le code 1201. Le récit qui a le plus circulé depuis dit à peu près ceci : l'ordinateur de bord est tombé en panne, et seule l'intervention dans l'urgence de l'équipe logicielle du M.I.T. a permis à la mission de continuer. Les deux moitiés de cette phrase déforment ce qui s'est réellement passé.\n\n## Ce que les alarmes signalaient\n\nSelon la chronologie officielle de la NASA (SP-4029), les alarmes surviennent entre 102 h 38 min 22 s et 102 h 42 min 43 s de temps de mission, l'alunissage ayant lieu à 102 h 45 min 39,9 s, moins de huit minutes plus tard. Peter Adler, qui travaillait alors au laboratoire d'instrumentation du M.I.T. sur ce logiciel, en a détaillé le mécanisme sur le site de la NASA : un commutateur radar resté dans la mauvaise position a fait affluer des données de rendez-vous dont la mission n'avait plus besoin à ce stade. Chaque tâche reçoit un bloc de mémoire limité pour s'exécuter ; une fois ces blocs tous occupés par les tâches radar superflues, le programme n'a plus eu où loger les tâches suivantes et a déclenché l'alarme plutôt que de planter en silence.\n\n## Ce que le logiciel a fait, et depuis quand\n\nL'ordinateur ne s'est pas arrêté : il a redémarré les tâches interrompues dans l'ordre de leur priorité, abandonnant les tâches radar erronées pour ne garder que l'essentiel : le pilotage du moteur de descente et l'affichage à l'équipage. Ce comportement n'a rien d'une improvisation du jour : la capacité de reprise avait été conçue et longuement testée par l'équipe du M.I.T. avant le vol. Au sol, selon le récit qu'en donne le magazine Smithsonian, l'officier de guidage Steve Bales et l'informaticien Jack Garman, armé d'une liste des codes d'alarme, ont reconnu la situation en quelques secondes et donné le feu vert à la poursuite de la descente.\n\nMargaret Hamilton dirigeait depuis 1965 l'équipe chargée du logiciel de navigation et de guidage lunaire au laboratoire d'instrumentation du M.I.T., bientôt plus de quatre cents personnes. Son style de programmation, qu'elle qualifiait elle-même de défensif, avait déjà fait ses preuves un an plus tôt : en 1968, pendant Apollo 8, une commande lancée par erreur par l'astronaute Jim Lovell avait déclenché une situation que son équipe avait anticipée et corrigée à l'avance. « Il n'y avait pas d'autre choix que d'être des pionniers », a-t-elle résumé des décennies plus tard, selon l'hommage que lui a consacré le M.I.T. à sa mort, en septembre 2026.\n\n## Ce que la légende efface\n\nPrésenter l'épisode comme un sauvetage de dernière minute flatte l'héroïsme individuel, mais efface ce qui rend l'histoire réellement instructive : la fiabilité d'un logiciel critique ne tient pas à un geste de génie au bon moment, mais à des années de conception défensive, de tests de reprise et de règles de priorité écrites avant que le problème ne survienne. L'ordinateur d'Apollo 11 n'a pas été sauvé par une improvisation ; il a fait, sous pression, exactement ce pour quoi des centaines de personnes l'avaient préparé.",
+  "citation": {
+    "texte": "There was no choice but to be pioneers.",
+    "auteur": "Margaret Hamilton",
+    "source": "Citée dans l'hommage du MIT à sa mort, « Margaret Hamilton, computing pioneer, dies at 90 », MIT News, 7 octobre 2026",
+    "url": "https://news.mit.edu/2026/margaret-hamilton-computing-pioneer-dies-1007"
+  },
+  "repere": null,
+  "carte": {
+    "punch": "L'ordinateur d'Apollo 11 n'a pas été sauvé en urgence : il a fait ce pour quoi il avait été conçu.",
+    "idee": "Cinq alarmes en moins de sept minutes pendant l'alunissage de 1969 : un commutateur radar mal réglé a saturé la mémoire de tâches inutiles. Le logiciel du M.I.T. les a abandonnées sans toucher aux tâches vitales, un comportement prévu et testé des années plus tôt, pas improvisé.",
+    "source_courte": "NASA ; MIT News, 2026"
+  },
+  "sources": [
+    {
+      "type": "institution",
+      "auteur": "Adler, Peter",
+      "titre": "The 1201 and 1202 Program Alarms",
+      "publication": "NASA, Apollo 11 Lunar Surface Journal",
+      "annee": 1998,
+      "url": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11.1201-pa.html",
+      "note": "Mécanisme exact des alarmes (VAC areas, core sets), écrit par un ingénieur du laboratoire d'instrumentation du M.I.T. qui a travaillé sur ce logiciel."
+    },
+    {
+      "type": "institution",
+      "auteur": "NASA",
+      "titre": "Apollo 11 Timeline (SP-4029)",
+      "publication": "nasa.gov",
+      "annee": 1979,
+      "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_11i_Timeline.htm",
+      "note": "Heures exactes des cinq alarmes (102:38:22 à 102:42:43) et de l'alunissage (102:45:39,9) en temps de mission."
+    },
+    {
+      "type": "institution",
+      "auteur": "Liberty, Janine",
+      "titre": "Margaret Hamilton, computing pioneer, dies at 90",
+      "publication": "MIT News",
+      "annee": 2026,
+      "url": "https://news.mit.edu/2026/margaret-hamilton-computing-pioneer-dies-1007",
+      "note": "Rôle de Hamilton depuis 1965, taille de son équipe, épisode Apollo 8 de 1968, citation d'Hamilton, date de son décès."
+    },
+    {
+      "type": "web",
+      "auteur": "Klesius, Mike",
+      "titre": "Troubleshooting 101 (1201 Actually, and 1202 Too)",
+      "publication": "Smithsonian Magazine",
+      "annee": 2009,
+      "url": "https://www.smithsonianmag.com/air-space-magazine/troubleshooting-101-1201-actually-and-1202-too-111339271/",
+      "note": "Rôle de Steve Bales et Jack Garman au sol pour décoder les alarmes et autoriser la poursuite de la descente."
+    }
+  ],
+  "pour_aller_plus_loin": [],
+  "illustration": {
+    "prompt": "Une colonne de petits carrés pleins empilés ; les trois quarts du bas sont barrés d'un trait oblique, comme retirés, tandis que les carrés du sommet restent pleins et alignés sur une fine ligne continue qui sort du cadre en haut. Aplats pleins, deux encres, aucun dégradé, aucune figure humaine.",
+    "alt": "Une colonne de carrés dont la base est barrée et retirée, et dont le sommet reste aligné sur une ligne qui sort du cadre",
+    "url": null,
+    "statut": "a_generer"
+  },
+  "quiz": {
+    "question": "Qu'a réellement fait le logiciel de bord d'Apollo 11 quand les alarmes 1201 et 1202 se sont déclenchées pendant la descente ?",
+    "choix": [
+      "Il a planté, et l'équipage a repris les commandes manuellement",
+      "Il a redémarré les tâches par ordre de priorité, en abandonnant les tâches radar erronées",
+      "Il a demandé à Houston de reprogrammer la trajectoire à distance",
+      "Il a ignoré les alarmes sans aucune action, car elles étaient jugées sans gravité"
+    ],
+    "bonne_reponse": 1,
+    "explication": "Selon la NASA, le programme a redémarré les tâches interrompues en respectant leur ordre de priorité, gardant le pilotage du moteur de descente et l'affichage à l'équipage, et laissant tomber les tâches radar superflues qui saturaient la mémoire, un comportement prévu et testé avant le vol, pas une panne ni une improvisation.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": [
+    {
+      "question": "Quelle était la cause initiale des alarmes 1201 et 1202 pendant la descente d'Apollo 11 ?",
+      "choix": [
+        "Un commutateur radar resté dans une mauvaise position, qui a fait affluer des données inutiles",
+        "Une tempête solaire qui a perturbé les communications avec le module lunaire",
+        "Une erreur de saisie de l'équipage dans l'ordinateur de guidage",
+        "Une panne de l'antenne principale du module de commande"
+      ],
+      "bonne_reponse": 0,
+      "explication": "D'après le récit de Peter Adler publié par la NASA, un commutateur radar resté dans la mauvaise position a fait affluer des données de rendez-vous devenues inutiles, saturant les blocs de mémoire réservés aux tâches en cours et déclenchant les alarmes.",
+      "statut": "valide"
+    },
+    {
+      "question": "Qui, au sol, a décodé les alarmes et autorisé la poursuite de la descente d'Apollo 11 ?",
+      "choix": [
+        "Le commandant Neil Armstrong, qui a pris seul la décision à bord",
+        "L'officier de guidage Steve Bales et l'informaticien Jack Garman",
+        "Le directeur de la NASA, consulté en urgence par téléphone",
+        "L'équipe de secours restée en orbite dans le module de commande"
+      ],
+      "bonne_reponse": 1,
+      "explication": "Selon Smithsonian Magazine, Steve Bales et Jack Garman, muni d'une liste des codes d'alarme, ont reconnu la situation en quelques secondes et donné le feu vert à la poursuite de l'alunissage.",
+      "statut": "valide"
+    },
+    {
+      "question": "Qu'est-ce qui, selon le MIT, avait déjà testé la fiabilité du logiciel défensif de l'équipe de Margaret Hamilton avant Apollo 11 ?",
+      "choix": [
+        "Une simulation ratée sur Terre en 1967, jamais reproduite depuis",
+        "Un incident corrigé à l'avance pendant Apollo 8, en 1968",
+        "Un essai sur un satellite météorologique sans lien avec Apollo",
+        "Une procédure improvisée en direct pendant Apollo 10, en 1969"
+      ],
+      "bonne_reponse": 1,
+      "explication": "Le MIT rapporte que pendant Apollo 8, en 1968, une commande lancée par erreur par l'astronaute Jim Lovell a déclenché une situation que l'équipe de Hamilton avait anticipée et corrigée à l'avance, preuve que leur style de programmation défensif fonctionnait déjà avant Apollo 11.",
+      "statut": "valide"
+    }
+  ],
+  "statut": "brouillon",
+  "date_publication_prevue": null,
+  "validation": { "decide_par": null, "decide_le": null, "historique": [] },
+  "controle": null,
+  "controle_juridique": null,
+  "meta": { "genere_le": "2026-11-30", "genere_par": "routine-production", "version": 1 }
+}

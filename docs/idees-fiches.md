@@ -70,7 +70,7 @@ Cinéma, Musique, Architecture, Preuve et erreur judiciaire.
 | Sciences politiques | L'origine du mot « gerrymander » (Massachusetts, 1812) | fait | routine-production | 2026-10-06 |
 | Linguistique | L'hypothèse Sapir-Whorf et le mythe du vocabulaire inuit de la neige : déjà traité sous `content/concepts/linguistique/hypothese-sapir-whorf.json` et `content/concepts/linguistique/mythe-des-mots-inuits-pour-la-neige.json` | fait | routine-production | 2026-11-19 |
 | Histoire de l'art | Le scandale du Salon des Refusés (1863) et le *Déjeuner sur l'herbe* de Manet | fait | routine-production | 2026-08-24 |
-| Informatique | La mite retrouvée dans le relais du Harvard Mark II (1947), origine du mot « bug » | proposé | Orkidea | 2026-08-28 |
+| Informatique | La mite retrouvée dans le relais du Harvard Mark II (1947), origine du mot « bug » : déjà traité sous `content/concepts/informatique/grace-hopper-et-la-mite-de-1947.json` | fait | routine-production-arnaud | 2026-11-30 |
 | Musique | La normalisation du « la » à 440 Hz (conférence de Londres, 1939 ; norme ISO 16, 1955) | fait | routine-production | 2026-09-20 |
 | Histoire de l'art | Le vol du musée Isabella Stewart Gardner (1990), jamais élucidé | fait | routine-production | 2026-09-19 |
 | Propriété intellectuelle et IA | Diamond v. Chakrabarty (1980), la bactérie modifiée jugée brevetable par la Cour suprême | fait | routine-production | 2026-09-23 |
@@ -668,3 +668,7 @@ peut rouvrir directement le texte du décret.)*
 | Histoire de l'art | La Vénus de Milo (découverte à Milos, 1820) et le socle inscrit, retrouvé puis disparu, qui la datait de l'époque hellénistique plutôt que classique (Smithsonian Magazine, « Base Deception », Curtis, 2003 ; Furtwängler, 1893) | fait | routine-production | 2026-11-27 |
 | Histoire de l'art | L'Armory Show de 1913 et le scandale du *Nu descendant un escalier n° 2* de Duchamp à New York, qui lance sa carrière américaine | fait | routine-production | 2026-11-27 |
 | Histoire de l'art | L'outremer tiré du lapis-lazuli afghan, plus cher que l'or au dix-septième siècle, et son rôle dans les contrats de commande et le bleu du manteau de la Vierge (étude aux rayons X, Rijksmuseum/UvA/VU/ESRF, *Science Advances*, 2020) | fait | routine-production | 2026-11-27 |
+| Informatique | Apollo 11 (1969) : les alarmes 1202/1201 pendant la descente ne sont pas une panne sauvée en urgence mais le logiciel défensif de l'équipe de Margaret Hamilton (MIT) qui fait ce pour quoi il a été conçu | fait | routine-production | 2026-11-30 |
+| Informatique | Herman Hollerith et le recensement américain de 1890 : la machine à cartes perforées n'a pas réglé le dépouillement en un an, entre l'estimation de six semaines et le décompte complet de près de deux ans | fait | routine-production | 2026-11-30 |
+| Informatique | Eugene Goostman (2014) : aucun programme n'a « réussi » le test de Turing, le seuil de 70 % fixé par Turing lui-même n'a jamais été atteint | fait | routine-production | 2026-11-30 |
+| Informatique | Claude Shannon (1937) : le mémoire de master qui relie l'algèbre de Boole (1854) aux circuits de relais téléphoniques, fondation de la logique des circuits numériques | fait | routine-production | 2026-11-30 |

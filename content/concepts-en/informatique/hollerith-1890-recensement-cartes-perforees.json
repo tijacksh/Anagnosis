@@ -1,0 +1,78 @@
+{
+ "id": "inf-hollerith-1890-recensement-cartes-perforees",
+ "slug": "hollerith-1890-recensement-cartes-perforees",
+ "langue": "en",
+ "empreinte_fr": "8b28adaf64821855",
+ "traduit_le": "2026-11-30",
+ "moteur": "claude-sonnet-5-5",
+ "relu": false,
+ "drapeaux": [],
+ "titre": "The 1890 Census Was Not Counted in One Year",
+ "accroche": "A punch-card machine processed the 1890 American census. It is often credited with a feat it did not accomplish alone.",
+ "contenu_vulgarise": "The 1880 American census, according to the Smithsonian, took a full seven years to tally by hand. The 1890 one, with a larger population and twice as many questions asked of each household, looked worse still: officials at the time estimated that a full hand tally would take thirteen years. The short version of the story often told is that engineer Herman Hollerith's machine solved the problem in one year. The reality is more interesting, and a bit more complicated, than that shortcut.\n\n## What the Machine Actually Counted\n\nHollerith had devised a system in which every person counted was represented by a punched card: a hole in one spot meant male, a hole in another meant female, and so on for age, occupation, or place of birth. A hand press pushed metal pins into the card; wherever a pin passed through a hole, it dipped into a cup of mercury, closing an electrical circuit and advancing a counting dial. According to the U.S. National Archives, the machine first made it possible to announce, in just six weeks, a rough count of the total population: 62,947,714 people, a figure so low compared with the 75 million the public expected that it was first met with disbelief.\n\nThat quick figure, however, was only a rough estimate, obtained without even using the punched cards. The work that actually mattered, the one with the cards and their holes, took longer: according to a specialized history-of-science encyclopedia, the detailed population count alone was finished in under six months, while the full set of cross-tabulated census statistics, occupations, origins, housing, took under two years. The official final figure, 62,979,766 people, was not settled until after that longer work.\n\n## From a Government Office to a Multinational\n\nThe success was enough to launch Hollerith: he leased and then sold his machines to several foreign governments, and in 1896 founded the Tabulating Machine Company. It merged in 1911 with three other companies to form the Computing-Tabulating-Recording Company, renamed International Business Machines, IBM, in 1924.\n\n## What the Shortcut Erases\n\nReducing the story to “eight years down to one” makes for a neat, memorable figure, but it conflates two very different operations: a rough estimate, obtained in six weeks without the cards, and the real, complete, cross-tabulated count, which occupied the machine for nearly two years. The lesson the episode still offers today is not that a machine performed an instant miracle, but that it shifted where the bottleneck sat: before Hollerith, the limit was the slowness of human counting; after him, it became the speed at which information could be represented by a hole in a card, a problem that would occupy computing for another century.",
+ "citation": null,
+ "repere": {
+  "texte": "The 1880 American census had taken seven years to tally by hand; without Hollerith's machines, experts estimated the 1890 one would take thirteen.",
+  "source": "Smithsonian Magazine, “Herman Hollerith's Tabulating Machine,” 2011",
+  "url": "https://www.smithsonianmag.com/legacy_blog/herman-holleriths-tabulating-machine/"
+ },
+ "carte": {
+  "punch": "The 1890 punch-card machine did not solve the American census in one year.",
+  "idee": "Facing a census thought impossible to tally in under thirteen years, Herman Hollerith's machine first delivered, in six weeks, a rough estimate without the cards. The real, complete, cross-tabulated count took nearly two years, far from the shortcut often repeated.",
+  "source_courte": "Smithsonian; National Archives; Encyclopedia.com"
+ },
+ "pour_aller_plus_loin": [
+  {
+   "titre": "Wikipedia, “Herman Hollerith”",
+   "url": "https://en.wikipedia.org/wiki/Herman_Hollerith",
+   "note": "Full biography, the filing of his first patent in 1884, and the fate of his companies through the 1924 founding of IBM."
+  }
+ ],
+ "quiz": {
+  "question": "What did Herman Hollerith's machine actually deliver in six weeks for the 1890 American census?",
+  "choix": [
+   "The complete, cross-tabulated count of every census statistic",
+   "A rough estimate of the total population, obtained without the punched cards",
+   "The name-by-name list of every person counted, sorted by state",
+   "The official final figure validated by the Census Bureau"
+  ],
+  "bonne_reponse": 1,
+  "explication": "According to Wikipedia, the figure of 62,947,714 people announced after six weeks was a rough estimate, obtained without using the punched cards. The complete, cross-tabulated count, which took longer, followed separately and produced the official final figure.",
+  "statut": "valide"
+ },
+ "quiz_supplementaire": [
+  {
+   "question": "How long had the 1880 American census taken to tally by hand, according to the Smithsonian?",
+   "choix": [
+    "Two years",
+    "Seven years",
+    "Thirteen years",
+    "Twenty years"
+   ],
+   "bonne_reponse": 1,
+   "explication": "The Smithsonian states that the 1880 census took seven full years to tally by hand; without a machine, the larger 1890 census was estimated to take thirteen."
+  },
+  {
+   "question": "How did Hollerith's punched card convey information to the machine?",
+   "choix": [
+    "A pin passed through a hole and dipped into a cup of mercury, closing a circuit",
+    "An optical sensor read ink marks on the card",
+    "An operator copied each hole by hand onto a paper register",
+    "A magnetic strip glued to the card recorded the data"
+   ],
+   "bonne_reponse": 0,
+   "explication": "According to the online encyclopedia consulted, a hand press pushed pins into the card; wherever a hole existed, the pin touched mercury and closed an electrical circuit that advanced a counter."
+  },
+  {
+   "question": "What became of the company Herman Hollerith founded in 1896?",
+   "choix": [
+    "It vanished with no successor after its founder's death in 1929",
+    "It merged in 1911 into a company renamed IBM in 1924",
+    "It remains independent to this day under its original name",
+    "It was nationalized by the U.S. government in 1930"
+   ],
+   "bonne_reponse": 1,
+   "explication": "The Tabulating Machine Company, founded by Hollerith in 1896, merged in 1911 with three other companies to form the Computing-Tabulating-Recording Company, renamed International Business Machines (IBM) in 1924."
+  }
+ ]
+}

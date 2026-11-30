@@ -1,0 +1,78 @@
+{
+ "id": "inf-eugene-goostman-2014-test-de-turing-pas-reussi",
+ "slug": "eugene-goostman-2014-test-de-turing-pas-reussi",
+ "langue": "en",
+ "empreinte_fr": "23dfd0e982474a79",
+ "traduit_le": "2026-11-30",
+ "moteur": "claude-sonnet-5-5",
+ "relu": false,
+ "drapeaux": [
+  {
+   "chemin": "repere",
+   "type": "texte-officiel-anglais",
+   "note": "Turing's 1950 paper \"Computing Machinery and Intelligence\" and the Stanford Encyclopedia of Philosophy entry on the Turing Test are both English-language originals; the figures and wording in this entry are drawn directly from them."
+  }
+ ],
+ "titre": "No Program \"Passed\" the Turing Test in 2014",
+ "accroche": "A program imitating a Ukrainian teenager made headlines worldwide in 2014. The announcement doesn't match what Turing had actually proposed.",
+ "contenu_vulgarise": "In June 2014, the international press announced that a program named Eugene Goostman, simulating a thirteen-year-old Ukrainian boy, had just “passed the Turing test” at a competition held at the Royal Society in London. The figure cited was that 33% of the human judges had mistaken it for a real person. The reference article on the subject, published by the Stanford Encyclopedia of Philosophy, explains why that announcement distorts what Alan Turing had actually proposed in 1950.\n\n## What Turing Actually Wrote\n\nIn his paper “Computing Machinery and Intelligence,” published in October 1950 in the journal Mind, Turing describes a three-party game: an interrogator must guess, through an exchange of written messages, which of two interlocutors is a machine. He offers a precise, dated, numerical prediction: in about fifty years, he suggests, a program could fool an average interrogator so well that the interrogator would have no more than a 70% chance of identifying it correctly, after just five minutes of questioning.\n\nThe Stanford Encyclopedia points out that this 70% threshold, the time allowed, and the number of exchanges are parameters Turing fixed in his own prediction, but nothing requires treating those exact values as the definition of “passing.” Turing himself never presented his game as a test to be passed or failed in a single attempt: an isolated trial, facing judges unused to the exercise, can fool them by sheer chance, which proves nothing about the program's intelligence.\n\n## What the 2014 Figure Doesn't Say\n\nThe competition won by Eugene Goostman showed a 33% success rate, below the 70% threshold Turing himself had set as the condition of his prediction. The Stanford Encyclopedia also notes that other programs had already reached comparable or higher scores without anyone calling the test “passed” at the time: the program PC Therapist, in 1991, had fooled half the judges in a competition, and Cleverbot, in 2011, an even higher share. In none of these cases, the article states, do the conditions support concluding that an average interrogator would have no more than a 70% chance of telling the machine from the human.\n\n## What the Episode Changes\n\nThe problem, then, is not just that the 2014 figure fell short of what Turing required. It is that the very notion of “passing” the test remains, according to the Stanford Encyclopedia, badly underspecified: Turing never specified what level of success would amount to certainty that a machine thinks. A brief trial before a small audience is, at best, a fragile and revisable clue, never proof. What the Eugene Goostman episode mainly illustrates is how easily a competition figure, repeated without its original conditions, turns into a final verdict on what a machine has supposedly become capable of.",
+ "citation": null,
+ "repere": {
+  "texte": "In 1950, Turing predicted that, in about fifty years, an average interrogator would have no more than a 70% chance of correctly identifying the machine after five minutes of exchange. In 2014, Eugene Goostman fooled only 33% of the judges in a competition, and the Stanford Encyclopedia of Philosophy judges that none of the cited cases, Eugene Goostman included, support concluding that this threshold was reached.",
+  "source": "Stanford Encyclopedia of Philosophy, “The Turing Test,” revised October 4, 2021",
+  "url": "https://plato.stanford.edu/entries/turing-test/"
+ },
+ "carte": {
+  "punch": "No program \"passed\" the Turing test in 2014, despite what the papers announced.",
+  "idee": "Turing had predicted that a program would fool an average interrogator to no better than a 70% chance of detection, after five minutes of exchange. The program Eugene Goostman, in 2014, fooled only 33% of a competition's judges, far short of that threshold, and a single trial proves nothing.",
+  "source_courte": "Stanford Encyclopedia of Philosophy"
+ },
+ "pour_aller_plus_loin": [],
+ "quiz": {
+  "question": "Why does the Stanford Encyclopedia of Philosophy consider the claim that Eugene Goostman \"passed\" the Turing test in 2014 misleading?",
+  "choix": [
+   "Because the program was disqualified after the competition for proven cheating",
+   "Because its 33% fool rate falls far short of the 70% threshold Turing set, and a single trial proves nothing",
+   "Because Turing had explicitly banned any competition based on his imitation game",
+   "Because the competition's judges were not humans but other programs"
+  ],
+  "bonne_reponse": 1,
+  "explication": "Turing had predicted an average interrogator would have no more than a 70% chance of identifying the machine after five minutes. Eugene Goostman fooled only 33% of the judges, far below that threshold, and a brief, isolated trial before a small audience is at best a fragile clue, never proof.",
+  "statut": "valide"
+ },
+ "quiz_supplementaire": [
+  {
+   "question": "In the imitation game Turing described in 1950, what is the interrogator's role?",
+   "choix": [
+    "To guess, in writing, which of two interlocutors is the machine",
+    "To ask mental-math questions only a machine could solve",
+    "To repair a malfunctioning program during the trial",
+    "To translate in real time the answers of a foreign interlocutor"
+   ],
+   "bonne_reponse": 0,
+   "explication": "According to the Stanford Encyclopedia of Philosophy, the game Turing described involves an interrogator who must guess, through an exchange of written messages, which of two unseen interlocutors is a machine and which is a human being."
+  },
+  {
+   "question": "What other program, cited by the Stanford Encyclopedia, had already fooled a comparable or higher share of judges than Eugene Goostman, without anyone calling the test \"passed\"?",
+   "choix": [
+    "Deep Blue, in 1997, during its chess victory over Garry Kasparov",
+    "ELIZA, in 1966, during its first recorded conversations",
+    "PC Therapist, in 1991, which fooled half the judges in a competition",
+    "AlphaGo, in 2016, during its victory at the game of Go"
+   ],
+   "bonne_reponse": 2,
+   "explication": "The Stanford Encyclopedia mentions PC Therapist, which fooled half the judges in a 1991 competition, and Cleverbot, with an even higher rate in 2011, without those results being presented as passing the Turing test."
+  },
+  {
+   "question": "In which journal does Alan Turing publish, in 1950, the paper that proposes the imitation game?",
+   "choix": [
+    "Nature",
+    "Mind",
+    "Science",
+    "The Computer Journal"
+   ],
+   "bonne_reponse": 1,
+   "explication": "The paper “Computing Machinery and Intelligence” is published in the journal Mind, volume LIX, issue 236, in October 1950, as its listing on publisher Oxford University Press's site shows."
+  }
+ ]
+}

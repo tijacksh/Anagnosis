@@ -1,0 +1,85 @@
+{
+ "id": "inf-shannon-1937-algebre-booleenne-circuits",
+ "slug": "shannon-1937-algebre-booleenne-circuits",
+ "langue": "en",
+ "empreinte_fr": "dd39dfcbd4a8099f",
+ "traduit_le": "2026-11-30",
+ "moteur": "claude-sonnet-5-5",
+ "relu": false,
+ "drapeaux": [
+  {
+   "chemin": "citation",
+   "type": "citation-originale-anglaise",
+   "note": "Howard Gardner's sentence (\"Possibly the most important, and also the most famous, master's thesis of the century.\") is copied word for word from the English text of the MIT News obituary at the url."
+  }
+ ],
+ "titre": "A Student's Thesis Founded the Logic of Digital Circuits",
+ "accroche": "In 1937, a 21-year-old student links two fields that had nothing in common on paper: a 19th-century logician's algebra and the wiring of telephone exchanges.",
+ "contenu_vulgarise": "George Boole had published, in 1854, an algebra in which propositions take only two values, true or false, combined through operations like “and,” “or,” and “not.” For more than eighty years, this algebra remains an object of pure logic, with no known practical use. In 1937, a student at the Massachusetts Institute of Technology named Claude Shannon writes a master's thesis that will push it into engineering: “A Symbolic Analysis of Relay and Switching Circuits.”\n\n## The Connection\n\nShannon had spent the previous summer at Bell Labs working on relay circuits used in automatic telephone exchanges: electromechanical switches that open or close to route a call. His thesis shows that the arrangement of these relays into circuits can be described, analyzed, and simplified using Boolean algebra, a closed relay standing for “true” and an open one for “false.” Better still, the reverse also holds: any problem in Boolean algebra can be translated into a relay circuit that solves it physically. The thesis is published the following year, in 1938, in the Transactions of the American Institute of Electrical Engineers.\n\n## What the Connection Changed\n\nBefore Shannon, designing a switching circuit was a matter of engineering skill, refined through trial and error. His thesis changed the method: one could now write a Boolean expression, simplify it using the rules of the algebra, and derive directly the most economical circuit that realizes it, with no guesswork. Mathematician and computer scientist Herman Goldstine called it “surely one of the most important master's theses ever written,” adding that it “helped to change digital circuit design from an art to a science.” Harvard University psychologist Howard Gardner went further, calling it “possibly the most important, and also the most famous, master's thesis of the century,” according to the tribute MIT paid him upon his death, in 2001.\n\nEvery digital computer built since then rests, at the most basic level of its circuitry, on this same equivalence between logic gates and Boolean expressions: every “and,” “or,” or “not” operation a microprocessor runs descends directly from the connection Shannon drew in 1937.\n\n## A Date Worth Pinning Down\n\nThe thesis very regularly appears, in accounts that mention it, dated “1937.” That is the year Shannon wrote it, upon arriving at MIT's electronics laboratory, and the one given by the article analyzing its content. MIT's own thesis catalog, however, records the master's degree as awarded in 1940, the same year Shannon also finished his doctorate. The two dates need not contradict each other: they simply measure two different moments, the writing of the work and the formal granting of the degree, and no source consulted explains the gap between them.",
+ "citation": {
+  "texte": "Possibly the most important, and also the most famous, master's thesis of the century.",
+  "auteur": "Howard Gardner",
+  "source": "Quoted in MIT's tribute to Claude Shannon, “Claude Shannon, father of information theory, dies at 84,” MIT News, February 27, 2001",
+  "url": "https://news.mit.edu/2001/shannon"
+ },
+ "repere": null,
+ "carte": {
+  "punch": "A 1937 master's thesis founded the logic behind every digital circuit in use today.",
+  "idee": "Claude Shannon, a 21-year-old student at MIT, shows that Boolean algebra, published in 1854 with no known use, describes exactly how telephone relay circuits work, and the other way around. Every logic gate in a modern microprocessor descends from it.",
+  "source_courte": "MIT News; Wikipedia"
+ },
+ "pour_aller_plus_loin": [
+  {
+   "titre": "MIT News, “Claude Shannon, father of information theory, dies at 84”",
+   "url": "https://news.mit.edu/2001/shannon",
+   "note": "Full portrait of Shannon, from this 1937 thesis to his 1948 theory of information."
+  }
+ ],
+ "quiz": {
+  "question": "What did Claude Shannon show in his 1937 thesis about telephone relay circuits?",
+  "choix": [
+   "That Boolean algebra describes exactly how these circuits work, and the other way around",
+   "That these circuits could not be described by any algebra at all",
+   "That electromechanical relays would soon be replaced by vacuum tubes",
+   "That Boole himself had already applied his algebra to telephone circuits in 1854"
+  ],
+  "bonne_reponse": 0,
+  "explication": "Shannon demonstrates a two-way equivalence: a relay circuit can be described with Boolean algebra, a closed relay standing for “true” and an open one for “false,” and conversely any Boolean expression can be translated into a circuit that realizes it.",
+  "statut": "valide"
+ },
+ "quiz_supplementaire": [
+  {
+   "question": "What field had Claude Shannon worked in the summer before writing his thesis?",
+   "choix": [
+    "Military cryptography, alongside Alan Turing",
+    "Relay circuits for automatic telephone exchanges, at Bell Labs",
+    "Radio astronomy, at the Harvard Observatory",
+    "Meteorology, for the needs of civil aviation"
+   ],
+   "bonne_reponse": 1,
+   "explication": "According to Wikipedia, Shannon had worked at Bell Labs on relay circuits used in automatic telephone exchanges, an experience his 1937 thesis draws on directly to make the connection with Boolean algebra."
+  },
+  {
+   "question": "In what year did George Boole publish the two-valued algebra Shannon used?",
+   "choix": [
+    "1854",
+    "1900",
+    "1920",
+    "1937"
+   ],
+   "bonne_reponse": 0,
+   "explication": "George Boole publishes his two-valued logical algebra in 1854; it remains for more than eighty years without any known practical use before Shannon connects it to relay circuits in 1937."
+  },
+  {
+   "question": "What does MIT's catalog record for Shannon's thesis reveal?",
+   "choix": [
+    "That it was written in collaboration with George Boole himself",
+    "That it was never officially approved as a master's thesis",
+    "That the degree date, 1940, differs from the writing year most often cited, 1937",
+    "That it was rejected once before being accepted in 1940"
+   ],
+   "bonne_reponse": 2,
+   "explication": "MIT's DSpace catalog records 1940 as the master's degree date, the same year Shannon also finished his doctorate, while Wikipedia and other sources place the writing of the thesis in 1937, with no source consulted explaining the gap."
+  }
+ ]
+}

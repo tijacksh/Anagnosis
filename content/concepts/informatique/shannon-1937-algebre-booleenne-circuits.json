@@ -1,0 +1,122 @@
+{
+  "id": "inf-shannon-1937-algebre-booleenne-circuits",
+  "slug": "shannon-1937-algebre-booleenne-circuits",
+  "discipline": "informatique",
+  "theme": null,
+  "theme_ordre": null,
+  "niveau": "intermediaire",
+  "duree_lecture_min": 4,
+  "titre": "Un mémoire d'étudiant a fondé la logique des circuits numériques",
+  "accroche": "En 1937, un étudiant de 21 ans rapproche l'algèbre d'un logicien du 19e siècle et le câblage des centraux téléphoniques.",
+  "contenu_vulgarise": "George Boole avait publié en 1854 une algèbre où des propositions ne prennent que deux valeurs, vrai ou faux, combinées par des opérations comme « et », « ou » et « non ». Pendant plus de quatre-vingts ans, cette algèbre reste un objet de logique pure, sans application pratique connue. En 1937, un étudiant du Massachusetts Institute of Technology nommé Claude Shannon rédige un mémoire de master qui va la faire basculer dans l'ingénierie : « A Symbolic Analysis of Relay and Switching Circuits ».\n\n## Le rapprochement\n\nShannon avait travaillé, l'été précédent, aux Laboratoires Bell sur des circuits de relais utilisés dans les centraux téléphoniques automatiques : des interrupteurs électromécaniques qui s'ouvrent ou se ferment pour router un appel. Son mémoire montre que l'agencement de ces relais en circuits peut être décrit, analysé et simplifié avec l'algèbre de Boole, un relais fermé valant « vrai », un relais ouvert valant « faux ». Mieux : l'inverse fonctionne aussi. N'importe quel problème d'algèbre booléenne peut se traduire en un circuit de relais qui le résout physiquement. Le mémoire est publié l'année suivante, en 1938, dans les Transactions of the American Institute of Electrical Engineers.\n\n## Ce que ce rapprochement a changé\n\nAvant Shannon, concevoir un circuit de commutation relevait d'un savoir-faire d'ingénieur, affiné par essais successifs. Son mémoire a changé la méthode : on pouvait désormais écrire une expression booléenne, la simplifier avec les règles de l'algèbre, puis en déduire directement le circuit le plus économique qui la réalise, sans tâtonnement. Le mathématicien et informaticien Herman Goldstine l'a qualifié de « sans doute l'un des mémoires de master les plus importants jamais écrits », ajoutant qu'il a « contribué à faire passer la conception des circuits numériques d'un art à une science ». Le psychologue Howard Gardner, de l'Université Harvard, est allé plus loin en le qualifiant de mémoire de master « sans doute le plus important, et aussi le plus célèbre, du vingtième siècle », selon l'hommage que lui a consacré le M.I.T. à sa mort, en 2001.\n\nTout ordinateur numérique construit depuis repose, au niveau le plus élémentaire de ses circuits, sur cette même équivalence entre portes logiques et expressions booléennes : chaque opération « et », « ou » ou « non » qu'exécute un microprocesseur descend directement du rapprochement que Shannon a posé en 1937.\n\n## Une date qui mérite d'être précisée\n\nLe mémoire figure très régulièrement, dans les récits qui le mentionnent, comme daté de « 1937 ». C'est l'année où Shannon l'a rédigé, à son arrivée au laboratoire d'électronique du M.I.T., et celle que retient l'article qui en analyse le contenu. Le catalogue des thèses du M.I.T., lui, enregistre la date d'obtention du diplôme de master à 1940, l'année où Shannon a aussi terminé son doctorat. Les deux dates ne se contredisent pas nécessairement : elles mesurent simplement deux moments différents, la rédaction du travail et la remise officielle du titre, et aucune source consultée n'explique le délai entre les deux.",
+  "citation": {
+    "texte": "Possibly the most important, and also the most famous, master's thesis of the century.",
+    "auteur": "Howard Gardner",
+    "source": "Cité dans l'hommage du MIT à Claude Shannon, « Claude Shannon, father of information theory, dies at 84 », MIT News, 27 février 2001",
+    "url": "https://news.mit.edu/2001/shannon"
+  },
+  "repere": null,
+  "carte": {
+    "punch": "Un mémoire de master de 1937 a fondé la logique de tous les circuits numériques actuels.",
+    "idee": "Claude Shannon, étudiant de 21 ans au M.I.T., montre que l'algèbre de Boole, publiée en 1854 sans application connue, décrit exactement le fonctionnement des circuits de relais téléphoniques, et inversement. Toute porte logique d'un microprocesseur actuel en découle.",
+    "source_courte": "MIT News ; Wikipédia"
+  },
+  "sources": [
+    {
+      "type": "institution",
+      "auteur": "MIT News Office",
+      "titre": "Claude Shannon, father of information theory, dies at 84",
+      "publication": "MIT News",
+      "annee": 2001,
+      "url": "https://news.mit.edu/2001/shannon",
+      "note": "Citation de Howard Gardner sur l'importance du mémoire, date d'obtention du master et du doctorat (1940), résumé du mémoire de 1937."
+    },
+    {
+      "type": "these",
+      "auteur": "Shannon, Claude E.",
+      "titre": "A Symbolic Analysis of Relay and Switching Circuits",
+      "publication": "DSpace@MIT, Massachusetts Institute of Technology",
+      "annee": 1940,
+      "url": "https://dspace.mit.edu/handle/1721.1/11173",
+      "note": "Fiche catalographique du mémoire original : diplôme de master en génie électrique, directeur Frank L. Hitchcock, date d'enregistrement 1940."
+    },
+    {
+      "type": "web",
+      "auteur": "Wikipédia",
+      "titre": "A Symbolic Analysis of Relay and Switching Circuits",
+      "publication": "en.wikipedia.org",
+      "annee": 2026,
+      "url": "https://en.wikipedia.org/wiki/A_Symbolic_Analysis_of_Relay_and_Switching_Circuits",
+      "note": "Rédaction en 1937, publication en 1938 dans les Transactions of the AIEE, citation de Herman Goldstine, lien avec l'algèbre de Boole de 1854."
+    }
+  ],
+  "pour_aller_plus_loin": [
+    {
+      "titre": "MIT News, « Claude Shannon, father of information theory, dies at 84 »",
+      "url": "https://news.mit.edu/2001/shannon",
+      "note": "Portrait complet de Shannon, de ce mémoire de 1937 à sa théorie de l'information de 1948."
+    }
+  ],
+  "illustration": {
+    "prompt": "Un arbre de segments qui se divise en deux à chaque niveau, certains segments pleins et d'autres creux en alternance, sur quatre niveaux. Une seule branche du dernier niveau se prolonge en une ligne continue qui sort du cadre. Aplats pleins, deux encres, aucun dégradé, aucune figure humaine.",
+    "alt": "Un arbre de segments qui se divise en deux à chaque niveau, pleins et creux en alternance, dont une seule branche sort du cadre",
+    "url": null,
+    "statut": "a_generer"
+  },
+  "quiz": {
+    "question": "Qu'a montré Claude Shannon dans son mémoire de 1937 sur les circuits de relais téléphoniques ?",
+    "choix": [
+      "Que l'algèbre de Boole décrit exactement le fonctionnement de ces circuits, et inversement",
+      "Que ces circuits ne pouvaient pas être décrits par une algèbre quelconque",
+      "Que les relais électromécaniques seraient bientôt remplacés par des tubes à vide",
+      "Que Boole lui-même avait déjà appliqué son algèbre aux circuits téléphoniques en 1854"
+    ],
+    "bonne_reponse": 0,
+    "explication": "Shannon démontre une équivalence dans les deux sens : un circuit de relais peut être décrit par l'algèbre de Boole, un relais fermé valant « vrai » et un relais ouvert valant « faux », et toute expression booléenne peut inversement se traduire en un circuit qui la réalise.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": [
+    {
+      "question": "Dans quel domaine Claude Shannon avait-il travaillé l'été précédant la rédaction de son mémoire ?",
+      "choix": [
+        "La cryptographie militaire, aux côtés d'Alan Turing",
+        "Les circuits de relais des centraux téléphoniques, aux Laboratoires Bell",
+        "L'astronomie radio, à l'observatoire de Harvard",
+        "La météorologie, pour les besoins de l'aviation civile"
+      ],
+      "bonne_reponse": 1,
+      "explication": "Selon Wikipédia, Shannon avait travaillé aux Laboratoires Bell sur des circuits de relais utilisés dans les centraux téléphoniques automatiques, une expérience dont son mémoire de 1937 tire directement le rapprochement avec l'algèbre de Boole.",
+      "statut": "valide"
+    },
+    {
+      "question": "En quelle année l'algèbre à deux valeurs utilisée par Shannon a-t-elle été publiée par George Boole ?",
+      "choix": [
+        "1854",
+        "1900",
+        "1920",
+        "1937"
+      ],
+      "bonne_reponse": 0,
+      "explication": "George Boole publie son algèbre logique à deux valeurs en 1854 ; elle reste plus de quatre-vingts ans sans application pratique connue avant que Shannon ne la rapproche des circuits de relais en 1937.",
+      "statut": "valide"
+    },
+    {
+      "question": "Que révèle la fiche catalographique du mémoire de Shannon, conservée par le M.I.T. ?",
+      "choix": [
+        "Qu'il a été rédigé en collaboration avec George Boole lui-même",
+        "Qu'il n'a jamais été officiellement validé comme mémoire de master",
+        "Que la date du diplôme, 1940, diffère de l'année de rédaction la plus souvent citée, 1937",
+        "Qu'il a été rejeté une première fois avant d'être accepté en 1940"
+      ],
+      "bonne_reponse": 2,
+      "explication": "Le catalogue DSpace du M.I.T. enregistre 1940 comme date du diplôme de master, l'année où Shannon a aussi terminé son doctorat, alors que Wikipédia et d'autres sources situent la rédaction du mémoire en 1937, sans qu'aucune source consultée n'explique ce délai.",
+      "statut": "valide"
+    }
+  ],
+  "statut": "brouillon",
+  "date_publication_prevue": null,
+  "validation": { "decide_par": null, "decide_le": null, "historique": [] },
+  "controle": null,
+  "controle_juridique": null,
+  "meta": { "genere_le": "2026-11-30", "genere_par": "routine-production", "version": 1 }
+}

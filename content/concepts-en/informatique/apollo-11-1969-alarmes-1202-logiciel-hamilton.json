@@ -1,0 +1,79 @@
+{
+ "id": "inf-apollo-11-1969-alarmes-1202-logiciel-hamilton",
+ "slug": "apollo-11-1969-alarmes-1202-logiciel-hamilton",
+ "langue": "en",
+ "empreinte_fr": "c1bc940d961a649d",
+ "traduit_le": "2026-11-30",
+ "moteur": "claude-sonnet-5-5",
+ "relu": false,
+ "drapeaux": [
+  {
+   "chemin": "citation",
+   "type": "citation-originale-anglaise",
+   "note": "Margaret Hamilton's sentence (\"There was no choice but to be pioneers.\") is copied word for word from the English text of the MIT News obituary at the url."
+  }
+ ],
+ "titre": "Apollo 11: The Software Wasn't Saved in an Emergency, It Held Firm",
+ "accroche": "Five alarms in seven minutes during the 1969 Moon landing. The story of a close call hides a more interesting one.",
+ "contenu_vulgarise": "On July 20, 1969, as the lunar module Eagle begins its descent toward the Sea of Tranquility, five alarms light up on the display in under seven minutes: four times code 1202, once code 1201. The story that has circulated most since goes roughly like this: the onboard computer broke down, and only the emergency intervention of MIT's software team saved the mission. Both halves of that sentence distort what actually happened.\n\n## What the Alarms Signaled\n\nAccording to NASA's official timeline (SP-4029), the alarms occur between mission elapsed time 102:38:22 and 102:42:43, with the landing itself at 102:45:39.9, under eight minutes later. Peter Adler, who worked at MIT's Instrumentation Laboratory on this software, detailed the mechanism on NASA's own site: a radar switch left in the wrong position caused a flood of rendezvous data the mission no longer needed at that stage. Each task is given a limited memory block to run in; once those blocks were all filled by the stray radar tasks, the program had nowhere left to put the next tasks and raised the alarm instead of crashing silently.\n\n## What the Software Did, and Since When\n\nThe computer did not stop: it restarted the interrupted tasks in order of priority, dropping the erroneous radar tasks to keep only the essentials, steering the descent engine and running the crew display. This behavior was no last-minute improvisation: the restart capability had been designed and extensively tested by the MIT team before the flight. On the ground, according to the account given by Smithsonian magazine, guidance officer Steve Bales and computer specialist Jack Garman, armed with a list of alarm codes, recognized the situation within seconds and gave the go-ahead to continue the descent.\n\nMargaret Hamilton had led, since 1965, the team responsible for the navigation and lunar-landing guidance software at MIT's Instrumentation Laboratory, soon more than four hundred people. Her programming style, which she herself called defensive, had already proven itself a year earlier: in 1968, during Apollo 8, a command mistakenly issued by astronaut Jim Lovell triggered a situation her team had anticipated and corrected in advance. “There was no choice but to be pioneers,” she summed up decades later, according to the tribute MIT paid her upon her death, in September 2026.\n\n## What the Legend Erases\n\nTelling the episode as a last-minute rescue flatters individual heroism, but it erases what makes the story genuinely instructive: the reliability of critical software does not rest on one brilliant move at the right moment, but on years of defensive design, restart testing, and priority rules written before the problem ever arose. Apollo 11's computer was not saved by improvisation; under pressure, it simply did exactly what hundreds of people had prepared it to do.",
+ "citation": {
+  "texte": "There was no choice but to be pioneers.",
+  "auteur": "Margaret Hamilton",
+  "source": "Quoted in MIT's tribute upon her death, “Margaret Hamilton, computing pioneer, dies at 90,” MIT News, October 7, 2026",
+  "url": "https://news.mit.edu/2026/margaret-hamilton-computing-pioneer-dies-1007"
+ },
+ "repere": null,
+ "carte": {
+  "punch": "Apollo 11's computer wasn't saved in an emergency: it did exactly what it had been built to do.",
+  "idee": "Five alarms in under seven minutes during the 1969 Moon landing: a misconfigured radar switch had filled memory with needless tasks. MIT's software dropped them without touching the vital ones, a behavior planned and tested years earlier, not improvised.",
+  "source_courte": "NASA; MIT News, 2026"
+ },
+ "pour_aller_plus_loin": [],
+ "quiz": {
+  "question": "What did Apollo 11's onboard software actually do when the 1201 and 1202 alarms triggered during the descent?",
+  "choix": [
+   "It crashed, and the crew took over the controls manually",
+   "It restarted tasks in order of priority, dropping the erroneous radar tasks",
+   "It asked Houston to reprogram the trajectory remotely",
+   "It ignored the alarms with no action at all, since they were judged harmless"
+  ],
+  "bonne_reponse": 1,
+  "explication": "According to NASA, the program restarted the interrupted tasks in order of priority, keeping the descent-engine steering and the crew display running while dropping the stray radar tasks that were filling up memory, a behavior planned and tested before the flight, not a breakdown or an improvisation.",
+  "statut": "valide"
+ },
+ "quiz_supplementaire": [
+  {
+   "question": "What was the initial cause of the 1201 and 1202 alarms during Apollo 11's descent?",
+   "choix": [
+    "A radar switch left in the wrong position, which caused a flood of needless data",
+    "A solar storm that disrupted communications with the lunar module",
+    "A data-entry error by the crew in the guidance computer",
+    "A failure of the command module's main antenna"
+   ],
+   "bonne_reponse": 0,
+   "explication": "According to Peter Adler's account published by NASA, a radar switch left in the wrong position caused a flood of rendezvous data that had become unnecessary, filling the memory blocks reserved for running tasks and triggering the alarms."
+  },
+  {
+   "question": "Who, on the ground, decoded the alarms and authorized Apollo 11's descent to continue?",
+   "choix": [
+    "Commander Neil Armstrong, who made the call alone on board",
+    "Guidance officer Steve Bales and computer specialist Jack Garman",
+    "The NASA administrator, consulted by phone in an emergency",
+    "The backup crew still in orbit aboard the command module"
+   ],
+   "bonne_reponse": 1,
+   "explication": "According to Smithsonian magazine, Steve Bales and Jack Garman, armed with a list of alarm codes, recognized the situation within seconds and gave the go-ahead to continue the Moon landing."
+  },
+  {
+   "question": "According to MIT, what had already tested the reliability of Margaret Hamilton's team's defensive software before Apollo 11?",
+   "choix": [
+    "A failed ground simulation in 1967, never repeated since",
+    "An incident corrected in advance during Apollo 8, in 1968",
+    "A trial on a weather satellite unrelated to Apollo",
+    "A procedure improvised live during Apollo 10, in 1969"
+   ],
+   "bonne_reponse": 1,
+   "explication": "MIT reports that during Apollo 8, in 1968, a command mistakenly issued by astronaut Jim Lovell triggered a situation that Hamilton's team had anticipated and corrected in advance, proof that their defensive programming style already worked before Apollo 11."
+  }
+ ]
+}
