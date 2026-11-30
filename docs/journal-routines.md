@@ -647,3 +647,4 @@ Bloc ajouté aux consignes de produire, contrôler, contrôler-droit, réparer, 
 | 2026-11-30 08:04 | questionner | arnaud | rien à faire : 1004 fiches servies, toutes portent au moins 2 questions de plus ; aucune fiche touchée |
 | 2026-11-30 08:34 | relire | arnaud | rien à faire (0 brouillon décidable, 2 en attente de contrôle) |
 | 2026-11-30 09:13 | controler | arnaud | 8 fiches contrôlées, toutes ok après réparations (lit-petit-prince-new-york, mat-cardan-et-la-formule-en-vers-de-tartaglia, mat-lettre-de-gauss-a-bolyai, mat-lettre-de-pascal-a-fermat-29-juillet-1654, mat-loi-de-benford, mat-longueur-d-une-cote, mat-marge-trop-etroite-fermat, mat-mythe-du-nombre-d-or-dans-l-art) ; aucune signalée en retouche ; aucun champ traduisible modifié |
+| 2026-11-30 11:59 | reparer | arnaud | rien à faire : aucune fiche en retouche ; aucune fiche touchée |
