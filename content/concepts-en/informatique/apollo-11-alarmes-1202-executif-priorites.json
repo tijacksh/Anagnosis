@@ -1,0 +1,72 @@
+{
+  "id": "inf-apollo-11-alarmes-1202-executif-priorites",
+  "slug": "apollo-11-alarmes-1202-executif-priorites",
+  "langue": "en",
+  "empreinte_fr": "f2d7a66b04b4f074",
+  "traduit_le": "2026-11-30",
+  "moteur": "claude-code",
+  "relu": false,
+  "drapeaux": [],
+  "titre": "Why Apollo 11's Computer Didn't Crash While Landing",
+  "accroche": "On July 20, 1969, the onboard computer triggered two alarms three minutes before touchdown. Its software had been built for exactly that moment.",
+  "contenu_vulgarise": "On July 20, 1969, just minutes before the lunar module *Eagle* touched down, the onboard computer displayed an alarm code: 1202. Inside the cabin, the crew read it out loud; on the ground, Mission Control in Houston had less than a minute to decide whether the mission would continue. A second alarm, 1201, followed shortly after. Both shared the same cause: the computer was running out of the working memory it needed to carry out every task it had been assigned.\n\n## What these alarms actually meant\n\nA rendezvous radar switch, useful only for relocating the spacecraft in orbit if the descent were aborted, had been left in the active position because of an error in the written procedure handed to the crew. The computer began repeatedly processing radar data it had no need for during landing, filling up the small memory areas reserved for that kind of calculation: the “core sets,” seven of them, for alarm 1202, then the “VAC areas,” five of them, for alarm 1201.\n\nThis is where a choice made years earlier by the team led by Margaret Hamilton, at the MIT Instrumentation Laboratory, came into play: the computer's executive did not run tasks in the order they arrived, but according to a priority set in advance. When memory ran short, it dropped lower-priority tasks, such as refreshing a display, to keep the ones that steered the descent engine and informed the crew. At each alarm, the computer restarted part of its operation and relaunched only what was essential, never resuming the faulty radar calculations that had caused the overload in the first place. This behavior had been tested extensively at MIT before the flight, so Mission Control knew within seconds that the descent could continue.\n\n## What changes once you know this\n\nA numbered alarm does not necessarily announce a failure. Here, it signaled the opposite: a system designed to keep running even when asked to do more than it could, by choosing for itself what to sacrifice. The initial error, the radar's position, came from a poorly written procedure, not from the software itself. But it was the software, built for the unexpected rather than for the single planned scenario, that turned an overload into a non-event. Nearly three minutes before touching down on the Moon, Apollo 11's computer did not fail: it did exactly what it had been designed to do.",
+  "citation": null,
+  "repere": {
+    "texte": "About three minutes before Apollo 11's landing, the onboard software canceled a command that would have switched the computer's priority processing to a rendezvous radar left active by a procedural error, letting the mission continue despite the 1201 and 1202 alarms.",
+    "source": "NASA, Apollo 11 Lunar Surface Journal, page on Margaret Hamilton",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11Hamilton.html"
+  },
+  "carte": {
+    "punch": "The alarms that nearly scrubbed Apollo 11 were proof the software worked.",
+    "idee": "On July 20, 1969, three minutes before touchdown, Apollo 11's computer displays two alarm codes: 1202, then 1201. Its executive, designed by Margaret Hamilton's team at MIT, drops secondary tasks to keep the ones essential to descent. The landing continues.",
+    "source_courte": "NASA, Apollo 11 Lunar Surface Journal"
+  },
+  "pour_aller_plus_loin": [],
+  "quiz": {
+    "question": "Why didn't Apollo 11's onboard computer interrupt the landing despite the 1201 and 1202 alarms?",
+    "choix": [
+      "Because the alarms were a simple display glitch unrelated to actual operation",
+      "Because its priority-based executive dropped secondary tasks to keep the ones essential to descent",
+      "Because Mission Control had disabled the alarms before the landing sequence began",
+      "Because the crew had manually switched to an identical backup computer"
+    ],
+    "bonne_reponse": 1,
+    "explication": "The priority-based executive, designed by Margaret Hamilton's team, dropped lower-priority tasks to keep the ones steering the descent and informing the crew, without touching the alarms or switching to a second computer.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": [
+    {
+      "question": "What was the initial cause of the computer's overload during the descent?",
+      "choix": [
+        "A rendezvous radar switch left active by a procedural error",
+        "A descent engine failure detected by onboard sensors",
+        "A calculation error within the guidance software itself",
+        "A temporary loss of radio contact with Mission Control"
+      ],
+      "bonne_reponse": 0,
+      "explication": "The rendezvous radar, left active by an error in the procedure handed to the crew, caused the computer to repeatedly process useless data during descent, filling up the memory reserved for that kind of calculation."
+    },
+    {
+      "question": "Who led the MIT team behind the priority-based executive of Apollo's software?",
+      "choix": [
+        "Margaret Hamilton",
+        "Katherine Johnson",
+        "Grace Hopper",
+        "Hedy Lamarr"
+      ],
+      "bonne_reponse": 0,
+      "explication": "Margaret Hamilton led the software engineering division of the MIT Instrumentation Laboratory, which designed the priority-based executive of Apollo's guidance computer."
+    },
+    {
+      "question": "What did the computer do each time a 1201 or 1202 alarm triggered?",
+      "choix": [
+        "It restarted part of its operation and relaunched only the essential tasks",
+        "It completely cut power to the lunar module for a few seconds",
+        "It automatically handed control of the descent to Houston",
+        "It printed a full error report for analysis after the mission"
+      ],
+      "bonne_reponse": 0,
+      "explication": "At each alarm, the computer restarted part of its operation and relaunched only the tasks essential to piloting, never relaunching the faulty radar calculations."
+    }
+  ]
+}

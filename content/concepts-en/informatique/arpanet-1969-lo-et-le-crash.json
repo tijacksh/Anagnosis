@@ -1,0 +1,72 @@
+{
+  "id": "inf-arpanet-1969-lo-et-le-crash",
+  "slug": "arpanet-1969-lo-et-le-crash",
+  "langue": "en",
+  "empreinte_fr": "6163182bc22ee8ef",
+  "traduit_le": "2026-11-30",
+  "moteur": "claude-code",
+  "relu": false,
+  "drapeaux": [],
+  "titre": "The First Network Message Stopped at “LO”",
+  "accroche": "On October 29, 1969, a student typed “login” between two distant computers. The system crashed after two letters, and the network was born from that failure.",
+  "contenu_vulgarise": "On Wednesday, October 29, 1969, at 10:30 p.m., Charley Kline, a 21-year-old graduate student at the University of California, Los Angeles, sat down at a Sigma 7 computer. His goal looked simple on paper: connect, over a leased line, to a computer at the Stanford Research Institute, roughly 350 miles away. He typed the letters of the word “login.” The remote system confirmed receiving the “L,” then the “O.” At the third letter, the connection crashed.\n\n## What this test was actually probing\n\nThat evening, Kline and his doctoral advisor, Professor Leonard Kleinrock, were not testing a message in the sense we mean today. They were testing a packet-switched network funded by the military research agency ARPA, built to connect computers that had never been designed to talk to one another. Two specialized boxes, interface message processors, had just been installed at UCLA and Stanford to carry the data. The point of that evening was to verify that one computer could really drive another remotely, letter by letter, not to send a message meant to be remembered by history.\n\nStanford's remote system was programmed to recognize the command automatically after just three letters, “log,” and complete the rest itself. It was exactly upon receiving that third letter that the machine locked up. An hour later, after an adjustment, Kline retyped the whole word. This time the connection held, and the Stanford computer executed the command from Los Angeles. The network, not yet called the Internet but ARPANET, had just proven that it worked.\n\n## What changes once you know this\n\nThe image usually remembered, that of a founding message carefully chosen to mark history, does not match what actually happened. The first exchange between two distant computers was not a whole word, but half of one, interrupted by a technical failure. What this crash reveals is that the beginnings of a worldwide network had nothing of a controlled demonstration about them: ARPANET was built through trial and error, crashes included, long before it became the infrastructure underlying today's web itself, born twenty years later in an entirely different laboratory. The word that finally got through, an hour after the failure, never earned the same fame as the two letters that crashed before it.",
+  "citation": null,
+  "repere": {
+    "texte": "On October 29, 1969 at 10:30 p.m., Charley Kline tried to type “login” from a UCLA computer to a Stanford Research Institute computer. Only the letters “L” and “O” were transmitted before the system crashed; the full connection succeeded only an hour later.",
+    "source": "PBS NewsHour, “How a simple 'hello' became the first message sent via the Internet”",
+    "url": "https://www.pbs.org/newshour/science/internet-got-started-simple-hello"
+  },
+  "carte": {
+    "punch": "The first message between two distant computers stopped at “LO.”",
+    "idee": "On October 29, 1969, Charley Kline tries to type “login” between a UCLA computer and one at the Stanford Research Institute. The system crashes after two letters. It takes an hour for the full word to finally get through: that is how the ARPANET network was born.",
+    "source_courte": "PBS NewsHour; NPR, 2009"
+  },
+  "pour_aller_plus_loin": [],
+  "quiz": {
+    "question": "Why did the first message exchanged between two distant computers on the ARPANET network, on October 29, 1969, stop at “LO”?",
+    "choix": [
+      "Because Charley Kline had deliberately shortened the word “login” to test the connection",
+      "Because Stanford's system crashed the moment it received the third letter of the word “login”",
+      "Because the line connecting Los Angeles to Stanford was cut by mistake",
+      "Because the two computers used incompatible computing alphabets"
+    ],
+    "bonne_reponse": 1,
+    "explication": "Stanford's system, programmed to complete the command automatically after three letters, crashed upon receiving that third letter. The line was not cut, and the two letters transmitted before the crash were not the result of any deliberate choice by Kline.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": [
+    {
+      "question": "What was the technical goal of the test run on October 29, 1969, between UCLA and the Stanford Research Institute?",
+      "choix": [
+        "To verify that one computer could remotely drive another over the new ARPANET network",
+        "To measure the maximum transmission speed achievable over a phone line",
+        "To test an early electronic mail system between two universities",
+        "To publicly demonstrate the network to journalists invited for the occasion"
+      ],
+      "bonne_reponse": 0,
+      "explication": "The test aimed to verify that one computer could really drive another remotely over the ARPANET packet-switched network, not to measure throughput or showcase a mail system or a public demonstration."
+    },
+    {
+      "question": "How long after the crash did the full connection finally succeed?",
+      "choix": [
+        "About an hour",
+        "The next morning",
+        "Immediately, on the second attempt",
+        "A week later, after the hardware was repaired"
+      ],
+      "bonne_reponse": 0,
+      "explication": "After an adjustment, Charley Kline tried the connection again about an hour after the crash, and the full word went through that time without incident."
+    },
+    {
+      "question": "Who, as doctoral advisor, supervised student Charley Kline during this test?",
+      "choix": [
+        "Leonard Kleinrock",
+        "Vint Cerf",
+        "Douglas Engelbart",
+        "Robert Taylor"
+      ],
+      "bonne_reponse": 0,
+      "explication": "Leonard Kleinrock, a UCLA professor, was Charley Kline's doctoral advisor and oversaw the October 29, 1969 test."
+    }
+  ]
+}

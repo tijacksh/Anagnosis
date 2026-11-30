@@ -1,0 +1,72 @@
+{
+  "id": "inf-katherine-johnson-glenn-1962-verification",
+  "slug": "katherine-johnson-glenn-1962-verification",
+  "langue": "en",
+  "empreinte_fr": "d164096ee0cd5c73",
+  "traduit_le": "2026-11-30",
+  "moteur": "claude-code",
+  "relu": false,
+  "drapeaux": [],
+  "titre": "Before Flying, John Glenn Had the Computer Checked by Hand",
+  "accroche": "In 1962, before his orbital flight, astronaut John Glenn asked a mathematician to redo his trajectory calculations by hand.",
+  "contenu_vulgarise": "In February 1962, a few days before the launch of the capsule *Friendship 7*, astronaut John Glenn was about to become the first American to complete a full orbit around Earth. The flight depended on a worldwide network of tracking stations linked to IBM computers in Washington, Cape Canaveral, and Bermuda, tasked with calculating the capsule's exact trajectory in real time from the orbital equations. As part of the preflight checklist, Glenn asked that one specific person redo these same calculations by hand.\n\n## What this check actually tested\n\nThat person was Katherine Johnson, a mathematician at NASA's Langley Research Center since 1953. She took the orbital equations used by the IBM computers and recalculated them herself, on her desktop mechanical calculator, with no shortcut the machine didn't also have. This was not a check for show: the electronic computers of the era were prone to breakdowns and unpredictable outages, and astronauts hesitated to trust their lives to a machine whose reasoning they could not inspect. A calculation redone independently, through a different method, offered a guarantee the computer alone could not provide.\n\nJohnson finished her calculations and confirmed that the trajectory produced by the IBM computers was correct. On February 20, 1962, Glenn launched aboard *Friendship 7* and successfully completed three orbits around Earth before splashing down in the Atlantic. By Johnson's own recollection, Glenn had set as a condition that the flight would only go ahead if she herself confirmed the machine's figures.\n\n## What changes once you know this\n\nThis episode is not a story about a one-off mistrust of a new machine, but about a way of working from an era when the reliability of a calculation was measured by whether it could be reproduced through a second, independent path. A computer, even correctly programmed, is only as trustworthy as the confidence one can place in it without being able to watch it think; a mathematician redoing the same calculation by hand offered a version one could follow step by step. Far from being an obstacle to the orbital flight, this double-check was a condition for it: without it, by Johnson's own account, Glenn would not have climbed into the capsule.",
+  "citation": null,
+  "repere": {
+    "texte": "Before the flight of Friendship 7, Katherine Johnson, a NASA mathematician since 1953, redid by hand, on her desktop mechanical calculator, the orbital equations already calculated by the tracking network's IBM computers. John Glenn launched on February 20, 1962, after she confirmed their accuracy.",
+    "source": "NASA, Katherine Johnson biography, Langley Research Center",
+    "url": "https://www.nasa.gov/centers-and-facilities/langley/katherine-johnson-biography/"
+  },
+  "carte": {
+    "punch": "Before flying, John Glenn wanted the computer checked by hand.",
+    "idee": "In February 1962, before his orbital flight, astronaut John Glenn asks Katherine Johnson, a NASA mathematician since 1953, to redo by hand the trajectory calculations produced by IBM computers. She confirms the figures, and the flight takes place on February 20.",
+    "source_courte": "NASA, Katherine Johnson biography"
+  },
+  "pour_aller_plus_loin": [],
+  "quiz": {
+    "question": "Why did John Glenn ask Katherine Johnson to redo his orbital trajectory calculations by hand in 1962?",
+    "choix": [
+      "Because the IBM computers had not yet been programmed with the orbital equations",
+      "Because an independent second calculation offered a guarantee the machine alone could not provide",
+      "Because NASA did not yet use any electronic computer for this kind of flight",
+      "Because Katherine Johnson had herself programmed the computers used for the flight"
+    ],
+    "bonne_reponse": 1,
+    "explication": "The IBM computers were already programmed with the orbital equations, but considered prone to unpredictable breakdowns. An independently redone hand calculation offered a check the machine alone could not guarantee, without Johnson having programmed those computers herself.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": [
+    {
+      "question": "Since what year had Katherine Johnson been working at NASA's Langley Research Center by the time of Glenn's flight?",
+      "choix": [
+        "1953",
+        "1962",
+        "1969",
+        "1986"
+      ],
+      "bonne_reponse": 0,
+      "explication": "Katherine Johnson had been hired at Langley in 1953, nine years before Glenn's 1962 flight."
+    },
+    {
+      "question": "What instrument did Katherine Johnson use to redo the trajectory calculations?",
+      "choix": [
+        "A desktop mechanical calculator",
+        "An IBM computer identical to the one at Cape Canaveral",
+        "A slide rule supplied by the capsule's engineers",
+        "A portable computer built specially for the occasion"
+      ],
+      "bonne_reponse": 0,
+      "explication": "Johnson redid the orbital equations on her desktop mechanical calculator, not on an IBM computer or a slide rule."
+    },
+    {
+      "question": "How many orbits of Earth did John Glenn complete on this February 20, 1962 flight?",
+      "choix": [
+        "Three",
+        "Just one",
+        "Seven",
+        "Twenty-two"
+      ],
+      "bonne_reponse": 0,
+      "explication": "Glenn completed three full orbits of Earth on this nearly five-hour flight, before splashing down in the Atlantic."
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "id": "inf-arpanet-1969-lo-et-le-crash",
+  "slug": "arpanet-1969-lo-et-le-crash",
+  "titre": "Le premier message du réseau s'est arrêté à « LO »",
+  "accroche": "Le 29 octobre 1969, un étudiant tape « login » entre deux ordinateurs distants. Le système plante après deux lettres, et le réseau est né de cet échec.",
+  "discipline": "informatique",
+  "theme": null,
+  "theme_ordre": null,
+  "niveau": "introductif",
+  "duree_lecture_min": 3,
+  "contenu_vulgarise": "Le mercredi 29 octobre 1969, à 22 h 30, Charley Kline, étudiant de vingt et un ans à l'université de Californie à Los Angeles, s'installe devant un ordinateur Sigma 7. Son objectif est simple sur le papier : se connecter, par une liaison louée, à un ordinateur du Stanford Research Institute, à environ 560 kilomètres de là. Il tape les lettres du mot « login ». Le système distant confirme avoir reçu le « L », puis le « O ». À la troisième lettre, la connexion plante.\n\n## Ce que ce test mettait à l'épreuve\n\nCe soir-là, Kline et son directeur de thèse, le professeur Leonard Kleinrock, ne testent pas un message au sens où on l'entend aujourd'hui. Ils testent un réseau à commutation de paquets financé par l'agence de recherche militaire ARPA, conçu pour relier des ordinateurs qui n'avaient jamais été construits pour communiquer entre eux. Deux boîtiers spécialisés, des processeurs de messages d'interface, venaient d'être installés à UCLA et à Stanford pour faire transiter les données. L'enjeu de la soirée était de vérifier qu'un ordinateur pouvait réellement en piloter un autre à distance, lettre par lettre, et non d'envoyer un message pensé pour être retenu par l'Histoire.\n\nLe système distant de Stanford était programmé pour reconnaître automatiquement la commande après seulement trois lettres, « log », et compléter lui-même la suite. C'est précisément en recevant cette troisième lettre que la machine s'est bloquée. Une heure plus tard, après un ajustement, Kline retape le mot en entier. Cette fois, la connexion tient, et l'ordinateur de Stanford exécute la commande depuis Los Angeles. Le réseau, qui ne s'appelle pas encore Internet mais ARPANET, vient de faire la preuve qu'il fonctionne.\n\n## Ce qui change une fois qu'on le sait\n\nL'image souvent retenue, celle d'un message fondateur soigneusement choisi pour marquer l'Histoire, ne correspond pas à ce qui s'est produit. Le premier échange entre deux ordinateurs distants n'a pas été un mot entier, mais sa moitié, interrompue par une erreur technique. Ce que cette panne révèle, c'est que les débuts d'un réseau mondial n'ont rien eu d'une démonstration maîtrisée : ARPANET s'est construit par essais successifs, pannes comprises, bien avant de devenir l'infrastructure sur laquelle repose aujourd'hui le web lui-même, né vingt ans plus tard dans un tout autre laboratoire. Le mot qui a fini par passer, une heure après l'échec, n'a jamais eu droit à la même célébrité que les deux lettres qui ont planté avant lui.",
+  "citation": null,
+  "repere": {
+    "texte": "Le 29 octobre 1969 à 22 h 30, Charley Kline tente de taper « login » depuis un ordinateur de l'UCLA vers un ordinateur du Stanford Research Institute. Seules les lettres « L » et « O » sont transmises avant que le système ne plante ; la connexion complète n'est réussie qu'une heure plus tard.",
+    "source": "PBS NewsHour, « How a simple 'hello' became the first message sent via the Internet »",
+    "url": "https://www.pbs.org/newshour/science/internet-got-started-simple-hello"
+  },
+  "carte": {
+    "punch": "Le premier message entre deux ordinateurs distants s'est arrêté à « LO ».",
+    "idee": "Le 29 octobre 1969, Charley Kline tente de taper « login » entre un ordinateur de l'UCLA et un autre du Stanford Research Institute. Le système plante après deux lettres. Il faudra une heure pour que le mot complet passe enfin : ainsi naît le réseau ARPANET.",
+    "source_courte": "PBS NewsHour ; NPR, 2009"
+  },
+  "sources": [
+    {
+      "type": "institution",
+      "auteur": "PBS NewsHour",
+      "titre": "How a simple 'hello' became the first message sent via the Internet",
+      "publication": "pbs.org",
+      "annee": null,
+      "url": "https://www.pbs.org/newshour/science/internet-got-started-simple-hello",
+      "note": "Donne l'heure exacte (22 h 30), les noms de Charley Kline et Leonard Kleinrock, la distance UCLA-Stanford Research Institute, les lettres transmises avant le plantage et la reconnexion réussie une heure plus tard."
+    },
+    {
+      "type": "web",
+      "auteur": "NPR",
+      "titre": "'Lo' And Behold: A Communication Revolution",
+      "publication": "npr.org",
+      "annee": 2009,
+      "url": "https://www.npr.org/2009/10/29/114280698/lo-and-behold-a-communication-revolution",
+      "note": "Confirme le récit : tentative de taper « login », plantage après les deux premières lettres transmises, et présence de Bill Duvall côté Stanford."
+    }
+  ],
+  "pour_aller_plus_loin": [],
+  "illustration": {
+    "operation": "partition",
+    "encre": "#5EC8E5",
+    "intention": "Un mot coupé net avant sa fin, débordant du cadre : la transmission interrompue au milieu du geste.",
+    "prompt": "Composition sur grille 8×8 modules, opération « partition ». Une rangée de cinq petits carrés pleins alignés horizontalement ; les deux premiers sont pleins et nets, les trois suivants ne sont qu'en simple contour. Le troisième carré est coupé net à la moitié et déborde du cadre sur la droite. Aplats pleins uniquement, aucun dégradé. Deux encres : #5EC8E5 (informatique) et noir.",
+    "alt": "Une rangée de cinq carrés dont seuls les deux premiers sont pleins, le troisième coupé net en débordant du cadre",
+    "url": null,
+    "statut": "a_generer"
+  },
+  "quiz": {
+    "question": "Pourquoi le premier message échangé entre deux ordinateurs distants du réseau ARPANET, le 29 octobre 1969, s'est-il arrêté à « LO » ?",
+    "choix": [
+      "Parce que Charley Kline avait volontairement raccourci le mot « login » pour tester la liaison",
+      "Parce que le système de Stanford a planté au moment de recevoir la troisième lettre du mot « login »",
+      "Parce que la ligne reliant Los Angeles à Stanford a été coupée par erreur",
+      "Parce que les deux ordinateurs utilisaient des alphabets informatiques incompatibles"
+    ],
+    "bonne_reponse": 1,
+    "explication": "Le système de Stanford, programmé pour compléter automatiquement la commande après trois lettres, a planté en recevant cette troisième lettre. La ligne n'a pas été coupée, et les deux lettres transmises avant la panne ne résultaient d'aucun choix délibéré de Kline.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": [
+    {
+      "question": "Quel était l'objectif technique du test mené le 29 octobre 1969 entre UCLA et le Stanford Research Institute ?",
+      "choix": [
+        "Vérifier qu'un ordinateur pouvait en piloter un autre à distance via le nouveau réseau ARPANET",
+        "Mesurer la vitesse de transmission maximale atteignable sur une ligne téléphonique",
+        "Tester un premier système de messagerie électronique entre deux universités",
+        "Démontrer publiquement le réseau devant des journalistes invités pour l'occasion"
+      ],
+      "bonne_reponse": 0,
+      "explication": "Le test visait à vérifier qu'un ordinateur pouvait réellement en piloter un autre à distance par le réseau à commutation de paquets ARPANET, pas à mesurer un débit ni à présenter une messagerie ou une démonstration publique."
+    },
+    {
+      "question": "Combien de temps après le plantage la connexion complète a-t-elle fini par réussir ?",
+      "choix": [
+        "Environ une heure",
+        "Le lendemain matin",
+        "Immédiatement, à la deuxième tentative",
+        "Une semaine plus tard, après réparation du matériel"
+      ],
+      "bonne_reponse": 0,
+      "explication": "Après un ajustement, Charley Kline a retenté la connexion environ une heure après le plantage, et le mot complet est passé cette fois sans incident."
+    },
+    {
+      "question": "Qui dirigeait, comme directeur de thèse, l'étudiant Charley Kline lors de ce test ?",
+      "choix": [
+        "Leonard Kleinrock",
+        "Vint Cerf",
+        "Douglas Engelbart",
+        "Robert Taylor"
+      ],
+      "bonne_reponse": 0,
+      "explication": "Leonard Kleinrock, professeur à UCLA, était le directeur de thèse de Charley Kline et supervisait le test du 29 octobre 1969."
+    }
+  ],
+  "statut": "brouillon",
+  "date_publication_prevue": null,
+  "validation": {
+    "decide_par": null,
+    "decide_le": null,
+    "historique": []
+  },
+  "controle": null,
+  "controle_juridique": null,
+  "meta": {
+    "genere_le": "2026-11-30",
+    "genere_par": "claude-code",
+    "version": 1
+  }
+}

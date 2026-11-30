@@ -1,0 +1,123 @@
+{
+  "id": "inf-apollo-11-alarmes-1202-executif-priorites",
+  "slug": "apollo-11-alarmes-1202-executif-priorites",
+  "titre": "Pourquoi l'ordinateur d'Apollo 11 n'a pas planté en alunissant",
+  "accroche": "Le 20 juillet 1969, l'ordinateur de bord déclenche deux alarmes à trois minutes de l'alunissage. Son logiciel avait justement été conçu pour ce moment.",
+  "discipline": "informatique",
+  "theme": null,
+  "theme_ordre": null,
+  "niveau": "intermediaire",
+  "duree_lecture_min": 4,
+  "contenu_vulgarise": "Le 20 juillet 1969, à quelques minutes de l'alunissage du module lunaire *Eagle*, l'ordinateur de bord affiche un code d'alarme : 1202. Dans la cabine, l'équipage le lit à voix haute ; au sol, le centre de contrôle de Houston a moins d'une minute pour décider si la mission continue. Une seconde alarme, 1201, survient peu après. Les deux correspondent à une même cause : l'ordinateur manque de la mémoire de travail nécessaire pour exécuter toutes les tâches qu'on lui demande.\n\n## Ce que ces alarmes signifiaient vraiment\n\nUn interrupteur du radar de rendez-vous, utile seulement pour retrouver le vaisseau en orbite en cas d'abandon de la descente, était resté en position active à cause d'une erreur dans la procédure écrite remise à l'équipage. L'ordinateur se met donc à traiter en boucle des données radar dont il n'a aucun besoin pendant l'atterrissage, et sature les petites zones de mémoire réservées à ce type de calcul : les « core sets », au nombre de sept, pour l'alarme 1202, puis les zones « VAC », au nombre de cinq, pour l'alarme 1201.\n\nC'est là qu'intervient un choix fait des années plus tôt par l'équipe dirigée par Margaret Hamilton, au laboratoire d'instrumentation du MIT : l'exécutif de l'ordinateur n'exécute pas les tâches dans l'ordre où elles arrivent, mais selon une priorité fixée à l'avance. Quand la mémoire manque, il abandonne les tâches de moindre importance, comme l'actualisation d'un affichage, pour garder celles qui pilotent le moteur de descente et informent l'équipage. À chaque alarme, l'ordinateur redémarre une partie de son fonctionnement et relance uniquement ce qui est indispensable, sans jamais reprendre les calculs radar erronés qui avaient causé la surcharge. Ce comportement avait été testé de façon approfondie au MIT avant le vol : le contrôle de mission savait donc, en quelques secondes, que la descente pouvait se poursuivre.\n\n## Ce qui change une fois qu'on le sait\n\nUne alarme numérotée n'annonce pas forcément une panne. Ici, elle signale l'inverse : un système conçu pour continuer à fonctionner alors même qu'on lui demande plus qu'il ne peut faire, en choisissant lui-même ce qu'il doit sacrifier. L'erreur initiale, la position du radar, venait d'une procédure mal écrite et non du logiciel lui-même. Mais c'est bien le logiciel, pensé pour l'imprévu plutôt que pour le seul scénario prévu, qui a transformé une surcharge en non-événement. Près de trois minutes avant de se poser sur la Lune, l'ordinateur d'Apollo 11 n'a pas échoué : il a fait exactement ce pour quoi il avait été conçu.",
+  "citation": null,
+  "repere": {
+    "texte": "Environ trois minutes avant l'alunissage d'Apollo 11, le logiciel de bord a annulé une commande qui aurait fait basculer le traitement prioritaire de l'ordinateur vers un radar de rendez-vous resté actif par erreur de procédure, laissant la mission se poursuivre malgré les alarmes 1201 et 1202.",
+    "source": "NASA, Apollo 11 Lunar Surface Journal, page consacrée à Margaret Hamilton",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11Hamilton.html"
+  },
+  "carte": {
+    "punch": "Les alarmes qui ont failli annuler Apollo 11 étaient la preuve que le logiciel marchait.",
+    "idee": "Le 20 juillet 1969, à trois minutes de l'alunissage, l'ordinateur d'Apollo 11 affiche deux codes d'alarme : 1202, puis 1201. Son exécutif, conçu par l'équipe de Margaret Hamilton au MIT, abandonne les tâches secondaires pour garder celles essentielles à la descente. L'atterrissage se poursuit.",
+    "source_courte": "NASA, Apollo 11 Lunar Surface Journal"
+  },
+  "sources": [
+    {
+      "type": "institution",
+      "auteur": "NASA",
+      "titre": "Apollo 11 Lunar Surface Journal: Program Alarms",
+      "publication": "nasa.gov",
+      "annee": null,
+      "url": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11.1201-pa.html",
+      "note": "Détaille le fonctionnement technique des alarmes 1201 (zones VAC saturées, au nombre de cinq) et 1202 (core sets saturés, au nombre de sept), le mécanisme de l'exécutif à priorités et le redémarrage partiel de l'ordinateur à chaque alarme."
+    },
+    {
+      "type": "institution",
+      "auteur": "NASA",
+      "titre": "Margaret Hamilton",
+      "publication": "nasa.gov, Apollo 11 Lunar Surface Journal",
+      "annee": null,
+      "url": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11Hamilton.html",
+      "note": "Confirme que le logiciel a annulé, environ trois minutes avant l'alunissage, une commande qui aurait fait basculer le traitement prioritaire vers le radar resté actif par erreur de procédure remise à l'équipage."
+    },
+    {
+      "type": "web",
+      "auteur": "MIT News",
+      "titre": "Apollo code developer Margaret Hamilton receives Presidential Medal of Freedom",
+      "publication": "news.mit.edu",
+      "annee": 2016,
+      "url": "https://news.mit.edu/2016/apollo-code-developer-margaret-hamilton-receives-presidential-medal-of-freedom-1117",
+      "note": "Confirme le rôle de Margaret Hamilton à la tête de la division logicielle du laboratoire d'instrumentation du MIT, et la citation de la médaille sur les logiciels asynchrones et l'ordonnancement par priorité."
+    }
+  ],
+  "pour_aller_plus_loin": [],
+  "illustration": {
+    "operation": "densite_graduee",
+    "encre": "#5EC8E5",
+    "intention": "Une colonne qui se remplit jusqu'à déborder du cadre, à côté d'une colonne restée clairsemée : le seuil de surcharge, et ce qu'on choisit de laisser de côté.",
+    "prompt": "Composition sur grille 8×8 modules, opération « densité graduée ». Une colonne de modules carrés se remplit du bas vers le haut, de plus en plus densément tramée, jusqu'à un module plein qui déborde du cadre en haut. À sa droite, une colonne plus courte reste faiblement tramée sur toute sa hauteur. Aplats et trames régulières uniquement, aucun dégradé. Deux encres : #5EC8E5 (informatique) et noir.",
+    "alt": "Une colonne de modules de plus en plus denses jusqu'à déborder du cadre, à côté d'une colonne plus courte restée peu dense",
+    "url": null,
+    "statut": "a_generer"
+  },
+  "quiz": {
+    "question": "Pourquoi l'ordinateur de bord d'Apollo 11 n'a-t-il pas interrompu l'alunissage malgré les alarmes 1201 et 1202 ?",
+    "choix": [
+      "Parce que les alarmes étaient un simple défaut d'affichage sans rapport avec le fonctionnement réel",
+      "Parce que son exécutif à priorités abandonnait les tâches secondaires pour garder celles essentielles à la descente",
+      "Parce que le centre de contrôle avait désactivé les alarmes avant le déclenchement de la séquence d'atterrissage",
+      "Parce que l'équipage avait basculé manuellement sur un ordinateur de secours identique"
+    ],
+    "bonne_reponse": 1,
+    "explication": "L'exécutif à priorités, conçu par l'équipe de Margaret Hamilton, abandonnait les tâches de moindre importance pour garder celles qui pilotaient la descente et informaient l'équipage, sans toucher aux alarmes ni basculer sur un second ordinateur.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": [
+    {
+      "question": "Quelle était la cause initiale de la surcharge de l'ordinateur pendant la descente ?",
+      "choix": [
+        "Un interrupteur du radar de rendez-vous resté en position active par erreur de procédure",
+        "Une défaillance du moteur de descente détectée par les capteurs embarqués",
+        "Une erreur de calcul dans le logiciel de guidage lui-même",
+        "Une perte temporaire de communication radio avec le centre de contrôle"
+      ],
+      "bonne_reponse": 0,
+      "explication": "Le radar de rendez-vous, laissé actif par une erreur dans la procédure remise à l'équipage, a fait traiter en boucle des données inutiles pendant la descente, saturant la mémoire réservée à ce type de calcul."
+    },
+    {
+      "question": "Qui dirigeait l'équipe du MIT à l'origine de l'exécutif à priorités du logiciel d'Apollo ?",
+      "choix": [
+        "Margaret Hamilton",
+        "Katherine Johnson",
+        "Grace Hopper",
+        "Hedy Lamarr"
+      ],
+      "bonne_reponse": 0,
+      "explication": "Margaret Hamilton dirigeait la division d'ingénierie logicielle du laboratoire d'instrumentation du MIT, qui a conçu l'exécutif à priorités de l'ordinateur de guidage d'Apollo."
+    },
+    {
+      "question": "Que faisait l'ordinateur à chaque déclenchement d'une alarme 1201 ou 1202 ?",
+      "choix": [
+        "Il redémarrait une partie de son fonctionnement et ne relançait que les tâches indispensables",
+        "Il coupait entièrement l'alimentation du module lunaire pendant quelques secondes",
+        "Il transmettait automatiquement le contrôle de la descente au centre de Houston",
+        "Il imprimait un rapport d'erreur complet pour analyse après la mission"
+      ],
+      "bonne_reponse": 0,
+      "explication": "À chaque alarme, l'ordinateur redémarrait une partie de son fonctionnement et relançait uniquement les tâches indispensables au pilotage, sans jamais relancer les calculs radar erronés."
+    }
+  ],
+  "statut": "brouillon",
+  "date_publication_prevue": null,
+  "validation": {
+    "decide_par": null,
+    "decide_le": null,
+    "historique": []
+  },
+  "controle": null,
+  "controle_juridique": null,
+  "meta": {
+    "genere_le": "2026-11-30",
+    "genere_par": "claude-code",
+    "version": 1
+  }
+}

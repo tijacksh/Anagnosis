@@ -1,0 +1,79 @@
+{
+  "id": "inf-cern-note-vague-mais-excitant-1989",
+  "slug": "cern-note-vague-mais-excitant-1989",
+  "langue": "en",
+  "empreinte_fr": "23ebad7203bb106f",
+  "traduit_le": "2026-11-30",
+  "moteur": "claude-code",
+  "relu": false,
+  "drapeaux": [
+    {
+      "chemin": "citation",
+      "type": "citation-originale-anglaise",
+      "note": "Sendall's note was written in English; the French entry already quotes the original wording, kept unchanged here."
+    }
+  ],
+  "titre": "“Vague, but Exciting”: The Note That Green-Lit the Web",
+  "accroche": "In March 1989 at CERN, a supervisor scrawled two words on a hazy proposal. That note was enough to launch the World Wide Web.",
+  "contenu_vulgarise": "In March 1989, at CERN near Geneva, a young English computer scientist left a short memo on his supervisor's desk. The title was plain: “Information Management: A Proposal.” Tim Berners-Lee described a concrete problem specific to this particle-physics laboratory: thousands of researchers, scattered across institutes worldwide, kept losing track of their own documents, written in formats and on machines that couldn't talk to each other. His supervisor, Mike Sendall, read the text and scrawled two words on the cover: “Vague, but exciting.” That annotation, still held by CERN, was the green light.\n\n## What the memo actually proposed\n\nThe text did not describe a finished product. It sketched a system in which any document could point to another through a simple link, reachable from any machine in the lab through a lightweight program, a browser, that would fetch the information from a remote server. Nothing like it existed outside a handful of isolated university prototypes, long since forgotten. Berners-Lee received, for writing it, neither a dedicated budget nor a team: the project stayed a side pursuit, tolerated rather than commissioned by the laboratory's management.\n\nIt took him twenty months to turn the sketch into a formal project document, written with the Belgian engineer Robert Cailliau in November 1990. By the end of that same year, the first server and the first browser were already running on a CERN NeXT computer. By March 1991, colleagues at the lab could use it too. In August 1991, Berners-Lee announced the software on the Internet newsgroups of the day. CERN finally decided, on April 30, 1993, through a decision signed by its two directors Walter Hoogland and Helmut Weber, to place the entire code in the public domain, free of royalties or licensing to negotiate.\n\n## What changes once you know this\n\nThe anecdote disproves a common idea about major technical inventions, the one that assumes they emerge from a plan set in advance, driven from the start by a strategic decision. The web was born from a memo its own approver called vague, inside an institution devoted to particle physics, not consumer computing. What Sendall granted in March 1989 was neither a budget nor a roadmap: it was the right, for a researcher, to keep working, on company time, on a project whose usefulness not even he could guarantee.\n\nThe most decisive turn, in fact, did not happen that day, but four years later, in the choice to charge nothing for using the result. A laboratory could have patented the invention or kept it exclusive; it was this renunciation of ownership, in 1993, that let the web step outside CERN's walls and become something nobody, not even its own author, had anticipated in a memo of a few pages.",
+  "citation": {
+    "texte": "Vague, but exciting.",
+    "auteur": "Mike Sendall",
+    "source": "Handwritten note on Tim Berners-Lee's “Information Management: A Proposal,” March 1989, as cited by CERN",
+    "url": "https://home.cern/cern-celebrates-20th-anniversary-of-world-wide-web/"
+  },
+  "repere": null,
+  "carte": {
+    "punch": "The web began with a note its own approver called vague.",
+    "idee": "In March 1989 at CERN, Mike Sendall annotates Tim Berners-Lee's proposal for linking documents together like this: “Vague, but exciting.” Two words were enough to authorize a project with no budget or team, which went public on April 30, 1993.",
+    "source_courte": "CERN, home.cern"
+  },
+  "pour_aller_plus_loin": [],
+  "quiz": {
+    "question": "What did Mike Sendall's “Vague, but exciting” annotation actually change in March 1989?",
+    "choix": [
+      "It gave CERN official authorization to patent Tim Berners-Lee's invention",
+      "It funded a dedicated team to immediately develop the project at scale",
+      "It allowed Tim Berners-Lee to keep working on his project on company time, without granting him a budget or a dedicated team",
+      "It required the laboratory to adopt the system as a new internal standard"
+    ],
+    "bonne_reponse": 2,
+    "explication": "Sendall's annotation committed neither budget nor team: it only gave Berners-Lee the green light to keep going, on company time, on a project his own supervisor called vague. CERN neither patented the invention nor mandated its internal adoption; it instead gave up its rights to it in 1993.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": [
+    {
+      "question": "What did Tim Berners-Lee's March 1989 proposal describe?",
+      "choix": [
+        "A system of links between documents, reachable through a browser from a remote server",
+        "A new programming language meant to replace Fortran at CERN",
+        "A security protocol for encrypting physics experiment data",
+        "A centralized paper catalog listing every document in the laboratory"
+      ],
+      "bonne_reponse": 0,
+      "explication": "The proposal described a system of hypertext documents linked together, reachable through a lightweight browser fetching information from a remote server, not a programming language or an encryption protocol."
+    },
+    {
+      "question": "Who did Tim Berners-Lee write the formalized version of the project with, in November 1990?",
+      "choix": [
+        "Belgian engineer Robert Cailliau",
+        "American physicist Vint Cerf",
+        "His own supervisor Mike Sendall",
+        "Swiss computer scientist Niklaus Wirth"
+      ],
+      "bonne_reponse": 0,
+      "explication": "It was with Belgian engineer Robert Cailliau that Berners-Lee wrote the formalized version of the proposal in November 1990, twenty months after his first memo."
+    },
+    {
+      "question": "What did CERN decide on April 30, 1993, about the web software?",
+      "choix": [
+        "Sell it to a private company to fund new research",
+        "Place it in the public domain, free of royalties or licensing to negotiate",
+        "Keep it reserved for the laboratory's physicists alone",
+        "Hand it to a United Nations agency for international management"
+      ],
+      "bonne_reponse": 1,
+      "explication": "On April 30, 1993, directors Walter Hoogland and Helmut Weber signed the decision to place the web software in the public domain, giving up CERN's intellectual property rights to the code."
+    }
+  ]
+}
