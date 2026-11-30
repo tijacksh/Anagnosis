@@ -653,3 +653,4 @@ Bloc ajouté aux consignes de produire, contrôler, contrôler-droit, réparer, 
 | 2026-11-30 14:04 | questionner | arnaud | rien à faire : 1003 fiches servies, toutes portent au moins 2 questions de plus ; aucune fiche touchée |
 | 2026-11-30 14:35 | relire | arnaud | rien à faire (0 brouillon décidable, 2 en attente de contrôle) |
 | 2026-11-30 16:25 | controle-en | arnaud | rien à faire : les 5 fiches restantes sont toutes droit_* (voie de Vincent), non touchées |
+| 2026-11-30 18:00 | reparer | arnaud | 1 fiche réparée et revalidée : mat-probleme-de-monty-hall (affirmation « boîtes A, B, C » de Selvin non soutenue, retirée du repère, du corps et du quiz ; sources Britannica et philpapers inaccessibles remplacées par Wikipedia EN et USU rouvertes) ; version EN réécrite |
