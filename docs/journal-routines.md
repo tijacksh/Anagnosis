@@ -640,3 +640,4 @@ Bloc ajouté aux consignes de produire, contrôler, contrôler-droit, réparer, 
 | 2026-11-30 00:34 | relire | arnaud | rien à faire (0 brouillon décidable, 2 en attente de contrôle) |
 | 2026-11-30 02:04 | questionner | arnaud | RIEN À FAIRE : 1003 fiches servies, chacune porte au moins 2 questions de plus ; aucune fiche touchée (rattrapage terminé) |
 | 2026-11-30 02:26 | corriger-cartes | arnaud | liste terminée : 0 fiche restante (toutes les signalées sont au suivi), routine désactivée |
+| 2026-11-30 03:25 | controle-en | arnaud | rien à faire : 5 fiches à vérifier, toutes droit_* (voie de Vincent : droit_pi_ia, droit_preuve x3, droit_social), aucune touchée |
