@@ -65,7 +65,7 @@
     ],
     "bonne_reponse": 1,
     "explication": "Le code couleur ne traduit qu'un sens de circulation par rapport à la sonde, déduit du signe du décalage Doppler. Une même artère apparaît rouge ou bleue selon l'orientation de la sonde. Ni l'oxygénation, ni la nature du vaisseau, ni la température n'entrent en jeu.",
-    "statut": "valide"
+    "statut": "en_retouche"
   },
   "quiz_supplementaire": [
     {
@@ -102,11 +102,11 @@
       "explication": "Ce que l'on entend est la différence entre la fréquence émise et celle que renvoient les globules rouges, transposée dans le domaine audible. L'écart donne une vitesse, son signe donne un sens de circulation."
     }
   ],
-  "statut": "valide",
+  "statut": "en_retouche",
   "date_publication_prevue": null,
   "validation": {
-    "decide_par": "arnaud@louvigny.pro",
-    "decide_le": "2026-07-29T19:34:48.946Z",
+    "decide_par": "routine-controler",
+    "decide_le": "2026-11-30T21:15:50.784Z",
     "historique": [
       {
         "action": "valider",
@@ -123,6 +123,14 @@
         "par": "claude-code",
         "le": "2026-07-29T22:37:24.575Z",
         "note": "Ajout de la carte partageable — le texte validé de la fiche est inchangé."
+      },
+      {
+        "action": "retoucher",
+        "de": "valide",
+        "vers": "en_retouche",
+        "par": "routine-controler",
+        "le": "2026-11-30T21:15:50.784Z",
+        "note": "Contrôle : commercialisation en 1959 non sourcée"
       }
     ]
   },
@@ -137,11 +145,11 @@
     "source_courte": "Cardiovascular Ultrasound, 2015"
   },
   "controle": {
-    "fait_le": "2026-07-31",
-    "verdict": "corrige",
-    "empreinte": "41e1e257027a40ba",
+    "fait_le": "2026-11-30",
+    "verdict": "a_revoir",
+    "empreinte": "917112c19eb8cbaf",
     "notes": [
-      "Sources rouvertes (Cardiovascular Ultrasound 2015, Hoskins MPI 2021, ob-ultrasound.net) : chronologie Satomura confirmée point par point (1956 japonais / 1957 anglais sur le muscle cardiaque, 1959 étude des flux périphériques et débitmètre avec Ziro Kaneko commercialisé la même année, mort en 1960). Convention rouge/bleu du Doppler couleur et dépendance à l'angle confirmées par la littérature générale. Corrigé : la note de pour_aller_plus_loin annonçait des photographies des premiers appareils alors que l'article ne contient qu'un portrait de Satomura (Fig. 1) — reformulée en conséquence."
+      "Le texte dit que le débitmètre Doppler a été commercialisé en 1959 : aucune source rouverte (Cardiovascular Ultrasound 2015) ne le dit. Confirmé : 1956/1957 cœur, 1959 flux, mort en 1960. À sourcer ou retirer."
     ]
   }
 }

@@ -90,33 +90,48 @@
     ],
     "bonne_reponse": 0,
     "explication": "Warren et Marshall avaient déjà publié le lien statistique entre la bactérie et les ulcères ; ce qui manquait, c'était la preuve d'un lien de cause à effet chez l'être humain. La reconnaissance officielle n'est venue que dix ans plus tard, et l'expérience n'a jamais porté sur l'aggravation d'ulcères existants.",
-    "statut": "valide"
+    "statut": "en_retouche"
   },
   "quiz_supplementaire": [
     {
       "question": "Combien de temps a-t-il fallu, après l'auto-expérimentation de Marshall en 1984, avant que le lien entre H. pylori et l'ulcère soit officiellement reconnu ?",
-      "choix": ["Environ un an", "Environ cinq ans", "Environ dix ans", "Environ vingt ans"],
+      "choix": [
+        "Environ un an",
+        "Environ cinq ans",
+        "Environ dix ans",
+        "Environ vingt ans"
+      ],
       "bonne_reponse": 2,
       "explication": "L'auto-expérimentation date de juillet 1984, et il faut attendre la conférence de consensus des instituts de santé américains en février 1994, soit environ dix ans plus tard, pour que le lien soit officiellement reconnu et que les antibiotiques deviennent le traitement de référence."
     },
     {
       "question": "Quel a été le premier signe ressenti par Marshall après avoir bu la culture bactérienne ?",
-      "choix": ["Une gastrite diagnostiquée par endoscopie dès le premier jour", "Une sensation de trop-plein après le repas du soir", "Des vomissements violents dès les premières heures", "Une perte d'appétit totale pendant deux semaines"],
+      "choix": [
+        "Une gastrite diagnostiquée par endoscopie dès le premier jour",
+        "Une sensation de trop-plein après le repas du soir",
+        "Des vomissements violents dès les premières heures",
+        "Une perte d'appétit totale pendant deux semaines"
+      ],
       "bonne_reponse": 1,
       "explication": "Les trois premiers jours n'ont montré aucun symptôme notable, sinon une sensation de trop-plein après le repas du soir ; les nausées et vomissements ne sont apparus qu'entre le cinquième et le huitième jour, l'endoscopie n'ayant eu lieu que dix jours après l'ingestion."
     },
     {
       "question": "Quelle observation Warren a-t-il faite en 1979, avant que Marshall ne reprenne le suivi de ses patients ?",
-      "choix": ["Des bactéries en spirale contre la paroi de l'estomac, sur une biopsie", "Une résistance totale de certaines bactéries aux antibiotiques", "Une carence en vitamine B12 chez les patients ulcéreux", "Une malformation congénitale de la paroi gastrique"],
+      "choix": [
+        "Des bactéries en spirale contre la paroi de l'estomac, sur une biopsie",
+        "Une résistance totale de certaines bactéries aux antibiotiques",
+        "Une carence en vitamine B12 chez les patients ulcéreux",
+        "Une malformation congénitale de la paroi gastrique"
+      ],
       "bonne_reponse": 0,
       "explication": "En 1979, l'anatomopathologiste Warren observe sur une biopsie gastrique des bactéries en forme de spirale nichées contre la paroi de l'estomac, une observation que Marshall reprendra et généralisera à partir de 1981."
     }
   ],
-  "statut": "valide",
+  "statut": "en_retouche",
   "date_publication_prevue": null,
   "validation": {
-    "decide_par": "routine-reparation",
-    "decide_le": "2026-08-04T06:44:39.324Z",
+    "decide_par": "routine-controler",
+    "decide_le": "2026-11-30T21:15:50.745Z",
     "historique": [
       {
         "action": "valider",
@@ -125,16 +140,23 @@
         "par": "routine-reparation",
         "le": "2026-08-04T06:44:39.324Z",
         "note": "Sources rouvertes : Nobel lecture de Marshall (PDF extrait en texte intégral), Nobel press release 2005, biographie Nobel de Marshall, Mayo Clinic Proceedings 2016, PubMed (MJA 1985, Lancet 1983). Corrigé la chronologie de l'auto-expérimentation : aucun symptôme les 3 premiers jours (juste une sensation de trop-plein le soir du J3), nausées/vomissements/mauvaise haleine entre J5 et J8 (pas 'trois jours plus tard, mauvaise haleine, nausées'), conforme au texte exact de la conférence Nobel ('For the next three days I had no symptoms... On about the fifth to the eighth day I awoke very nauseated... my wife had told me I had a putrid breath'). Revérifié aussi : endoscopie à J10 et résolution à J14 (concordant MJA 1985 + Nobel lecture), date de juillet 1984, statistiques 90%/80% (press release Nobel, mot pour mot), citation Marshall authentique (biographie Nobel, mot pour mot), dates 1979 (Warren)/1981 (Marshall)/1983 (Lancet)/1994 (NIH)/2005 (Nobel). Fiche entièrement revérifiée, pas seulement le point signalé."
+      },
+      {
+        "action": "retoucher",
+        "de": "valide",
+        "vers": "en_retouche",
+        "par": "routine-controler",
+        "le": "2026-11-30T21:15:50.745Z",
+        "note": "Contrôle : antibiotiques pris au jour 14, contredit « sans antibiotique »"
       }
     ]
   },
   "controle": {
-    "fait_le": "2026-08-03",
+    "fait_le": "2026-11-30",
     "verdict": "a_revoir",
-    "empreinte": "6f262490f26f6192",
+    "empreinte": "0ea74e8cae7fb143",
     "notes": [
-      "Ajout en silence de la référence manquante pour 'le publient dans The Lancet dès 1983' : Warren JR, Marshall B, Lancet 321(8336), 1983 (PMID 6134060, vérifié), absente jusqu'ici de sources[].",
-      "À REVOIR : le corps du texte dit 'Trois jours plus tard : mauvaise haleine, nausées.' Or le récit de première main de Marshall (Nobel Lecture, déjà en pour_aller_plus_loin, PDF relu intégralement) dit explicitement : 'For the next three days I had no symptoms... On about the fifth to the eighth day I awoke very nauseated... my wife had told me I had a putrid breath.' Aucun symptôme notable à J3 hormis une sensation de trop-plein après un repas ; nausées et mauvaise haleine apparaissent plutôt vers J5-J8. À reformuler à partir du texte de la conférence Nobel."
+      "Le texte dit que les symptômes se résorbent en quatorze jours sans antibiotique. Marshall a commencé des antibiotiques au quatorzième jour, après la troisième endoscopie (récit de sa conférence Nobel). Citation forgiveness/permission confirmée. À reformuler."
     ]
   },
   "meta": {
