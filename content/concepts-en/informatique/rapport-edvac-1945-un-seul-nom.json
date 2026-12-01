@@ -1,0 +1,38 @@
+{
+ "id": "inf-rapport-edvac-1945-un-seul-nom",
+ "slug": "rapport-edvac-1945-un-seul-nom",
+ "langue": "en",
+ "empreinte_fr": "0020efd571885cd8",
+ "traduit_le": "2026-12-01",
+ "moteur": "claude-code",
+ "relu": false,
+ "drapeaux": [],
+ "titre": "The EDVAC Report Carried Only One Name",
+ "accroche": "On June 30, 1945, a text scribbled on a train described the stored-program computer. It carried only John von Neumann's signature.",
+ "contenu_vulgarise": "On June 30, 1945, a 101-page document titled “First Draft of a Report on the EDVAC” began circulating among teams working for the US Army. Twenty-four copies had already been handed out by June 25 to people close to the project. John von Neumann, a consultant to the Moore School of Electrical Engineering at the University of Pennsylvania, had written it by hand during train rides to Los Alamos; once the text reached Philadelphia, Herman Goldstine had it typed and reproduced.\n\n## One Memory for Both Instructions and Numbers\n\nThe report describes, for the first time in a circulated text, the logical design of a computer whose memory holds both the data to be processed and the instructions saying how to process it, encoded the same way. ENIAC, the machine that preceded EDVAC, had to be rewired by hand, with cables and switches, every time the calculation changed: the process took days. With a single, addressable memory, switching tasks means loading a different set of numbers rather than reconfiguring the hardware: a program becomes just another piece of data, one the machine can read, modify, and in some cases write itself. This architecture, later called the “von Neumann architecture,” is still the one used in nearly every computer today.\n\n## An Unfinished Text, a Single Signature\n\nThe document, left incomplete, missing cross-references and citations, nonetheless carries only one author's name: von Neumann's. Yet according to several members of the Moore School team, the architecture it describes grew out of the project's own meetings, before von Neumann even became a consultant: the report, in this telling, mainly translated ideas already under discussion into formal logic. John Mauchly and John Presper Eckert, who had designed and built ENIAC, are nowhere credited as designers of the new system. That omission fed a lasting dispute between the two men and von Neumann over credit for the stored-program concept, a dispute that the report's own circulation eventually settled in a way neither side had foreseen: in the Honeywell v. Sperry Rand lawsuit, that June 1945 circulation counted as a public disclosure made more than a year before the EDVAC patent was filed, which rendered the ENIAC patent unenforceable.\n\nThe text also traveled beyond that dispute. Read by the British computer scientist Maurice Wilkes, at Cambridge, it convinced him to attend the Moore School's lectures on these same ideas the following summer, a trip that led him to build EDSAC, one of the first stored-program computers built outside the United States.",
+ "citation": null,
+ "repere": {
+  "texte": "The report “First Draft of a Report on the EDVAC,” dated June 30, 1945 and distributed by Herman Goldstine, describes for the first time the stored-program architecture. It carries only John von Neumann's signature; John Mauchly and John Presper Eckert, who had designed ENIAC and taken part in the same discussions at the Moore School, are nowhere credited as designers.",
+  "source": "Wikipedia, “First Draft of a Report on the EDVAC,” based on the original document (Moore School of Electrical Engineering, University of Pennsylvania, 1945)",
+  "url": "https://en.wikipedia.org/wiki/First_Draft_of_a_Report_on_the_EDVAC"
+ },
+ "carte": {
+  "punch": "The report that defined the modern computer had only one name on the cover.",
+  "idee": "On June 30, 1945, Herman Goldstine had a text handwritten by John von Neumann on a train typed up. It describes the first computer whose memory holds both instructions and data. Mauchly and Eckert, who had co-designed the architecture, are credited nowhere in it.",
+  "source_courte": "Internet Archive / Univ. of Pennsylvania"
+ },
+ "pour_aller_plus_loin": [],
+ "quiz": {
+  "question": "Why did the 1945 EDVAC report fuel a priority dispute among its authors?",
+  "choix": [
+   "Because it described an architecture a competing company had already patented before it was written",
+   "Because Herman Goldstine had refused to distribute copies to the project's own teams",
+   "Because the date on the document was later than the EDVAC machine's actual completion",
+   "Because it carried only von Neumann's signature, even though Mauchly and Eckert had co-designed the architecture with him"
+  ],
+  "bonne_reponse": 3,
+  "explication": "The report, written by von Neumann from the Moore School team's own discussions, credited neither John Mauchly nor John Presper Eckert as designers, even though they had built ENIAC and taken part in designing EDVAC's architecture; only von Neumann's name appeared on the document Goldstine distributed.",
+  "statut": "valide"
+ },
+ "quiz_supplementaire": []
+}

@@ -1,0 +1,76 @@
+{
+  "id": "inf-shannon-these-1940-algebre-de-boole",
+  "slug": "shannon-these-1940-algebre-de-boole",
+  "titre": "Le mémoire de master qui a câblé la logique de Boole",
+  "accroche": "En 1940, le MIT délivre un master pour un texte qui applique une algèbre du XIXe siècle aux circuits électriques, fondant l'informatique numérique.",
+  "discipline": "informatique",
+  "theme": null,
+  "theme_ordre": null,
+  "niveau": "intermediaire",
+  "duree_lecture_min": 3,
+  "contenu_vulgarise": "En 1940, le département de génie électrique du Massachusetts Institute of Technology délivre à Claude Shannon, 24 ans, un diplôme de master pour un mémoire intitulé « A Symbolic Analysis of Relay and Switching Circuits ». Des décennies plus tard, le psychologue de Harvard Howard Gardner le qualifiera de « possibly the most important, and also the most famous, master's thesis of the century », possiblement le mémoire de master le plus important, et aussi le plus célèbre, du siècle.\n\n## Un interrupteur est soit ouvert, soit fermé\n\nL'idée du mémoire tient en une observation simple. Un relais ou un interrupteur électrique n'a que deux états : ouvert ou fermé, il laisse passer le courant ou non. L'algèbre que George Boole avait publiée en 1854 pour formaliser la logique ne connaît, elle aussi, que deux valeurs : vrai ou faux. Shannon montre que les deux correspondent exactement : un circuit de relais peut s'écrire comme une expression booléenne, où une mise en série équivaut à un « et », une mise en parallèle à un « ou ». Cette traduction permet de simplifier algébriquement un circuit avant de le construire, au lieu de le câbler par essais successifs. Le mémoire fonde ainsi la théorie moderne de la commutation : la grammaire qui décrit, encore aujourd'hui, le comportement de tout circuit numérique.\n\n## La même manœuvre, huit ans plus tard, sur un objet différent\n\nShannon rejoint les Bell Labs en 1941. En 1948, il y publie « A Mathematical Theory of Communication ». Le geste intellectuel est le même qu'en 1940 : réduire quelque chose que l'on croyait continu et complexe, cette fois un message et non plus un circuit, à une suite de valeurs discrètes, des 0 et des 1, dont on peut compter le nombre nécessaire pour transmettre un contenu donné. L'article invente le terme « bit » et la notion de capacité de canal, qui fait qu'on mesure encore aujourd'hui une ligne de communication en bits par seconde. Robert Gallager, qui travaillera plus tard avec lui, résumera la portée de cette seconde percée : « This was not something somebody else would have done for a very long time », personne d'autre n'aurait fait ce travail avant longtemps.\n\nDeux textes, signés par la même personne à huit ans d'écart, posent ainsi les deux fondations séparées de l'ère numérique : la grammaire matérielle des circuits qui calculent, et la définition même de ce qu'est une information qui se transmet. Shannon meurt en 2001, à 84 ans, des suites de la maladie d'Alzheimer.",
+  "citation": {
+    "texte": "possibly the most important, and also the most famous, master's thesis of the century",
+    "auteur": "Howard Gardner",
+    "source": "cité dans la nécrologie de Claude Shannon, MIT News, 27 février 2001",
+    "url": "https://news.mit.edu/2001/shannon"
+  },
+  "repere": null,
+  "carte": {
+    "punch": "Un mémoire de master a donné sa logique binaire à l'ordinateur.",
+    "idee": "En 1940, le MIT délivre un diplôme de master pour un mémoire qui montre que l'algèbre de Boole, pensée pour la logique en 1854, décrit exactement le comportement des circuits à relais. Huit ans plus tard, le même homme invente le bit et fonde la théorie de l'information.",
+    "source_courte": "MIT News, 2001"
+  },
+  "sources": [
+    {
+      "type": "web",
+      "auteur": "MIT News Office",
+      "titre": "Claude Shannon, father of information theory, dies at 84",
+      "publication": "MIT News",
+      "annee": 2001,
+      "url": "https://news.mit.edu/2001/shannon",
+      "note": "Nécrologie publiée par le MIT : date du diplôme de master (1940), citation exacte de Howard Gardner, théorie de l'information (1948) et citation de Robert Gallager."
+    },
+    {
+      "type": "these",
+      "auteur": "Shannon, Claude E. ; Massachusetts Institute of Technology",
+      "titre": "A symbolic analysis of relay and switching circuits",
+      "publication": "MIT, mémoire de master, Department of Electrical Engineering",
+      "annee": 1940,
+      "url": "https://dspace.mit.edu/handle/1721.1/11173",
+      "note": "Notice catalographique officielle du MIT (DSpace) : titre exact, date de délivrance du diplôme (1940) et description du mémoire."
+    }
+  ],
+  "pour_aller_plus_loin": [
+    {
+      "titre": "MIT — numérisation du mémoire original de Claude Shannon",
+      "url": "https://fab.cba.mit.edu/classes/862.16/notes/computation/Shannon-1937.pdf",
+      "note": "Reproduction numérisée intégrale du mémoire, hébergée par le MIT."
+    }
+  ],
+  "illustration": {
+    "prompt": "Composition sur grille 8×8 modules, opération « partition », encre #5EC8E5 (informatique). Une rangée de petits carrés identiques, chacun coupé en deux par une diagonale nette : une moitié toujours en aplat noir, l'autre toujours vide, sauf le dernier carré dont la moitié vide est remplie de l'encre de discipline et qui déborde du cadre. Aucun dégradé, contours nets, léger hors-repérage sur l'encre de discipline.",
+    "alt": "Une rangée de carrés coupés en deux par une diagonale, le dernier ayant sa moitié vide remplie de couleur et débordant du cadre",
+    "url": null,
+    "statut": "a_generer"
+  },
+  "quiz": {
+    "question": "Pourquoi l'algèbre de Boole, conçue pour la logique, pouvait-elle aussi décrire des circuits à relais ?",
+    "choix": [
+      "Parce qu'un relais ou un interrupteur n'a que deux états, ouvert ou fermé, exactement comme le vrai et le faux de la logique booléenne",
+      "Parce que Boole avait lui-même travaillé comme ingénieur électricien avant d'écrire sur la logique",
+      "Parce que les circuits à relais de l'époque n'utilisaient que des nombres entiers, comme l'algèbre de Boole",
+      "Parce que le MIT exigeait que chaque mémoire de master s'appuie sur une théorie mathématique déjà publiée"
+    ],
+    "bonne_reponse": 0,
+    "explication": "Un relais est soit activé soit non, un interrupteur soit ouvert soit fermé : deux états, comme le vrai et le faux de Boole. Cette correspondance permet de traduire un circuit en expression logique, de le simplifier algébriquement, puis de le reconstruire en circuit plus économique.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": [],
+  "statut": "brouillon",
+  "date_publication_prevue": null,
+  "validation": { "decide_par": null, "decide_le": null, "historique": [] },
+  "controle": null,
+  "controle_juridique": null,
+  "meta": { "genere_le": "2026-12-01", "genere_par": "claude-code", "version": 1 }
+}

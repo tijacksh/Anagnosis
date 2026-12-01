@@ -1,0 +1,69 @@
+{
+  "id": "inf-turing-jeu-imitation-1950",
+  "slug": "turing-jeu-imitation-1950",
+  "titre": "Le test de Turing n'a jamais demandé ce qu'on croit",
+  "accroche": "En 1950, Turing remplace « les machines peuvent-elles penser ? » par un jeu précis, où un homme doit d'abord se faire passer pour une femme.",
+  "discipline": "informatique",
+  "theme": null,
+  "theme_ordre": null,
+  "niveau": "introductif",
+  "duree_lecture_min": 3,
+  "contenu_vulgarise": "En 1950, dans la revue Mind, Alan Turing ouvre son article « Computing Machinery and Intelligence » en écartant la question « les machines peuvent-elles penser ? » : il la juge trop dénuée de sens pour être discutée utilement. Il lui substitue un jeu précis, qu'il appelle le jeu de l'imitation.\n\n## Le jeu tel que Turing l'a vraiment posé\n\nDans sa première version, le jeu réunit trois personnes : un interrogateur, isolé, qui pose des questions écrites à deux interlocuteurs désignés A et B ; l'un des deux est un homme, l'autre une femme. L'homme, A, cherche à convaincre l'interrogateur qu'il est la femme ; la femme, B, essaie au contraire de l'aider à deviner juste. Turing pose alors sa vraie question : que se passe-t-il si une machine prend la place de l'homme A ? Trompera-t-elle l'interrogateur aussi souvent que lui ? Cette version originale, construite autour d'une imitation de genre, diffère nettement du « test de Turing » tel qu'on le raconte aujourd'hui : une machine qui doit simplement se faire passer pour un être humain, sans précision de sexe, dans une conversation libre. Turing prédit qu'à l'horizon de cinquante ans, un ordinateur disposant d'une mémoire suffisante pourrait jouer ce jeu au point de limiter un interrogateur moyen à 70 % de bonnes identifications après cinq minutes d'échange, c'est-à-dire le tromper trois fois sur dix.\n\n## Une preuve probabiliste, pas une définition du fond\n\nLe test, même dans sa forme originale, ne dit pas ce qu'est penser : il propose seulement un indice comportemental. Le philosophe Ned Block a objecté qu'une machine purement mécanique, dépourvue de tout ce qu'on voudrait appeler une pensée, pourvue seulement d'un immense répertoire de réponses déjà enregistrées pour chaque question possible, pourrait en principe réussir le jeu sans rien comprendre. Le test mesure donc une probabilité, qui dépend du nombre et de la difficulté des questions posées, plutôt qu'une condition logique suffisante de l'intelligence.\n\nLe terme « test de Turing » a fini par désigner, dans l'usage courant, n'importe quelle épreuve comportementale de l'esprit, bien plus large que la proposition étroite et précisément genrée que Turing avait réellement formulée en 1950. Les annonces de réussite qui reviennent régulièrement, comme celle du programme Eugene Goostman en 2014, reposent le plus souvent sur des essais trop limités en nombre et en durée pour établir quoi que ce soit de probant.",
+  "citation": null,
+  "repere": {
+    "texte": "Dans « Computing Machinery and Intelligence » (1950), Turing remplace la question « les machines peuvent-elles penser ? », qu'il juge dénuée de sens, par un jeu précis : un interrogateur doit deviner, par écrit, laquelle de deux personnes est une femme, l'une des deux (à l'origine un homme) cherchant à la tromper. Il prédit qu'à l'horizon de cinquante ans, un ordinateur jouant ce jeu limiterait un interrogateur moyen à 70 % de bonnes identifications après cinq minutes d'échange.",
+    "source": "Oppy, Graham et Dowe, David, « The Turing Test », Stanford Encyclopedia of Philosophy, résumant Turing, A. M., « Computing Machinery and Intelligence », Mind, vol. 59, 1950, p. 442",
+    "url": "https://plato.stanford.edu/entries/turing-test/"
+  },
+  "carte": {
+    "punch": "Le « test de Turing » qu'on connaît n'est pas celui que Turing a proposé.",
+    "idee": "En 1950, Turing remplace « les machines peuvent-elles penser ? » par un jeu précis : un homme doit imiter une femme devant un interrogateur. Le test qui porte son nom aujourd'hui, une machine qui se fait passer pour n'importe quel humain, simplifie cette expérience plus retorse.",
+    "source_courte": "Stanford Encyclopedia of Philosophy"
+  },
+  "sources": [
+    {
+      "type": "web",
+      "auteur": "Oppy, Graham ; Dowe, David",
+      "titre": "The Turing Test",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "annee": 2003,
+      "url": "https://plato.stanford.edu/entries/turing-test/",
+      "note": "Résume la version originale du jeu de l'imitation (Turing, Mind, 1950, p. 442), la prédiction des 70 %, et l'objection du « Blockhead » de Ned Block. Révision substantielle du 4 octobre 2021."
+    },
+    {
+      "type": "web",
+      "auteur": "Wikipedia (contributeurs)",
+      "titre": "Turing test",
+      "publication": "Wikipedia",
+      "annee": null,
+      "url": "https://en.wikipedia.org/wiki/Turing_test",
+      "note": "Confirme le titre exact de l'article de Turing (« Computing Machinery and Intelligence », Mind, 1950) et son contexte de publication."
+    }
+  ],
+  "pour_aller_plus_loin": [],
+  "illustration": {
+    "prompt": "Composition sur grille 8×8 modules, opération « répétition et écart », encre #5EC8E5 (informatique). Deux formes presque identiques, de même contour général, alignées côte à côte en aplat noir ; la seconde porte une entaille nette dans l'encre de discipline, un fragment manquant que la première ne montre pas, et déborde légèrement du cadre. Aucun dégradé, contours nets, léger hors-repérage sur l'encre de discipline.",
+    "alt": "Deux formes presque identiques côte à côte, la seconde portant une entaille colorée que la première n'a pas",
+    "url": null,
+    "statut": "a_generer"
+  },
+  "quiz": {
+    "question": "Dans le jeu de l'imitation que Turing décrit en 1950, qu'est-ce que l'interrogateur doit deviner, à l'origine ?",
+    "choix": [
+      "Si un ordinateur peut résoudre plus vite qu'un humain un problème de calcul qu'on lui pose",
+      "Si un ordinateur peut se faire passer pour un être humain, homme ou femme, dans une conversation libre",
+      "Si un homme peut se faire passer pour une femme, avant que Turing ne propose de le remplacer par une machine",
+      "Si deux ordinateurs différents donnent la même réponse à une question posée par un humain"
+    ],
+    "bonne_reponse": 2,
+    "explication": "Turing décrit d'abord un jeu à trois personnes où un homme tente de se faire passer pour une femme auprès d'un interrogateur ; il propose ensuite de remplacer cet homme par une machine, et demande si elle trompe l'interrogateur aussi souvent. La version aujourd'hui connue simplifie ce dispositif plus précis.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": [],
+  "statut": "brouillon",
+  "date_publication_prevue": null,
+  "validation": { "decide_par": null, "decide_le": null, "historique": [] },
+  "controle": null,
+  "controle_juridique": null,
+  "meta": { "genere_le": "2026-12-01", "genere_par": "claude-code", "version": 1 }
+}

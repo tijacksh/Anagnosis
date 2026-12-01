@@ -1,0 +1,51 @@
+{
+ "id": "inf-shannon-these-1940-algebre-de-boole",
+ "slug": "shannon-these-1940-algebre-de-boole",
+ "langue": "en",
+ "empreinte_fr": "277e3022ede87eb3",
+ "traduit_le": "2026-12-01",
+ "moteur": "claude-code",
+ "relu": false,
+ "drapeaux": [
+  {
+   "chemin": "citation",
+   "type": "citation-originale-anglaise",
+   "note": "La citation de Howard Gardner, reprise dans la nécrologie du MIT, est déjà en anglais ; texte recopié à l'identique, non retraduit."
+  }
+ ],
+ "titre": "The Master's Thesis That Wired Boole's Logic",
+ "accroche": "In 1940, MIT granted a master's degree for a paper applying a 19th-century algebra to electrical circuits, founding digital computing.",
+ "contenu_vulgarise": "In 1940, the electrical engineering department at the Massachusetts Institute of Technology granted Claude Shannon, 24, a master's degree for a thesis titled *A Symbolic Analysis of Relay and Switching Circuits*. Decades later, Harvard psychologist Howard Gardner would call it “possibly the most important, and also the most famous, master's thesis of the century.”\n\n## A Switch Is Either Open or Closed\n\nThe thesis's idea comes down to a simple observation. A relay or an electrical switch has only two states: open or closed, letting current through or not. The algebra George Boole had published in 1854 to formalize logic likewise recognizes only two values: true or false. Shannon showed that the two line up exactly: a relay circuit can be written as a Boolean expression, where circuits wired in series stand for “and” and circuits wired in parallel stand for “or.” That translation makes it possible to simplify a circuit algebraically before building it, instead of wiring it by trial and error. The thesis thus founded modern switching theory, the grammar that still describes how every digital circuit behaves today.\n\n## The Same Move, Eight Years Later, on a Different Object\n\nShannon joined Bell Labs in 1941. In 1948, he published there “A Mathematical Theory of Communication.” The intellectual move is the same as in 1940: reduce something that seemed continuous and complex, this time a message rather than a circuit, to a sequence of discrete values, 0s and 1s, whose number can be counted to transmit a given content. The paper coined the term “bit” and the notion of channel capacity, which is why a communication line is still measured today in bits per second. Robert Gallager, who later worked with him, summed up the reach of this second breakthrough: “This was not something somebody else would have done for a very long time.”\n\nTwo papers, written by the same person eight years apart, laid the two separate foundations of the digital age: the hardware grammar of circuits that compute, and the very definition of what transmitted information is. Shannon died in 2001, at 84, from complications of Alzheimer's disease.",
+ "citation": {
+  "texte": "possibly the most important, and also the most famous, master's thesis of the century",
+  "auteur": "Howard Gardner",
+  "source": "quoted in Claude Shannon's obituary, MIT News, February 27, 2001",
+  "url": "https://news.mit.edu/2001/shannon"
+ },
+ "repere": null,
+ "carte": {
+  "punch": "A master's thesis gave the computer its binary logic.",
+  "idee": "In 1940, MIT granted a master's degree for a thesis showing that Boole's algebra, devised for logic in 1854, exactly describes how relay circuits behave. Eight years later, the same man invented the bit and founded information theory.",
+  "source_courte": "MIT News, 2001"
+ },
+ "pour_aller_plus_loin": [
+  {
+   "titre": "MIT — digitized scan of Claude Shannon's original thesis",
+   "url": "https://fab.cba.mit.edu/classes/862.16/notes/computation/Shannon-1937.pdf",
+   "note": "Full digitized reproduction of the thesis, hosted by MIT."
+  }
+ ],
+ "quiz": {
+  "question": "Why could Boole's algebra, designed for logic, also describe relay circuits?",
+  "choix": [
+   "Because a relay or switch has only two states, open or closed, exactly like the true and false of Boolean logic",
+   "Because Boole himself had worked as an electrical engineer before writing about logic",
+   "Because relay circuits at the time only used whole numbers, like Boole's algebra",
+   "Because MIT required every master's thesis to build on an already published mathematical theory"
+  ],
+  "bonne_reponse": 0,
+  "explication": "A relay is either on or off, a switch either open or closed: two states, like Boole's true and false. That correspondence makes it possible to translate a circuit into a logical expression, simplify it algebraically, and then rebuild it as a more economical circuit.",
+  "statut": "valide"
+ },
+ "quiz_supplementaire": []
+}

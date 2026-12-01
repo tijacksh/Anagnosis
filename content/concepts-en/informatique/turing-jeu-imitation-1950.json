@@ -1,0 +1,38 @@
+{
+ "id": "inf-turing-jeu-imitation-1950",
+ "slug": "turing-jeu-imitation-1950",
+ "langue": "en",
+ "empreinte_fr": "5373faa07ffbc3aa",
+ "traduit_le": "2026-12-01",
+ "moteur": "claude-code",
+ "relu": false,
+ "drapeaux": [],
+ "titre": "The Turing Test Never Asked What You Think It Did",
+ "accroche": "In 1950, Turing replaced “can machines think?” with a precise game, one where a man had to pass himself off as a woman.",
+ "contenu_vulgarise": "In 1950, in the journal Mind, Alan Turing opened his article “Computing Machinery and Intelligence” by setting aside the question “can machines think?”: he judged it too meaningless to be discussed usefully. He replaced it with a precise game, which he called the imitation game.\n\n## The Game as Turing Actually Posed It\n\nIn its first version, the game brings together three people: an interrogator, kept apart, who asks written questions of two other participants labeled A and B; one of the two is a man, the other a woman. The man, A, tries to convince the interrogator that he is the woman; the woman, B, tries instead to help the interrogator guess correctly. Turing then poses his real question: what happens if a machine takes the place of the man, A? Will it fool the interrogator as often as he did? This original version, built around a gendered impersonation, differs sharply from the “Turing test” as it is usually told today: a machine that simply has to pass as a human being, with no specification of sex, in free-ranging conversation. Turing predicted that within about fifty years, a computer with enough storage could play this game well enough to hold an average interrogator to no more than 70 percent correct identifications after five minutes of questioning, meaning it would fool the interrogator three times out of ten.\n\n## A Probabilistic Test, Not a Definition of the Real Thing\n\nThe test, even in its original form, does not say what thinking is: it only offers a behavioral clue. Philosopher Ned Block objected that a purely mechanical machine, with nothing one would want to call thought, equipped only with an enormous lookup table of pre-recorded answers for every possible question, could in principle pass the game without understanding anything. The test therefore measures a probability, one that depends on the number and difficulty of the questions asked, rather than a logically sufficient condition for intelligence.\n\nThe term “Turing test” has come, in everyday use, to mean any behavioral test of the mind, far broader than the narrow and precisely gendered proposal Turing actually formulated in 1950. The claims of success that resurface from time to time, such as the Eugene Goostman program in 2014, usually rest on trials too small in number and too short in length to prove anything.",
+ "citation": null,
+ "repere": {
+  "texte": "In “Computing Machinery and Intelligence” (1950), Turing replaces the question “can machines think?”, which he judges meaningless, with a precise game: an interrogator must guess, in writing, which of two people is a woman, one of the two (originally a man) trying to deceive. He predicts that within fifty years, a computer playing this game would hold an average interrogator to 70 percent correct identifications after five minutes of questioning.",
+  "source": "Oppy, Graham and Dowe, David, “The Turing Test,” Stanford Encyclopedia of Philosophy, summarizing Turing, A. M., “Computing Machinery and Intelligence,” Mind, vol. 59, 1950, p. 442",
+  "url": "https://plato.stanford.edu/entries/turing-test/"
+ },
+ "carte": {
+  "punch": "The “Turing test” you know isn't the one Turing proposed.",
+  "idee": "In 1950, Turing replaced “can machines think?” with a precise game: a man had to imitate a woman in front of an interrogator. The test that bears his name today, a machine passing as any human, simplifies that trickier original experiment.",
+  "source_courte": "Stanford Encyclopedia of Philosophy"
+ },
+ "pour_aller_plus_loin": [],
+ "quiz": {
+  "question": "In the imitation game Turing describes in 1950, what did the interrogator originally have to guess?",
+  "choix": [
+   "Whether a computer can solve a calculation problem faster than a human can",
+   "Whether a computer can pass as a human being, male or female, in free-ranging conversation",
+   "Whether a man can pass as a woman, before Turing proposes replacing that man with a machine",
+   "Whether two different computers give the same answer to a question a human asks"
+  ],
+  "bonne_reponse": 2,
+  "explication": "Turing first describes a three-person game in which a man tries to pass as a woman to an interrogator; he then proposes replacing that man with a machine, asking whether it fools the interrogator just as often. The version known today simplifies this more precise setup.",
+  "statut": "valide"
+ },
+ "quiz_supplementaire": []
+}

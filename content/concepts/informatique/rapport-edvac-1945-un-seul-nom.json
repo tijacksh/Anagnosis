@@ -1,0 +1,69 @@
+{
+  "id": "inf-rapport-edvac-1945-un-seul-nom",
+  "slug": "rapport-edvac-1945-un-seul-nom",
+  "titre": "Le rapport sur l'EDVAC n'a porté qu'un seul nom",
+  "accroche": "Le 30 juin 1945, un texte griffonné dans un train décrit l'ordinateur à programme enregistré. Il ne porte que la signature de John von Neumann.",
+  "discipline": "informatique",
+  "theme": null,
+  "theme_ordre": null,
+  "niveau": "intermediaire",
+  "duree_lecture_min": 3,
+  "contenu_vulgarise": "Le 30 juin 1945, un document de 101 pages intitulé « First Draft of a Report on the EDVAC » commence à circuler parmi les équipes travaillant pour l'armée américaine. Vingt-quatre exemplaires avaient déjà été remis dès le 25 juin aux personnes proches du projet. John von Neumann, consultant auprès de la Moore School of Electrical Engineering de l'université de Pennsylvanie, l'a rédigé à la main pendant ses trajets en train vers Los Alamos ; une fois le texte parvenu à Philadelphie, Herman Goldstine l'a fait dactylographier et reproduire.\n\n## Une seule mémoire pour les instructions et pour les nombres\n\nLe rapport décrit, pour la première fois dans un texte diffusé, la conception logique d'un ordinateur dont la mémoire contient à la fois les données à traiter et les instructions qui disent comment les traiter, codées de la même façon. L'ENIAC, la machine qui précède l'EDVAC, doit être recâblé à la main, par câbles et interrupteurs, chaque fois qu'on change de calcul : l'opération prend des jours. Avec une mémoire unique et adressable, changer de tâche revient à charger une autre suite de nombres, pas à reconfigurer le matériel : un programme devient une donnée parmi d'autres, que la machine peut lire, modifier, et dans certains cas écrire elle-même. Cette architecture, qu'on appellera plus tard « architecture de von Neumann », reste celle de la quasi-totalité des ordinateurs actuels.\n\n## Un texte inachevé, une seule signature\n\nLe document, resté incomplet, il manque des renvois et des références, ne porte pourtant qu'un seul nom d'auteur : celui de von Neumann. Or, selon plusieurs membres de l'équipe de la Moore School, l'architecture décrite est née des réunions du projet, avant même que von Neumann n'y devienne consultant : le rapport aurait surtout traduit en logique formelle des idées déjà en discussion. John Mauchly et John Presper Eckert, qui avaient conçu et construit l'ENIAC, ne sont cités nulle part comme concepteurs du nouveau système. Cette absence a nourri une querelle durable entre les deux hommes et von Neumann sur la paternité du programme enregistré, une querelle que la diffusion même du rapport a fini par trancher d'une façon qu'aucun des deux camps n'avait prévue : dans le procès Honeywell contre Sperry Rand, cette circulation de juin 1945 a compté comme une divulgation publique antérieure au dépôt du brevet, ce qui a rendu le brevet de l'ENIAC inapplicable.\n\nLe texte a aussi voyagé au-delà de ce différend. Lu par l'informaticien britannique Maurice Wilkes, à Cambridge, il le décide à se rendre, l'été suivant, aux cours que la Moore School organise sur ces mêmes idées, un voyage qui le mènera à construire l'EDSAC, l'un des premiers ordinateurs à programme enregistré construits hors des États-Unis.",
+  "citation": null,
+  "repere": {
+    "texte": "Le rapport « First Draft of a Report on the EDVAC », daté du 30 juin 1945 et distribué par Herman Goldstine, décrit pour la première fois l'architecture à programme enregistré. Il ne porte que la signature de John von Neumann ; John Mauchly et John Presper Eckert, qui avaient conçu l'ENIAC et participé aux mêmes discussions à la Moore School, n'y sont cités nulle part comme concepteurs.",
+    "source": "Wikipedia, « First Draft of a Report on the EDVAC », d'après le document original (Moore School of Electrical Engineering, University of Pennsylvania, 1945)",
+    "url": "https://en.wikipedia.org/wiki/First_Draft_of_a_Report_on_the_EDVAC"
+  },
+  "carte": {
+    "punch": "Le rapport qui a défini l'ordinateur moderne n'avait qu'un nom en couverture.",
+    "idee": "Le 30 juin 1945, Herman Goldstine fait dactylographier un texte griffonné par John von Neumann dans un train. Il décrit le premier ordinateur dont la mémoire contient aussi bien les instructions que les données. Mauchly et Eckert, qui avaient coconçu l'architecture, n'y sont pas cités.",
+    "source_courte": "Internet Archive / Univ. of Pennsylvania"
+  },
+  "sources": [
+    {
+      "type": "institution",
+      "auteur": "von Neumann, John ; Moore School of Electrical Engineering, University of Pennsylvania",
+      "titre": "First draft of a report on the EDVAC",
+      "publication": "Internet Archive (reproduction numérisée du document original, 1945)",
+      "annee": 1945,
+      "url": "https://archive.org/details/firstdraftofrepo00vonn",
+      "note": "Document original : seul von Neumann y figure comme créateur dans la notice catalographique ; édité par la Moore School pour le compte du US Army Ordnance Department."
+    },
+    {
+      "type": "web",
+      "auteur": "Wikipedia (contributeurs)",
+      "titre": "First Draft of a Report on the EDVAC",
+      "publication": "Wikipedia",
+      "annee": null,
+      "url": "https://en.wikipedia.org/wiki/First_Draft_of_a_Report_on_the_EDVAC",
+      "note": "Détaille la date de distribution (30 juin 1945), le rôle de Goldstine, l'absence de Mauchly et Eckert comme auteurs, et la conséquence sur le brevet de l'ENIAC (affaire Honeywell v. Sperry Rand)."
+    }
+  ],
+  "pour_aller_plus_loin": [],
+  "illustration": {
+    "prompt": "Composition sur grille 8×8 modules, opération « rapport », encre #5EC8E5 (informatique). Une rangée de quatre petites formes identiques en contour noir fin, régulièrement espacées. Une seule, à l'extrémité, déborde du cadre et est remplie d'un aplat de l'encre de discipline. Aucun dégradé, contours nets, léger hors-repérage sur l'aplat.",
+    "alt": "Une rangée de formes en contour, dont une seule en aplat coloré déborde du cadre",
+    "url": null,
+    "statut": "a_generer"
+  },
+  "quiz": {
+    "question": "Pourquoi le rapport de 1945 sur l'EDVAC a-t-il nourri une dispute de priorité entre ses auteurs ?",
+    "choix": [
+      "Parce qu'il décrivait une architecture déjà brevetée par une entreprise concurrente avant sa rédaction",
+      "Parce que Herman Goldstine avait refusé d'en distribuer des copies aux équipes du projet",
+      "Parce que sa date de rédaction affichée était postérieure à l'achèvement réel de la machine EDVAC",
+      "Parce qu'il ne portait que la signature de von Neumann, alors que Mauchly et Eckert avaient coconçu l'architecture avec lui"
+    ],
+    "bonne_reponse": 3,
+    "explication": "Le rapport, rédigé par von Neumann à partir des discussions de l'équipe de la Moore School, ne citait ni John Mauchly ni John Presper Eckert comme concepteurs, alors qu'ils avaient construit l'ENIAC et participé à l'architecture de l'EDVAC ; seul le nom de von Neumann figurait sur le document distribué par Goldstine.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": [],
+  "statut": "brouillon",
+  "date_publication_prevue": null,
+  "validation": { "decide_par": null, "decide_le": null, "historique": [] },
+  "controle": null,
+  "controle_juridique": null,
+  "meta": { "genere_le": "2026-12-01", "genere_par": "claude-code", "version": 1 }
+}
