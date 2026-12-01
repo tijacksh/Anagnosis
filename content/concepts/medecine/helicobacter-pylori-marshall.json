@@ -90,7 +90,7 @@
     ],
     "bonne_reponse": 0,
     "explication": "Warren et Marshall avaient déjà publié le lien statistique entre la bactérie et les ulcères ; ce qui manquait, c'était la preuve qu'elle pouvait infecter un estomac sain et y provoquer une gastrite. La reconnaissance officielle n'est venue que dix ans plus tard, et l'expérience n'a jamais porté sur l'aggravation d'ulcères existants.",
-    "statut": "en_retouche"
+    "statut": "rejete"
   },
   "quiz_supplementaire": [
     {
@@ -127,11 +127,11 @@
       "explication": "En 1979, l'anatomopathologiste Warren observe sur une biopsie gastrique des bactéries en forme de spirale nichées contre la paroi de l'estomac, une observation que Marshall reprendra et généralisera à partir de 1981."
     }
   ],
-  "statut": "en_retouche",
+  "statut": "rejete",
   "date_publication_prevue": null,
   "validation": {
-    "decide_par": "routine-controler",
-    "decide_le": "2026-12-01T08:17:03.520Z",
+    "decide_par": "routine-reparation",
+    "decide_le": "2026-12-01T11:02:04.267Z",
     "historique": [
       {
         "action": "valider",
@@ -164,6 +164,14 @@
         "par": "routine-controler",
         "le": "2026-12-01T08:17:03.520Z",
         "note": "Signalé par le contrôle des sources du 2026-12-01 (voir controle.notes)"
+      },
+      {
+        "action": "rejeter",
+        "de": "en_retouche",
+        "vers": "rejete",
+        "par": "routine-reparation",
+        "le": "2026-12-01T11:02:04.267Z",
+        "note": "Déjà réparée deux fois et revenue : date 1979 (Warren), chronologie Lancet 1983/1984 et formulation 1982 non soutenues par les sources Nobel ouvertes ; pas de troisième réparation."
       }
     ]
   },
