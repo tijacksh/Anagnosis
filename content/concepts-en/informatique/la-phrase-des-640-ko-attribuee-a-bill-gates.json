@@ -1,0 +1,44 @@
+{
+ "id": "inf-la-phrase-des-640-ko-attribuee-a-bill-gates",
+ "slug": "la-phrase-des-640-ko-attribuee-a-bill-gates",
+ "langue": "en",
+ "empreinte_fr": "0f44ac70e8e97898",
+ "traduit_le": "2026-12-01",
+ "moteur": "claude-code",
+ "relu": false,
+ "drapeaux": [],
+ "titre": "The 640K Line Bill Gates Never Actually Said",
+ "accroche": "It has circulated for forty years in every discussion about computing. Nobody has ever found where Bill Gates supposedly said it.",
+ "contenu_vulgarise": "“640K ought to be enough for anybody.” The line comes up in nearly every discussion of personal computing's limits, attributed to Bill Gates in 1981, the year the first IBM PC shipped. It supposedly illustrates the blindness of an industry titan unable to foresee the future of his own invention.\n\nYet nobody has ever produced a source for this quote.\n\n## A quote with no origin\n\nQuote researcher Garson O'Toole, who runs the site Quote Investigator, traced the trail as far back as it goes. The earliest written trace dates to April 29, 1985, in an InfoWorld column by James Fawcette. It quotes, without citing a source, “William Gates, chairman of Microsoft”: “When we set the upper limit of PC-DOS at 640K, we thought nobody would ever need that much memory.” That wording already differs from the phrase that became famous, and no contemporaneous 1985 trace from 1981 carries the short version.\n\nIn January 1996, a reader asked Bill Gates directly, in his syndicated column, whether he had really said in 1981 that 640K would be enough for everybody. His answer: “I've said some stupid things and some wrong things, but not that.” Lexicographer Fred Shapiro, who traced the 1985 citation, also leans toward the quote being apocryphal.\n\n## A limit that was never Microsoft's call\n\nThe limit itself never depended on a decision by Bill Gates. The 8088 processor in the first IBM PC addresses memory over 20 bits, for a total address space of 1 MB. IBM's engineers reserved 384 KB of that for the system: video memory, BIOS ROM chips, expansion card extensions. The remaining 640 KB went to programs. Tim Paterson, the author of the 86-DOS system that became MS-DOS, put it plainly: this limit “had nothing to do with DOS.” It was fixed in IBM's hardware before Microsoft had written a single line of code for the machine.\n\nThe line survives because it tells a good story: a giant of computing caught in the act of short-sightedness. The verifiable story is less flattering to tell, and more interesting to understand: an engineering trade-off nobody expected to last outlived the chip that made it necessary. It took more than a decade of workarounds, bank-switched expanded memory, the 80286's protected mode, before 32-bit chips made the question disappear.",
+ "citation": {
+  "texte": "I've said some stupid things and some wrong things, but not that.",
+  "auteur": "Bill Gates",
+  "source": "Syndicated column, January 22, 1996, answering a question about the 640K line (quoted by Quote Investigator)",
+  "url": "https://quoteinvestigator.com/2011/09/08/640k-enough/"
+ },
+ "carte": {
+  "punch": "Nobody has ever found the line where Bill Gates says 640K would be enough for everybody.",
+  "idee": "The quote attributed to Bill Gates in 1981 has no written trace before 1985, and he himself denied it in 1996. The real 640K limit comes from the memory layout IBM built into the first PC, not from a failure of imagination at Microsoft.",
+  "source_courte": "Quote Investigator, 2011"
+ },
+ "pour_aller_plus_loin": [
+  {
+   "titre": "Wikipedia — Conventional memory (detail of the first IBM PCs' memory layout)",
+   "url": "https://en.wikipedia.org/wiki/Conventional_memory",
+   "note": "For the technical detail of the 640K limit and its workarounds (expanded memory, protected mode)."
+  }
+ ],
+ "quiz": {
+  "question": "Why isn't the 640K limit of the first IBM PCs due to a line said by Bill Gates?",
+  "choix": [
+   "Because the limit only applied to hard drives, not to random-access memory",
+   "Because Bill Gates only joined Microsoft after the IBM PC launched in 1981",
+   "Because it comes from IBM's own layout of the 8088's address space, not a decision made at Microsoft",
+   "Because 1981 PCs already exceeded 1 MB of random-access memory by far"
+  ],
+  "bonne_reponse": 2,
+  "explication": "The 8088 processor addresses 1 MB of memory; IBM reserved 384 KB of it for the system (video, ROM) and left 640 KB for programs, a hardware layout decided before Microsoft wrote any code for the machine. Bill Gates was already running Microsoft in 1981, the limit concerned random-access memory, and PCs of the era did not exceed 1 MB.",
+  "statut": "valide"
+ },
+ "quiz_supplementaire": []
+}

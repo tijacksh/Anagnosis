@@ -1,0 +1,43 @@
+{
+ "id": "inf-le-probleme-des-generaux-byzantins",
+ "slug": "le-probleme-des-generaux-byzantins",
+ "langue": "en",
+ "empreinte_fr": "c5368814ca227b88",
+ "traduit_le": "2026-12-01",
+ "moteur": "claude-code",
+ "relu": false,
+ "drapeaux": [],
+ "titre": "The Byzantine Generals Problem Wasn't Born With the Blockchain",
+ "accroche": "Airliners and spacecraft have used it since the 1980s, long before the word blockchain existed.",
+ "contenu_vulgarise": "Several Byzantine generals surround an enemy city and must decide together: attack or retreat. An attack carried out by only some of them would be worse than either option taken unanimously. Some generals may be traitors, sending contradictory orders to sow confusion; the messengers themselves may lose a message or forge another.\n\n## An avionics problem, not a currency one\n\nThis parable is not just a medieval exercise in storytelling. Leslie Lamport, Robert Shostak, and Marshall Pease formalized it in 1982, in a paper titled “The Byzantine Generals Problem,” published in ACM Transactions on Programming Languages and Systems. The generals stand for independent computers, or redundant flight-control sensors, that must agree on a single value even if some of them have suffered a failure that makes them lie in an arbitrary way, what the authors call a Byzantine fault, as opposed to a component that simply stops. Lamport and his co-authors worked at SRI International on fault tolerance for aerospace systems: the earliest Byzantine-fault-tolerant systems, SIFT at SRI, FTMP at Draper Laboratory, MMFCS at Honeywell, all date to around 1980. Boeing would later adopt the approach in the flight-control electronics of its 777.\n\n## The number that decides it\n\nThe central mathematical result comes down to a single ratio. Without unforgeable signatures, a reliable agreement among generals is only guaranteed if loyal generals outnumber traitors more than three to one: once a third of participants are traitors, no protocol can guarantee agreement, regardless of the total number of generals. With unforgeable signatures, the threshold collapses: agreement holds no matter how many traitors there are, as long as there is at least one more loyal general than there are failures.\n\nThree decades after 1982, the same mathematics resurfaced far from aerospace. Blockchain consensus protocols, starting with Bitcoin's proof of work, draw directly on Lamport's result to explain how a network of mutually distrustful machines, with no central authority, can still agree on a single shared ledger. The problem arrived in finance by inheritance, not invention: the generals never left the battlefield, it's the software that asked them, in addition, to agree on money too.",
+ "repere": {
+  "texte": "Without unforgeable signatures, Lamport, Shostak, and Pease prove that reliable agreement among generals is only guaranteed if loyal generals outnumber traitors more than three to one. With unforgeable signatures, agreement holds no matter how many traitors there are, as long as there is at least one more loyal general than there are failures.",
+  "source": "Lamport, Shostak, Pease, “The Byzantine Generals Problem,” ACM Transactions on Programming Languages and Systems, vol. 4, no. 3, 1982",
+  "url": "https://doi.org/10.1145/357172.357176"
+ },
+ "carte": {
+  "punch": "Airliners have solved, since 1980, the same problem that also underpins the blockchain.",
+  "idee": "The Byzantine generals problem, posed in 1982 by Lamport, Shostak, and Pease, asks how independent computers can agree on a single decision when some of them lie. Aerospace has used it since the 1980s; blockchain protocols picked it up thirty years later.",
+  "source_courte": "Lamport, Shostak, Pease, 1982"
+ },
+ "pour_aller_plus_loin": [
+  {
+   "titre": "Wikipedia — Byzantine fault",
+   "url": "https://en.wikipedia.org/wiki/Byzantine_fault",
+   "note": "For the rest of the story: PBFT (Castro and Liskov, 1999) and later uses in finance."
+  }
+ ],
+ "quiz": {
+  "question": "Without unforgeable signatures, at what proportion of traitors does agreement among Byzantine generals become impossible to guarantee?",
+  "choix": [
+   "As soon as there is a single traitor, regardless of the total number of generals",
+   "Once a third of the generals are traitors, if they lack unforgeable signatures",
+   "Only if traitors are a majority, beyond half",
+   "Never, agreement stays guaranteed no matter how many traitors there are"
+  ],
+  "bonne_reponse": 1,
+  "explication": "Lamport, Shostak, and Pease prove that without unforgeable signatures, agreement is only guaranteed if loyal generals outnumber traitors more than three to one: once a third of participants are traitors, no protocol can guarantee agreement. A single traitor is not enough to block agreement, a majority is not the right threshold, and unforgeable signatures are exactly what changes this rule.",
+  "statut": "valide"
+ },
+ "quiz_supplementaire": []
+}

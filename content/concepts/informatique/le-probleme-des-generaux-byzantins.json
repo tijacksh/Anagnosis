@@ -1,0 +1,75 @@
+{
+  "id": "inf-le-probleme-des-generaux-byzantins",
+  "slug": "le-probleme-des-generaux-byzantins",
+  "titre": "Le problème des généraux byzantins n'est pas né avec la blockchain",
+  "accroche": "Des avions de ligne et des vaisseaux spatiaux s'en servent depuis les années 1980, bien avant que le mot blockchain n'existe.",
+  "discipline": "informatique",
+  "theme": null,
+  "theme_ordre": null,
+  "niveau": "intermediaire",
+  "duree_lecture_min": 4,
+  "contenu_vulgarise": "Plusieurs généraux byzantins encerclent une ville ennemie et doivent décider ensemble : attaquer ou se retirer. Une attaque menée par une partie seulement d'entre eux serait pire que l'une ou l'autre option prise à l'unanimité. Certains généraux peuvent être des traîtres, qui envoient des ordres contradictoires pour semer la confusion ; les messagers eux-mêmes peuvent perdre un message ou en falsifier un autre.\n\n## Un problème d'avionique, pas de monnaie\n\nCette parabole n'est pas qu'un exercice de style médiéval. Leslie Lamport, Robert Shostak et Marshall Pease la formalisent en 1982 dans un article intitulé « The Byzantine Generals Problem », publié dans ACM Transactions on Programming Languages and Systems. Les généraux y représentent des ordinateurs indépendants, ou des capteurs redondants de commande de vol, qui doivent s'accorder sur une même valeur même si certains d'entre eux ont subi une panne qui les fait mentir de façon arbitraire, ce que les auteurs appellent une panne byzantine, à distinguer d'un composant qui se contente de s'arrêter. Lamport et ses coauteurs travaillent chez SRI International sur la tolérance aux pannes des systèmes aéronautiques et spatiaux : les premiers systèmes tolérants aux pannes byzantines, SIFT chez SRI, FTMP chez Draper Laboratory, MMFCS chez Honeywell, datent tous des environs de 1980. Boeing reprendra l'approche dans l'électronique de commande de vol de son 777.\n\n## Le nombre qui tranche\n\nLe résultat mathématique central tient en une proportion. Sans signature infalsifiable, un accord fiable entre généraux n'est garanti que si les loyaux sont plus de trois fois plus nombreux que les traîtres : dès qu'un tiers des participants trahissent, aucun protocole ne peut garantir l'accord, quel que soit le nombre total de généraux. Avec des signatures infalsifiables, le seuil s'effondre : l'accord tient quel que soit le nombre de traîtres, pourvu qu'il reste au moins un général loyal de plus que de pannes.\n\nTrois décennies après 1982, la même mathématique resurgit loin de l'aéronautique. Les protocoles de consensus des chaînes de blocs, à commencer par la preuve de travail de Bitcoin, s'appuient directement sur le résultat de Lamport pour expliquer comment un réseau de machines qui ne se font pas confiance, sans autorité centrale, peut malgré tout s'accorder sur un seul registre partagé. Le problème est arrivé dans la finance par héritage, pas par invention : les généraux n'ont jamais quitté le champ de bataille, c'est le logiciel qui leur a demandé, en plus, de se mettre d'accord sur de l'argent.",
+  "citation": null,
+  "repere": {
+    "texte": "Sans signature infalsifiable, Lamport, Shostak et Pease démontrent qu'un accord fiable entre généraux n'est garanti que si les loyaux sont plus de trois fois plus nombreux que les traîtres. Avec des signatures infalsifiables, l'accord tient quel que soit le nombre de traîtres, pourvu qu'il reste au moins un général loyal de plus que de pannes.",
+    "source": "Lamport, Shostak, Pease, « The Byzantine Generals Problem », ACM Transactions on Programming Languages and Systems, vol. 4, n° 3, 1982",
+    "url": "https://doi.org/10.1145/357172.357176"
+  },
+  "carte": {
+    "punch": "Les avions résolvent depuis 1980 le problème qui fonde aussi la blockchain.",
+    "idee": "Le problème des généraux byzantins, posé en 1982 par Lamport, Shostak et Pease, demande comment des ordinateurs indépendants s'accordent sur une même décision si certains d'entre eux mentent. L'aéronautique s'en sert depuis 1980 ; les protocoles de blockchain l'ont repris trente ans plus tard.",
+    "source_courte": "Lamport, Shostak, Pease, 1982"
+  },
+  "sources": [
+    {
+      "type": "article",
+      "auteur": "Lamport, Leslie ; Shostak, Robert ; Pease, Marshall",
+      "titre": "The Byzantine Generals Problem",
+      "publication": "ACM Transactions on Programming Languages and Systems, vol. 4, n° 3",
+      "annee": 1982,
+      "url": "https://doi.org/10.1145/357172.357176",
+      "note": "Article fondateur qui formalise le problème, établit le seuil n > 3t sans signature et son dépassement avec signatures infalsifiables."
+    },
+    {
+      "type": "web",
+      "auteur": "Wikipédia (contributeurs)",
+      "titre": "Byzantine fault",
+      "publication": "Wikipedia",
+      "annee": null,
+      "url": "https://en.wikipedia.org/wiki/Byzantine_fault",
+      "note": "Détaille les premiers systèmes aéronautiques tolérants aux pannes byzantines (SIFT, FTMP, MMFCS, vers 1980, puis Boeing 777) et le lien établi plus tard avec les protocoles de blockchain."
+    }
+  ],
+  "pour_aller_plus_loin": [
+    {
+      "titre": "Wikipédia — Byzantine fault",
+      "url": "https://en.wikipedia.org/wiki/Byzantine_fault",
+      "note": "Pour la suite de l'histoire : PBFT (Castro et Liskov, 1999) et les usages ultérieurs en finance."
+    }
+  ],
+  "illustration": {
+    "prompt": "Plusieurs petits triangles pleins identiques disposés en cercle, pointes tournées vers un même centre vide, l'un des triangles étant d'une encre différente des autres pour trancher avec l'ensemble. Aplats saturés, encre vert bouteille pour la majorité, encre rouge brique pour le triangle isolé, papier crème, léger hors-repérage. Aucun symbole alphabétique, aucune figure humaine.",
+    "alt": "Des triangles identiques disposés en cercle autour d'un centre vide, un seul d'une couleur différente",
+    "url": null,
+    "statut": "a_generer"
+  },
+  "quiz": {
+    "question": "Sans signatures infalsifiables, à partir de quelle proportion de traîtres l'accord entre généraux byzantins devient-il impossible à garantir ?",
+    "choix": [
+      "Dès qu'il y a un seul traître, quel que soit le nombre total de généraux",
+      "À partir d'un tiers des généraux, s'ils ne disposent pas de signatures infalsifiables",
+      "Seulement si les traîtres sont majoritaires, au-delà de la moitié",
+      "Jamais, l'accord reste garanti quel que soit le nombre de traîtres"
+    ],
+    "bonne_reponse": 1,
+    "explication": "Lamport, Shostak et Pease démontrent qu'en l'absence de signatures infalsifiables, l'accord n'est garanti que si les généraux loyaux sont plus de trois fois plus nombreux que les traîtres : dès qu'un tiers des participants trahissent, aucun protocole ne peut garantir l'accord. Un seul traître ne suffit pas à bloquer l'accord, la majorité n'est pas le bon seuil, et des signatures infalsifiables changent justement cette règle.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": [],
+  "statut": "brouillon",
+  "date_publication_prevue": null,
+  "validation": { "decide_par": null, "decide_le": null, "historique": [] },
+  "controle": null,
+  "controle_juridique": null,
+  "meta": { "genere_le": "2026-12-01", "genere_par": "claude-code", "version": 1 }
+}

@@ -1,0 +1,84 @@
+{
+  "id": "inf-p-contre-np-le-probleme-a-un-million-de-dollars",
+  "slug": "p-contre-np-le-probleme-a-un-million-de-dollars",
+  "titre": "P contre NP, le problème à un million de dollars qui résiste depuis 1971",
+  "accroche": "Résoudre ce problème rapporte un million de dollars depuis l'an 2000. Personne n'a encore prouvé si P et NP sont la même chose, ou non.",
+  "discipline": "informatique",
+  "theme": null,
+  "theme_ordre": null,
+  "niveau": "intermediaire",
+  "duree_lecture_min": 3,
+  "contenu_vulgarise": "Parmi les sept problèmes du prix du millénaire, annoncés le 24 mai 2000 au Collège de France, à Paris, six restent sans solution aujourd'hui. L'un d'eux ne demande aucune notion mathématique avancée pour être posé : peut-on toujours résoudre aussi vite qu'on peut vérifier, ou la vérification est-elle, par nature, plus facile que la découverte ?\n\n## Un million de dollars pour une question simple à poser\n\nP désigne la classe des problèmes qu'un ordinateur résout en un temps raisonnable, qui croît modérément avec la taille du problème. NP désigne la classe des problèmes dont une solution proposée se vérifie en un temps raisonnable, même si personne ne sait comment la trouver rapidement. Une grille de sudoku géante illustre l'écart : la résoudre depuis rien peut prendre un temps considérable, mais vérifier qu'une grille remplie est correcte prend quelques secondes.\n\nLe mathématicien Stephen Cook, à l'université de Toronto, formalise la question en 1971, dans un article intitulé « The Complexity of Theorem Proving Procedures », présenté au troisième symposium annuel de l'ACM sur la théorie du calcul. Il y montre que le problème de satisfiabilité booléenne, SAT, est « NP-complet » : tout problème de NP peut s'y ramener en temps raisonnable, si bien qu'un algorithme rapide pour SAT en donnerait un pour chacun des problèmes de NP, et confondrait du même coup P et NP. Le mathématicien soviétique Leonid Levin aboutit, indépendamment, au même résultat formel en 1973.\n\n## Ce qu'une réponse changerait, et ce qu'elle ne dirait pas\n\nLa plupart des chercheurs pensent que P et NP sont deux classes distinctes, mais une intuition partagée n'est pas une preuve, et aucune des deux réponses n'a été démontrée en plus d'un demi-siècle. Si P égalait NP, nombre de problèmes aujourd'hui considérés comme difficiles en pratique, la planification, la logistique, certains fondements de la cryptographie, deviendraient en principe aussi faciles à résoudre qu'à vérifier.\n\n« En principe » compte ici autant que le résultat lui-même : une preuve que P égale NP pourrait établir qu'un algorithme rapide existe sans révéler comment le construire, ou en produire un si lent en pratique, malgré sa croissance modérée en théorie, qu'il ne changerait rien d'utile. Ce qu'un demi-siècle sans réponse révèle surtout, c'est combien on ignore encore des limites réelles du calcul, bien davantage qu'une course au million de dollars promis par l'institut Clay.",
+  "citation": null,
+  "repere": {
+    "texte": "Les sept problèmes du prix du millénaire, dont P contre NP, sont annoncés le 24 mai 2000 au Collège de France, à Paris, avec une récompense d'un million de dollars pour la résolution de chacun. Vingt-six ans plus tard, un seul a été résolu : la conjecture de Poincaré, démontrée par Grigori Perelman, qui a refusé le prix en 2010.",
+    "source": "Clay Mathematics Institute, cité par Wikipédia, « Millennium Prize Problems »",
+    "url": "https://en.wikipedia.org/wiki/Millennium_Prize_Problems"
+  },
+  "carte": {
+    "punch": "Un problème d'informatique vaut un million de dollars depuis l'an 2000, et personne ne l'a résolu.",
+    "idee": "P contre NP demande si tout problème dont la solution se vérifie vite peut aussi se résoudre vite. Posé par Stephen Cook en 1971, il fait partie des sept problèmes du prix du millénaire annoncés à Paris en 2000. Un seul de ces sept problèmes a été résolu depuis.",
+    "source_courte": "Clay Mathematics Institute"
+  },
+  "sources": [
+    {
+      "type": "article",
+      "auteur": "Cook, Stephen A.",
+      "titre": "The Complexity of Theorem Proving Procedures",
+      "publication": "Proceedings of the Third Annual ACM Symposium on Theory of Computing (STOC 1971)",
+      "annee": 1971,
+      "url": "https://doi.org/10.1145/800157.805047",
+      "note": "Article fondateur qui formalise la notion de NP-complétude et montre que SAT est NP-complet, posant par là même la question P contre NP."
+    },
+    {
+      "type": "web",
+      "auteur": "Wikipédia (contributeurs)",
+      "titre": "P versus NP problem",
+      "publication": "Wikipedia",
+      "annee": null,
+      "url": "https://en.wikipedia.org/wiki/P_versus_NP_problem",
+      "note": "Énoncé du problème, rôle de Cook (1971) et de Levin (1973, indépendamment), statut actuel (non résolu, majorité des chercheurs pour P différent de NP)."
+    },
+    {
+      "type": "web",
+      "auteur": "Wikipédia (contributeurs)",
+      "titre": "Millennium Prize Problems",
+      "publication": "Wikipedia",
+      "annee": null,
+      "url": "https://en.wikipedia.org/wiki/Millennium_Prize_Problems",
+      "note": "Date et lieu de l'annonce (24 mai 2000, Collège de France), montant du prix, et statut de la conjecture de Poincaré, seul problème résolu à ce jour (Perelman, 2010)."
+    }
+  ],
+  "pour_aller_plus_loin": [
+    {
+      "titre": "Wikipédia — P versus NP problem",
+      "url": "https://en.wikipedia.org/wiki/P_versus_NP_problem",
+      "note": "Pour l'énoncé complet et les tentatives de démonstration recensées depuis 1971."
+    }
+  ],
+  "illustration": {
+    "prompt": "Deux formes géométriques simples et de taille égale, un cercle plein et un carré plein, reliées par une flèche épaisse à double sens qui les traverse sans les toucher. Aplats saturés, encre safran pour le cercle, encre encre bleu nuit pour le carré, papier crème, léger hors-repérage. Aucun symbole alphabétique, aucune figure humaine.",
+    "alt": "Un cercle et un carré de même taille reliés par une flèche épaisse à double sens",
+    "url": null,
+    "statut": "a_generer"
+  },
+  "quiz": {
+    "question": "Pourquoi le problème P contre NP est-il si central en informatique théorique ?",
+    "choix": [
+      "Parce qu'il a été posé par David Hilbert en 1900 parmi ses vingt-trois problèmes",
+      "Parce qu'une réponse mettrait immédiatement fin à toute forme de cryptographie",
+      "Parce que sa résolution prouverait que les ordinateurs quantiques sont plus rapides que les ordinateurs classiques",
+      "Parce qu'il demande si tout problème dont la solution se vérifie rapidement peut aussi se résoudre rapidement"
+    ],
+    "bonne_reponse": 3,
+    "explication": "P contre NP demande si la classe des problèmes vérifiables rapidement, NP, coïncide avec celle des problèmes résolubles rapidement, P. Il n'a aucun lien formel avec les problèmes de Hilbert (1900), ni avec l'informatique quantique, et une preuve ne dirait rien, à elle seule, de l'efficacité pratique d'un futur algorithme ni du sort de la cryptographie.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": [],
+  "statut": "brouillon",
+  "date_publication_prevue": null,
+  "validation": { "decide_par": null, "decide_le": null, "historique": [] },
+  "controle": null,
+  "controle_juridique": null,
+  "meta": { "genere_le": "2026-12-01", "genere_par": "claude-code", "version": 1 }
+}

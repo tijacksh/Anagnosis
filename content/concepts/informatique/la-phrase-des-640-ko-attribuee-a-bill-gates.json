@@ -1,0 +1,76 @@
+{
+  "id": "inf-la-phrase-des-640-ko-attribuee-a-bill-gates",
+  "slug": "la-phrase-des-640-ko-attribuee-a-bill-gates",
+  "titre": "La phrase des 640 Ko que Bill Gates n'a jamais prononcée",
+  "accroche": "Elle circule depuis quarante ans dans toutes les discussions sur l'informatique. Personne n'a jamais retrouvé où Bill Gates l'aurait dite.",
+  "discipline": "informatique",
+  "theme": null,
+  "theme_ordre": null,
+  "niveau": "introductif",
+  "duree_lecture_min": 3,
+  "contenu_vulgarise": "« 640 Ko devraient suffire à n'importe qui. » La phrase revient dans presque toute discussion sur les limites de l'informatique personnelle, attribuée à Bill Gates en 1981, l'année de sortie du premier PC IBM. Elle illustrerait l'aveuglement d'un industriel incapable d'imaginer l'avenir de sa propre invention.\n\nPersonne, pourtant, n'a jamais produit la source de cette phrase.\n\n## Une citation sans origine\n\nLa chercheuse en généalogie des citations Garson O'Toole, qui tient le site Quote Investigator, a remonté la piste aussi loin qu'elle va. La trace écrite la plus ancienne date du 29 avril 1985, dans une chronique d'InfoWorld signée James Fawcette. Elle cite, sans indiquer de source, « William Gates, président de Microsoft » : « Quand nous avons fixé la limite supérieure de PC-DOS à 640 Ko, nous pensions que personne n'en aurait jamais besoin de plus. » Le texte diffère déjà de la formule devenue célèbre, et aucune trace contemporaine de 1981 ne porte la phrase courte.\n\nEn janvier 1996, un lecteur demande directement à Bill Gates, dans sa chronique syndiquée, s'il a bien dit en 1981 que 640 Ko suffiraient à tout le monde. Sa réponse : « J'ai dit des choses stupides et des choses fausses, mais pas celle-là. » Le chercheur en lexicographie Fred Shapiro, qui a retrouvé la trace de 1985, penche lui aussi pour une citation apocryphe.\n\n## Une limite qui n'était pas de Microsoft\n\nLa limite elle-même n'a jamais dépendu d'une décision de Bill Gates. Le processeur 8088 du premier PC IBM adresse la mémoire sur 20 bits, soit un espace total de 1 Mo. Les ingénieurs d'IBM en réservent 384 Ko au système : mémoire vidéo, puces de ROM du BIOS, extensions des cartes d'entrée-sortie. Les 640 Ko restants vont aux programmes. Tim Paterson, l'auteur du système 86-DOS devenu MS-DOS, l'a dit sans détour : cette limite « n'avait rien à voir avec DOS ». Elle était fixée dans le matériel d'IBM avant que Microsoft n'écrive une ligne de code pour la machine.\n\nLa phrase survit parce qu'elle raconte une bonne histoire : un géant de l'informatique pris en flagrant délit de myopie. L'histoire vérifiable est moins flatteuse à raconter, et plus intéressante à comprendre : un compromis d'ingénierie que personne ne pensait durable a survécu bien plus longtemps que la puce qui le justifiait. Il a fallu plus d'une décennie de contournements, mémoire étendue commutée par banques, mode protégé du processeur 80286, avant que les puces 32 bits ne fassent disparaître la question.",
+  "citation": {
+    "texte": "J'ai dit des choses stupides et des choses fausses, mais pas celle-là.",
+    "auteur": "Bill Gates",
+    "source": "Chronique syndiquée, 22 janvier 1996, répondant à une question sur la phrase des 640 Ko (citée par Quote Investigator)",
+    "url": "https://quoteinvestigator.com/2011/09/08/640k-enough/"
+  },
+  "repere": null,
+  "carte": {
+    "punch": "Personne n'a jamais retrouvé la phrase où Bill Gates annonce que 640 Ko suffiraient à tout le monde.",
+    "idee": "La citation attribuée à Bill Gates en 1981 n'a aucune trace écrite avant 1985, et il l'a lui-même démentie en 1996. La vraie limite de 640 Ko vient du découpage mémoire imposé par IBM sur le premier PC, pas d'un manque d'imagination de Microsoft.",
+    "source_courte": "Quote Investigator, 2011"
+  },
+  "sources": [
+    {
+      "type": "web",
+      "auteur": "O'Toole, Garson",
+      "titre": "Quote Origin: Computer Memory: 640K Ought to be Enough for Anyone",
+      "publication": "Quote Investigator",
+      "annee": 2011,
+      "url": "https://quoteinvestigator.com/2011/09/08/640k-enough/",
+      "note": "Remonte la trace écrite la plus ancienne (InfoWorld, 29 avril 1985, formulation différente et non sourcée) et cite le démenti de Bill Gates du 22 janvier 1996."
+    },
+    {
+      "type": "web",
+      "auteur": "Wikipédia (contributeurs)",
+      "titre": "Conventional memory",
+      "publication": "Wikipedia",
+      "annee": null,
+      "url": "https://en.wikipedia.org/wiki/Conventional_memory",
+      "note": "Décrit le découpage de l'espace d'adressage du 8088 par IBM (640 Ko de RAM, 384 Ko réservés au système) et cite Tim Paterson selon qui la limite n'avait rien à voir avec DOS."
+    }
+  ],
+  "pour_aller_plus_loin": [
+    {
+      "titre": "Wikipédia — Conventional memory (détail du découpage mémoire des premiers PC IBM)",
+      "url": "https://en.wikipedia.org/wiki/Conventional_memory",
+      "note": "Pour le détail technique de la limite des 640 Ko et de ses contournements (mémoire étendue, mode protégé)."
+    }
+  ],
+  "illustration": {
+    "prompt": "Un grand rectangle plein divisé par une ligne verticale franche en deux zones inégales : une large zone à gauche (environ les deux tiers), une étroite bande à droite composée de petits rectangles empilés et serrés. Aplats contrastés, encre indigo et encre crème, papier blanc cassé, léger hors-repérage sur l'indigo. Aucun symbole alphabétique, aucune figure humaine.",
+    "alt": "Un rectangle divisé par une ligne verticale en une grande zone et une bande étroite faite de petits blocs serrés",
+    "url": null,
+    "statut": "a_generer"
+  },
+  "quiz": {
+    "question": "Pourquoi la limite de 640 Ko des premiers PC IBM n'est-elle pas due à une phrase de Bill Gates ?",
+    "choix": [
+      "Parce que la limite ne concernait que les disques durs, pas la mémoire vive",
+      "Parce que Bill Gates n'a rejoint Microsoft qu'après la sortie du PC IBM en 1981",
+      "Parce qu'elle vient du découpage mémoire imposé par IBM sur le 8088, pas d'une décision de Microsoft",
+      "Parce que les PC de 1981 dépassaient déjà largement 1 Mo de mémoire vive"
+    ],
+    "bonne_reponse": 2,
+    "explication": "Le processeur 8088 adresse 1 Mo de mémoire ; IBM en réserve 384 Ko au système (vidéo, ROM) et laisse 640 Ko aux programmes, un découpage matériel décidé avant que Microsoft n'écrive le moindre code pour la machine. Bill Gates dirigeait déjà Microsoft en 1981, la limite portait sur la mémoire vive, et les PC de l'époque ne dépassaient pas 1 Mo.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": [],
+  "statut": "brouillon",
+  "date_publication_prevue": null,
+  "validation": { "decide_par": null, "decide_le": null, "historique": [] },
+  "controle": null,
+  "controle_juridique": null,
+  "meta": { "genere_le": "2026-12-01", "genere_par": "claude-code", "version": 1 }
+}

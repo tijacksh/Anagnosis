@@ -1,0 +1,43 @@
+{
+ "id": "inf-p-contre-np-le-probleme-a-un-million-de-dollars",
+ "slug": "p-contre-np-le-probleme-a-un-million-de-dollars",
+ "langue": "en",
+ "empreinte_fr": "99ae22f3e80907bc",
+ "traduit_le": "2026-12-01",
+ "moteur": "claude-code",
+ "relu": false,
+ "drapeaux": [],
+ "titre": "P versus NP, the Million-Dollar Problem That Has Resisted Since 1971",
+ "accroche": "Solving this problem has paid a million dollars since the year 2000. Nobody has yet proven whether P and NP are the same thing, or not.",
+ "contenu_vulgarise": "Among the seven Millennium Prize Problems, announced on May 24, 2000, at the Collège de France, in Paris, six remain unsolved today. One of them requires no advanced mathematics to state: can every problem be solved as fast as it can be checked, or is checking, by its very nature, easier than discovery?\n\n## A million dollars for a simple question\n\nP denotes the class of problems a computer solves in a reasonable amount of time, one that grows modestly with the size of the problem. NP denotes the class of problems whose proposed solution can be checked in a reasonable amount of time, even if nobody knows how to find it quickly. A giant sudoku grid illustrates the gap: solving it from scratch may take a very long time, but checking that a filled-in grid is correct takes only seconds.\n\nMathematician Stephen Cook, at the University of Toronto, formalized the question in 1971, in a paper titled “The Complexity of Theorem Proving Procedures,” presented at the third annual ACM Symposium on Theory of Computing. In it, he shows that the Boolean satisfiability problem, SAT, is “NP-complete”: every problem in NP can be reduced to it in reasonable time, so a fast algorithm for SAT would yield one for every problem in NP, and would at a stroke collapse P and NP into the same class. Soviet mathematician Leonid Levin reached, independently, the same formal result in 1973.\n\n## What an answer would change, and what it wouldn't say\n\nMost researchers believe P and NP are two distinct classes, but a shared intuition is not a proof, and neither answer has been demonstrated in over half a century. If P equaled NP, many problems considered difficult in practice today, scheduling, logistics, some foundations of cryptography, would in principle become as easy to solve as to check.\n\n“In principle” matters here as much as the result itself: a proof that P equals NP could establish that a fast algorithm exists without revealing how to build one, or could produce one so slow in practice, despite its modest growth in theory, that it would change nothing useful. What half a century without an answer mostly reveals is how much remains unknown about the real limits of computation, far more than a race for the million dollars offered by the Clay Institute.",
+ "repere": {
+  "texte": "The seven Millennium Prize Problems, including P versus NP, were announced on May 24, 2000, at the Collège de France, in Paris, with a one-million-dollar reward for solving each one. Twenty-six years later, only one has been solved: the Poincaré conjecture, proven by Grigori Perelman, who declined the prize in 2010.",
+  "source": "Clay Mathematics Institute, as cited by Wikipedia, “Millennium Prize Problems”",
+  "url": "https://en.wikipedia.org/wiki/Millennium_Prize_Problems"
+ },
+ "carte": {
+  "punch": "A computer science problem has been worth a million dollars since the year 2000, and nobody has solved it.",
+  "idee": "P versus NP asks whether every problem whose solution can be checked quickly can also be solved quickly. Posed by Stephen Cook in 1971, it is one of the seven Millennium Prize Problems announced in Paris in 2000. Only one of those seven has been solved since.",
+  "source_courte": "Clay Mathematics Institute"
+ },
+ "pour_aller_plus_loin": [
+  {
+   "titre": "Wikipedia — P versus NP problem",
+   "url": "https://en.wikipedia.org/wiki/P_versus_NP_problem",
+   "note": "For the full statement and the attempted proofs recorded since 1971."
+  }
+ ],
+ "quiz": {
+  "question": "Why is the P versus NP problem so central to theoretical computer science?",
+  "choix": [
+   "Because it was posed by David Hilbert in 1900 among his twenty-three problems",
+   "Because an answer would immediately end every form of cryptography",
+   "Because solving it would prove that quantum computers are faster than classical ones",
+   "Because it asks whether every problem whose solution checks quickly can also be solved quickly"
+  ],
+  "bonne_reponse": 3,
+  "explication": "P versus NP asks whether the class of quickly checkable problems, NP, coincides with the class of quickly solvable problems, P. It has no formal link to Hilbert's problems (1900), nor to quantum computing, and a proof would say nothing, by itself, about the practical efficiency of a future algorithm or the fate of cryptography.",
+  "statut": "valide"
+ },
+ "quiz_supplementaire": []
+}
