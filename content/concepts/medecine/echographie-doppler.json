@@ -8,7 +8,7 @@
   "theme_ordre": 6,
   "niveau": "introductif",
   "duree_lecture_min": 3,
-  "contenu_vulgarise": "Il y a une chose qu'une image d'échographie ordinaire ne montre pas : le mouvement. Elle donne des formes, des densités, des contours. Elle ne dit pas si le sang circule, dans quel sens, ni à quelle vitesse.\n\nC'est exactement ce que l'effet Doppler permet de récupérer.\n\n## Le principe\n\nLa sonde envoie un faisceau d'ultrasons dans les tissus. L'essentiel se réfléchit sur des structures immobiles et revient à la fréquence de départ. Mais les globules rouges, eux, se déplacent : l'onde qu'ils renvoient revient décalée, vers le haut s'ils s'approchent de la sonde, vers le bas s'ils s'en éloignent.\n\nL'appareil compare la fréquence émise et la fréquence reçue. L'écart donne une vitesse, son signe donne un sens. Le son rauque et battant qu'on entend en consultation est précisément cette différence de fréquences, ramenée dans le domaine audible.\n\n## Une découverte qui n'a pas commencé par le sang\n\nL'histoire est souvent racontée à l'envers. Shigeo Satomura, à l'université d'Osaka, publie ses premiers travaux en 1956 en japonais, puis en 1957 en anglais. Sa cible n'est pas la circulation sanguine : ce sont les mouvements du muscle cardiaque lui-même. Le tout premier appareil Doppler médical est donc, techniquement, un appareil de Doppler tissulaire.\n\nLe sang vient ensuite. En 1959, Satomura publie l'étude des flux dans les artères périphériques et met au point, avec Ziro Kaneko, le premier débitmètre Doppler, commercialisé la même année. Il meurt en 1960, l'année suivante, sans voir ce que son principe allait devenir.\n\n## Ce qu'on en fait aujourd'hui\n\nLe Doppler couleur superpose à l'image anatomique une cartographie des vitesses : rouge pour ce qui vient vers la sonde, bleu pour ce qui s'en éloigne. Ces couleurs ne représentent ni la température, ni l'oxygénation, ni la nature du vaisseau, uniquement un sens de circulation par rapport à la sonde. Une même artère change de couleur si l'opérateur retourne sa sonde.\n\nLe reste suit : un rétrécissement artériel accélère localement le flux, et l'accélération se lit directement ; une valve cardiaque qui fuit renvoie un flux à contresens ; le Doppler obstétrical suit la circulation dans le cordon ombilical.\n\nUne conséquence pratique déroute souvent les patients. La mesure dépend de l'angle : un flux strictement perpendiculaire au faisceau ne produit aucun décalage et devient invisible. D'où les positions inconfortables que l'opérateur impose à la sonde, il ne cherche pas la plus belle image, il cherche le bon angle.",
+  "contenu_vulgarise": "Il y a une chose qu'une image d'échographie ordinaire ne montre pas : le mouvement. Elle donne des formes, des densités, des contours. Elle ne dit pas si le sang circule, dans quel sens, ni à quelle vitesse.\n\nC'est exactement ce que l'effet Doppler permet de récupérer.\n\n## Le principe\n\nLa sonde envoie un faisceau d'ultrasons dans les tissus. L'essentiel se réfléchit sur des structures immobiles et revient à la fréquence de départ. Mais les globules rouges, eux, se déplacent : l'onde qu'ils renvoient revient décalée, vers le haut s'ils s'approchent de la sonde, vers le bas s'ils s'en éloignent.\n\nL'appareil compare la fréquence émise et la fréquence reçue. L'écart donne une vitesse, son signe donne un sens. Le son rauque et battant qu'on entend en consultation est précisément cette différence de fréquences, ramenée dans le domaine audible.\n\n## Une découverte qui n'a pas commencé par le sang\n\nL'histoire est souvent racontée à l'envers. Shigeo Satomura, à l'université d'Osaka, publie ses premiers travaux en 1956 en japonais, puis en 1957 en anglais. Sa cible n'est pas la circulation sanguine : ce sont les mouvements du muscle cardiaque lui-même. Le tout premier appareil Doppler médical est donc, techniquement, un appareil de Doppler tissulaire.\n\nLe sang vient ensuite. En 1959, Satomura publie l'étude des flux dans les artères périphériques : avec le neurologue Ziro Kaneko, il montre que le signal Doppler des artères et des veines s'enregistre à travers la peau, grâce à un débitmètre Doppler de leur conception. Il meurt en 1960, l'année suivante, sans voir ce que son principe allait devenir.\n\n## Ce qu'on en fait aujourd'hui\n\nLe Doppler couleur superpose à l'image anatomique une cartographie des vitesses : rouge pour ce qui vient vers la sonde, bleu pour ce qui s'en éloigne. Ces couleurs ne représentent ni la température, ni l'oxygénation, ni la nature du vaisseau, uniquement un sens de circulation par rapport à la sonde. Une même artère change de couleur si l'opérateur retourne sa sonde.\n\nLe reste suit : un rétrécissement artériel accélère localement le flux, et l'accélération se lit directement ; une valve cardiaque qui fuit renvoie un flux à contresens ; le Doppler obstétrical suit la circulation dans le cordon ombilical.\n\nUne conséquence pratique déroute souvent les patients. La mesure dépend de l'angle : un flux strictement perpendiculaire au faisceau ne produit aucun décalage et devient invisible. D'où les positions inconfortables que l'opérateur impose à la sonde, il ne cherche pas la plus belle image, il cherche le bon angle.",
   "citation": null,
   "repere": {
     "texte": "Le premier appareil Doppler médical, publié en 1956, ne mesurait pas le sang mais les mouvements du muscle cardiaque. La première étude de flux sanguin date de 1959.",
@@ -65,7 +65,7 @@
     ],
     "bonne_reponse": 1,
     "explication": "Le code couleur ne traduit qu'un sens de circulation par rapport à la sonde, déduit du signe du décalage Doppler. Une même artère apparaît rouge ou bleue selon l'orientation de la sonde. Ni l'oxygénation, ni la nature du vaisseau, ni la température n'entrent en jeu.",
-    "statut": "en_retouche"
+    "statut": "valide"
   },
   "quiz_supplementaire": [
     {
@@ -77,7 +77,7 @@
         "Les fuites observées au niveau des valves cardiaques"
       ],
       "bonne_reponse": 1,
-      "explication": "L'appareil de Satomura, publié en 1956, était techniquement un appareil de Doppler tissulaire : il mesurait le mouvement du muscle cardiaque. L'étude des flux dans les artères périphériques et le premier débitmètre datent de 1959."
+      "explication": "L'appareil de Satomura, publié en 1956, était techniquement un appareil de Doppler tissulaire : il mesurait le mouvement du muscle cardiaque. L'étude des flux dans les artères périphériques, à travers la peau, date de 1959."
     },
     {
       "question": "Pourquoi un flux strictement perpendiculaire au faisceau devient-il invisible ?",
@@ -102,11 +102,11 @@
       "explication": "Ce que l'on entend est la différence entre la fréquence émise et celle que renvoient les globules rouges, transposée dans le domaine audible. L'écart donne une vitesse, son signe donne un sens de circulation."
     }
   ],
-  "statut": "en_retouche",
+  "statut": "valide",
   "date_publication_prevue": null,
   "validation": {
-    "decide_par": "routine-controler",
-    "decide_le": "2026-11-30T21:15:50.784Z",
+    "decide_par": "routine-reparation",
+    "decide_le": "2026-12-01T05:05:32.850Z",
     "historique": [
       {
         "action": "valider",
@@ -131,6 +131,14 @@
         "par": "routine-controler",
         "le": "2026-11-30T21:15:50.784Z",
         "note": "Contrôle : commercialisation en 1959 non sourcée"
+      },
+      {
+        "action": "valider",
+        "de": "en_retouche",
+        "vers": "valide",
+        "par": "routine-reparation",
+        "le": "2026-12-01T05:05:32.850Z",
+        "note": "Rouvert : article Cardiovascular Ultrasound 2015 (texte intégral via Europe PMC, le site de l'éditeur bloque les robots). Retiré « commercialisé la même année » (non soutenu) : la source dit seulement que Satomura et Kaneko ont construit un débitmètre Doppler et enregistré les signaux artériels et veineux à travers la peau (1959). Dates 1956/1957 cœur, mort en 1960 confirmées. Quiz supplémentaire aligné. Page ob-ultrasound.net (403) et PDF Hoskins non rouverts : leurs affirmations ne sont plus utilisées par le texte."
       }
     ]
   },
