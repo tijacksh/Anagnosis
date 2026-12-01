@@ -62,8 +62,23 @@
   "quiz_supplementaire": [],
   "statut": "brouillon",
   "date_publication_prevue": null,
-  "validation": { "decide_par": null, "decide_le": null, "historique": [] },
-  "controle": null,
+  "validation": {
+    "decide_par": null,
+    "decide_le": null,
+    "historique": []
+  },
+  "controle": {
+    "fait_le": "2026-12-01",
+    "verdict": "ok",
+    "empreinte": "14b493b77efd63f4",
+    "notes": [
+      "Sources rouvertes : Stanford Encyclopedia of Philosophy confirme le jeu de l'imitation original (homme/femme/interrogateur), la prédiction des 70% après cinq minutes à l'horizon de cinquante ans, et l'objection du Blockhead de Ned Block (« all of the intelligence of a toaster »). Wikipedia « Turing test » confirme le titre exact de l'article (« Computing Machinery and Intelligence », 1950) et le dispositif à trois joueurs (interrogateur C, homme A qui cherche à tromper, femme B qui aide). Carte, repère et quiz conformes."
+    ]
+  },
   "controle_juridique": null,
-  "meta": { "genere_le": "2026-12-01", "genere_par": "claude-code", "version": 1 }
+  "meta": {
+    "genere_le": "2026-12-01",
+    "genere_par": "claude-code",
+    "version": 1
+  }
 }
