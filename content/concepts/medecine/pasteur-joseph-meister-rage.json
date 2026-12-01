@@ -57,7 +57,7 @@
     ],
     "bonne_reponse": 2,
     "explication": "Pasteur n'est pas médecin et n'a pas le droit de pratiquer lui-même l'injection : il redoute, en l'absence d'essai humain préalable, les conséquences d'un échec sur un enfant, et confie le geste au docteur Grancher. Aucune interdiction gouvernementale, aucun doute sur la transmission inter-espèces et aucun refus de Joseph Meister n'expliquent cette hésitation.",
-    "statut": "valide"
+    "statut": "en_retouche"
   },
   "quiz_supplementaire": [
     {
@@ -94,11 +94,11 @@
       "explication": "Le traitement fonctionne à nouveau sur ce berger de quinze ans, mordu en protégeant d'autres bergers, et Pasteur présente cette fois ses résultats à l'Académie des sciences."
     }
   ],
-  "statut": "valide",
+  "statut": "en_retouche",
   "date_publication_prevue": null,
   "validation": {
-    "decide_par": "routine-relecture",
-    "decide_le": "2026-08-05T14:20:58.291Z",
+    "decide_par": "routine-controle",
+    "decide_le": "2026-12-01T04:18:12.445Z",
     "historique": [
       {
         "action": "valider",
@@ -107,15 +107,25 @@
         "par": "routine-relecture",
         "le": "2026-08-05T14:20:58.291Z",
         "note": "Source Institut Pasteur rouverte : confirme mot pour mot 13 injections en 10 jours à partir du 6 juillet 1885, rôle de Grancher, et le cas Jupille (15 ans, berger, protégeant 6 autres bergers, morsure sept. 1885). PNAS (Rappuoli) inaccessible en direct (403 sur pnas.org, proxy translate, ResearchGate, PMC — bot-protection sur les 4 tentatives) mais source secondaire seulement ; toutes les affirmations chiffrées de la fiche sont déjà couvertes par la source Institut Pasteur elle-même vérifiée en détail. Repère, carte et quiz conformes au texte."
+      },
+      {
+        "action": "retoucher",
+        "de": "valide",
+        "vers": "en_retouche",
+        "par": "routine-controle",
+        "le": "2026-12-01T04:18:12.445Z",
+        "note": "Le cadrage central de la fiche (accroche : « un traitement qu'il n'avait jamais osé essayer sur un être humain » ; corps : Pasteur cède face à Meister, 6 juillet 1885 présenté comme le premier essai humain) est contredit par les propres cahiers de laboratoire de Pasteur, analysés par Gerald Geison (The Private Science of Louis Pasteur, 1995) et rapportés indépendamment par en.wikipedia.org/wiki/Louis_Pasteur et fr.wikipedia.org/wiki/Louis_Pasteur (rouverts ce jour) : Pasteur avait déjà traité deux patients avant Meister — un sexagénaire nommé Girard, inoculé le 5 mai 1885 (diagnostic douteux), et une fillette de 11 ans, Julie-Antoinette Poughon, inoculée après le 22 juin 1885 et morte le lendemain, probablement de la rage déclarée. Le repère (« première vaccination antirabique réussie ») reste défendable si on exclut ces deux cas (diagnostic douteux pour l'un, échec pour l'autre), mais l'accroche et le corps affirment une absence totale d'essai humain antérieur, ce qui est faux et occulte un pan connu et significatif de l'histoire (dissimulation initiale par Pasteur lui-même). Par ailleurs, fr.wikipedia.org/wiki/Jean-Baptiste_Jupille (rouvert) donne la morsure de Jupille en octobre 1885 et non en septembre 1885 comme l'écrit la fiche (première injection le 20 octobre 1885). À revoir : reformuler l'accroche et le passage correspondant du corps pour ne plus affirmer que Meister est le premier essai humain absolu, et corriger septembre en octobre pour Jupille."
       }
     ]
   },
   "controle": {
-    "fait_le": "2026-08-04",
-    "verdict": "ok",
-    "empreinte": "c4533b5825c26936",
+    "fait_le": "2026-12-01",
+    "verdict": "a_revoir",
+    "empreinte": "10b8e8d709be8fcc",
     "notes": [
-      "Sources rouvertes : Institut Pasteur, PNAS (Rappuoli 2014). Dates, noms et chiffres confirmés (6-16 juillet 1885, 13 inoculations, Grancher, Jupille). Repère, carte et quiz conformes."
+      "Sources Institut Pasteur (pasteur.fr) et PNAS (Rappuoli 2014) inaccessibles depuis cet environnement (hôtes refusés par la politique réseau). Recoupement indépendant via en.wikipedia.org/wiki/Louis_Pasteur et fr.wikipedia.org/wiki/Louis_Pasteur : les dates, le rôle de Grancher (injections pratiquées sous sa responsabilité, Pasteur n'ayant pas le droit de piquer lui-même) et le nombre d'inoculations (13 sur 10 jours, 6-16 juillet) sont conformes.",
+      "À REVOIR (sens) : le cadrage de l'accroche et du corps — Meister présenté comme le tout premier essai humain, Pasteur n'ayant « jamais osé » avant lui — est contredit par les cahiers de laboratoire de Pasteur (Geison, 1995), rapportés par en.wikipedia.org/wiki/Louis_Pasteur et fr.wikipedia.org/wiki/Louis_Pasteur : deux patients traités avant Meister (Girard, 5 mai 1885, diagnostic douteux ; Julie-Antoinette Poughon, 11 ans, inoculée après le 22 juin 1885, morte le lendemain probablement de la rage). Le repère reste défendable (« vaccination RÉUSSIE ») mais pas l'accroche. Fiche passée en_retouche.",
+      "À REVOIR (chiffre) : fr.wikipedia.org/wiki/Jean-Baptiste_Jupille confirme la morsure et le début du traitement en octobre 1885 (première injection le 20 octobre), pas en septembre 1885 comme l'écrit la fiche."
     ]
   },
   "meta": {

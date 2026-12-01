@@ -90,7 +90,7 @@
     ],
     "bonne_reponse": 2,
     "explication": "Rien n'indique que Freed ait touché plus d'argent que ses collègues, et la payola n'était pas encore un délit fédéral distinct avant les auditions de 1959. C'est son refus de signer la déclaration de dédouanement, quand la plupart des animateurs la signaient, qui a entraîné son licenciement : aucune enquête journalistique n'est à l'origine de l'affaire.",
-    "statut": "valide"
+    "statut": "en_retouche"
   },
   "quiz_supplementaire": [
     {
@@ -127,11 +127,11 @@
       "explication": "Le texte précise que Freed était déjà accusé de favoriser le « mélange des races » sur scène, en programmant des artistes noirs devant des publics mixtes, avant même le scandale de la payola."
     }
   ],
-  "statut": "valide",
+  "statut": "en_retouche",
   "date_publication_prevue": null,
   "validation": {
-    "decide_par": "routine-reparation",
-    "decide_le": "2026-09-21T07:23:56.384Z",
+    "decide_par": "routine-controle",
+    "decide_le": "2026-12-01T04:18:12.683Z",
     "historique": [
       {
         "action": "valider",
@@ -140,17 +140,24 @@
         "par": "routine-reparation",
         "le": "2026-09-21T07:23:56.384Z",
         "note": "Sources rouvertes : en.wikipedia.org/wiki/Payola (wikitext brut) et en.wikipedia.org/wiki/Oren_Harris. Le point signalé par le contrôle est confirmé fondé : aucune source ne dit la payola « née dans la foulée » du scandale des jeux télévisés truqués. Le vrai lien, vérifié, est institutionnel et non causal : c'est la même sous-commission (House Subcommittee on Legislative Oversight, présidée par Oren Harris) qui mène d'abord les auditions sur les jeux truqués puis, la même année 1959, celles sur la payola. Reformulé le corps en ce sens, corrigé la note de la source Payola, et ajouté une source Oren Harris à l'appui. Reste de la fiche (dates, chiffres, citations, carte, quiz) déjà vérifié par le contrôle et revérifié ici sans écart : licenciement WABC 21 novembre 1959, WJW 11 juillet 1951, Moondog Coronation Ball 21 mars 1952, plaidoyer décembre 1962, mort 20 janvier 1965, ~150 chansons Dick Clark, race-mixing (Britannica)."
+      },
+      {
+        "action": "retoucher",
+        "de": "valide",
+        "vers": "en_retouche",
+        "par": "routine-controle",
+        "le": "2026-12-01T04:18:12.683Z",
+        "note": "Chiffre à vérifier : le corps affirme que Dick Clark, ayant gardé son émission après les auditions de 1959-1960, « continuera de l'animer pendant plus de trente ans ». en.wikipedia.org/wiki/Dick_Clark (rouvert ce jour) date son passage à American Bandstand de 1956 à 1989, soit 29 ans à partir du moment où il témoigne (1960) et garde son poste — un peu moins de trente ans, pas « plus de ». Écart faible mais chiffré : à reformuler (« près de trente ans », ou recompter depuis 1956)."
       }
     ]
   },
   "controle": {
-    "fait_le": "2026-09-21",
+    "fait_le": "2026-12-01",
     "verdict": "a_revoir",
-    "empreinte": "9db0f16b13055a48",
+    "empreinte": "29a6e575a921365c",
     "notes": [
-      "Affirmation non soutenue par la source citée : le texte dit que le scandale de la payola \"devient une affaire d'État dans la foulée d'un autre scandale, celui des jeux télévisés truqués comme Twenty One, qui pousse le Congrès à ouvrir une commission d'enquête\", et la note de la source Wikipedia « Payola » reprend la même affirmation (\"née dans la foulée du scandale des jeux télévisés truqués\").",
-      "J'ai rouvert la page en.wikipedia.org/wiki/Payola en entier (section \"History\" et \"U.S. investigations and aftermath\") : aucune mention des quiz shows, de Twenty One, ni d'un lien de cause avec un autre scandale télévisé. Le seul lien trouvé est indirect (le même sous-comité, présidé par Oren Harris, a mené les auditions sur les jeux truqués en 1959 selon en.wikipedia.org/wiki/Oren_Harris, avant celles sur la payola la même année), mais aucune des quatre sources citées dans la fiche ne l'affirme explicitement.",
-      "Toutes les autres affirmations datées/chiffrées ont été vérifiées et confirmées à l'identique dans les sources : licenciement WABC le 21 novembre 1959, programmation R&B sur WJW le 11 juillet 1951, Moondog Coronation Ball du 21 mars 1952 interrompu pour surcapacité, plaidoyer de culpabilité de décembre 1962 (deux chefs, 300 dollars, sursis), mort le 20 janvier 1965 à 43 ans, ~150 chansons pour Dick Clark, accusations de race-mixing (Britannica). Seul le lien causal avec le scandale des jeux truqués reste à sourcer ou à retirer/reformuler."
+      "Sources en grande partie reconfirmées : en.wikipedia.org/wiki/Alan_Freed (WJW 11 juillet 1951, Moondog Coronation Ball 21 mars 1952 interrompu pour surcapacité, licenciement WABC 21 novembre 1959 pour refus de signer une déclaration anti-payola, plaidoyer décembre 1962 — deux chefs, 300 dollars avec sursis —, mort le 20 janvier 1965 à 43 ans) ; en.wikipedia.org/wiki/Oren_Harris (a présidé la Subcommittee on Legislative Oversight et les auditions de 1959 sur les jeux truqués) ; en.wikipedia.org/wiki/Payola (enquête menée par la même sous-commission). Le repositionnement fait par la réparation précédente (même sous-commission, pas de lien causal affirmé) reste cohérent avec ces sources. britannica.com (race-mixing) inaccessible ce jour (403).",
+      "À REVOIR (chiffre) : en.wikipedia.org/wiki/Dick_Clark, rouverte ce jour, confirme le divestment avant témoignage en 1960 et environ 150 chansons, mais situe son passage à American Bandstand de 1956 à 1989 — soit vingt-neuf ans à partir du moment où il garde son émission (1960), et non « plus de trente ans » comme l'écrit la fiche. Écart chiffré faible mais réel : à reformuler. Fiche passée en_retouche."
     ]
   },
   "controle_juridique": null,
