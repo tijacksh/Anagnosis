@@ -60,12 +60,21 @@
     "statut": "valide"
   },
   "quiz_supplementaire": [],
-  "statut": "brouillon",
+  "statut": "valide",
   "date_publication_prevue": null,
   "validation": {
-    "decide_par": null,
-    "decide_le": null,
-    "historique": []
+    "decide_par": "routine-relecture",
+    "decide_le": "2026-12-01T20:36:37.926Z",
+    "historique": [
+      {
+        "action": "valider",
+        "de": "brouillon",
+        "vers": "valide",
+        "par": "routine-relecture",
+        "le": "2026-12-01T20:36:37.926Z",
+        "note": "Sources rouvertes : SEP (Oppy et Dowe) et Wikipedia Turing test. Vérifié : Mind 1950 p. 442 ; question jugée « too meaningless to deserve discussion » (SEP) ; jeu homme/femme puis remplacement par une machine (Wikipedia) ; prédiction 70 % après cinq minutes, texte exact (SEP) ; Blockhead de Block (SEP) ; Eugene Goostman 2014, 33 % des juges, essais « very small » (SEP). Carte, repère et quiz conformes ; distracteurs faux. Aucun texte modifié."
+      }
+    ]
   },
   "controle": {
     "fait_le": "2026-12-01",
