@@ -672,3 +672,4 @@ Bloc ajouté aux consignes de produire, contrôler, contrôler-droit, réparer, 
 | 2026-12-01 13:16 | controler | arnaud | 8 fiches contrôlées : 6 ok (Pasteur/Meister, vitesses 33/45 tours, Winkler 2009, phonautographe, Pythagore, querelle des Bouffons), 1 corrigée (Clavier bien tempéré : « 48 pièces » devenu « 48 couples prélude-fugue », FR et EN), 1 déjà signalée en retouche (Guido d'Arezzo : affirmations non sourcées, trace reposée). |
 | 2026-12-01 14:04 | questionner | arnaud | rattrapage terminé : aucune fiche à compléter (1002 fiches servies, toutes ont au moins 2 questions de plus), rien écrit, rien signalé |
 | 2026-12-01 14:35 | relire | arnaud | rien à faire : aucun brouillon décidable (6 en attente de contrôle) |
+| 2026-12-01 16:25 | controle-en | arnaud | rien à faire : les 5 fiches à vérifier sont toutes en droit_* (voie de Vincent), aucune touchée ; restants : 4 erreur-possible-fr, 1 texte-officiel-a-verifier |
