@@ -59,7 +59,44 @@
     "explication": "Turing décrit d'abord un jeu à trois personnes où un homme tente de se faire passer pour une femme auprès d'un interrogateur ; il propose ensuite de remplacer cet homme par une machine, et demande si elle trompe l'interrogateur aussi souvent. La version aujourd'hui connue simplifie ce dispositif plus précis.",
     "statut": "valide"
   },
-  "quiz_supplementaire": [],
+  "quiz_supplementaire": [
+    {
+      "question": "D'après la prédiction de Turing, à quel horizon un ordinateur disposant d'une mémoire suffisante pourrait-il jouer le jeu de l'imitation ?",
+      "choix": [
+        "À l'horizon de dix ans, en trompant l'interrogateur neuf fois sur dix",
+        "À l'horizon de cinquante ans, en limitant l'interrogateur moyen à 70 % de bonnes identifications après cinq minutes",
+        "À l'horizon de cent ans, à condition de disposer d'un répertoire de réponses déjà enregistrées",
+        "Dès la publication de l'article, grâce à la mémoire déjà suffisante des ordinateurs de 1950"
+      ],
+      "bonne_reponse": 1,
+      "explication": "Turing prédit qu'à l'horizon de cinquante ans, un ordinateur disposant d'une mémoire suffisante limiterait un interrogateur moyen à 70 % de bonnes identifications après cinq minutes d'échange, c'est-à-dire le tromper trois fois sur dix.",
+      "statut": "valide"
+    },
+    {
+      "question": "Que reproche l'objection du « Blockhead », formulée par le philosophe Ned Block, au test de Turing ?",
+      "choix": [
+        "Qu'il favorise structurellement les interrogateurs ayant déjà une formation poussée en informatique et en logique",
+        "Qu'il ne peut être mené que par écrit, jamais dans une conversation orale entre l'interrogateur et les deux joueurs",
+        "Qu'il suppose à tort que l'interrogateur sait déjà laquelle des deux personnes interrogées est une machine",
+        "Qu'une machine purement mécanique, sans rien comprendre, pourrait réussir le jeu grâce à un immense répertoire de réponses déjà enregistrées"
+      ],
+      "bonne_reponse": 3,
+      "explication": "Ned Block objecte qu'une machine dépourvue de toute pensée, pourvue seulement d'un immense répertoire de réponses déjà enregistrées pour chaque question possible, pourrait en principe réussir le jeu sans rien comprendre.",
+      "statut": "valide"
+    },
+    {
+      "question": "Que dit la fiche des annonces de réussite comme celle du programme Eugene Goostman en 2014 ?",
+      "choix": [
+        "Que l'annonce reposait sur des essais trop limités en nombre et en durée pour établir quoi que ce soit de probant",
+        "Qu'il a réussi le jeu de l'imitation originel, avec un homme imitant une femme face à l'interrogateur",
+        "Qu'il a confirmé exactement la prédiction de Turing sur les 70 % de bonnes identifications",
+        "Qu'il a été reconnu par la communauté scientifique comme la première machine pensante"
+      ],
+      "bonne_reponse": 0,
+      "explication": "L'article rappelle que les annonces de réussite comme celle d'Eugene Goostman en 2014 reposent le plus souvent sur des essais trop limités en nombre et en durée pour établir quoi que ce soit de probant.",
+      "statut": "valide"
+    }
+  ],
   "statut": "valide",
   "date_publication_prevue": null,
   "validation": {

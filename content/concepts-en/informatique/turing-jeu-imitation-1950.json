@@ -2,7 +2,7 @@
  "id": "inf-turing-jeu-imitation-1950",
  "slug": "turing-jeu-imitation-1950",
  "langue": "en",
- "empreinte_fr": "5373faa07ffbc3aa",
+ "empreinte_fr": "c1092e5b02c809aa",
  "traduit_le": "2026-12-01",
  "moteur": "claude-code",
  "relu": false,
@@ -34,5 +34,42 @@
   "explication": "Turing first describes a three-person game in which a man tries to pass as a woman to an interrogator; he then proposes replacing that man with a machine, asking whether it fools the interrogator just as often. The version known today simplifies this more precise setup.",
   "statut": "valide"
  },
- "quiz_supplementaire": []
+ "quiz_supplementaire": [
+  {
+   "question": "According to Turing's prediction, within what time frame could a computer with enough memory play the imitation game?",
+   "choix": [
+    "Within ten years, fooling the interrogator nine times out of ten",
+    "Within about fifty years, holding the average interrogator to 70 percent correct identifications after five minutes",
+    "Within a hundred years, provided it had a lookup table of pre-recorded answers",
+    "As soon as the article was published, thanks to the already sufficient memory of 1950s computers"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Turing predicted that within about fifty years, a computer with enough memory would hold an average interrogator to 70 percent correct identifications after five minutes of questioning, meaning it would fool the interrogator three times out of ten.",
+   "statut": "valide"
+  },
+  {
+   "question": "What does the “Blockhead” objection, raised by philosopher Ned Block, hold against the Turing test?",
+   "choix": [
+    "That it structurally favors interrogators who already have advanced training in computing and logic",
+    "That it can only be conducted in writing, never in a spoken conversation between the interrogator and the two players",
+    "That it wrongly assumes the interrogator already knows which of the two people questioned is a machine",
+    "That a purely mechanical machine, understanding nothing, could pass the game thanks to an enormous lookup table of pre-recorded answers"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Ned Block objects that a machine with nothing one would call thought, equipped only with an enormous lookup table of pre-recorded answers for every possible question, could in principle pass the game without understanding anything.",
+   "statut": "valide"
+  },
+  {
+   "question": "What does the entry say about claims of success such as the Eugene Goostman program in 2014?",
+   "choix": [
+    "That the claim rested on trials too small in number and too short in length to prove anything",
+    "That it passed the original imitation game, with a man impersonating a woman before the interrogator",
+    "That it exactly confirmed Turing's prediction of 70 percent correct identifications",
+    "That it was recognized by the scientific community as the first thinking machine"
+   ],
+   "bonne_reponse": 0,
+   "explication": "The entry notes that claims of success such as the Eugene Goostman program in 2014 usually rest on trials too small in number and too short in length to prove anything.",
+   "statut": "valide"
+  }
+ ]
 }
