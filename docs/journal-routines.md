@@ -673,3 +673,4 @@ Bloc ajouté aux consignes de produire, contrôler, contrôler-droit, réparer, 
 | 2026-12-01 14:04 | questionner | arnaud | rattrapage terminé : aucune fiche à compléter (1002 fiches servies, toutes ont au moins 2 questions de plus), rien écrit, rien signalé |
 | 2026-12-01 14:35 | relire | arnaud | rien à faire : aucun brouillon décidable (6 en attente de contrôle) |
 | 2026-12-01 16:25 | controle-en | arnaud | rien à faire : les 5 fiches à vérifier sont toutes en droit_* (voie de Vincent), aucune touchée ; restants : 4 erreur-possible-fr, 1 texte-officiel-a-verifier |
+| 2026-12-01 18:10 | reparer | arnaud | 2 fiches réparées et revalidées : Shannon 1940 (le mot « bit » est de Tukey, pas de Shannon ; âge et « psychologue » retirés ; sources 1948 et Boole ajoutées), Guido d'Arezzo (retiré : « purement orale », neumes sans intervalle, « première méthode de solfège », « hasard » ; date de la lettre nuancée ; quiz réécrit). Versions EN mises à jour. |
