@@ -72,7 +72,7 @@
     ],
     "bonne_reponse": 2,
     "explication": "RCA a fini par produire elle-même des 33 tours en 1950, mais son propre format, le 45 tours, n'a pas disparu pour autant : il est devenu la norme du single pendant des décennies. Aucun rachat ni intervention gouvernementale n'a mis fin au conflit : c'est un partage du marché, pas l'élimination d'un camp.",
-    "statut": "valide"
+    "statut": "en_retouche"
   },
   "quiz_supplementaire": [
     {
@@ -109,11 +109,11 @@
       "explication": "En janvier 1950, RCA Victor annonce qu'elle va elle-même produire des 33 tours, actant sa défaite sur le terrain de l'album face à l'invention de Columbia."
     }
   ],
-  "statut": "valide",
+  "statut": "en_retouche",
   "date_publication_prevue": null,
   "validation": {
-    "decide_par": "routine-relecture",
-    "decide_le": "2026-09-22T10:15:50.158Z",
+    "decide_par": "routine-controler",
+    "decide_le": "2026-12-01T08:17:03.522Z",
     "historique": [
       {
         "action": "valider",
@@ -122,15 +122,23 @@
         "par": "routine-relecture",
         "le": "2026-09-22T10:15:50.158Z",
         "note": "Sources rouvertes indépendamment (LP record, RCA Victor, 45 rpm adapter). Point vérifié spécifiquement : la durée de 23 minutes par face donnée par la fiche correspond bien à la capacité initiale du LP au lancement de 1948 ('when initially introduced, 12-inch LPs played for a maximum of about 23 minutes per side') — la page mentionne aussi 25 minutes mais pour une capacité ultérieure, non celle de 1948. Waldorf Astoria 21 juin 1948, Peter Goldmark confirmés. Lancement RCA 45 tours en 1949 et annonce RCA de produire des 33 tours en janvier 1950 confirmés. Parts de marché 1952 en valeur (26% LP contre 25% pour le 45 tours) confirmées, malgré des parts unitaires différentes non reprises par la fiche. Grand trou central et adaptateur spider confirmés. Rien à corriger."
+      },
+      {
+        "action": "retoucher",
+        "de": "valide",
+        "vers": "en_retouche",
+        "par": "routine-controler",
+        "le": "2026-12-01T08:17:03.522Z",
+        "note": "Signalé par le contrôle des sources du 2026-12-01 (voir controle.notes)"
       }
     ]
   },
   "controle": {
-    "fait_le": "2026-09-21",
-    "verdict": "ok",
-    "empreinte": "2da0163b009102d1",
+    "fait_le": "2026-12-01",
+    "verdict": "a_revoir",
+    "empreinte": "3122823bef240cc9",
     "notes": [
-      "Sources rouvertes (LP record, RCA Victor, 45 rpm adapter) : date/lieu du 21 juin 1948 au Waldorf Astoria, Peter Goldmark, 23 min/face confirmés mot pour mot. Lancement RCA 45 tours en 1949 et annonce RCA de produire des 33 tours en janvier 1950 confirmés. Parts de marché 1952 (26% LP contre 25% pour le 45 tours en valeur) confirmées textuellement. Grand trou central et adaptateur spider confirmés. Quiz et distracteurs cohérents avec les sources."
+      "'RCA refuse de payer une licence' introuvable (contenu + quiz_supplementaire[2]) ; juke-box, 'norme du single pour des décennies', 'jusqu'au CD' non sourcés (carte et quiz principal en dépendent) ; Goldmark 'ingénieur en chef', disque de 30 cm, 'invente l'album longue durée' à nuancer."
     ]
   },
   "controle_juridique": null,

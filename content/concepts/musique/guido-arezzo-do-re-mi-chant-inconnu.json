@@ -72,7 +72,7 @@
     ],
     "bonne_reponse": 1,
     "explication": "Le titre même du traité, « lettre sur un chant inconnu », l'indique : Guido ne cherche pas seulement à nommer les notes mais à rendre une mélodie lisible sans l'avoir jamais entendue, grâce à une portée à lignes qui fixe la hauteur exacte. Les neumes servaient déjà à noter le contour mélodique et le rythme, et l'uniformisation liturgique n'est pas l'objet du traité : nommer les notes n'est qu'un moyen, pas la fin poursuivie.",
-    "statut": "valide"
+    "statut": "en_retouche"
   },
   "quiz_supplementaire": [
     {
@@ -120,11 +120,11 @@
       "explication": "La fiche indique qu'en 1025, à l'école cathédrale d'Arezzo, l'évêque Tedald confie à Guido la formation des chantres, alors enseignée uniquement par répétition orale."
     }
   ],
-  "statut": "valide",
+  "statut": "en_retouche",
   "date_publication_prevue": null,
   "validation": {
-    "decide_par": "routine-reparation",
-    "decide_le": "2026-08-27T19:20:58.252Z",
+    "decide_par": "routine-controler",
+    "decide_le": "2026-12-01T08:17:03.522Z",
     "historique": [
       {
         "action": "valider",
@@ -133,15 +133,23 @@
         "par": "routine-reparation",
         "le": "2026-08-27T19:20:58.252Z",
         "note": "Rouvert en.wikipedia.org/wiki/Guido_of_Arezzo, ebsco.com/research-starters/biography/guido-darezzo et en.wikipedia.org/wiki/Ut_queant_laxis. EBSCO donne 'c. 1028' pour l'Epistola de ignoto cantu sans ambiguïté ; Wikipédia est partagé entre 'c. 1032' (encadré Works) et 'perhaps 1028, no later than 1033' (corps) — le repere attribuait la date à Wikipédia alors qu'elle vient d'EBSCO : source du repere changée pour EBSCO, texte inchangé (déjà exact pour cette source). Revérifié aussi : évêque Tedald à Arezzo vers 1025 (Wikipédia), lettre adressée à Michael de Pomposa (Wikipédia et EBSCO concordants), portée à lignes colorées jaune (do/C) et rouge (fa/F) (EBSCO), hymne Ut queant laxis du VIIIe siècle attribué à Paul Diacre avec six phrases montant chacune d'un degré (Wikipédia). Rien d'autre à corriger."
+      },
+      {
+        "action": "retoucher",
+        "de": "valide",
+        "vers": "en_retouche",
+        "par": "routine-controler",
+        "le": "2026-12-01T08:17:03.522Z",
+        "note": "Signalé par le contrôle des sources du 2026-12-01 (voir controle.notes)"
       }
     ]
   },
   "controle": {
-    "fait_le": "2026-08-27",
+    "fait_le": "2026-12-01",
     "verdict": "a_revoir",
-    "empreinte": "df274e6b598ce83f",
+    "empreinte": "46fed0cb0397e2a8",
     "notes": [
-      "Le repere attribue à Wikipédia la date 'vers 1028' pour la rédaction de l'Epistola de ignoto cantu, mais la fiche Wikipédia citée donne 'c. 1032' dans son entrée de référence des œuvres (1028 n'y figure que comme hypothèse prudente du corps de texte). EBSCO, autre source de la fiche, donne 1028 sans ambiguïté. Soit resourcer le repere sur EBSCO, soit nuancer la date entre les deux sources."
+      "Non sourcé : 'purement orale', neumes sans intervalle, 'première méthode de solfège', 'quatre lignes', 'hasard que Guido exploite' (Wikipédia : may have composed it) ; quiz.explication 'et le rythme' contredit le contenu ; date 1028 vs c. 1032 Wikipédia à nuancer. URLs ok."
     ]
   },
   "controle_juridique": null,

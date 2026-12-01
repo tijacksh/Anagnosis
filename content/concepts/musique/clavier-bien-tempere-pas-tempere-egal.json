@@ -72,7 +72,7 @@
     ],
     "bonne_reponse": 1,
     "explication": "Le terme désignait chez Werckmeister une famille de tempéraments permettant de jouer dans toutes les tonalités sans tomber sur un intervalle inutilisable, tout en laissant à chaque tonalité une couleur harmonique différente. Le tempérament égal, qui rend les demi-tons rigoureusement identiques, n'en est qu'un exemple parmi d'autres, popularisé après coup et souvent confondu à tort avec le terme lui-même.",
-    "statut": "valide"
+    "statut": "en_retouche"
   },
   "quiz_supplementaire": [
     {
@@ -109,11 +109,11 @@
       "explication": "Les tempéraments « bien tempérés » permettaient de jouer dans toutes les tonalités sans intervalle inutilisable, tout en laissant à chacune une couleur harmonique différente. Le tempérament égal, en rendant les demi-tons rigoureusement identiques, uniformise et efface ce relief entre tonalités."
     }
   ],
-  "statut": "valide",
+  "statut": "en_retouche",
   "date_publication_prevue": null,
   "validation": {
-    "decide_par": "routine-reparation",
-    "decide_le": "2026-08-25T11:24:29.286Z",
+    "decide_par": "routine-controler",
+    "decide_le": "2026-12-01T08:17:03.522Z",
     "historique": [
       {
         "action": "valider",
@@ -122,18 +122,23 @@
         "par": "routine-reparation",
         "le": "2026-08-25T11:24:29.286Z",
         "note": "Trois sources rouvertes : Britannica (403 en direct, contenu vérifié via miroir translate.goog du même live page), Wikipedia Well temperament, et Wikipedia The Well-Tempered Clavier (nouvelle source, suggérée par le contrôle). Confirmé Marpurg absent de Britannica et de Well temperament : la phrase du corps lui attribuant la popularisation du tempérament égal n'était soutenue par aucune des deux, retirée et remplacée par la présomption du XXe siècle, elle bien attestée par The Well-Tempered Clavier (section Intended tuning). Le débat Marpurg/Kirnberger sur l'accordage de Bach (tierces majeures plus aiguës que pures, temoignages recueillis aupres des fils et eleves de Bach) est reel mais se trouve sur The Well-Tempered Clavier et non sur Well temperament comme l'affirmait a tort sources[1].note : corps et note corriges, nouvelle source ajoutee plutot que fabriquee. Nuance wohltemperiert verifiee sur Well temperament : le sous-titre de 1681 emploie wohl zu temperiren (mots separes), la fusion en l'adjectif est posterieure et precede le titre de Bach de 1722 qui emploie deja la forme soudee ; corps et repere reformules en consequence sans dater la fusion elle-meme. Reste de la fiche revérifié entier : dates 1722/Kothen et ~1742/Leipzig confirmees par Britannica, tempérament égal correctement présenté comme un exemple parmi d'autres, quiz (question, distracteurs, bonne reponse, explication) et carte verifies exacts et desormais couverts par les sources. npm run validate (384 fiches, 0 erreur, 0 alerte, fiche a 502 mots) et npm test (63/63) passent."
+      },
+      {
+        "action": "retoucher",
+        "de": "valide",
+        "vers": "en_retouche",
+        "par": "routine-controler",
+        "le": "2026-12-01T08:17:03.522Z",
+        "note": "Signalé par le contrôle des sources du 2026-12-01 (voir controle.notes)"
       }
     ]
   },
   "controle": {
-    "fait_le": "2026-08-25",
+    "fait_le": "2026-12-01",
     "verdict": "a_revoir",
-    "empreinte": "04a3807b5f762089",
+    "empreinte": "4cc743d564eadc2f",
     "notes": [
-      "Marpurg (corps : « soutenue dès le XVIIIe siècle par... Marpurg, dont l'opinion s'est largement répandue ») non soutenu par les 2 sources citées : Marpurg n'apparaît ni chez Britannica (Well-Tempered Clavier) ni chez Wikipedia (Well temperament).",
-      "« les musicologues continuent d'en débattre, comparant... Werckmeister, Kirnberger » (corps + carte.idee) absent des 2 sources citées ; sources[1].note prétend à tort que Wikipedia Well temperament « détaille les débats musicologiques sur le tempérament exact de Bach » — Kirnberger n'y figure que dans une liste de tempéraments nommés, sans lien avec Bach.",
-      "Ce débat Marpurg/Kirnberger sur l'accordage de Bach existe réellement, mais sur en.wikipedia.org/wiki/The_Well-Tempered_Clavier, pas sur la page « Well temperament » actuellement citée en source — à vérifier sur cette page et à citer si retenu, plutôt qu'à fabriquer une nouvelle source.",
-      "Secondaire : repere + corps datent le terme composé « wohltemperiert » lui-même de 1681 ; la source montre que le sous-titre de Werckmeister emploie « wohl zu temperiren » (formule séparée) et que la fusion en « Wohltemperiert » est venue « subsequently » — nuance concept/mot à vérifier avant de retrancher."
+      "Source Britannica non ouvrable (403). '1681 première fois' non soutenu (source : one of the first attestations), repère trop net (usually), 'très probablement fausse' vs 'possibly mistakenly', 'Marpurg et Kirnberger s'accordent' vs 'appear to agree', 'aucun document de sa main' et 'popularisé après coup' sans source."
     ]
   },
   "controle_juridique": null,

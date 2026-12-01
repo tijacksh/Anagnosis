@@ -72,7 +72,7 @@
     ],
     "bonne_reponse": 2,
     "explication": "Pasteur n'est pas médecin et n'a pas le droit de pratiquer lui-même l'injection : il redoute, en l'absence d'essai humain réussi, les conséquences d'un échec sur un enfant, et le geste est fait sous la responsabilité du docteur Grancher. Aucune interdiction gouvernementale, aucun doute sur la transmission inter-espèces et aucun refus de Joseph Meister n'expliquent cette hésitation.",
-    "statut": "valide"
+    "statut": "en_retouche"
   },
   "quiz_supplementaire": [
     {
@@ -109,11 +109,11 @@
       "explication": "Jupille, berger de quinze ans mordu par un chien enragé, reçoit ses injections du 20 au 30 octobre 1885 et le traitement réussit. Le 26 octobre, Pasteur présente à l'Académie des sciences sa méthode pour prévenir la rage après morsure."
     }
   ],
-  "statut": "valide",
+  "statut": "en_retouche",
   "date_publication_prevue": null,
   "validation": {
-    "decide_par": "routine-reparation",
-    "decide_le": "2026-12-01T05:05:33.460Z",
+    "decide_par": "routine-controler",
+    "decide_le": "2026-12-01T08:17:03.522Z",
     "historique": [
       {
         "action": "valider",
@@ -138,17 +138,23 @@
         "par": "routine-reparation",
         "le": "2026-12-01T05:05:33.460Z",
         "note": "Rouvert : page Institut Pasteur History (l'ancienne url troisieme-epoque-1877-1887 est morte, remplacée), fr/en.wikipedia Louis Pasteur, fr.wikipedia Jupille. PNAS/Rappuoli bloqué (Cloudflare), retiré des sources. Corrigé : fin du cadrage « jamais osé / premier essai » (deux patients traités avant Meister, Girard 5 mai et Poughon après le 22 juin 1885, non publiés ; refus de Roux) ; « premier vaccinée réussie » retiré du repère ; chiens : 50 annoncés contre 11 dans les cahiers (Geison) ; Jupille en octobre 1885 (injections 20-30 octobre, mordu en défendant des enfants), présentation à l'Académie le 26 octobre ; Institut ouvert le 14 novembre 1888. Quiz et carte alignés."
+      },
+      {
+        "action": "retoucher",
+        "de": "valide",
+        "vers": "en_retouche",
+        "par": "routine-controler",
+        "le": "2026-12-01T08:17:03.522Z",
+        "note": "Signalé par le contrôle des sources du 2026-12-01 (voir controle.notes)"
       }
     ]
   },
   "controle": {
     "fait_le": "2026-12-01",
     "verdict": "a_revoir",
-    "empreinte": "10b8e8d709be8fcc",
+    "empreinte": "d8c6077ecc534c7c",
     "notes": [
-      "Sources Institut Pasteur (pasteur.fr) et PNAS (Rappuoli 2014) inaccessibles depuis cet environnement (hôtes refusés par la politique réseau). Recoupement indépendant via en.wikipedia.org/wiki/Louis_Pasteur et fr.wikipedia.org/wiki/Louis_Pasteur : les dates, le rôle de Grancher (injections pratiquées sous sa responsabilité, Pasteur n'ayant pas le droit de piquer lui-même) et le nombre d'inoculations (13 sur 10 jours, 6-16 juillet) sont conformes.",
-      "À REVOIR (sens) : le cadrage de l'accroche et du corps — Meister présenté comme le tout premier essai humain, Pasteur n'ayant « jamais osé » avant lui — est contredit par les cahiers de laboratoire de Pasteur (Geison, 1995), rapportés par en.wikipedia.org/wiki/Louis_Pasteur et fr.wikipedia.org/wiki/Louis_Pasteur : deux patients traités avant Meister (Girard, 5 mai 1885, diagnostic douteux ; Julie-Antoinette Poughon, 11 ans, inoculée après le 22 juin 1885, morte le lendemain probablement de la rage). Le repère reste défendable (« vaccination RÉUSSIE ») mais pas l'accroche. Fiche passée en_retouche.",
-      "À REVOIR (chiffre) : fr.wikipedia.org/wiki/Jean-Baptiste_Jupille confirme la morsure et le début du traitement en octobre 1885 (première injection le 20 octobre), pas en septembre 1885 comme l'écrit la fiche."
+      "Non soutenus par les sources citées : présentation à l'Académie le 26 octobre, moelle séchée deux semaines, travail depuis 1880 avec Roux, 'deux jours plus tôt', 'originaire d'Alsace' (contenu + quiz_supplementaire[2]). Quiz principal : causalité 'parce qu'il n'était pas médecin' interprétative. Reste confirmé : 6 juillet 1885, 14 morsures, 13 injections, Girard, Poughon, Roux, Grancher, Jupille, 1888."
     ]
   },
   "meta": {
