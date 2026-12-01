@@ -662,3 +662,4 @@ Bloc ajouté aux consignes de produire, contrôler, contrôler-droit, réparer, 
 | 2026-12-01 02:04 | questionner | arnaud | rien à faire : 1002 fiches servies, toutes ont déjà au moins 2 questions de plus ; aucune fiche modifiée, aucune signalée (rattrapage terminé) |
 | 2026-12-01 02:26 | corriger-cartes | arnaud | liste terminée : 147 fiches de l'audit déjà au suivi, rien à corriger |
 | 2026-12-01 03:25 | controle-en | arnaud | rien à faire : 5 fiches à vérifier, toutes droit_* (voie de Vincent), aucune touchée |
+| 2026-12-01 04:17 | controler | arnaud | 8 fiches de médecine contrôlées, toutes ok (john-snow-pompe-broad-street, kelsey-thalidomide-fda, koch-postulats-tuberculose, laennec-stethoscope, landsteiner-groupes-sanguins, mecanisme-antibioresistance, neurobiologie-effet-placebo, origines-indice-masse-corporelle) ; aucune correction, aucune retouche ; FDA, CDC, Britannica, Lancet, OUP en anti-bot, validés auparavant ; 264 restent à contrôler |
