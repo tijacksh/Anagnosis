@@ -2,7 +2,7 @@
  "id": "inf-shannon-these-1940-algebre-de-boole",
  "slug": "shannon-these-1940-algebre-de-boole",
  "langue": "en",
- "empreinte_fr": "d84d43646d9790a1",
+ "empreinte_fr": "b923d9ec552514a5",
  "traduit_le": "2026-12-01",
  "moteur": "claude-code",
  "relu": false,
@@ -47,5 +47,42 @@
   "explication": "A relay is either on or off, a switch either open or closed: two states, like Boole's true and false. That correspondence makes it possible to translate a circuit into a logical expression, simplify it algebraically, and then rebuild it as a more economical circuit.",
   "statut": "valide"
  },
- "quiz_supplementaire": []
+ "quiz_supplementaire": [
+  {
+   "question": "According to the 1940 thesis, what does wiring two switches in series stand for in Boolean algebra, and what does wiring them in parallel stand for?",
+   "choix": [
+    "Switches in series stand for “or,” switches in parallel stand for “and”",
+    "Both always stand for “and,” whatever the wiring",
+    "Switches in series stand for “and,” switches in parallel stand for “or”",
+    "The translation depends on the number of relays, not how they're wired"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Shannon showed that circuits in series equal a logical “and” and circuits in parallel equal an “or,” which makes it possible to translate an entire circuit into a Boolean expression.",
+   "statut": "valide"
+  },
+  {
+   "question": "Who does Claude Shannon credit, in his 1948 paper, for the word “bit”?",
+   "choix": [
+    "Howard Gardner, a Harvard professor",
+    "John W. Tukey, a mathematician",
+    "Robert Gallager, who later worked with him",
+    "George Boole, the author of the 1854 algebra"
+   ],
+   "bonne_reponse": 1,
+   "explication": "The 1948 paper says “bit” is “a word suggested by J. W. Tukey,” the mathematician John W. Tukey, not a word Shannon coined himself.",
+   "statut": "valide"
+  },
+  {
+   "question": "How many years separate the master's thesis on relay circuits from the paper on information theory?",
+   "choix": [
+    "Twenty years",
+    "Two years",
+    "Just one year",
+    "Eight years"
+   ],
+   "bonne_reponse": 3,
+   "explication": "The thesis was granted in 1940, and “A Mathematical Theory of Communication” was published in 1948 at Bell Labs, eight years later.",
+   "statut": "valide"
+  }
+ ]
 }

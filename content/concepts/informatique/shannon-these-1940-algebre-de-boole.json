@@ -84,7 +84,44 @@
     "explication": "Un relais est soit activé soit non, un interrupteur soit ouvert soit fermé : deux états, comme le vrai et le faux de Boole. Cette correspondance permet de traduire un circuit en expression logique, de le simplifier algébriquement, puis de le reconstruire en circuit plus économique.",
     "statut": "valide"
   },
-  "quiz_supplementaire": [],
+  "quiz_supplementaire": [
+    {
+      "question": "D'après le mémoire de 1940, que traduit une mise en série de deux interrupteurs en algèbre booléenne, et une mise en parallèle ?",
+      "choix": [
+        "Une mise en série traduit un « ou », une mise en parallèle un « et »",
+        "Les deux traduisent toujours un « et », quel que soit le montage",
+        "Une mise en série traduit un « et », une mise en parallèle un « ou »",
+        "La traduction dépend du nombre de relais, pas de leur montage"
+      ],
+      "bonne_reponse": 2,
+      "explication": "Shannon montre qu'une mise en série équivaut à un « et » logique et qu'une mise en parallèle équivaut à un « ou », ce qui permet de traduire un circuit entier en expression booléenne.",
+      "statut": "valide"
+    },
+    {
+      "question": "Qui Claude Shannon crédite-t-il, dans son article de 1948, pour le mot « bit » ?",
+      "choix": [
+        "Howard Gardner, professeur à Harvard",
+        "John W. Tukey, mathématicien",
+        "Robert Gallager, qui travaillera plus tard avec lui",
+        "George Boole, l'auteur de l'algèbre de 1854"
+      ],
+      "bonne_reponse": 1,
+      "explication": "L'article de 1948 dit que « bit » est « a word suggested by J. W. Tukey », le mathématicien John W. Tukey, et non une invention de Shannon lui-même.",
+      "statut": "valide"
+    },
+    {
+      "question": "Combien d'années séparent le mémoire de master sur les circuits à relais et l'article sur la théorie de l'information ?",
+      "choix": [
+        "Vingt ans",
+        "Deux ans",
+        "Une seule année",
+        "Huit ans"
+      ],
+      "bonne_reponse": 3,
+      "explication": "Le mémoire est délivré en 1940 et l'article « A Mathematical Theory of Communication » est publié en 1948 aux Bell Labs, soit huit ans plus tard.",
+      "statut": "valide"
+    }
+  ],
   "statut": "valide",
   "date_publication_prevue": null,
   "validation": {
