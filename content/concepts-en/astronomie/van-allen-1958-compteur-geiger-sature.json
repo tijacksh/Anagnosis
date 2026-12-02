@@ -2,14 +2,14 @@
   "id": "ast-van-allen-1958-compteur-geiger-sature",
   "slug": "van-allen-1958-compteur-geiger-sature",
   "langue": "en",
-  "empreinte_fr": "3847f5f51cff462c",
+  "empreinte_fr": "34ae8b218bb7d997",
   "traduit_le": "2026-12-02",
   "moteur": "claude-code",
   "relu": false,
   "drapeaux": [],
   "titre": "Zero counts per second, the sign of a radiation maximum",
   "accroche": "In 1958, Explorer 1's Geiger counter stops counting at high altitude. The silence did not signal an absence of radiation, but its excess.",
-  "contenu_vulgarise": "On January 31, 1958, a Jupiter-C rocket places Explorer 1 into orbit, launched from Cape Canaveral. On board, a Geiger counter designed by James Van Allen's team at the University of Iowa is meant to measure how cosmic ray intensity varies with distance from Earth.\n\nThe expectation is simple: the farther out, the more the counter should click. At the low points of Explorer 1's elliptical orbit, which peaks at around 2,500 kilometers in altitude, the number of particles detected roughly matches what is expected. But at the high points of the orbit, the instrument counts nothing at all.\n\n## Two zeros, for two opposite reasons\n\nExplorer 3, launched the following March 26, carries a recorder on board this time, which allows the signal's rise to be tracked continuously rather than in bursts caught as the satellite passes over ground stations. The counter climbs normally at low altitude, then saturates at the device's transmittable limit, one hundred twenty-eight counts, before dropping abruptly to zero at the highest point of the orbit.\n\nTwo zeros, for two different stories. The first, at launch, is indeed an absence of radiation. The second comes only after the counter has been seen climbing to its ceiling. Laboratory tests on identical counters, subjected to extremely intense particle flux, reproduce exactly this behavior: at too fast a discharge rate, the tube no longer has time to recharge between pulses, and the signals it produces become too weak to trigger the counting circuit. The instrument does not indicate that it is receiving nothing; it indicates that it is receiving so much that it can no longer respond.\n\n## A silence that meant the opposite of what it seemed to say\n\nThe episode already had a witness that failed to read it: Sputnik II, launched in November 1957, had already crossed the same high-altitude region above Australia, and its signal had indeed been received on the ground. But the Soviet Union had not released the code needed to decode that telemetry, and no one on that side drew any conclusion from it. It was Sputnik III, launched on May 12, 1958 with scintillation detectors working on a different principle, that independently confirmed the region truly exists.\n\nThe region takes the name Van Allen belts. What the episode displaces goes beyond the instrument: a counter reduced to silence has not necessarily stopped receiving a signal. It may have stopped being able to say so, overwhelmed by far more signal than it expected. Telling the two zeros apart requires knowing the instrument's limit, not just its reading.",
+  "contenu_vulgarise": "On January 31, 1958, a Jupiter-C rocket places Explorer 1 into orbit, launched from Cape Canaveral. On board, a Geiger counter designed by James Van Allen's team at the University of Iowa is meant to measure how cosmic ray intensity varies with distance from Earth.\n\nThe expectation is simple: the farther out, the more the counter should click. At the low points of Explorer 1's elliptical orbit, which peaks at around 2,500 kilometers in altitude, the number of particles detected roughly matches what is expected. But at the high points of the orbit, the instrument counts nothing at all.\n\n## A zero that hides a ceiling\n\nExplorer 3, launched the following March 26, carries a recorder. Its count trace is normal at low altitude, then climbs quickly to fill the transmittable limit, one hundred twenty-eight counts, before falling back to zero at the highest point of the orbit.\n\nSo this zero is not an absence: the counter was seen climbing to its ceiling before collapsing. Laboratory tests on identical counters, subjected to extremely intense particle flux, reproduce exactly this behavior: at too fast a discharge rate, the tube no longer has time to recharge between pulses, and the signals it produces become too weak to trigger the counting circuit. The instrument does not indicate that it is receiving nothing; it indicates that it is receiving so much that it can no longer respond.\n\n## A silence that meant the opposite of what it seemed to say\n\nThe episode already had a witness that failed to read it: Sputnik II, launched in November 1957, had already crossed the same high-altitude region above Australia, and its signal had indeed been received on the ground. But the Soviet Union had not released the code needed to decode that telemetry, and no one on that side drew any conclusion from it. It was Sputnik III, launched on May 12, 1958 with more elaborate scientific instruments, that independently confirmed the region truly exists.\n\nThe region takes the name Van Allen belts. What the episode displaces goes beyond the instrument: a counter reduced to silence has not necessarily stopped receiving a signal. It may have stopped being able to say so, overwhelmed by far more signal than it expected. Telling a true zero from a saturated counter requires knowing the instrument's limit, not just its reading.",
   "citation": null,
   "repere": {
     "texte": "At the highest point of its orbit, around 2,500 kilometers, Explorer 1's Geiger counter detects no particles at all; Explorer 3's counter, fitted with a recorder, shows it first saturating at 128 counts before dropping to zero.",
@@ -41,26 +41,26 @@
   },
   "quiz_supplementaire": [
     {
-      "question": "Which satellite independently confirms the existence of this radiation region?",
+      "question": "Which satellite, launched on May 12, 1958, confirms the existence of this radiation region?",
       "choix": [
-        "Explorer 3",
-        "Sputnik II",
-        "Sputnik III, with scintillation detectors",
+        "Vanguard, destroyed at launch in December 1957",
+        "Sputnik I",
+        "Sputnik III",
         "Pioneer 1"
       ],
       "bonne_reponse": 2,
-      "explication": "Sputnik III, launched on May 12, 1958 with scintillation detectors working on a different principle than the Geiger counter, independently confirms the region detected by Explorer 1 and 3. Explorer 3 had detected the saturation without confirming it by another method; Sputnik II had crossed it without its signal being used; Pioneer 1 came later."
+      "explication": "Sputnik III, launched on May 12, 1958 with more elaborate scientific instruments, confirms the discovery. The American Vanguard was destroyed at launch in December 1957, and Sputnik I, launched on October 4, 1957, is not the one that confirmed it."
     },
     {
-      "question": "What distinguishes Explorer 3's behavior from Explorer 1's in this episode?",
+      "question": "What does Explorer 3's count trace show as a function of altitude?",
       "choix": [
-        "Explorer 3 carried no instrument to measure radiation",
-        "Explorer 3 carried a recorder that allowed the counter to be seen saturating before dropping to zero",
-        "Explorer 3 flew at a much lower altitude than Explorer 1",
-        "Explorer 3 was launched several years after Explorer 1"
+        "A constant count, the same at every altitude",
+        "A normal count at the bottom, then a climb to 128 before a drop to zero",
+        "A zero count from the first minutes of flight",
+        "A count that grows without limit with altitude"
       ],
       "bonne_reponse": 1,
-      "explication": "Explorer 1 only transmitted data while passing over receiving stations; Explorer 3, fitted with a recorder, shows the counter climbing to its transmittable limit before dropping to zero, which reveals saturation rather than a simple absence of radiation."
+      "explication": "Explorer 3's trace is normal at low altitude, climbs quickly to the transmittable limit of 128 counts, then falls to zero at the highest point: the zero comes from the counter saturating, not from an absence of radiation."
     },
     {
       "question": "Why didn't Sputnik II's pass over Australia in 1957 lead to the discovery of this region at that time?",
