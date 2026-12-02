@@ -112,12 +112,21 @@
       "explication": "Le signal de Sputnik II a bien été reçu en Australie à l'altitude correspondante, mais l'Union soviétique n'avait pas communiqué le code de télémétrie nécessaire pour le décoder, et l'information n'a donc pas été exploitée à l'époque, bien que le satellite ait volé assez haut et que son compteur ait fonctionné."
     }
   ],
-  "statut": "brouillon",
+  "statut": "valide",
   "date_publication_prevue": null,
   "validation": {
-    "decide_par": null,
-    "decide_le": null,
-    "historique": []
+    "decide_par": "routine-relecture",
+    "decide_le": "2026-12-02T22:12:03.848Z",
+    "historique": [
+      {
+        "action": "valider",
+        "de": "brouillon",
+        "vers": "valide",
+        "par": "routine-relecture",
+        "le": "2026-12-02T22:12:03.848Z",
+        "note": "Sources rouvertes : pwg.gsfc.nasa.gov (orbite 2500km, zéro en haut, Explorer 3 saturé à 128, essais labo, Sputnik II/Australie/code non communiqué, Sputnik III 12 mai), nasa.gov/history (31 janvier 1958, Jupiter-C, équipe Iowa), Wikipédia (confirme Sputnik 2/Explorer 1/3, n'a pas les détails Australie/Sputnik III — cohérent avec la note de source). Nit mineur relevé : 'compteurs identiques' vs 'similar counters' dans la source, sans conséquence sur le sens."
+      }
+    ]
   },
   "meta": {
     "genere_le": "2026-12-02",
