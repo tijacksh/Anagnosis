@@ -693,3 +693,4 @@ Bloc ajouté aux consignes de produire, contrôler, contrôler-droit, réparer, 
 | 2026-12-02 13:18 | controler | arnaud | 8 fiches contrôlées : 6 ok (portillon Melzack-Wall, LTP, taxis londoniens, Mensink-Katan, amandes Atwater, TRPV1), 2 signalées en retouche : bêta-carotène ATBC/CARET (CARET testait bêta-carotène + rétinol, texte/carte/quiz l'attribuent au bêta-carotène seul) et Casimir Funk (substance de 1911 présentée comme thiamine, c'était de la niacine). Sources via résumés PubMed et PMC ; Nobel, USDA, SfN, TfL, Maguire 2000 non rouverts. Aucune fiche EN touchée. |
 | 2026-12-02 14:04 | questionner | arnaud | rien à faire : 1005 fiches servies, toutes à au moins 2 questions de plus ; aucune signalée |
 | 2026-12-02 14:35 | relire | arnaud | rien à faire : aucun brouillon décidable (6 en attente de contrôle) |
+| 2026-12-02 16:25 | controle-en | arnaud | rien à faire : les 5 fiches restantes sont toutes en droit_* (voie de Vincent), aucune touchée |
