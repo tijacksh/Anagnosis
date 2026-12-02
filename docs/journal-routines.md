@@ -681,3 +681,4 @@ Bloc ajouté aux consignes de produire, contrôler, contrôler-droit, réparer, 
 | 2026-12-02 00:35 | relire | arnaud | rien à faire (0 brouillon décidable, 2 en attente de contrôle) |
 | 2026-12-02 02:05 | questionner | arnaud | 1 fiche (informatique) : inf-turing-jeu-imitation-1950, 3 questions supplémentaires ; aucune signalée |
 | 2026-12-02 02:26 | corriger-cartes | arnaud | liste terminée : les 147 fiches de l'audit 2026-10-07 sont au suivi (133 corrigées, 20 faux positifs, 5 texte à revoir) ; routine désactivée |
+| 2026-12-02 03:25 | controle-en | arnaud | rien à faire : 5 fiches à vérifier, toutes en droit_* (voie de Vincent, non touchées) : statute-of-anne (texte-officiel-a-verifier), mapp-v-ohio, ratio-de-blackstone, ronald-cotton, 1842-mines-act (erreur-possible-fr) |
