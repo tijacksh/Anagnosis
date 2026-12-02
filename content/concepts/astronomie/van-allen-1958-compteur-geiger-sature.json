@@ -8,7 +8,7 @@
   "theme_ordre": null,
   "niveau": "intermediaire",
   "duree_lecture_min": 3,
-  "contenu_vulgarise": "Le 31 janvier 1958, une fusée Jupiter-C place en orbite Explorer 1, depuis Cape Canaveral. À son bord, un compteur Geiger conçu par l'équipe de James Van Allen, à l'université d'Iowa, doit mesurer comment l'intensité des rayons cosmiques varie avec la distance à la Terre.\n\nL'attente est simple : plus on s'éloigne, plus le compteur doit cliqueter. Aux points bas de l'orbite elliptique d'Explorer 1, qui culmine vers 2 500 kilomètres d'altitude, le nombre de particules détectées correspond à peu près à ce qu'on attend. Mais aux points hauts de l'orbite, l'instrument ne compte plus rien du tout.\n\n## Zéro, deux fois, pour deux raisons opposées\n\nExplorer 3, lancé le 26 mars suivant, embarque cette fois un enregistreur à bord, qui permet de suivre la montée du signal en continu plutôt que par bribes captées au passage des stations au sol. Le compteur grimpe normalement à basse altitude, puis sature à la limite transmissible de l'appareil, cent vingt-huit coups, avant de retomber brutalement à zéro au point le plus haut de l'orbite.\n\nDeux zéros, pour deux histoires différentes. Le premier, au décollage, est bien l'absence de rayonnement. Le second, lui, vient après qu'on a vu le compteur grimper jusqu'à son plafond. Des essais en laboratoire sur des compteurs identiques, soumis à des flux de particules extrêmement intenses, reproduisent exactement ce comportement : à un rythme de décharge trop rapide, le tube n'a plus le temps de se recharger entre deux impulsions, et les signaux qu'il produit deviennent trop faibles pour déclencher le circuit de comptage. L'appareil n'indique pas qu'il ne reçoit rien ; il indique qu'il reçoit tant qu'il ne peut plus répondre.\n\n## Un silence qui voulait dire l'inverse de ce qu'il semblait dire\n\nL'épisode avait déjà eu un témoin qui n'a pas su le lire : Sputnik II, lancé en novembre 1957, avait traversé la même région à haute altitude au-dessus de l'Australie, et son signal y avait bien été reçu au sol. Mais l'Union soviétique n'avait pas communiqué le code nécessaire pour décoder cette télémétrie, et personne, de ce côté, n'en a tiré de conclusion. C'est Sputnik III, lancé le 12 mai 1958 avec des détecteurs à scintillation d'un principe différent, qui confirme de façon indépendante que la région existe bel et bien.\n\nLa région prend le nom de ceintures de Van Allen. Ce que l'épisode déplace dépasse l'instrument : un compteur réduit au silence n'a pas nécessairement cessé de recevoir un signal. Il peut avoir cessé de pouvoir le dire, submergé par bien plus de signal qu'il n'en attendait. Distinguer les deux zéros demande de connaître la limite de l'instrument, pas seulement sa lecture.",
+  "contenu_vulgarise": "Le 31 janvier 1958, une fusée Jupiter-C place en orbite Explorer 1, depuis Cape Canaveral. À son bord, un compteur Geiger conçu par l'équipe de James Van Allen, à l'université d'Iowa, doit mesurer comment l'intensité des rayons cosmiques varie avec la distance à la Terre.\n\nL'attente est simple : plus on s'éloigne, plus le compteur doit cliqueter. Aux points bas de l'orbite elliptique d'Explorer 1, qui culmine vers 2 500 kilomètres d'altitude, le nombre de particules détectées correspond à peu près à ce qu'on attend. Mais aux points hauts de l'orbite, l'instrument ne compte plus rien du tout.\n\n## Un zéro qui cache un plafond\n\nExplorer 3, lancé le 26 mars suivant, emporte un enregistreur. Sa trace de comptage est normale à basse altitude, puis monte vite jusqu'à remplir la limite transmissible, cent vingt-huit coups, avant de retomber à zéro au point le plus haut de l'orbite.\n\nCe zéro n'est donc pas une absence : on a vu le compteur grimper jusqu'à son plafond avant de s'effondrer. Des essais en laboratoire sur des compteurs identiques, soumis à des flux de particules extrêmement intenses, reproduisent exactement ce comportement : à un rythme de décharge trop rapide, le tube n'a plus le temps de se recharger entre deux impulsions, et les signaux qu'il produit deviennent trop faibles pour déclencher le circuit de comptage. L'appareil n'indique pas qu'il ne reçoit rien ; il indique qu'il reçoit tant qu'il ne peut plus répondre.\n\n## Un silence qui voulait dire l'inverse de ce qu'il semblait dire\n\nL'épisode avait déjà eu un témoin qui n'a pas su le lire : Sputnik II, lancé en novembre 1957, avait traversé la même région à haute altitude au-dessus de l'Australie, et son signal y avait bien été reçu au sol. Mais l'Union soviétique n'avait pas communiqué le code nécessaire pour décoder cette télémétrie, et personne, de ce côté, n'en a tiré de conclusion. C'est Sputnik III, lancé le 12 mai 1958 avec des instruments scientifiques plus élaborés, qui confirme de façon indépendante que la région existe bel et bien.\n\nLa région prend le nom de ceintures de Van Allen. Ce que l'épisode déplace dépasse l'instrument : un compteur réduit au silence n'a pas nécessairement cessé de recevoir un signal. Il peut avoir cessé de pouvoir le dire, submergé par bien plus de signal qu'il n'en attendait. Distinguer un vrai zéro d'un compteur saturé demande de connaître la limite de l'instrument, pas seulement sa lecture.",
   "citation": null,
   "repere": {
     "texte": "Au point le plus haut de son orbite, vers 2 500 kilomètres, le compteur Geiger d'Explorer 1 ne détecte plus aucune particule ; celui d'Explorer 3, équipé d'un enregistreur, montre qu'il sature d'abord à 128 coups avant de retomber à zéro.",
@@ -79,26 +79,26 @@
   },
   "quiz_supplementaire": [
     {
-      "question": "Quel satellite confirme de façon indépendante l'existence de cette région de rayonnement ?",
+      "question": "Quel satellite, lancé le 12 mai 1958, confirme l'existence de cette région de rayonnement ?",
       "choix": [
-        "Explorer 3",
-        "Sputnik II",
-        "Sputnik III, avec des détecteurs à scintillation",
+        "Vanguard, détruit au lancement en décembre 1957",
+        "Sputnik I",
+        "Sputnik III",
         "Pioneer 1"
       ],
       "bonne_reponse": 2,
-      "explication": "Sputnik III, lancé le 12 mai 1958 avec des détecteurs à scintillation d'un principe différent de celui du compteur Geiger, confirme indépendamment la région détectée par Explorer 1 et 3. Explorer 3 avait détecté la saturation sans la confirmer par une autre méthode ; Sputnik II l'avait traversée sans que son signal soit exploité ; Pioneer 1 vient plus tard."
+      "explication": "Sputnik III, lancé le 12 mai 1958 avec des instruments scientifiques plus élaborés, confirme la découverte. Le Vanguard américain s'est détruit au lancement en décembre 1957, et Sputnik I, lancé le 4 octobre 1957, n'est pas celui qui l'a confirmée."
     },
     {
-      "question": "Qu'est-ce qui distingue le comportement d'Explorer 3 de celui d'Explorer 1 dans cet épisode ?",
+      "question": "Que montre la trace de comptage d'Explorer 3 en fonction de l'altitude ?",
       "choix": [
-        "Explorer 3 ne portait aucun instrument de mesure du rayonnement",
-        "Explorer 3 embarquait un enregistreur qui a permis de voir le compteur saturer avant de tomber à zéro",
-        "Explorer 3 volait à une altitude bien plus basse qu'Explorer 1",
-        "Explorer 3 a été lancé plusieurs années après Explorer 1"
+        "Un comptage constant, identique à toutes les altitudes",
+        "Un comptage normal en bas, puis une montée jusqu'à 128 avant une chute à zéro",
+        "Un comptage nul dès les premières minutes du vol",
+        "Un comptage qui croît sans limite avec l'altitude"
       ],
       "bonne_reponse": 1,
-      "explication": "Explorer 1 ne transmettait des données que lors des passages au-dessus des stations de réception ; Explorer 3, équipé d'un enregistreur, montre le compteur grimper jusqu'à sa limite transmissible avant de retomber à zéro, ce qui révèle la saturation plutôt qu'une simple absence de rayonnement."
+      "explication": "La trace d'Explorer 3 est normale à basse altitude, monte vite jusqu'à la limite transmissible de 128 coups, puis tombe à zéro au point le plus haut : le zéro vient d'une saturation du compteur, pas d'une absence de rayonnement."
     },
     {
       "question": "Pourquoi le passage de Sputnik II au-dessus de l'Australie en 1957 n'a-t-il pas permis de découvrir la région dès cette date ?",
