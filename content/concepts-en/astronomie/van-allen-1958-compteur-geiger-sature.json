@@ -2,8 +2,8 @@
   "id": "ast-van-allen-1958-compteur-geiger-sature",
   "slug": "van-allen-1958-compteur-geiger-sature",
   "langue": "en",
-  "empreinte_fr": "34ae8b218bb7d997",
-  "traduit_le": "2026-12-02",
+  "empreinte_fr": "9a1e78de78f1e67c",
+  "traduit_le": "2026-12-03",
   "moteur": "claude-code",
   "relu": false,
   "drapeaux": [],
@@ -33,7 +33,7 @@
     "choix": [
       "Because the probe's battery weakens noticeably past this altitude",
       "Because no cosmic particles cross this region of space",
-      "Because a particle flux too intense saturates the tube, which can no longer recharge in time",
+      "Because the flux is too intense: the tube saturates and cannot recharge",
       "Because the probe's radio signal is jammed by Earth's ionosphere"
     ],
     "bonne_reponse": 2,
@@ -54,10 +54,10 @@
     {
       "question": "What does Explorer 3's count trace show as a function of altitude?",
       "choix": [
-        "A constant count, the same at every altitude",
-        "A normal count at the bottom, then a climb to 128 before a drop to zero",
-        "A zero count from the first minutes of flight",
-        "A count that grows without limit with altitude"
+        "A constant count, the same at every altitude, with no variation",
+        "A normal count at the bottom, a climb to 128, then zero",
+        "A zero count from the first minutes of flight, with no recovery after",
+        "A count that grows without limit with altitude, up to the top"
       ],
       "bonne_reponse": 1,
       "explication": "Explorer 3's trace is normal at low altitude, climbs quickly to the transmittable limit of 128 counts, then falls to zero at the highest point: the zero comes from the counter saturating, not from an absence of radiation."
@@ -66,7 +66,7 @@
       "question": "Why didn't Sputnik II's pass over Australia in 1957 lead to the discovery of this region at that time?",
       "choix": [
         "Sputnik II did not fly high enough to cross it",
-        "The USSR had not released the code needed to decode its telemetry at that point",
+        "The USSR had not released the code for its telemetry",
         "Sputnik II's counter was faulty from launch",
         "The Australian receiving station did not yet exist"
       ],
