@@ -67,7 +67,7 @@
     ],
     "bonne_reponse": 1,
     "explication": "Funk isole en 1911 la thiamine, une véritable amine, et généralise son hypothèse à toutes les substances protectrices à venir. La vitamine C, D ou A n'en sont pas. Le nom garde la trace d'une hypothèse fausse pour la quasi-totalité des vitamines aujourd'hui répertoriées.",
-    "statut": "valide"
+    "statut": "en_retouche"
   },
   "quiz_supplementaire": [
     {
@@ -104,11 +104,11 @@
       "explication": "La communauté scientifique corrige discrètement l'anomalie dans les années 1920 : le mot perd son e final pour marquer que l'hypothèse d'une amine générale n'est plus tenue pour acquise."
     }
   ],
-  "statut": "valide",
+  "statut": "en_retouche",
   "date_publication_prevue": null,
   "validation": {
-    "decide_par": "routine-relecture",
-    "decide_le": "2026-08-03T05:59:44.173Z",
+    "decide_par": "routine-controler",
+    "decide_le": "2026-12-02T12:18:25.781Z",
     "historique": [
       {
         "action": "valider",
@@ -117,15 +117,23 @@
         "par": "routine-relecture",
         "le": "2026-08-03T05:59:44.173Z",
         "note": "Citation vérifiée mot pour mot dans le PDF original (Funk 1912, p.342, Helsinki) ; Spedding 2013 (PMC3593520) confirme que seule la thiamine est une amine, vitamine C et D n'en sont pas ; McGill OSS confirme la perte du e final une fois l'hypothèse invalidée (date précisée par recoupement externe : Drummond, 1920) ; Pauling Blog confirme le parcours de Funk au Lister Institute et l'extraction depuis le son de riz. Corps, carte et quiz conformes aux sources."
+      },
+      {
+        "action": "retoucher",
+        "de": "valide",
+        "vers": "en_retouche",
+        "par": "routine-controler",
+        "le": "2026-12-02T12:18:25.781Z",
+        "note": "substance de Funk présentée comme thiamine, signalé au contrôle"
       }
     ]
   },
   "controle": {
-    "fait_le": "2026-08-02",
-    "verdict": "ok",
-    "empreinte": "81540c93fefef2b2",
+    "fait_le": "2026-12-02",
+    "verdict": "a_revoir",
+    "empreinte": "23b644530e7b76f7",
     "notes": [
-      "Citation vérifiée dans le PDF original (Funk 1912, p.342, Helsinki) ; McGill et Spedding 2013 confirment la perte du e final et la distinction thiamine/vitamine C-D ; Pauling Blog confirme le parcours au Lister Institute."
+      "La substance extraite par Funk en 1911 n'était pas la thiamine : elle s'est révélée être de la niacine (vitamine B3), Funk croyant tenir l'anti-béribéri ; la thiamine a été isolée par Jansen et Donath en 1926. Le texte (« Sa molécule contre le béribéri, la thiamine ») et la carte (« En isolant en 1911 la thiamine ») sont à corriger ; la source Spedding ne dit pas que Funk a isolé la thiamine. Citation p. 342 non vérifiée (PDF scanné, article p. 341-368 confirmé)."
     ]
   },
   "meta": {

@@ -52,7 +52,7 @@
     ],
     "bonne_reponse": 0,
     "explication": "Les deux essais ont trouvé l'inverse de ce qu'ils testaient : le bêta-carotène en comprimé augmentait l'incidence du cancer du poumon et la mortalité chez les fumeurs. CARET a même été arrêté 21 mois avant son terme pour cette raison précise ; ATBC, lui, a mené son suivi jusqu'à son terme planifié et a retrouvé le même signal. Les trois autres propositions contredisent les deux études citées dans la fiche.",
-    "statut": "valide"
+    "statut": "en_retouche"
   },
   "quiz_supplementaire": [
     {
@@ -78,11 +78,11 @@
       "explication": "L'essai CARET recrutait des fumeurs, des anciens fumeurs et des travailleurs exposés à l'amiante, une population cumulant deux facteurs de risque du cancer du poumon. Aucune des autres propositions n'est mentionnée dans la fiche."
     }
   ],
-  "statut": "valide",
+  "statut": "en_retouche",
   "date_publication_prevue": null,
   "validation": {
-    "decide_par": "routine-reparation",
-    "decide_le": "2026-11-21T19:11:50.452Z",
+    "decide_par": "routine-controler",
+    "decide_le": "2026-12-02T12:18:25.780Z",
     "historique": [
       {
         "action": "retoucher",
@@ -99,15 +99,23 @@
         "par": "routine-reparation",
         "le": "2026-11-21T19:11:50.452Z",
         "note": "Sources rouvertes via l'API officielle PubMed (eutils, PMID 8127329 et 8901853) : résumé ATBC confirmé (+18% incidence, +8% mortalité, suivi 5-8 ans, aucun arrêt anticipé mentionné) ; résumé CARET confirmé (RR 1,36 incidence, RR 1,59 mortalité, arrêté 21 mois avant terme). Corrigé : accroche, carte.idee et quiz (question+explication) attribuaient l'arrêt anticipé aux deux essais ; reformulés pour ne l'attribuer qu'à CARET, ATBC ayant mené son suivi à terme. Reste du texte, citation/repère et sources revérifiés sans écart."
+      },
+      {
+        "action": "retoucher",
+        "de": "valide",
+        "vers": "en_retouche",
+        "par": "routine-controler",
+        "le": "2026-12-02T12:18:25.780Z",
+        "note": "CARET testait bêta-carotène + rétinol, signalé au contrôle"
       }
     ]
   },
   "controle": {
-    "fait_le": "2026-11-21",
+    "fait_le": "2026-12-02",
     "verdict": "a_revoir",
-    "empreinte": "a65abeb28af8e6e5",
+    "empreinte": "2e8b88103632017b",
     "notes": [
-      "Sources rouvertes via l'API officielle PubMed (PMID 8127329 et 8901853) : tous les chiffres sont exacts (ATBC : +18% d'incidence du cancer du poumon, +8% de mortalité totale ; CARET : RR 1,36 pour l'incidence, RR 1,59 pour la mortalité, essai arrêté 21 mois avant son terme). Mais l'accroche (« deux essais sur des fumeurs ont dû être arrêtés ») et carte.idee (« Les deux ont dû être arrêtés ») affirment que les DEUX essais ont été interrompus avant leur terme. Seul CARET l'a été, sur décision du comité de surveillance, 21 mois avant la fin prévue. Le résumé NEJM de l'essai ATBC ne mentionne aucun arrêt anticipé : le suivi a duré cinq à huit ans comme prévu, et les résultats ont été publiés à l'issue de cette période planifiée (ce que dit d'ailleurs correctement le corps de la fiche, qui ne revendique un arrêt anticipé que pour CARET). À corriger : l'accroche et la carte prêtent à ATBC un arrêt anticipé qu'aucune source ne documente."
+      "ATBC conforme au résumé PubMed. CARET (Omenn, JNCI 1996) : RR 1,36 et 1,59 exacts, arrêt 21 mois avant, mais l'intervention était bêta-carotène 30 mg plus rétinyl palmitate (vitamine A), pas le bêta-carotène seul. Texte, carte et quiz attribuent le signal de CARET au bêta-carotène en comprimé seul : à reformuler."
     ]
   },
   "controle_juridique": null,
