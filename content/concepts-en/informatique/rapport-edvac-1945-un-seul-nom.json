@@ -2,7 +2,7 @@
   "id": "inf-rapport-edvac-1945-un-seul-nom",
   "slug": "rapport-edvac-1945-un-seul-nom",
   "langue": "en",
-  "empreinte_fr": "435d7e80c0a8337e",
+  "empreinte_fr": "0f064ea021011cda",
   "traduit_le": "2026-12-02",
   "moteur": "claude-code",
   "relu": false,
@@ -34,5 +34,39 @@
     "explication": "The report, written by von Neumann, credited neither John Mauchly nor John Presper Eckert, designers of EDVAC. Some team members held that the stored-program idea had grown out of the Moore School meetings, before von Neumann arrived as a consultant, and that the text was little more than a translation of those ideas into formal logic. Only von Neumann's name appeared on the document Goldstine distributed.",
     "statut": "valide"
   },
-  "quiz_supplementaire": []
+  "quiz_supplementaire": [
+    {
+      "question": "How many pages did the report distributed on June 30, 1945 have?",
+      "choix": [
+        "101",
+        "24",
+        "50",
+        "300"
+      ],
+      "bonne_reponse": 0,
+      "explication": "The report Goldstine distributed on June 30, 1945 was 101 pages long; 24 copies had already been handed out on June 25 to people close to the EDVAC project."
+    },
+    {
+      "question": "What innovation in the architecture von Neumann described let instructions and data be handled the same way?",
+      "choix": [
+        "Cables and switches reset for every new problem",
+        "Two separate memories, one for instructions and one for numbers",
+        "A single memory holding both the data and the instructions",
+        "A set of punch cards read at the start of each calculation"
+      ],
+      "bonne_reponse": 2,
+      "explication": "Von Neumann proposed treating the entire memory as one organ, where instructions and data were encoded the same way, rather than separating a data memory from an instruction memory as on ENIAC."
+    },
+    {
+      "question": "What legal consequence did the report's distribution have?",
+      "choix": [
+        "It let von Neumann file the EDVAC patent alone",
+        "It made the EDVAC patent unenforceable, for public disclosure before the filing",
+        "It let Mauchly and Eckert file a joint patent on EDVAC",
+        "It blocked publication of the report on the British EDSAC"
+      ],
+      "bonne_reponse": 1,
+      "explication": "The report was ruled a public disclosure made more than a year before the EDVAC patent application was filed, which made that patent unenforceable."
+    }
+  ]
 }

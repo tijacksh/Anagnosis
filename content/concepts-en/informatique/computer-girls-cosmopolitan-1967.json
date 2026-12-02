@@ -2,7 +2,7 @@
   "id": "inf-computer-girls-cosmopolitan-1967",
   "slug": "computer-girls-cosmopolitan-1967",
   "langue": "en",
-  "empreinte_fr": "4fa6ba9ada73b8d1",
+  "empreinte_fr": "b47e7a632f8401c2",
   "traduit_le": "2026-12-02",
   "moteur": "claude-code",
   "relu": false,
@@ -41,5 +41,39 @@
     "explication": "Companies' aptitude tests and personality profiles favored candidates who were unsociable, good at mathematics, and men. Such candidates became overrepresented among programmers, which flipped the field's makeup, according to historian Nathan Ensmenger.",
     "statut": "valide"
   },
-  "quiz_supplementaire": []
+  "quiz_supplementaire": [
+    {
+      "question": "According to Grace Hopper, writing a computer program is like which activity?",
+      "choix": [
+        "Planning a dinner",
+        "Solving a math problem",
+        "Learning a foreign language",
+        "Building an electronic circuit"
+      ],
+      "bonne_reponse": 0,
+      "explication": "Grace Hopper compared writing a program to planning a dinner, since you have to anticipate everything and schedule it so each step is ready when you need it."
+    },
+    {
+      "question": "In the 1940s, what work did women do in early computing?",
+      "choix": [
+        "Teaching programming at university",
+        "Running automation companies",
+        "Doing the calculations and wiring the earliest electronic machines",
+        "Designing systems as engineers"
+      ],
+      "bonne_reponse": 2,
+      "explication": "Since the 1940s, women had done the calculations and wired the earliest electronic machines, work considered separate from systems design, which was reserved for engineers."
+    },
+    {
+      "question": "What nickname, in the 1970s, described the programmer who took over the computer room at night?",
+      "choix": [
+        "The bearded, sandal-wearing guru",
+        "The “computer bum”",
+        "The programmer-secretary",
+        "The engineer in a white coat"
+      ],
+      "bonne_reponse": 1,
+      "explication": "In the 1970s, according to historian Nathan Ensmenger, the programmer nicknamed the “computer bum” took over the computer room at night, after the bearded, sandal-wearing “guru” stereotype that had emerged in the late 1960s."
+    }
+  ]
 }

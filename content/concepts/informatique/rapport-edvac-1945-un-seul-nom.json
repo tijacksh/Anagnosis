@@ -77,7 +77,41 @@
     "explication": "Le rapport, rédigé par von Neumann, ne citait ni John Mauchly ni John Presper Eckert, concepteurs de l'EDVAC. Certains membres de l'équipe estimaient que l'idée du programme enregistré était née des réunions de la Moore School, avant l'arrivée de von Neumann comme consultant, et que le texte n'était guère plus qu'une traduction de ces idées en logique formelle. Seul le nom de von Neumann figurait sur le document distribué par Goldstine.",
     "statut": "valide"
   },
-  "quiz_supplementaire": [],
+  "quiz_supplementaire": [
+    {
+      "question": "Combien de pages comptait le rapport distribué le 30 juin 1945 ?",
+      "choix": [
+        "101",
+        "24",
+        "50",
+        "300"
+      ],
+      "bonne_reponse": 0,
+      "explication": "Le rapport distribué par Goldstine le 30 juin 1945 comptait 101 pages ; 24 exemplaires avaient déjà été remis le 25 juin aux personnes proches du projet EDVAC."
+    },
+    {
+      "question": "Quelle innovation de l'architecture décrite par von Neumann permettait de traiter instructions et données de la même façon ?",
+      "choix": [
+        "Des câbles et des interrupteurs réglés pour chaque nouveau problème",
+        "Deux mémoires séparées, une pour les instructions et une pour les nombres",
+        "Une seule mémoire contenant à la fois les données et les instructions",
+        "Un ensemble de cartes perforées lues au début de chaque calcul"
+      ],
+      "bonne_reponse": 2,
+      "explication": "Von Neumann proposait de traiter toute la mémoire comme un seul organe, où les instructions et les données étaient codées de la même façon, plutôt que de séparer mémoire des données et mémoire des instructions comme sur l'ENIAC."
+    },
+    {
+      "question": "Quelle conséquence juridique a eu la diffusion du rapport sur l'EDVAC ?",
+      "choix": [
+        "Elle a permis à von Neumann de déposer seul le brevet de l'EDVAC",
+        "Elle a rendu le brevet de l'EDVAC inapplicable, pour divulgation publique antérieure au dépôt",
+        "Elle a permis à Mauchly et Eckert de déposer un brevet conjoint sur l'EDVAC",
+        "Elle a empêché la publication du rapport sur l'EDSAC britannique"
+      ],
+      "bonne_reponse": 1,
+      "explication": "Le rapport a été jugé comme une divulgation publique survenue plus d'un an avant le dépôt de la demande de brevet de l'EDVAC, ce qui a rendu ce brevet inapplicable."
+    }
+  ],
   "statut": "valide",
   "date_publication_prevue": null,
   "validation": {
