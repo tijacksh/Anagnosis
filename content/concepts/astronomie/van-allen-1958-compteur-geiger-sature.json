@@ -70,7 +70,7 @@
     "choix": [
       "Parce que la batterie de la sonde faiblit nettement passé cette altitude",
       "Parce qu'aucune particule cosmique ne traverse cette région de l'espace",
-      "Parce qu'un flux de particules trop intense sature le tube, qui ne peut plus se recharger à temps",
+      "Parce que le flux est trop intense : le tube sature et ne se recharge plus",
       "Parce que le signal radio de la sonde est brouillé par l'ionosphère terrestre"
     ],
     "bonne_reponse": 2,
@@ -92,10 +92,10 @@
     {
       "question": "Que montre la trace de comptage d'Explorer 3 en fonction de l'altitude ?",
       "choix": [
-        "Un comptage constant, identique à toutes les altitudes",
-        "Un comptage normal en bas, puis une montée jusqu'à 128 avant une chute à zéro",
-        "Un comptage nul dès les premières minutes du vol",
-        "Un comptage qui croît sans limite avec l'altitude"
+        "Un comptage constant, identique à toutes les altitudes, sans variation",
+        "Un comptage normal en bas, une montée jusqu'à 128, puis zéro",
+        "Un comptage nul dès les premières minutes du vol, sans reprise ensuite",
+        "Un comptage qui croît sans limite avec l'altitude, jusqu'au sommet"
       ],
       "bonne_reponse": 1,
       "explication": "La trace d'Explorer 3 est normale à basse altitude, monte vite jusqu'à la limite transmissible de 128 coups, puis tombe à zéro au point le plus haut : le zéro vient d'une saturation du compteur, pas d'une absence de rayonnement."
@@ -104,7 +104,7 @@
       "question": "Pourquoi le passage de Sputnik II au-dessus de l'Australie en 1957 n'a-t-il pas permis de découvrir la région dès cette date ?",
       "choix": [
         "Sputnik II ne volait pas assez haut pour la traverser",
-        "L'URSS n'a pas communiqué le code nécessaire pour décoder sa télémétrie à cet endroit",
+        "L'URSS n'a pas communiqué le code de sa télémétrie",
         "Le compteur de Sputnik II était défectueux depuis le lancement",
         "La station de réception australienne n'existait pas encore"
       ],
@@ -112,12 +112,21 @@
       "explication": "Le signal de Sputnik II a bien été reçu en Australie à l'altitude correspondante, mais l'Union soviétique n'avait pas communiqué le code de télémétrie nécessaire pour le décoder, et l'information n'a donc pas été exploitée à l'époque, bien que le satellite ait volé assez haut et que son compteur ait fonctionné."
     }
   ],
-  "statut": "brouillon",
+  "statut": "valide",
   "date_publication_prevue": null,
   "validation": {
-    "decide_par": null,
-    "decide_le": null,
-    "historique": []
+    "decide_par": "routine-relecture",
+    "decide_le": "2026-12-02T23:37:39.220Z",
+    "historique": [
+      {
+        "action": "valider",
+        "de": "brouillon",
+        "vers": "valide",
+        "par": "routine-relecture",
+        "le": "2026-12-02T23:37:39.220Z",
+        "note": "Sources rouvertes : NASA GSFC wexp13 (orbite ~2500 km, comptage nul en haut, Explorer 3 saturé à 128 puis zéro, essais de laboratoire, Sputnik II reçu en Australie sans code, Sputnik III le 12 mai), NASA History (31 janvier 1958, Jupiter C, équipe d'Iowa, Explorer 3 le 26 mars). Texte conforme. Corrigé ensuite la forme du quiz seulement : bonnes réponses trop longues raccourcies, distracteurs étoffés."
+      }
+    ]
   },
   "meta": {
     "genere_le": "2026-12-02",

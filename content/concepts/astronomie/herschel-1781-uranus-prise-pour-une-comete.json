@@ -69,8 +69,8 @@
   "quiz": {
     "question": "Comment Herschel vérifie-t-il, après sa première impression, que l'astre repéré le 13 mars 1781 n'est pas une étoile fixe ?",
     "choix": [
-      "Le diamètre de l'astre augmente en proportion du grossissement, alors que celui des étoiles ne suit pas",
-      "Il demande à l'Astronome Royal de confirmer l'observation depuis Greenwich",
+      "Le diamètre de l'astre grandit avec le grossissement, pas celui des étoiles",
+      "Il constate que l'astre ne se déplace pas parmi les étoiles voisines",
       "Il consulte un catalogue d'étoiles doubles qui ne mentionne aucun astre à cet endroit",
       "Il remarque une faible chevelure autour de l'astre, typique d'une comète"
     ],
@@ -82,10 +82,10 @@
     {
       "question": "Que répond le calcul d'orbite de Lexell à la question comète ou planète ?",
       "choix": [
-        "Qu'il s'agit d'une comète à trajectoire très allongée",
-        "Qu'il s'agit d'un objet sur une orbite presque circulaire, donc plutôt une planète qu'une comète",
-        "Qu'il s'agit d'un astéroïde situé entre Mars et Jupiter",
-        "Qu'il est impossible de calculer une orbite avec les observations disponibles"
+        "Une comète à trajectoire très allongée",
+        "Une orbite presque circulaire, donc plutôt une planète",
+        "Un astéroïde situé entre Mars et Jupiter",
+        "Aucune orbite calculable avec les observations disponibles"
       ],
       "bonne_reponse": 1,
       "explication": "Une comète décrit une orbite très allongée ; Lexell trouve au contraire une orbite presque circulaire, ce qui désigne une planète plutôt qu'une comète."
@@ -95,7 +95,7 @@
       "choix": [
         "Neptune, en l'honneur du dieu de la mer",
         "Herschelium, en l'honneur de lui-même",
-        "Georgium Sidus, « l'étoile de George », en hommage à son mécène le roi George III",
+        "Georgium Sidus, en hommage au roi George III",
         "Uranus, reprenant directement la tradition mythologique grecque"
       ],
       "bonne_reponse": 2,
@@ -104,21 +104,30 @@
     {
       "question": "Qu'est-ce que Herschel note le 6 avril 1781 qui cadre mal avec une comète ?",
       "choix": [
-        "L'absence de toute queue ou chevelure visible à ses bords",
+        "L'absence de queue et de chevelure",
         "Sa couleur bleu-vert, inhabituelle pour une comète",
         "Sa disparition complète du ciel au bout de quelques nuits",
-        "Son déplacement trop rapide par rapport aux étoiles fixes"
+        "Un noyau brillant entouré d'une enveloppe diffuse"
       ],
       "bonne_reponse": 0,
       "explication": "Le 6 avril, Herschel note que l'objet paraît parfaitement net sur les bords, sans la moindre apparence de chevelure ni de queue, alors qu'une comète en montre d'ordinaire ; le mémoire ne tire pourtant pas cette conclusion lui-même."
     }
   ],
-  "statut": "brouillon",
+  "statut": "valide",
   "date_publication_prevue": null,
   "validation": {
-    "decide_par": null,
-    "decide_le": null,
-    "historique": []
+    "decide_par": "routine-relecture",
+    "decide_le": "2026-12-02T23:37:39.018Z",
+    "historique": [
+      {
+        "action": "valider",
+        "de": "brouillon",
+        "vers": "valide",
+        "par": "routine-relecture",
+        "le": "2026-12-02T23:37:39.018Z",
+        "note": "Sources rouvertes : mémoire de 1781 sur archive.org (texte intégral : citation mot pour mot, 13 mars entre dix et onze heures, parallaxe, 227/460/932, note du 6 avril sans barbe ni queue), Wikipedia Uranus (19 New King Street, 6,2 pouces, Lexell, Laplace 1783, 1850, Bode), NASA (13 mars 1781, Georgium Sidus). Texte exact. Corrigé ensuite le quiz : distracteurs 'Astronome Royal' (Herschel l'avait en fait averti) et 'déplacement trop rapide' (il note le mouvement) remplacés par des choix faux ; bonnes réponses raccourcies."
+      }
+    ]
   },
   "meta": {
     "genere_le": "2026-12-02",
