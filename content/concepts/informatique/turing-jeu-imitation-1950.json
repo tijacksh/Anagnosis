@@ -59,7 +59,36 @@
     "explication": "Turing décrit d'abord un jeu à trois personnes où un homme tente de se faire passer pour une femme auprès d'un interrogateur ; il propose ensuite de remplacer cet homme par une machine, et demande si elle trompe l'interrogateur aussi souvent. La version aujourd'hui connue simplifie ce dispositif plus précis.",
     "statut": "valide"
   },
-  "quiz_supplementaire": [],
+  "quiz_supplementaire": [
+    {
+      "question": "Quel taux de bonnes identifications Turing prédit-il pour un interrogateur moyen, après cinq minutes d'échange, à l'horizon de cinquante ans ?",
+      "choix": ["50 %", "70 %", "90 %", "99 %"],
+      "bonne_reponse": 1,
+      "explication": "Turing prédit qu'une machine limiterait l'interrogateur moyen à 70 % de bonnes identifications après cinq minutes, soit une tromperie trois fois sur dix."
+    },
+    {
+      "question": "Quelle objection le philosophe Ned Block adresse-t-il au test de Turing ?",
+      "choix": [
+        "Qu'une machine réussissant le jeu prouve nécessairement qu'elle comprend ce qu'elle dit",
+        "Que le test mesure directement la conscience de la machine plutôt que son comportement",
+        "Que le jeu de l'imitation ne doit se jouer qu'entre deux hommes",
+        "Qu'une machine purement mécanique, pourvue d'un répertoire de réponses enregistrées, pourrait réussir sans rien comprendre"
+      ],
+      "bonne_reponse": 3,
+      "explication": "Block observe qu'une machine dépourvue de toute pensée pourrait réussir en puisant dans des réponses déjà enregistrées ; le test ne mesure donc qu'une probabilité, pas la pensée."
+    },
+    {
+      "question": "Pourquoi les annonces de réussite au test, comme celle d'Eugene Goostman en 2014, sont-elles peu probantes ?",
+      "choix": [
+        "Parce que les essais étaient longs, nombreux et menés sous contrôle strict",
+        "Parce qu'aucun programme n'a jamais trompé un seul interrogateur dans une conversation",
+        "Parce qu'elles reposent sur des essais trop limités en nombre et en durée",
+        "Parce que le jeu de Turing ne fait intervenir aucun interrogateur humain"
+      ],
+      "bonne_reponse": 2,
+      "explication": "La fiche note que ces annonces reposent le plus souvent sur des essais trop limités en nombre et en durée pour établir quoi que ce soit de probant."
+    }
+  ],
   "statut": "valide",
   "date_publication_prevue": null,
   "validation": {

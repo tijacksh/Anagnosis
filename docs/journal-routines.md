@@ -679,3 +679,4 @@ Bloc ajouté aux consignes de produire, contrôler, contrôler-droit, réparer, 
 | 2026-12-01 21:36 | relire | arnaud | 1 fiche validée (inf-turing-jeu-imitation-1950), 2 en retouche (inf-rapport-edvac-1945-un-seul-nom, inf-computer-girls-cosmopolitan-1967) : sources Smithsonian en 403, points non retrouvés |
 | 2026-12-01 22:14 | controler | arnaud | 8 fiches contrôlées : 6 ok (78 tours, Zhu Zaiyu, boîte à miroir, 100 milliards de neurones, Sperry, cluster failure), 2 signalées (déjà en retouche) : Computer Girls (« moins de dix ans » / « dix ans plus tard » non soutenus par les sources), rapport EDVAC (« prend des jours » pour recâbler l'ENIAC, EDSAC « hors des États-Unis » non sourcés). |
 | 2026-12-02 00:35 | relire | arnaud | rien à faire (0 brouillon décidable, 2 en attente de contrôle) |
+| 2026-12-02 02:05 | questionner | arnaud | 1 fiche (informatique) : inf-turing-jeu-imitation-1950, 3 questions supplémentaires ; aucune signalée |

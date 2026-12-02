@@ -2,7 +2,7 @@
  "id": "inf-turing-jeu-imitation-1950",
  "slug": "turing-jeu-imitation-1950",
  "langue": "en",
- "empreinte_fr": "5373faa07ffbc3aa",
+ "empreinte_fr": "47472965bae86906",
  "traduit_le": "2026-12-01",
  "moteur": "claude-code",
  "relu": false,
@@ -34,5 +34,34 @@
   "explication": "Turing first describes a three-person game in which a man tries to pass as a woman to an interrogator; he then proposes replacing that man with a machine, asking whether it fools the interrogator just as often. The version known today simplifies this more precise setup.",
   "statut": "valide"
  },
- "quiz_supplementaire": []
+ "quiz_supplementaire": [
+  {
+   "question": "What rate of correct identifications does Turing predict for an average interrogator, after five minutes of exchange, at the fifty-year horizon?",
+   "choix": ["50 percent", "70 percent", "90 percent", "99 percent"],
+   "bonne_reponse": 1,
+   "explication": "Turing predicts that a machine would hold the average interrogator to 70 percent correct identifications after five minutes, meaning it would fool the interrogator three times out of ten."
+  },
+  {
+   "question": "What objection does philosopher Ned Block raise against the Turing test?",
+   "choix": [
+    "That a machine passing the game proves it necessarily understands what it says",
+    "That the test directly measures the machine's consciousness rather than its behavior",
+    "That the imitation game may only be played between two men",
+    "That a purely mechanical machine, equipped with a store of pre-recorded answers, could pass without understanding anything"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Block observes that a machine with no thought at all could pass by drawing on pre-recorded answers; the test therefore measures a probability, not thinking."
+  },
+  {
+   "question": "Why are claims of success on the test, such as the Eugene Goostman program's in 2014, weak evidence?",
+   "choix": [
+    "Because the trials were long, numerous and run under strict control",
+    "Because no program has ever fooled a single interrogator in a conversation",
+    "Because they rest on trials too limited in number and length",
+    "Because Turing's game involves no human interrogator at all"
+   ],
+   "bonne_reponse": 2,
+   "explication": "The article notes that such claims usually rest on trials too small in number and too short in length to prove anything."
+  }
+ ]
 }
