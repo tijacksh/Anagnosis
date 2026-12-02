@@ -1,0 +1,85 @@
+{
+  "id": "ast-anomalie-pioneer-chaleur-mal-comptee",
+  "slug": "anomalie-pioneer-chaleur-mal-comptee",
+  "langue": "en",
+  "empreinte_fr": "c02eb5127de4a292",
+  "traduit_le": "2026-12-02",
+  "moteur": "claude-code",
+  "relu": false,
+  "drapeaux": [
+    {
+      "chemin": "citation",
+      "type": "citation-originale-anglaise",
+      "note": "La citation de Turyshev et al. (2012) est originellement en anglais ; texte repris mot pour mot depuis l'abstract de l'article (arXiv:1204.2507), même url que la fiche française."
+    }
+  ],
+  "titre": "Pioneer Was Slowing Down a Bit Too Much, and the Cause Was on Board",
+  "accroche": "For more than ten years, a spacecraft on its way out of the solar system seemed held back by an unknown force. It came from its own heat.",
+  "contenu_vulgarise": "Since 1972, the Pioneer 10 spacecraft has been moving away from the Sun, long after photographing Jupiter. Engineers at the Jet Propulsion Laboratory track its position by radio: a signal leaves Earth, bounces off the spacecraft, comes back, and the shift in its frequency gives the craft's exact speed, down to a millimeter per second.\n\nStarting in the 1980s, this calculation shows an anomaly. Pioneer 10 is slowing down a little more than the gravity of the Sun and planets alone predicts. The gap is tiny, but it is clear, and no known object explains it.\n\n## A number that resists every ordinary explanation\n\nIn 1998, John D. Anderson and five coauthors publish the result in Physical Review Letters: radio data from Pioneer 10, Pioneer 11, and also Galileo and Ulysses, indicate an anomalous acceleration of about 8.5 times ten to the power of minus eight centimeter per second squared, directed toward the Sun. A more detailed analysis, published in 2002, refines this figure to 8.74 times ten to the power of minus eight centimeter per second squared, a loss of speed of barely one kilometer per hour over ten years.\n\nThe authors first look for a mundane cause: a gas leak, a push from solar radiation pressure, an error in the gravitational model. None accounts for the intensity, the direction, and the constancy of the phenomenon all at once. In their 1998 paper, they admit as much themselves: the strongest probability is that some standard physics, or some as-yet-unknown systematic, will eventually explain the acceleration. For more than a decade, the hypothesis of new physics, a modification of gravity at long range, stays on the table, debated across dozens of papers.\n\n## The cause was in the antenna, not in space\n\nThe answer comes in 2012, and it needs no new observation at all. Slava G. Turyshev and his team retrieve old telemetry tapes from the mission's archives, the temperatures measured on board during the flight, and convert them into formats readable today. Starting from Pioneer 10's design blueprints, they build a complete finite-element thermal model and calculate how the heat produced on board escapes by radiation.\n\nTwo sources heat the spacecraft: its radioisotope thermoelectric generators, fueled by plutonium-238, and its onboard electronics. This heat does not radiate symmetrically; an excess share escapes toward the front of the craft. And a photon emitted in one direction pushes the object that emits it in the opposite direction, like a miniature rocket. Turyshev's model gives this push a magnitude, a direction, and a decay over time that match those of the anomaly, as the plutonium decays and produces less heat.\n\nThe team's conclusion, published in Physical Review Letters, is unambiguous: once the thermal recoil force is properly accounted for, no anomalous acceleration remains. No law of gravitation needs to change. What the anomaly required was not a more powerful telescope, but a better-searched archive, and the patience to rebuild, telemetry tape after telemetry tape, the heat of a spacecraft that had gone silent years before.",
+  "citation": {
+    "texte": "Once the thermal recoil force is properly accounted for, no anomalous acceleration remains.",
+    "auteur": "Slava G. Turyshev and coauthors",
+    "source": "“Support for the Thermal Origin of the Pioneer Anomaly,” Physical Review Letters, vol. 108, 241101 (2012)",
+    "url": "https://arxiv.org/abs/1204.2507"
+  },
+  "repere": null,
+  "carte": {
+    "punch": "A spacecraft was slowing down too much for ten years. The cause wasn't new physics, but its own heat.",
+    "idee": "Starting in 1980, Pioneer 10 and 11 slow down a bit more than gravity alone predicts, an anomaly published in 1998 by John D. Anderson. Many saw new physics in it. In 2012, Turyshev rebuilds the spacecraft's heat from archived telemetry, and settles it all: the cause is an asymmetric thermal recoil.",
+    "source_courte": "Turyshev et al., Physical Review Letters, 2012"
+  },
+  "pour_aller_plus_loin": [
+    {
+      "titre": "Turyshev et al. — Support for the Thermal Origin of the Pioneer Anomaly (full text)",
+      "url": "https://arxiv.org/abs/1204.2507",
+      "note": "The detailed thermal model and the two independent estimates of the recoil force."
+    }
+  ],
+  "quiz": {
+    "question": "Why does the 2012 explanation require no new observation of the Pioneer spacecraft?",
+    "choix": [
+      "Because it relies on a new space telescope more sensitive than earlier ones",
+      "Because it rebuilds the spacecraft's heat from telemetry already sitting in the archives",
+      "Because it recalculates the spacecraft's trajectory using a more recent probe",
+      "Because it replaces the radio data with a direct measurement of the spacecraft's position"
+    ],
+    "bonne_reponse": 1,
+    "explication": "Turyshev and his team launched no new mission: they retrieved old telemetry tapes, the temperatures measured on board during the flight, and used them to model the heat radiated by the spacecraft. The other choices assume a new observation, while the 2012 paper works from the same archives already available.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": [
+    {
+      "question": "In which direction was the anomalous acceleration of Pioneer 10 and 11 directed?",
+      "choix": [
+        "Toward the center of the Milky Way",
+        "Toward the Sun",
+        "Toward the nearest star along the spacecraft's trajectory",
+        "In a direction independent of the Sun, opposite to its cruising velocity"
+      ],
+      "bonne_reponse": 1,
+      "explication": "Anderson and his coauthors' 1998 paper describes an anomalous acceleration directed toward the Sun, confirmed by later analyses. Neither the Milky Way, nor a nearby star, nor a direction independent of the Sun accounts for the measured phenomenon."
+    },
+    {
+      "question": "What happens to Pioneer 10's power generators over time, and what effect does that have on the anomaly?",
+      "choix": [
+        "They heat up more and more, and the anomaly grows stronger over the years",
+        "The plutonium-238 decays, produces less heat, and the anomaly decreases over time",
+        "They stop working all at once after twenty years, with no gradual effect",
+        "They are recharged by the spacecraft's solar panels along its trajectory"
+      ],
+      "bonne_reponse": 1,
+      "explication": "The plutonium-238 in the generators decays progressively, reducing the heat produced on board; Turyshev's model finds a decay of the thermal recoil force over time, consistent with the one observed in the anomaly. Pioneer has no solar panels, which would have been too large at that distance from the Sun."
+    },
+    {
+      "question": "What did Anderson and his coauthors already admit in their 1998 paper?",
+      "choix": [
+        "That the anomaly confirmed a change in the law of gravitation",
+        "That the most likely cause remained standard physics or some still-unknown systematic",
+        "That the anomaly certainly came from an identified gas leak on board",
+        "That no further study was needed, the measurement already being definitive"
+      ],
+      "bonne_reponse": 1,
+      "explication": "In their 1998 paper, the authors write that the most likely cause remains some standard physics or some as-yet-unknown systematic, without ruling in favor of new physics or a specific gas leak. The matter would stay open for fourteen more years."
+    }
+  ]
+}

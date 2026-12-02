@@ -1,0 +1,135 @@
+{
+  "id": "ast-anomalie-pioneer-chaleur-mal-comptee",
+  "slug": "anomalie-pioneer-chaleur-mal-comptee",
+  "titre": "Pioneer ralentissait un peu trop, et la cause était à bord",
+  "accroche": "Pendant plus de dix ans, une sonde en route hors du système solaire semblait freinée par une force inconnue. Elle venait de sa propre chaleur.",
+  "discipline": "astronomie",
+  "theme": null,
+  "theme_ordre": null,
+  "niveau": "intermediaire",
+  "duree_lecture_min": 3,
+  "contenu_vulgarise": "Depuis 1972, la sonde Pioneer 10 s'éloigne du Soleil, bien après avoir photographié Jupiter. Les ingénieurs du Jet Propulsion Laboratory suivent sa position par radio : un signal part de la Terre, rebondit sur la sonde, revient, et son décalage de fréquence donne la vitesse exacte de l'engin, au millimètre par seconde près.\n\nÀ partir des années 1980, ce calcul montre une anomalie. Pioneer 10 freine un peu plus que ce que prévoit la seule gravité du Soleil et des planètes. L'écart est minuscule, mais il est net, et il ne s'explique par aucun objet connu.\n\n## Un chiffre qui résiste à toutes les explications ordinaires\n\nEn 1998, John D. Anderson et cinq coauteurs publient le résultat dans Physical Review Letters : les données radio de Pioneer 10, de Pioneer 11, mais aussi de Galileo et d'Ulysses, indiquent une accélération anormale d'environ 8,5 fois dix puissance moins huit centimètre par seconde carrée, dirigée vers le Soleil. Une analyse plus poussée, publiée en 2002, affine ce chiffre à 8,74 fois dix puissance moins huit centimètre par seconde carrée, soit une perte de vitesse d'à peine un kilomètre par heure sur dix ans.\n\nLes auteurs cherchent d'abord une cause mondaine : une fuite de gaz, une poussée de la pression de radiation solaire, une erreur dans le modèle gravitationnel. Aucune ne rend compte à la fois de l'intensité, de la direction et de la constance du phénomène. Dans leur article de 1998, ils l'admettent eux-mêmes : la probabilité la plus forte est qu'une physique dite standard, ou une erreur systématique encore inconnue, finisse par expliquer cette accélération. Pendant plus d'une décennie, l'hypothèse d'une physique nouvelle, une modification de la gravité à longue distance, reste sur la table, discutée dans des dizaines d'articles.\n\n## La cause tenait dans l'antenne, pas dans l'espace\n\nLa réponse vient en 2012, et elle ne demande aucune nouvelle observation. Slava G. Turyshev et son équipe retrouvent dans les archives de la mission d'anciennes bandes de télémétrie, les températures mesurées à bord pendant le vol, et les convertissent en formats lisibles aujourd'hui. À partir des plans de conception de Pioneer 10, ils construisent un modèle thermique complet par éléments finis et calculent comment la chaleur produite à bord s'évacue par rayonnement.\n\nDeux sources chauffent la sonde : ses générateurs thermoélectriques à radio-isotopes, au plutonium 238, et son électronique embarquée. Cette chaleur ne rayonne pas de façon symétrique ; une partie en excès ressort vers l'avant de l'engin. Or un photon émis dans une direction pousse l'objet qui l'émet dans la direction opposée, comme une fusée miniature. Le modèle de Turyshev donne à cette poussée une intensité, une direction et une décroissance dans le temps qui recoupent celles de l'anomalie, à mesure que le plutonium se désintègre et chauffe moins.\n\nLa conclusion de l'équipe, publiée dans Physical Review Letters, est sans détour : une fois la force de recul thermique correctement prise en compte, il ne reste aucune accélération anormale. Aucune loi de la gravitation n'a besoin d'être changée. Ce que l'anomalie demandait, ce n'était pas un télescope plus puissant, mais une archive mieux fouillée, et la patience de reconstruire, bande de télémétrie après bande de télémétrie, la chaleur d'une sonde éteinte depuis des années.",
+  "citation": {
+    "texte": "Once the thermal recoil force is properly accounted for, no anomalous acceleration remains.",
+    "auteur": "Slava G. Turyshev et coauteurs",
+    "source": "« Support for the Thermal Origin of the Pioneer Anomaly », Physical Review Letters, vol. 108, 241101 (2012)",
+    "url": "https://arxiv.org/abs/1204.2507"
+  },
+  "repere": null,
+  "carte": {
+    "punch": "Une sonde freinait trop depuis dix ans. La cause n'était pas une physique nouvelle, mais sa chaleur.",
+    "idee": "Dès 1980, Pioneer 10 et 11 freinent un peu plus que prévu par la gravité seule, anomalie publiée en 1998 par Anderson. Beaucoup y voient une physique nouvelle. En 2012, Turyshev reconstruit la chaleur de la sonde depuis des archives, et résout tout : la cause est un recul thermique asymétrique.",
+    "source_courte": "Turyshev et al., Physical Review Letters, 2012"
+  },
+  "sources": [
+    {
+      "type": "article",
+      "auteur": "Anderson, John D. ; Laing, Philip A. ; Lau, Eunice L. ; Liu, Anthony S. ; Nieto, Michael Martin ; Turyshev, Slava G.",
+      "titre": "Indication, from Pioneer 10/11, Galileo, and Ulysses Data, of an Apparent Anomalous, Weak, Long-Range Acceleration",
+      "publication": "Physical Review Letters 81, 2858 (arXiv:gr-qc/9808081)",
+      "annee": 1998,
+      "url": "https://arxiv.org/abs/gr-qc/9808081",
+      "note": "Première publication de l'anomalie : une accélération d'environ 8,5x10^-8 cm/s^2 dirigée vers le Soleil, mesurée sur Pioneer 10, Pioneer 11, Galileo et Ulysses ; les auteurs concluent à une « erreur systématique inconnue » plutôt qu'à une cause identifiée."
+    },
+    {
+      "type": "article",
+      "auteur": "Turyshev, Slava G. ; Toth, Viktor T. ; Kinsella, Gary ; Lee, Siu-Chun ; Lok, Shing M. ; Ellis, Jordan",
+      "titre": "Support for the Thermal Origin of the Pioneer Anomaly",
+      "publication": "Physical Review Letters 108, 241101 (arXiv:1204.2507)",
+      "annee": 2012,
+      "url": "https://arxiv.org/abs/1204.2507",
+      "note": "Modèle thermique complet de la sonde à partir de télémétrie archivée et des plans de conception : conclut qu'une fois la force de recul thermique prise en compte, il ne reste aucune accélération anormale."
+    },
+    {
+      "type": "web",
+      "auteur": "Wikipedia (contributeurs)",
+      "titre": "Pioneer anomaly",
+      "publication": "Wikipedia",
+      "annee": 2026,
+      "url": "https://en.wikipedia.org/wiki/Pioneer_anomaly",
+      "note": "Chronologie de la détection (dès 1980), valeur numérique affinée en 2002 (8,74x10^-8 cm/s^2), et synthèse de la résolution de 2012, avec la citation exacte de Turyshev et coauteurs."
+    },
+    {
+      "type": "institution",
+      "auteur": "NASA",
+      "titre": "50 Years Ago: Pioneer 10 Launches to Explore Jupiter",
+      "publication": "NASA History",
+      "annee": 2022,
+      "url": "https://www.nasa.gov/history/50-years-ago-pioneer-10-launches-to-explore-jupiter",
+      "note": "Date de lancement de Pioneer 10 (2 mars 1972, fusée Atlas-Centaur) et confirmation de l'usage de deux générateurs thermoélectriques à radio-isotopes au plutonium 238 pour son alimentation, les panneaux solaires étant jugés trop grands à la distance de Jupiter."
+    }
+  ],
+  "pour_aller_plus_loin": [
+    {
+      "titre": "Turyshev et al. — Support for the Thermal Origin of the Pioneer Anomaly (texte complet)",
+      "url": "https://arxiv.org/abs/1204.2507",
+      "note": "En anglais : le modèle thermique détaillé et les deux estimations indépendantes de la force de recul."
+    }
+  ],
+  "illustration": {
+    "prompt": "Composition sur grille 8x8 modules, opération « concentricité décalée ». À gauche, une série de quatre arcs concentriques pleins, réguliers, centrés. À droite, une seconde série d'arcs identiques dont le centre est légèrement déporté vers le bas, et dont le dernier arc sort du cadre. Aplats pleins uniquement, aucun dégradé, aucune ombre. Deux encres : #9D7AD2 (astronomie) et noir.",
+    "alt": "Deux séries d'arcs concentriques : l'une bien centrée, l'autre dont le centre est légèrement déporté et dont un arc sort du cadre",
+    "url": null,
+    "statut": "a_generer"
+  },
+  "quiz": {
+    "question": "Pourquoi l'explication de 2012 ne demande-t-elle aucune nouvelle observation des sondes Pioneer ?",
+    "choix": [
+      "Parce qu'elle repose sur un nouveau télescope spatial plus sensible que les précédents",
+      "Parce qu'elle reconstruit la chaleur de la sonde à partir de télémétrie déjà archivée",
+      "Parce qu'elle recalcule la trajectoire des sondes à l'aide d'une sonde plus récente",
+      "Parce qu'elle remplace les données radio par une mesure directe de la position des sondes"
+    ],
+    "bonne_reponse": 1,
+    "explication": "Turyshev et son équipe n'ont lancé aucune nouvelle mission : ils ont retrouvé d'anciennes bandes de télémétrie, les températures mesurées à bord pendant le vol, et s'en sont servis pour modéliser la chaleur rayonnée par la sonde. Les autres choix supposent une nouvelle observation, alors que l'article de 2012 part des mêmes archives que celles déjà disponibles.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": [
+    {
+      "question": "Dans quelle direction l'accélération anormale de Pioneer 10 et 11 était-elle dirigée ?",
+      "choix": [
+        "Vers le centre de la Voie lactée",
+        "Vers le Soleil",
+        "Vers l'étoile la plus proche sur la trajectoire de la sonde",
+        "Dans une direction indépendante du Soleil, opposée à la vitesse de croisière"
+      ],
+      "bonne_reponse": 1,
+      "explication": "L'article d'Anderson et ses coauteurs, en 1998, décrit une accélération anormale dirigée vers le Soleil, ce que confirment les analyses suivantes. Ni la Voie lactée, ni une étoile voisine, ni une direction indépendante du Soleil ne rendent compte du phénomène mesuré."
+    },
+    {
+      "question": "Que deviennent les générateurs électriques de Pioneer 10 au fil du temps, et quel effet cela a-t-il sur l'anomalie ?",
+      "choix": [
+        "Ils chauffent de plus en plus, et l'anomalie s'intensifie avec les années",
+        "Le plutonium 238 se désintègre, chauffe moins, et l'anomalie décroît avec le temps",
+        "Ils cessent de fonctionner d'un coup après vingt ans, sans effet progressif",
+        "Ils sont rechargés par les panneaux solaires de la sonde au fil de sa trajectoire"
+      ],
+      "bonne_reponse": 1,
+      "explication": "Le plutonium 238 des générateurs se désintègre progressivement, ce qui réduit la chaleur produite à bord ; le modèle de Turyshev retrouve une décroissance de la force de recul thermique dans le temps, cohérente avec celle observée dans l'anomalie. Pioneer n'a pas de panneaux solaires, trop grands à cette distance du Soleil."
+    },
+    {
+      "question": "Qu'admettaient déjà Anderson et ses coauteurs dans leur article de 1998 ?",
+      "choix": [
+        "Que l'anomalie confirmait une modification de la loi de la gravitation",
+        "Que la cause la plus probable restait une physique standard ou une erreur systématique inconnue",
+        "Que l'anomalie provenait certainement d'une fuite de gaz identifiée à bord",
+        "Qu'aucune suite d'étude n'était nécessaire, la mesure étant déjà définitive"
+      ],
+      "bonne_reponse": 1,
+      "explication": "Dans leur article de 1998, les auteurs écrivent que la cause la plus probable reste une physique standard ou une erreur systématique encore inconnue, sans trancher en faveur d'une nouvelle physique ni d'une fuite de gaz précise. L'affaire restera ouverte encore quatorze ans."
+    }
+  ],
+  "statut": "brouillon",
+  "date_publication_prevue": null,
+  "validation": {
+    "decide_par": null,
+    "decide_le": null,
+    "historique": []
+  },
+  "meta": {
+    "genere_le": "2026-12-02",
+    "genere_par": "routine-production",
+    "version": 1
+  },
+  "controle": null
+}

@@ -1,0 +1,120 @@
+{
+  "id": "ast-van-allen-1958-compteur-geiger-sature",
+  "slug": "van-allen-1958-compteur-geiger-sature",
+  "titre": "Zéro coup par seconde, le signe d'un maximum de rayonnement",
+  "accroche": "En 1958, le compteur Geiger d'Explorer 1 cesse de compter en haute altitude. Ce silence ne signalait pas l'absence de rayonnement, mais son excès.",
+  "discipline": "astronomie",
+  "theme": null,
+  "theme_ordre": null,
+  "niveau": "intermediaire",
+  "duree_lecture_min": 3,
+  "contenu_vulgarise": "Le 31 janvier 1958, une fusée Jupiter-C place en orbite Explorer 1, depuis Cape Canaveral. À son bord, un compteur Geiger conçu par l'équipe de James Van Allen, à l'université d'Iowa, doit mesurer comment l'intensité des rayons cosmiques varie avec la distance à la Terre.\n\nL'attente est simple : plus on s'éloigne, plus le compteur doit cliqueter. Aux points bas de l'orbite elliptique d'Explorer 1, qui culmine vers 2 500 kilomètres d'altitude, le nombre de particules détectées correspond à peu près à ce qu'on attend. Mais aux points hauts de l'orbite, l'instrument ne compte plus rien du tout.\n\n## Zéro, deux fois, pour deux raisons opposées\n\nExplorer 3, lancé le 26 mars suivant, embarque cette fois un enregistreur à bord, qui permet de suivre la montée du signal en continu plutôt que par bribes captées au passage des stations au sol. Le compteur grimpe normalement à basse altitude, puis sature à la limite transmissible de l'appareil, cent vingt-huit coups, avant de retomber brutalement à zéro au point le plus haut de l'orbite.\n\nDeux zéros, pour deux histoires différentes. Le premier, au décollage, est bien l'absence de rayonnement. Le second, lui, vient après qu'on a vu le compteur grimper jusqu'à son plafond. Des essais en laboratoire sur des compteurs identiques, soumis à des flux de particules extrêmement intenses, reproduisent exactement ce comportement : à un rythme de décharge trop rapide, le tube n'a plus le temps de se recharger entre deux impulsions, et les signaux qu'il produit deviennent trop faibles pour déclencher le circuit de comptage. L'appareil n'indique pas qu'il ne reçoit rien ; il indique qu'il reçoit tant qu'il ne peut plus répondre.\n\n## Un silence qui voulait dire l'inverse de ce qu'il semblait dire\n\nL'épisode avait déjà eu un témoin qui n'a pas su le lire : Sputnik II, lancé en novembre 1957, avait traversé la même région à haute altitude au-dessus de l'Australie, et son signal y avait bien été reçu au sol. Mais l'Union soviétique n'avait pas communiqué le code nécessaire pour décoder cette télémétrie, et personne, de ce côté, n'en a tiré de conclusion. C'est Sputnik III, lancé le 12 mai 1958 avec des détecteurs à scintillation d'un principe différent, qui confirme de façon indépendante que la région existe bel et bien.\n\nLa région prend le nom de ceintures de Van Allen. Ce que l'épisode déplace dépasse l'instrument : un compteur réduit au silence n'a pas nécessairement cessé de recevoir un signal. Il peut avoir cessé de pouvoir le dire, submergé par bien plus de signal qu'il n'en attendait. Distinguer les deux zéros demande de connaître la limite de l'instrument, pas seulement sa lecture.",
+  "citation": null,
+  "repere": {
+    "texte": "Au point le plus haut de son orbite, vers 2 500 kilomètres, le compteur Geiger d'Explorer 1 ne détecte plus aucune particule ; celui d'Explorer 3, équipé d'un enregistreur, montre qu'il sature d'abord à 128 coups avant de retomber à zéro.",
+    "source": "NASA, Goddard Space Flight Center, « Explorer I and Explorer III »",
+    "url": "https://pwg.gsfc.nasa.gov/Education/wexp13.html"
+  },
+  "carte": {
+    "punch": "Un compteur réduit au silence n'a pas forcément cessé de recevoir un signal.",
+    "idee": "En 1958, le compteur Geiger d'Explorer 1 cesse de compter en haute altitude. On croit d'abord à l'absence de rayonnement. C'est l'inverse : le flux est si intense que le tube sature et ne peut plus se recharger entre deux impulsions. Ainsi sont découvertes les ceintures de Van Allen.",
+    "source_courte": "NASA, Goddard Space Flight Center"
+  },
+  "sources": [
+    {
+      "type": "institution",
+      "auteur": "NASA, Goddard Space Flight Center",
+      "titre": "Explorer I and Explorer III",
+      "publication": "NASA Public Web Group, Education",
+      "annee": 2004,
+      "url": "https://pwg.gsfc.nasa.gov/Education/wexp13.html",
+      "note": "Détail technique : orbite d'Explorer 1 (apogée ~2 500 km), comptage normal à basse altitude puis zéro en haut, saturation à 128 coups sur Explorer 3, essais en laboratoire reproduisant le comportement, confirmation par Sputnik III."
+    },
+    {
+      "type": "institution",
+      "auteur": "NASA",
+      "titre": "A Short History of Earth's Radiation Belts",
+      "publication": "nasa.gov",
+      "annee": 2004,
+      "url": "https://www.nasa.gov/history/a-short-history-of-earths-radiation-belts/",
+      "note": "Chronologie : lancement d'Explorer 1 le 31 janvier 1958, équipe de James Van Allen (université d'Iowa), rôle d'Explorer 3 et de Pioneer 3/Explorer 4 pour la ceinture externe."
+    },
+    {
+      "type": "web",
+      "auteur": "Wikipédia (contributeurs)",
+      "titre": "Van Allen radiation belt",
+      "publication": "Wikipédia",
+      "annee": 2026,
+      "url": "https://en.wikipedia.org/wiki/Van_Allen_radiation_belt",
+      "note": "Recoupement sur la chronologie Explorer 1 / Explorer 3 / Sputnik II et III, et sur le nom donné à la région."
+    }
+  ],
+  "pour_aller_plus_loin": [
+    {
+      "titre": "NASA — A Short History of Earth's Radiation Belts",
+      "url": "https://www.nasa.gov/history/a-short-history-of-earths-radiation-belts/",
+      "note": "En anglais ; revient sur l'ensemble des missions qui ont cartographié les deux ceintures."
+    }
+  ],
+  "illustration": {
+    "operation": "recouvrement",
+    "encre": "#9D7AD2",
+    "intention": "Un même zéro, d'abord lu comme une absence de signal, puis comme la saturation d'un instrument débordé.",
+    "prompt": "Composition sur grille 8×8 modules, opération « recouvrement ». Une jauge verticale pleine, remplie jusqu'en haut en aplat violet, surmontée d'un petit disque noir isolé, vide, qui déborde du cadre en haut : la jauge pleine et le disque vide se lisent comme un seul signal, lu deux fois. Aplats pleins uniquement, aucun dégradé, aucune ombre. Deux encres : #9D7AD2 (astronomie) et noir.",
+    "alt": "Une jauge verticale remplie jusqu'en haut, surmontée d'un disque vide isolé qui sort du cadre, comme un seul signal lu deux fois",
+    "url": null,
+    "statut": "a_generer"
+  },
+  "quiz": {
+    "question": "Pourquoi le compteur Geiger d'Explorer 1 cesse-t-il de compter à haute altitude ?",
+    "choix": [
+      "Parce que la batterie de la sonde faiblit nettement passé cette altitude",
+      "Parce qu'aucune particule cosmique ne traverse cette région de l'espace",
+      "Parce qu'un flux de particules trop intense sature le tube, qui ne peut plus se recharger à temps",
+      "Parce que le signal radio de la sonde est brouillé par l'ionosphère terrestre"
+    ],
+    "bonne_reponse": 2,
+    "explication": "Des essais en laboratoire reproduisent ce comportement : à très haut flux, le tube se décharge plus vite qu'il ne peut se recharger, et finit par ne plus produire de signal assez fort pour être compté. C'est un zéro qui signale un excès de rayonnement, pas une absence, ni une panne de batterie ou de radio.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": [
+    {
+      "question": "Quel satellite confirme de façon indépendante l'existence de cette région de rayonnement ?",
+      "choix": [
+        "Explorer 3",
+        "Sputnik II",
+        "Sputnik III, avec des détecteurs à scintillation",
+        "Pioneer 1"
+      ],
+      "bonne_reponse": 2,
+      "explication": "Sputnik III, lancé le 12 mai 1958 avec des détecteurs à scintillation d'un principe différent de celui du compteur Geiger, confirme indépendamment la région détectée par Explorer 1 et 3. Explorer 3 avait détecté la saturation sans la confirmer par une autre méthode ; Sputnik II l'avait traversée sans que son signal soit exploité ; Pioneer 1 vient plus tard."
+    },
+    {
+      "question": "Qu'est-ce qui distingue le comportement d'Explorer 3 de celui d'Explorer 1 dans cet épisode ?",
+      "choix": [
+        "Explorer 3 ne portait aucun instrument de mesure du rayonnement",
+        "Explorer 3 embarquait un enregistreur qui a permis de voir le compteur saturer avant de tomber à zéro",
+        "Explorer 3 volait à une altitude bien plus basse qu'Explorer 1",
+        "Explorer 3 a été lancé plusieurs années après Explorer 1"
+      ],
+      "bonne_reponse": 1,
+      "explication": "Explorer 1 ne transmettait des données que lors des passages au-dessus des stations de réception ; Explorer 3, équipé d'un enregistreur, montre le compteur grimper jusqu'à sa limite transmissible avant de retomber à zéro, ce qui révèle la saturation plutôt qu'une simple absence de rayonnement."
+    },
+    {
+      "question": "Pourquoi le passage de Sputnik II au-dessus de l'Australie en 1957 n'a-t-il pas permis de découvrir la région dès cette date ?",
+      "choix": [
+        "Sputnik II ne volait pas assez haut pour la traverser",
+        "L'URSS n'a pas communiqué le code nécessaire pour décoder sa télémétrie à cet endroit",
+        "Le compteur de Sputnik II était défectueux depuis le lancement",
+        "La station de réception australienne n'existait pas encore"
+      ],
+      "bonne_reponse": 1,
+      "explication": "Le signal de Sputnik II a bien été reçu en Australie à l'altitude correspondante, mais l'Union soviétique n'avait pas communiqué le code de télémétrie nécessaire pour le décoder, et l'information n'a donc pas été exploitée à l'époque, bien que le satellite ait volé assez haut et que son compteur ait fonctionné."
+    }
+  ],
+  "statut": "brouillon",
+  "date_publication_prevue": null,
+  "validation": { "decide_par": null, "decide_le": null, "historique": [] },
+  "meta": { "genere_le": "2026-12-02", "genere_par": "routine-production", "version": 1 },
+  "controle": null
+}
