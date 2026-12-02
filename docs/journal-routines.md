@@ -694,3 +694,4 @@ Bloc ajouté aux consignes de produire, contrôler, contrôler-droit, réparer, 
 | 2026-12-02 14:04 | questionner | arnaud | rien à faire : 1005 fiches servies, toutes à au moins 2 questions de plus ; aucune signalée |
 | 2026-12-02 14:35 | relire | arnaud | rien à faire : aucun brouillon décidable (6 en attente de contrôle) |
 | 2026-12-02 16:25 | controle-en | arnaud | rien à faire : les 5 fiches restantes sont toutes en droit_* (voie de Vincent), aucune touchée |
+| 2026-12-02 18:01 | reparer | arnaud | 2 fiches réparées et revalidées : nut-beta-carotene-fumeurs-caret-atbc (CARET testait l'association bêta-carotène + vitamine A, texte, carte et quiz corrigés), nut-casimir-funk-mot-vitamine (substance de 1911 plus présentée comme la thiamine mais comme concentré plus tard identifié, « une seule amine » ramené à « la plupart n'en sont pas », citation alignée sur la p.342) ; versions EN mises à jour |
