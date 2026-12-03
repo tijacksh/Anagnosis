@@ -2,7 +2,7 @@
   "id": "cli-fourier-1824-effet-du-meme-genre",
   "slug": "fourier-1824-effet-du-meme-genre",
   "langue": "en",
-  "empreinte_fr": "e982172a248c6c8f",
+  "empreinte_fr": "46f076cd1497e549",
   "traduit_le": "2026-12-03",
   "moteur": "claude-code",
   "relu": false,
@@ -46,5 +46,28 @@
     "explication": "Fourier writes that water and polar ice let luminous heat through more easily than dark heat, and that the atmosphere produces an effect of the same kind, which cannot yet be exactly defined for lack of comparative observations. He names no gas, says nothing about a block on sunlight, and gives no equation.",
     "statut": "valide"
   },
-  "quiz_supplementaire": []
+  "quiz_supplementaire": [
+    {
+      "question": "Which scientist showed in 1862 that water vapor and carbon dioxide trap heat?",
+      "choix": [
+        "Horace-Bénédict de Saussure",
+        "John Tyndall",
+        "Svante Arrhenius",
+        "Michael Lemonick"
+      ],
+      "bonne_reponse": 1,
+      "explication": "The text states that it is John Tyndall who shows, in 1862, that water vapor and carbon dioxide trap heat, well after Fourier's memoir of 1824."
+    },
+    {
+      "question": "Why is Fourier's analogy with a glass-covered box exposed to the sun imperfect, according to the text?",
+      "choix": [
+        "Because glass lets dark heat through as easily as it lets light through",
+        "Because Fourier had never seen a greenhouse and described the analogy from memory",
+        "Because the glass box cools faster than the Earth's atmosphere",
+        "Because in a greenhouse, the glass mainly keeps the heated air in, and blocking radiation is secondary"
+      ],
+      "bonne_reponse": 3,
+      "explication": "The text states that in a greenhouse, the glass mainly keeps the heated air in and that blocking radiation there is secondary, which makes the analogy imperfect, as Fourier already knew."
+    }
+  ]
 }

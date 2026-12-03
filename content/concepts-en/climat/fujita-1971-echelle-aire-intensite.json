@@ -2,7 +2,7 @@
   "id": "cli-fujita-1971-echelle-aire-intensite",
   "slug": "fujita-1971-echelle-aire-intensite",
   "langue": "en",
-  "empreinte_fr": "88365ea0e580c0f5",
+  "empreinte_fr": "0a42579ee1a5acbb",
   "traduit_le": "2026-12-03",
   "moteur": "claude-code",
   "relu": false,
@@ -39,5 +39,28 @@
     "explication": "Fujita compared 893 American tornadoes from 1965 to 156 Japanese tornadoes from 1950 to 1969: he notes that the distribution by intensity and by area is, unexpectedly, very close, except for large or intense tornadoes.",
     "statut": "valide"
   },
-  "quiz_supplementaire": []
+  "quiz_supplementaire": [
+    {
+      "question": "On Fujita's F scale, which category corresponds to the weakest winds?",
+      "choix": [
+        "F5, from 260 to 318 miles per hour",
+        "F0, from 40 to 72 miles per hour",
+        "F3, estimated between the two extremes",
+        "There is no weakest category, the scale begins at F1"
+      ],
+      "bonne_reponse": 1,
+      "explication": "The text states that the F scale runs from F0, estimated at 40 to 72 miles per hour, up to F5, at 260 to 318 miles per hour, making F0 the weakest category."
+    },
+    {
+      "question": "What happened near Fargo on June 20, 1957?",
+      "choix": [
+        "A single thunderstorm cell spawned a family of five successive tornadoes over nearly seventy miles",
+        "The first tornado filmed in color was recorded by Fujita himself",
+        "Fujita measured wind speed at ground level for the first time with a portable anemometer",
+        "A single tornado traveled without interruption through North Dakota, Minnesota, and Wisconsin"
+      ],
+      "bonne_reponse": 0,
+      "explication": "The text states that a single thunderstorm cell spawned near Fargo a family of five successive tornadoes, whose damage paths stretch, intermittently, for nearly seventy miles."
+    }
+  ]
 }

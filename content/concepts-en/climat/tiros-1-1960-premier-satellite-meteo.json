@@ -2,7 +2,7 @@
   "id": "cli-tiros-1-1960-premier-satellite-meteo",
   "slug": "tiros-1-1960-premier-satellite-meteo",
   "langue": "en",
-  "empreinte_fr": "91ae2614949ce0d7",
+  "empreinte_fr": "b492ed51fac4296f",
   "traduit_le": "2026-12-03",
   "moteur": "claude-code",
   "relu": false,
@@ -33,5 +33,28 @@
     "explication": "TIROS-1 took wide-angle images that showed, for the first time, large cloud systems as a whole, like the Bermuda storm tracked for four days. It measured neither the chemical composition of clouds, nor wind, nor sea temperature.",
     "statut": "valide"
   },
-  "quiz_supplementaire": []
+  "quiz_supplementaire": [
+    {
+      "question": "What happened on June 15, 1960, seventy-five days after the launch of TIROS-1?",
+      "choix": [
+        "The satellite re-entered the atmosphere and broke apart",
+        "An electrical failure cut off its television transmissions",
+        "TIROS-1 sent its last image, a typhoon off Australia",
+        "The satellite reached the ninety days of operation planned for it"
+      ],
+      "bonne_reponse": 1,
+      "explication": "The text states that an electrical failure cut off television transmissions on June 15, 1960, seventy-five days after launch, well short of the ninety days planned."
+    },
+    {
+      "question": "Which storm did TIROS-1 track for four days from orbit?",
+      "choix": [
+        "A typhoon off Australia",
+        "A hurricane in the Gulf of Mexico",
+        "A cyclonic cloud mass off Bermuda",
+        "A snowstorm over the northeastern United States"
+      ],
+      "bonne_reponse": 2,
+      "explication": "The text states that TIROS-1 tracked, for four days, the dissipation of a vast cyclonic cloud mass off Bermuda, the first long-term observations of a developing storm from orbit."
+    }
+  ]
 }
