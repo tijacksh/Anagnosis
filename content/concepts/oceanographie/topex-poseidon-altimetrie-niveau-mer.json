@@ -60,7 +60,7 @@
     ],
     "bonne_reponse": 1,
     "explication": "Le satellite envoie une impulsion radar vers la surface et mesure le temps que met l'écho pour lui revenir ; combiné à la connaissance précise de sa propre altitude orbitale, ce chronométrage donne la hauteur exacte de l'eau. Aucune photographie, bouée ou mesure de température n'intervient dans ce principe.",
-    "statut": "valide"
+    "statut": "en_retouche"
   },
   "quiz_supplementaire": [
     {
@@ -97,12 +97,21 @@
       "explication": "Selon la NASA, les marégraphes côtiers ne couvrent que des points fixes et dispersés sur la surface du globe ; les satellites apportent une couverture quasi globale et continue depuis 1993, qui seule permet de mesurer une tendance moyenne pour l'ensemble des mers."
     }
   ],
-  "statut": "brouillon",
+  "statut": "en_retouche",
   "date_publication_prevue": null,
   "validation": {
-    "decide_par": null,
-    "decide_le": null,
-    "historique": []
+    "decide_par": "routine-relecture",
+    "decide_le": "2026-12-03T20:34:53.842Z",
+    "historique": [
+      {
+        "action": "retoucher",
+        "de": "brouillon",
+        "vers": "en_retouche",
+        "par": "routine-relecture",
+        "le": "2026-12-03T20:34:53.842Z",
+        "note": "Rouvert : sealevel.jpl.nasa.gov/missions/topex-poseidon/summary/ (CNES/NASA, 4,2 cm et mieux que 5 cm, 3 ans prévus/13+ ans, fin janvier 2006, El Niño 97-98, marées, gravité confirmés ; date du 10 août 1992 seulement dans un titre de lien) ; sealevel.nasa.gov global-mean-sea-level (118,3 mm, 0,20 puis 0,44 cm/an confirmés) ; FAQ 19 (impulsion radar chronométrée, altitude orbitale, repère terrestre, calibration confirmés) ; FAQ 20 marégraphes. NON soutenus par ces pages : 'plus de 1300 km d'altitude', 'jusqu'en 1992 le niveau de la pleine mer ne se mesurait presque nulle part' (accroche, corps, carte), 'quasi-totalité du globe', marégraphes 'plus de 75 ans', 'points fixes et dispersés', 'couverture quasi globale et continue depuis 1993', succession par la série Jason, et attribution à la NASA de ces points. Doute à lever : source pour chacune ou retrait ; réécrire accroche/carte/quiz en conséquence."
+      }
+    ]
   },
   "controle": {
     "fait_le": "2026-12-03",
