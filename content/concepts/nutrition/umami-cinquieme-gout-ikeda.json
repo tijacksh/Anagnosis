@@ -67,7 +67,7 @@
     ],
     "bonne_reponse": 3,
     "explication": "Ikeda avait isolé le glutamate dès 1908, mais sans preuve biologique d'un récepteur dédié, l'umami restait perçu comme une nuance du salé. La caractérisation des récepteurs T1R1/T1R3 en 2000-2002 a confirmé qu'il s'agit d'un mécanisme de détection distinct. Parmesan et sauce soja en contiennent naturellement, bien avant tout exhausteur industriel.",
-    "statut": "valide"
+    "statut": "rejete"
   },
   "quiz_supplementaire": [
     {
@@ -104,11 +104,11 @@
       "explication": "Ikeda dépose un brevet en 1908 pour produire industriellement un exhausteur de goût à base de glutamate, commercialisé dès 1909 sous le nom AJI-NO-MOTO, littéralement « l'essence du goût »."
     }
   ],
-  "statut": "en_retouche",
+  "statut": "rejete",
   "date_publication_prevue": null,
   "validation": {
     "decide_par": "routine-reparation",
-    "decide_le": "2026-08-04T07:01:45.612Z",
+    "decide_le": "2026-12-03T10:59:20.875Z",
     "historique": [
       {
         "action": "retoucher",
@@ -133,6 +133,14 @@
         "par": "routine-reparation",
         "le": "2026-08-04T07:01:45.612Z",
         "note": "Chronologie corrigée après réouverture indépendante de 4 sources concordantes (Ajinomoto 'A Timeline of Our History', Ajinomoto 'Discovery of Umami', Wikipedia Kikunae Ikeda, srut.org) : dégustation du dashi en 1907 (pas 1908), isolement du glutamate + dépôt du brevet en 1908, article scientifique + proposition du mot 'umami' + lancement AJI-NO-MOTO en 1909 (pas '1908-1909'). Accroche, corps et carte.idee corrigés en conséquence. Re-vérifié indépendamment : PubMed 10649565 (Chaudhari, Landin, Roper, Nature Neuroscience 3(2):113-9, 2000, récepteur métabotrope au glutamate confirmé) et PubMed 11894099 (Nelson et al., Nature 416:199-202, 2002, T1R1+T1R3 comme détecteur d'acides aminés confirmé mot pour mot dans l'abstract). Citation Ikeda et source Ajinomoto (brevet 1908, AJI-NO-MOTO 20 mai 1909) déjà confirmées mot pour mot par les deux passages précédents, non retouchées. Carte.punch, source_courte et quiz conformes, non touchés."
+      },
+      {
+        "action": "rejeter",
+        "de": "en_retouche",
+        "vers": "rejete",
+        "par": "routine-reparation",
+        "le": "2026-12-03T10:59:20.875Z",
+        "note": "Déjà réparée deux fois et revenue en retouche : règle des deux réparations, pas de troisième tentative. Points restants du contrôle : 'quatre mots depuis l'Antiquité' et 'près d'un siècle hors du Japon' non sourcés, récepteur dédié au glutamate non soutenu par Chaudhari 2000 (T1R1+T1R3 répond à la plupart des acides aminés, Nelson 2002), quiz à nuancer."
       }
     ]
   },
