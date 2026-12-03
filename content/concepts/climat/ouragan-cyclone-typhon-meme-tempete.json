@@ -18,7 +18,7 @@
   "carte": {
     "punch": "Une même tempête peut être un ouragan le matin et un typhon le soir, sans avoir changé.",
     "idee": "Ouragan, typhon et cyclone tropical désignent le même phénomène physique : une tempête dont les vents dépassent 119 km/h. Seule la région où elle se forme décide du nom. En 2014, Genevieve a changé de nom en traversant le Pacifique, sans que rien d'autre ne change en elle.",
-    "source_courte": "NOAA NESDIS, What's in a Name?, 2024"
+    "source_courte": "NOAA NESDIS, What's in a Name?, 2025"
   },
   "sources": [
     {
@@ -26,7 +26,7 @@
       "auteur": "NOAA NESDIS",
       "titre": "Hurricanes, Cyclones and Typhoons: What's in a Name?",
       "publication": "NOAA National Environmental Satellite, Data, and Information Service",
-      "annee": 2024,
+      "annee": 2025,
       "url": "https://www.nesdis.noaa.gov/news/hurricanes-cyclones-and-typhoons-whats-name",
       "note": "Confirme que le terme générique est « tropical cyclone », et que le nom régional (ouragan, typhon, cyclone) dépend seulement du bassin océanique où la tempête se forme."
     },
@@ -66,17 +66,33 @@
     ],
     "bonne_reponse": 0,
     "explication": "Un ouragan, un typhon et un cyclone sont le même phénomène physique ; seule la région où il se trouve décide du nom qu'on lui donne. Genevieve n'a ni changé de vitesse ni traversé l'équateur : elle a seulement franchi la ligne de changement de date, dans le Pacifique Nord.",
-    "statut": "valide"
+    "statut": "en_retouche"
   },
   "quiz_supplementaire": [],
-  "statut": "brouillon",
+  "statut": "en_retouche",
   "date_publication_prevue": null,
   "validation": {
-    "decide_par": null,
-    "decide_le": null,
-    "historique": []
+    "decide_par": "routine-relecture",
+    "decide_le": "2026-12-03T03:16:50.252Z",
+    "historique": [
+      {
+        "action": "retoucher",
+        "de": "brouillon",
+        "vers": "en_retouche",
+        "par": "routine-relecture",
+        "le": "2026-12-03T03:16:50.252Z",
+        "note": "Signalée par le contrôle des sources du 2026-12-03 : voir controle.notes"
+      }
+    ]
   },
-  "controle": null,
+  "controle": {
+    "fait_le": "2026-12-03",
+    "verdict": "a_revoir",
+    "empreinte": "2128a9f8428a5184",
+    "notes": [
+      "Coquille corrigée : source_courte et annee NOAA NESDIS 2024 devenus 2025 (page datée du 28 mai 2025), EN alignée. Rouverts : NESDIS (terme tropical cyclone, noms régionaux, 74 mph), NOAA Ocean Service (seuil 74 mph, Pacifique Sud et océan Indien = cyclone), Wikipedia Genevieve (franchit la ligne de date à 06:00 UTC le 7 août 2014, JMA la reconnaît typhon, JTWC super-typhon). A VERIFIER : « second cas documenté depuis 1950, après Ioke en 2006 » ne repose que sur AccuWeather, page inaccessible (403), et n'apparaît ni sur NESDIS ni sur Wikipedia ; à confirmer par une source ouvrable ou retirer du texte, du repère et de la note. Le dernier paragraphe (histoire des noms par bassin, avant les agences modernes) n'a aucune source."
+    ]
+  },
   "controle_juridique": null,
   "meta": {
     "genere_le": "2026-12-03",

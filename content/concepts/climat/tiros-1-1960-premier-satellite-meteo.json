@@ -57,17 +57,33 @@
     ],
     "bonne_reponse": 3,
     "explication": "TIROS-1 a pris des images grand angle qui montrent, pour la première fois, de grands systèmes nuageux dans leur ensemble, comme la tempête des Bermudes suivie quatre jours durant. Il ne mesurait ni la composition chimique des nuages, ni le vent, ni la température de la mer.",
-    "statut": "valide"
+    "statut": "en_retouche"
   },
   "quiz_supplementaire": [],
-  "statut": "brouillon",
+  "statut": "en_retouche",
   "date_publication_prevue": null,
   "validation": {
-    "decide_par": null,
-    "decide_le": null,
-    "historique": []
+    "decide_par": "routine-relecture",
+    "decide_le": "2026-12-03T03:16:50.353Z",
+    "historique": [
+      {
+        "action": "retoucher",
+        "de": "brouillon",
+        "vers": "en_retouche",
+        "par": "routine-relecture",
+        "le": "2026-12-03T03:16:50.353Z",
+        "note": "Signalée par le contrôle des sources du 2026-12-03 : voir controle.notes"
+      }
+    ]
   },
-  "controle": null,
+  "controle": {
+    "fait_le": "2026-12-03",
+    "verdict": "a_revoir",
+    "empreinte": "139d281a6e16bf8a",
+    "notes": [
+      "Wikipedia TIROS-1 rouvert : 1er avril 1960 11:40:09 UTC, LC-17A, 122,5 kg, 693-750 km, 15 juin 1960, 75 jours, 23 000 photos dont 19 000 exploitables, 4 jours sur la masse cyclonique des Bermudes, encore en orbite : conformes. NESDIS rouvert : 19 000 images, citation Volz conforme ; NESDIS donne 78 jours de fonctionnement contre 75 pour Wikipedia et la fiche (15 juin - 1er avril = 75 jours, à garder). A VERIFIER : « la couverture continue de la météo terrestre depuis l'orbite commence en 1962 » n'est dans aucune source (Wikipedia ne le dit pas) ; « tornades et courants-jets, qu'il ne distingue pas en détail mais dont il révèle la position » enjolive la source (« data on smaller scale structures »). Sourcer ou retirer."
+    ]
+  },
   "controle_juridique": null,
   "meta": {
     "genere_le": "2026-12-03",
