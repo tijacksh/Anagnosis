@@ -76,24 +76,39 @@
   "quiz_supplementaire": [
     {
       "question": "Que cherchait l'expédition du 17 février 1977 avant de tomber sur les colonies animales ?",
-      "choix": ["Des espèces de poissons abyssaux encore inconnues", "Des sources chaudes repérées quelques jours plus tôt par le véhicule ANGUS", "Un site propice à l'installation d'un câble sous-marin", "Des traces d'activité volcanique récente sur le rift"],
+      "choix": [
+        "Des espèces de poissons abyssaux encore inconnues",
+        "Des sources chaudes repérées quelques jours plus tôt par le véhicule ANGUS",
+        "Un site propice à l'installation d'un câble sous-marin",
+        "Des traces d'activité volcanique récente sur le rift"
+      ],
       "bonne_reponse": 1,
       "explication": "L'expédition cherchait des sources chaudes, repérées par le véhicule remorqué ANGUS ; aucun biologiste n'était du voyage, personne n'attendait la vie."
     },
     {
       "question": "Quel gaz, à l'origine de l'odeur caractéristique près des sources, sert de ressource aux bactéries locales ?",
-      "choix": ["Le méthane", "Le dioxyde de carbone", "Le sulfure d'hydrogène", "L'ammoniac"],
+      "choix": [
+        "Le méthane",
+        "Le dioxyde de carbone",
+        "Le sulfure d'hydrogène",
+        "L'ammoniac"
+      ],
       "bonne_reponse": 2,
       "explication": "L'eau près des sources est chargée de sulfure d'hydrogène, reconnaissable à son odeur d'œuf pourri, que des bactéries oxydent pour produire de la matière organique."
     },
     {
       "question": "Quelle différence sépare le site Clambake 1 et le site voisin Garden of Eden ?",
-      "choix": ["Garden of Eden est nettement plus chaud, jusqu'à 17°C, avec des vers tubicoles", "Clambake 1 est situé à 500 mètres de profondeur, Garden of Eden à 2500 mètres", "Garden of Eden ne contient aucune forme de vie animale", "Clambake 1 est plus chaud que Garden of Eden, à 17°C contre 8°C"],
+      "choix": [
+        "Garden of Eden est nettement plus chaud, jusqu'à 17°C, avec des vers tubicoles",
+        "Clambake 1 est situé à 500 mètres de profondeur, Garden of Eden à 2500 mètres",
+        "Garden of Eden ne contient aucune forme de vie animale",
+        "Clambake 1 est plus chaud que Garden of Eden, à 17°C contre 8°C"
+      ],
       "bonne_reponse": 0,
       "explication": "Les plongées suivantes, sur le site voisin Garden of Eden, révèlent une eau plus chaude encore, jusqu'à 17°C, avec des champs de vers tubicoles rouge et blanc."
     }
   ],
-  "statut": "valide",
+  "statut": "en_retouche",
   "date_publication_prevue": null,
   "validation": {
     "decide_par": "routine-reparation",
@@ -110,12 +125,12 @@
     ]
   },
   "controle": {
-    "fait_le": "2026-08-03",
-    "verdict": "ok",
-    "empreinte": "e89d5ba59423b799",
+    "fait_le": "2026-12-03",
+    "verdict": "a_revoir",
+    "empreinte": "60825410c1c47891",
     "notes": [
-      "Contrôle indépendant après réparation (correction des trois erreurs signalées : température 8°C à Clambake 1 le 17/02/1977 vs 17°C au Garden of Eden, vers tubicoles au Garden of Eden et non à Clambake 1, Debra Stakes à bord du Lulu et non du Knorr — plus la correction non signalée du navire de lancement d'Alvin, le Lulu et non le Knorr) : source WHOI 'The Discovery of Hydrothermal Vents: 1977' rouverte en entier et reconfirmée point par point — site Clambake 1, Alvin lancé depuis le Lulu, ANGUS remorqué par le Knorr, Corliss et van Andel à bord, 8°C à Clambake 1 contre ~2°C alentour, palourdes/moules/crabes/poulpe, citation de Corliss verbatim, Debra Stakes à bord du Lulu, Garden of Eden à 17°C avec vers tubicoles rouge et blanc lors de plongées ultérieures. Article Science 1979 (DOI confirmé, redirection vers science.org) : onze auteurs confirmés par recherche croisée (Corliss, Dymond, Gordon, Edmond, von Herzen, Ballard, Green, Williams, Bainbridge, Crane, van Andel), vol. 203 n°4385 p.1073-1083, mars 1979.",
-      "Rien à signaler. Quiz et carte cohérents."
+      "Rouvert : WHOI Discovery 1977 (Alvin lancé du Lulu, dive 713, Corliss et van Andel, ANGUS, Knorr, aucun biologiste, Clambake 1 avec palourdes, moules, crabes, poulpe, 8 °C, citation de Corliss, Debra Stakes sur le Lulu, Garden of Eden) ; Earth Magazine (aucun biologiste) : conformes.",
+      "A REVOIR 1 : « Puis il se répond lui-même » : selon le WHOI, Debra Stakes répond « Yes » avant que Corliss enchaîne ; la fiche omet sa réponse. A REVOIR 2 : la comparaison avec Europe et Encelade et les « exobiologistes » n'apparaît dans aucune source de la fiche : sourcer ou retirer."
     ]
   },
   "meta": {
