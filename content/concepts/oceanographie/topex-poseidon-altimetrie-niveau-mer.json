@@ -1,0 +1,106 @@
+{
+  "id": "oce-topex-poseidon-altimetrie-niveau-mer",
+  "slug": "topex-poseidon-altimetrie-niveau-mer",
+  "discipline": "oceanographie",
+  "theme": null,
+  "theme_ordre": null,
+  "niveau": "intermediaire",
+  "duree_lecture_min": 3,
+  "titre": "Le niveau de la mer mesuré partout à la fois, depuis 1992",
+  "accroche": "Avant 1992, le niveau de la pleine mer ne se mesurait presque nulle part. Un satellite franco-américain l'a mesuré partout à la fois, depuis l'espace.",
+  "contenu_vulgarise": "Dans un port, un marégraphe mesure depuis des décennies la hauteur de l'eau, toujours au même endroit. Mais au milieu du Pacifique, à des centaines de kilomètres de toute côte, aucun instrument de ce genre n'existe : jusqu'en 1992, le niveau de la pleine mer ne se mesurait presque nulle part. Le 10 août 1992, un satellite conçu conjointement par le CNES et la NASA, TOPEX/Poseidon, change cette situation en mesurant la hauteur de l'océan depuis l'espace, sur la quasi-totalité du globe à la fois.\n\n## Chronométrer un écho radar\n\nLe principe tient en une phrase : l'altimétrie satellite n'est qu'une affaire de chronométrage, selon la NASA. Le satellite envoie vers la surface de la mer une impulsion radar, puis mesure le temps que met l'écho pour lui revenir. Connaissant avec précision sa propre altitude orbitale et le repère terrestre auquel la rapporter, il en déduit la hauteur exacte de l'eau, point par point, tout au long de sa trajectoire. Une calibration poussée est nécessaire pour garantir cette précision, qui atteint 4,2 centimètres, mieux que 5 centimètres selon la NASA : un chiffre minuscule rapporté à un satellite qui observe la mer depuis plus de 1300 kilomètres d'altitude.\n\nPrévue pour durer trois ans, la mission TOPEX/Poseidon fonctionne finalement plus de treize ans, jusqu'en janvier 2006, avant de céder la place à la série de satellites Jason qui poursuit les mêmes mesures. Entre-temps, elle a permis de prévoir l'épisode El Niño de 1997-1998, produit les cartes de marées les plus précises jamais réalisées, et amélioré la connaissance du champ de gravité terrestre.\n\n## Ce qu'un marégraphe ne pourra jamais voir seul\n\nSelon la NASA elle-même, les marégraphes côtiers restent irremplaçables pour leur longévité, certains totalisant plus de 75 ans de mesures, mais ils ne couvrent que des points fixes et dispersés sur la surface du globe. Les satellites, eux, apportent ce que les marégraphes ne peuvent pas offrir seuls : une couverture quasi globale et continue depuis 1993. C'est cette continuité qui permet, aujourd'hui, d'afficher un chiffre que nulle mesure côtière isolée n'aurait pu révéler : depuis 1993, le niveau moyen des mers a monté de 118,3 millimètres, et le rythme annuel de cette hausse a plus que doublé, passant de 0,20 centimètre par an en 1993 à 0,44 centimètre par an aujourd'hui.",
+  "citation": null,
+  "repere": {
+    "texte": "Depuis 1993, les satellites altimétriques mesurent une hausse du niveau moyen des mers de 118,3 millimètres, à un rythme passé de 0,20 centimètre par an en 1993 à 0,44 centimètre par an aujourd'hui.",
+    "source": "NASA Sea Level Change Portal, « Global Mean Sea Level »",
+    "url": "https://sealevel.nasa.gov/understanding-sea-level/key-indicators/global-mean-sea-level"
+  },
+  "carte": {
+    "punch": "Depuis 1992, un satellite mesure le niveau de toute la mer, pas seulement celui d'un port.",
+    "idee": "Le 10 août 1992, le satellite franco-américain TOPEX/Poseidon commence à mesurer la hauteur de la mer depuis l'espace, avec une précision de 4,2 cm, sur la quasi-totalité du globe. Depuis, les satellites ont mesuré une hausse de 118,3 mm depuis 1993, à un rythme qui a plus que doublé.",
+    "source_courte": "NASA JPL / NASA Sea Level Change Portal"
+  },
+  "sources": [
+    {
+      "type": "institution",
+      "auteur": "NASA Jet Propulsion Laboratory",
+      "titre": "Summary | TOPEX/Poseidon — Ocean Surface Topography from Space",
+      "url": "https://sealevel.jpl.nasa.gov/missions/topex-poseidon/summary/",
+      "note": "Lancement le 10 août 1992 (coentreprise CNES/NASA), précision de mesure de 4,2 cm (mieux que 5 cm), mission prévue pour 3 ans finalement réalisée en plus de 13 ans jusqu'en janvier 2006, prévision de l'El Niño 1997-1998, cartes de marées les plus précises, amélioration de la connaissance du champ de gravité terrestre."
+    },
+    {
+      "type": "institution",
+      "auteur": "NASA Sea Level Change Portal",
+      "titre": "Global Mean Sea Level | Vital Signs",
+      "url": "https://sealevel.nasa.gov/understanding-sea-level/key-indicators/global-mean-sea-level",
+      "note": "Hausse de 118,3 mm depuis 1993, rythme annuel passé de 0,20 cm/an en 1993 à 0,44 cm/an aujourd'hui, données satellite 1993-présent."
+    },
+    {
+      "type": "institution",
+      "auteur": "NASA Sea Level Change Portal",
+      "titre": "How do satellites measure sea level change? (FAQ)",
+      "url": "https://sealevel.nasa.gov/faq/19/how-do-satellites-measure-sea-level-change/",
+      "note": "Mécanisme : chronométrage d'une impulsion radar envoyée vers la surface, connaissance précise de l'altitude orbitale et du repère terrestre, calibration poussée nécessaire."
+    }
+  ],
+  "pour_aller_plus_loin": [],
+  "illustration": {
+    "prompt": "Composition graphique en aplats saturés sur grille 8x8 modules. Un petit carré plein, isolé en haut du cadre, relié par une ligne fine verticale en pointillés à une ligne horizontale ondulée qui occupe la moitié inférieure du cadre. Deux encres seulement : #62A8E5 (océanographie) et noir. Aplats pleins, aucun dégradé.",
+    "alt": "Un petit carré isolé en haut du cadre, relié par une ligne pointillée verticale à une ligne horizontale ondulée en bas",
+    "url": null,
+    "statut": "a_generer"
+  },
+  "quiz": {
+    "question": "Comment un satellite comme TOPEX/Poseidon mesure-t-il la hauteur de la mer depuis l'espace ?",
+    "choix": [
+      "Il photographie la surface et en déduit la hauteur par l'ombre des vagues",
+      "Il envoie une impulsion radar vers la mer et chronomètre le temps que met l'écho à revenir",
+      "Il largue des bouées qui transmettent leur position par satellite",
+      "Il mesure la température de l'eau, dont il déduit la hauteur par dilatation"
+    ],
+    "bonne_reponse": 1,
+    "explication": "Le satellite envoie une impulsion radar vers la surface et mesure le temps que met l'écho pour lui revenir ; combiné à la connaissance précise de sa propre altitude orbitale, ce chronométrage donne la hauteur exacte de l'eau. Aucune photographie, bouée ou mesure de température n'intervient dans ce principe.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": [
+    {
+      "question": "Quelle précision de mesure la NASA attribue-t-elle à TOPEX/Poseidon ?",
+      "choix": [
+        "Environ 4,2 centimètres",
+        "Environ 50 centimètres",
+        "Environ 1 mètre",
+        "Environ 10 mètres"
+      ],
+      "bonne_reponse": 0,
+      "explication": "La NASA indique que TOPEX/Poseidon a mesuré la topographie de la surface océanique avec une précision de 4,2 centimètres, mieux que 5 centimètres, un chiffre remarquable pour un satellite observant depuis plus de 1300 kilomètres d'altitude."
+    },
+    {
+      "question": "Prévue pour durer trois ans, combien de temps la mission TOPEX/Poseidon a-t-elle finalement fonctionné ?",
+      "choix": [
+        "Un peu moins de deux ans",
+        "Environ cinq ans, comme prévu par la réserve de consommables",
+        "Plus de treize ans, jusqu'en janvier 2006",
+        "Plus de trente ans, et elle fonctionne toujours"
+      ],
+      "bonne_reponse": 2,
+      "explication": "Conçue pour une mission principale de trois ans, avec une réserve de consommables pour cinq, TOPEX/Poseidon a finalement livré plus de treize ans de données, jusqu'à la fin de la mission en janvier 2006."
+    },
+    {
+      "question": "Qu'est-ce que la mesure satellite permet de voir, que les marégraphes côtiers ne peuvent pas montrer seuls ?",
+      "choix": [
+        "Rien : les marégraphes suffisent à eux seuls à décrire le niveau de toute la mer",
+        "Une couverture quasi globale et continue, plutôt que des points fixes dispersés",
+        "La température de l'eau en profondeur",
+        "Le nombre de poissons présents à la surface"
+      ],
+      "bonne_reponse": 1,
+      "explication": "Selon la NASA, les marégraphes côtiers ne couvrent que des points fixes et dispersés sur la surface du globe ; les satellites apportent une couverture quasi globale et continue depuis 1993, qui seule permet de mesurer une tendance moyenne pour l'ensemble des mers."
+    }
+  ],
+  "statut": "brouillon",
+  "date_publication_prevue": null,
+  "validation": { "decide_par": null, "decide_le": null, "historique": [] },
+  "controle": null,
+  "controle_juridique": null,
+  "meta": { "genere_le": "2026-12-03", "genere_par": "routine-production", "version": 1 }
+}
