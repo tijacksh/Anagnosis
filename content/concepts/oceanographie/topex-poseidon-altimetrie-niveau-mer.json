@@ -99,8 +99,23 @@
   ],
   "statut": "brouillon",
   "date_publication_prevue": null,
-  "validation": { "decide_par": null, "decide_le": null, "historique": [] },
-  "controle": null,
+  "validation": {
+    "decide_par": null,
+    "decide_le": null,
+    "historique": []
+  },
+  "controle": {
+    "fait_le": "2026-12-03",
+    "verdict": "ok",
+    "empreinte": "5f4ff03012554f05",
+    "notes": [
+      "Sources rouvertes : sealevel.jpl.nasa.gov/missions/topex-poseidon/summary/ (CNES/NASA, précision 4,2 cm/mieux que 5 cm, mission prévue 3 ans finalement 13+ ans jusqu'en janvier 2006, prévision El Niño 1997-1998, cartes de marées les plus précises, champ de gravité) ; sealevel.nasa.gov/understanding-sea-level/key-indicators/global-mean-sea-level (hausse de 118,3 mm depuis 1993, rythme passé de 0,20 à 0,44 cm/an) ; sealevel.nasa.gov/faq/19/how-do-satellites-measure-sea-level-change/ (mécanisme : impulsion radar chronométrée, altitude orbitale, calibration). Rien à corriger ; carte, repère et quiz cohérents."
+    ]
+  },
   "controle_juridique": null,
-  "meta": { "genere_le": "2026-12-03", "genere_par": "routine-production", "version": 1 }
+  "meta": {
+    "genere_le": "2026-12-03",
+    "genere_par": "routine-production",
+    "version": 1
+  }
 }

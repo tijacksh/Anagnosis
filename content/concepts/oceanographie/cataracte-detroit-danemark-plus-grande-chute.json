@@ -92,10 +92,27 @@
       "explication": "Cette eau plongée devient l'une des sources de l'eau profonde nord-atlantique, qui circule ensuite vers le sud et participe à la grande circulation océanique qui maintient le Gulf Stream actif en surface."
     }
   ],
-  "statut": "brouillon",
+  "statut": "en_retouche",
   "date_publication_prevue": null,
-  "validation": { "decide_par": null, "decide_le": null, "historique": [] },
-  "controle": null,
+  "validation": {
+    "decide_par": null,
+    "decide_le": null,
+    "historique": []
+  },
+  "controle": {
+    "fait_le": "2026-12-03",
+    "verdict": "a_revoir",
+    "empreinte": "f3fec77403c5bfeb",
+    "notes": [
+      "Sources rouvertes : oceanservice.noaa.gov/facts/largest-waterfall.html et en.wikipedia.org/wiki/Denmark_Strait_cataract.",
+      "NOAA confirme : ~11500 pieds/3500 m de hauteur totale, >123 millions de pieds³/s (~3,5 Mm³/s), profondeurs de début/fin proches de 600 m et 3050 m, mécanisme (eau froide et dense des mers nordiques plongeant sous l'eau plus chaude de la mer d'Irminger), turbulence indétectable sans instruments. Wikipédia confirme le débit (~3,2 Mm³/s), le chenal de ~1000 km, la déviation Coriolis (~1 km plus haute côté groenlandais) et l'alimentation du North Atlantic Deep Water.",
+      "À REVOIR : la fiche affirme (contenu_vulgarise §3 et sources[1].note) que le courant plongeant s'étale sur « une section d'environ 200 kilomètres de large ». Wikipédia dit explicitement que c'est la colonne d'eau descendante qui fait environ 200 MÈTRES de large, pas 200 kilomètres — écart d'un facteur 1000. À corriger après relecture exacte du passage source (vérifier s'il s'agit de la largeur du courant ou d'un autre chiffre, et corriger partout où le nombre apparaît)."
+    ]
+  },
   "controle_juridique": null,
-  "meta": { "genere_le": "2026-12-03", "genere_par": "routine-production", "version": 1 }
+  "meta": {
+    "genere_le": "2026-12-03",
+    "genere_par": "routine-production",
+    "version": 1
+  }
 }
