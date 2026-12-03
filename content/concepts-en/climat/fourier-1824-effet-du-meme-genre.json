@@ -1,0 +1,50 @@
+{
+ "id": "cli-fourier-1824-effet-du-meme-genre",
+ "slug": "fourier-1824-effet-du-meme-genre",
+ "langue": "en",
+ "empreinte_fr": "bc608b10b9b12282",
+ "traduit_le": "2026-12-03",
+ "moteur": "claude-code",
+ "relu": false,
+ "drapeaux": [
+  {
+   "chemin": "citation",
+   "type": "citation-traduite",
+   "note": "Original français de Fourier (1824/1827). Une traduction anglaise publiée existe (Burgess, American Journal of Science, vol. 32, p. 1-20, 1837) mais n'a pas pu être vérifiée mot pour mot dans cette session, l'hébergeur du document n'étant pas accessible depuis le réseau restreint de l'environnement. Traduction fidèle fournie à sa place plutôt que de recopier une formulation non vérifiée."
+  }
+ ],
+ "titre": "Fourier described the greenhouse effect in 1824, without ever writing that word",
+ "accroche": "In 1824, Fourier showed that the atmosphere traps solar heat, but refused to go further than his figures allowed.",
+ "contenu_vulgarise": "In 1824, Joseph Fourier published, in the *Annales de chimie et de physique*, a text that asks a simple question: why isn't the Earth, warmed by a Sun located 150 million kilometers away, as cold as the space that surrounds it? The memoir was reprinted in 1827 in the *Mémoires de l'Académie des sciences* (Memoirs of the Academy of Sciences), under the title *Mémoire sur les températures du globe terrestre et des espaces planétaires* (General Remarks on the Temperature of the Terrestrial Globe and the Planetary Spaces).\n\n## Three sources of heat, then a question about the air\n\nFourier first distinguishes three origins of terrestrial heat: direct solar radiation, whose uneven distribution across latitudes produces the diversity of climates; the common temperature of planetary space, sustained by the radiation of the countless stars that surround us; and the heat the globe has kept from its own formation. Having laid out these three elements, he lingers on a factor that belongs to none of them: the air itself. “The interposition of the air greatly modifies the effects of heat at the surface of the globe,” he writes.\n\nTo explain how, Fourier distinguishes two forms of heat. Luminous heat, the kind that comes directly from the Sun as visible light, passes easily through transparent substances, air as well as glass. Once absorbed by the ground and then re-emitted, it changes nature: it becomes dark, radiant heat, which almost entirely loses the ability to pass back through the same substances. The atmosphere, Fourier argues, produces “an effect of the same kind” as the one observed by the Geneva naturalist Horace-Bénédict de Saussure, who had measured a higher temperature at the bottom of a glass-walled box exposed to the sun than in the open air.\n\n## What Fourier does not claim\n\nThe air would thus play, on the scale of the globe, a role comparable to Saussure's glass: letting light in more easily than it lets out the heat that light becomes. This is the reasoning now cited as the first description of the greenhouse effect, long before the word existed, and before anyone thought of using it to talk about climate.\n\nBut Fourier stops where his figures stop. He names no responsible gas: the role of carbon dioxide would not appear until Eunice Foote's experiments in 1856, and Arrhenius's calculations in 1896. He proposes no equation for the effect he describes, and states himself that theory does not yet allow it to be defined exactly, for lack of sufficient comparative observations between regions of the globe. Thirty-two years before Foote, Fourier asks the right question and advances a measured analogy rather than a certainty: he leaves open what he cannot yet prove, at a time when nothing forced him to.",
+ "citation": {
+  "texte": "The interposition of the air greatly modifies the effects of heat at the surface of the globe.",
+  "auteur": "Joseph Fourier",
+  "source": "*Mémoire sur les températures du globe terrestre et des espaces planétaires* (General Remarks on the Temperature of the Terrestrial Globe and the Planetary Spaces), Mémoires de l'Académie des sciences, vol. VII, 1827",
+  "url": "https://fr.wikisource.org/wiki/Page:M%C3%A9moires_de_l%E2%80%99Acad%C3%A9mie_des_sciences,_Tome_7.djvu/811"
+ },
+ "carte": {
+  "punch": "In 1824, a scholar described the greenhouse effect without ever writing that word, or being sure of it.",
+  "idee": "In 1824, Fourier showed that air traps solar heat the way a greenhouse's glass does, but refused to go further than his calculations allowed: no gas named, no equation, thirty-two years before anyone identified the role of CO2.",
+  "source_courte": "Fourier, Mémoires de l'Académie des sciences, 1827"
+ },
+ "pour_aller_plus_loin": [
+  {
+   "titre": "The opening of Fourier's memoir on Wikisource: the three sources of heat of the globe",
+   "url": "https://fr.wikisource.org/wiki/Page:M%C3%A9moires_de_l%E2%80%99Acad%C3%A9mie_des_sciences,_Tome_7.djvu/808",
+   "note": "In French. The first page of the memoir, where Fourier distinguishes solar radiation, the temperature of planetary space, and the globe's own heat."
+  }
+ ],
+ "quiz": {
+  "question": "Why does Fourier compare the atmosphere to Saussure's glass box?",
+  "choix": [
+   "Because Saussure had measured exactly the same temperature in the open air and inside his glass box",
+   "Because glass and air absorb carbon dioxide in the same way",
+   "Because the Sun's luminous heat passes through the air more easily than it passes back out, once it becomes dark heat",
+   "Because the atmosphere, like a greenhouse's glass, blocks all sunlight from reaching the ground"
+  ],
+  "bonne_reponse": 2,
+  "explication": "Fourier distinguishes luminous heat, which easily penetrates air and glass, from the dark heat it becomes once re-emitted by the ground, which has a harder time passing back out. He says nothing about carbon dioxide, an identical measured temperature, or a total block of sunlight.",
+  "statut": "valide"
+ },
+ "quiz_supplementaire": []
+}
