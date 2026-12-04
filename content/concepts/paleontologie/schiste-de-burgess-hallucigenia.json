@@ -72,7 +72,7 @@
     ],
     "bonne_reponse": 1,
     "explication": "Les fossiles canadiens originaux étaient écrasés latéralement, ce qui masquait une des deux rangées de pattes. En 1991, la comparaison avec un lobopode chinois apparenté suggère de retourner la reconstitution ; ce n'est qu'en 1992, sur les fossiles d'Hallucigenia eux-mêmes, que Ramsköld confirme cette seconde rangée.",
-    "statut": "valide"
+    "statut": "en_retouche"
   },
   "quiz_supplementaire": [
     {
@@ -109,11 +109,11 @@
       "explication": "La comparaison avec ce lobopode cuirassé chinois, apparenté à Microdictyon mais distinct d'Hallucigenia, permet à Ramsköld et Hou de proposer le retournement complet de la reconstitution."
     }
   ],
-  "statut": "valide",
+  "statut": "en_retouche",
   "date_publication_prevue": null,
   "validation": {
-    "decide_par": "routine-reparation",
-    "decide_le": "2026-08-03T03:10:03.820Z",
+    "decide_par": "routine-controle",
+    "decide_le": "2026-12-04T12:14:00.444Z",
     "historique": [
       {
         "action": "valider",
@@ -122,16 +122,23 @@
         "par": "routine-reparation",
         "le": "2026-08-03T03:10:03.820Z",
         "note": "Sources rouvertes : ROM (historical-context + sous-page), DOI Nature 351:225-228 1991, DOI Lethaia 25(2) 1992 (nouvelle source ajoutée), Wikipedia History of the Burgess Shale + article Hallucigenia. Corrigé : Ramsköld & Hou 1991 ont décrit un lobopode cuirassé chinois apparenté à Microdictyon (Chengjiang), différent d'Hallucigenia — la seconde rangée de pattes sur Hallucigenia elle-même n'a été confirmée qu'en 1992 par Ramsköld seul (Lethaia), désormais cité en sources[]. Contenu_vulgarise, carte.idee, quiz.choix/explication réécrits en conséquence. Incohérence Walcott corrigée : collecte de terrain jusqu'en 1924 (pas 1927, année de sa mort). Reste de la fiche revérifié : découverte fin août 1909, ~65 000 spécimens/~30 000 blocs, gisement ~508 Ma, description Conway Morris 1977 — tous confirmés."
+      },
+      {
+        "action": "retoucher",
+        "de": "valide",
+        "vers": "en_retouche",
+        "par": "routine-controle",
+        "le": "2026-12-04T12:14:00.444Z",
+        "note": "Contrôle : repere.url et sources[0] ne soutiennent pas plusieurs affirmations (voir notes de contrôle)."
       }
     ]
   },
   "controle": {
-    "fait_le": "2026-08-03",
-    "verdict": "ok",
-    "empreinte": "e884aa90e2c4059e",
+    "fait_le": "2026-12-04",
+    "verdict": "a_revoir",
+    "empreinte": "4f9992c7adb0f19b",
     "notes": [
-      "Contrôle indépendant après réparation (mécanisme de la correction 1991/1992 et date de Walcott) : Ramsköld & Hou 1991 (Nature 351, lu en entier) confirme mot pour mot que l'article décrit 'a new armoured lobopod from the Chengjiang fauna' montrant une affinité avec Microdictyon, et que c'est PAR CETTE COMPARAISON que 'the conundrum Hallucigenia is reinterpreted as another armoured lobopod' — donc bien un animal chinois différent d'Hallucigenia, pas un nouveau spécimen d'Hallucigenia elle-même, exactement ce que dit la fiche réparée. Ramsköld 1992 (Lethaia 25(2):221-224, confirmé par recherche croisée) : auteur seul, révèle la seconde rangée de pattes sur le holotype d'Hallucigenia (USNM 83935) lui-même, jusque-là cachée. Dates de Walcott (1909-1924, 65 000 spécimens) confirmées par recherche croisée indépendante (ROM, Smithsonian) — la correction '1924' au lieu de '1927' (année de sa mort, pas de fin de collecte) est donc juste.",
-      "Rien de nouveau à signaler. Quiz et carte cohérents avec le mécanisme corrigé."
+      "repere.url (ROM historical-context) : ne contient ni 65 000 spécimens, ni 1909-1924, ni Whittington/Briggs/Conway Morris ; autre source ou reformulation. sources[0] ROM : méduse, crevette, concombre de mer, pas « ver », ni « fin août », ni « mont Field ». Non vérifiés : 508 Ma, 30 000 blocs, Conway Morris 1977, deux doctorants de Cambridge, citation pour_aller_plus_loin."
     ]
   },
   "meta": {
