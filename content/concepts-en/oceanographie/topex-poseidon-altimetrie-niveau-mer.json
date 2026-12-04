@@ -2,24 +2,24 @@
   "id": "oce-topex-poseidon-altimetrie-niveau-mer",
   "slug": "topex-poseidon-altimetrie-niveau-mer",
   "langue": "en",
-  "empreinte_fr": "7a2da3ac81f0c8e2",
-  "traduit_le": "2026-12-03",
+  "empreinte_fr": "1679055ecf0c642f",
+  "traduit_le": "2026-12-04",
   "moteur": "claude-code",
   "relu": false,
   "drapeaux": [],
-  "titre": "Measuring Sea Level Everywhere at Once, Since 1992",
-  "accroche": "Before 1992, the level of the open sea was barely measured anywhere. A French-American satellite measured it everywhere at once, from space.",
-  "contenu_vulgarise": "In a harbor, a tide gauge has measured the height of the water for decades, always at the same spot. But in the middle of the Pacific, hundreds of kilometers from any coast, no instrument of this kind exists: until 1992, the level of the open sea was barely measured anywhere. On August 10, 1992, a satellite jointly built by France's CNES and NASA, TOPEX/Poseidon, changes this by measuring ocean height from space, across nearly the whole globe at once.\n\n## Timing a Radar Echo\n\nThe principle comes down to one sentence: satellite altimetry is all about timing, according to NASA. The satellite sends a radar pulse toward the sea surface, then measures how long the echo takes to return. Knowing precisely its own orbital altitude and the terrestrial reference frame to measure against, it works out the exact height of the water, point by point, along its entire path. Extensive calibration is needed to guarantee this precision, which reaches 4.2 centimeters, better than 5 centimeters according to NASA: a tiny figure for a satellite watching the sea from more than 1,300 kilometers up.\n\nPlanned to last three years, the TOPEX/Poseidon mission ultimately runs for more than thirteen, until January 2006, before handing off to the Jason series of satellites, which carries on the same measurements. In the meantime, it made it possible to forecast the 1997-1998 El Niño episode, produced the most accurate tide maps ever made, and improved knowledge of Earth's gravity field.\n\n## What a Tide Gauge Can Never See Alone\n\nAccording to NASA itself, coastal tide gauges remain irreplaceable for their longevity, some totaling more than 75 years of measurements, but they only cover fixed, scattered points on the globe's surface. Satellites, for their part, bring what tide gauges cannot offer alone: nearly global, continuous coverage since 1993. It is this continuity that makes it possible, today, to put forward a figure no single coastal measurement could have revealed: since 1993, global mean sea level has risen 118.3 millimeters, and the annual pace of that rise has more than doubled, from 0.20 centimeter a year in 1993 to 0.44 centimeter a year today.",
+  "titre": "TOPEX/Poseidon, Sea Height Measured From Space",
+  "accroche": "On August 10, 1992, a French-American satellite sets out to time radar echoes and measure ocean height to within 4.2 cm.",
+  "contenu_vulgarise": "In a harbor, a tide gauge measures the height of the water, always at the same spot. On August 10, 1992, an Ariane 42P rocket lifts off from Kourou, in French Guiana, carrying an instrument of a different kind: TOPEX/Poseidon, a satellite designed jointly by NASA and the French space agency, CNES, to map the surface of the oceans from space. It weighs 2,402 kilograms at liftoff and shares the launcher with two other satellites, South Korea's Kitsat-1 and France's S80/T. It is the first major oceanographic research satellite since Seasat. Its name comes from the experiment it carries, the ocean TOPography EXperiment, and from the Greek god of the sea, Poseidon.\n\n## Timing a Radar Echo\n\nThe principle fits in one sentence: according to NASA, satellite altimetry is all about timing. The satellite sends radar pulses toward the sea, and the height of the surface is deduced from the time those pulses take to bounce back to it. But this requires precise knowledge of the satellite's altitude and of the terrestrial reference frame it is measured against, and extensive calibration is necessary for the measurement to be reliable.\n\nWith this principle, TOPEX/Poseidon measured the topography of the ocean surface to within 4.2 centimeters, a precision unprecedented at the time according to NASA. Its orbit, at about 1,340 kilometers of altitude, took it around the Earth in 112 minutes.\n\n## More Than Planned\n\nThe prime mission was planned for three years. It delivered more than ten years of data. In October 2005, after more than 62,000 orbits, a momentum wheel on the satellite failed and it stopped providing scientific data. It was turned off on January 18, 2006, a little more than thirteen years after its launch.\n\nIn the meantime, it mapped global tides for the first time, improved our knowledge of Earth's gravity field, and tracked large-scale ocean features such as Rossby and Kelvin waves. It also observed El Niño, La Niña and the Pacific Decadal Oscillation.\n\n## A Relay in Orbit\n\nThese measurements were not meant to end with it. In 2001, the Jason-1 satellite is launched to continue observing the topography of the sea surface. For three years, the two satellites fly in tandem: they cover twice as much of the sea surface and make it possible to study smaller features than a single instrument can see. A tide gauge gives the height of the sea at only one point; a satellite measures it all along its path around the globe.",
   "citation": null,
   "repere": {
-    "texte": "Since 1993, altimetry satellites have measured a rise in global mean sea level of 118.3 millimeters, at a pace that has gone from 0.20 centimeter a year in 1993 to 0.44 centimeter a year today.",
-    "source": "NASA Sea Level Change Portal, “Global Mean Sea Level”",
-    "url": "https://sealevel.nasa.gov/understanding-sea-level/key-indicators/global-mean-sea-level"
+    "texte": "TOPEX/Poseidon measured the topography of the ocean surface to within 4.2 centimeters, from its launch in 1992 to the end of its mission in 2006.",
+    "source": "NASA Sea Level Change Portal, “TOPEX/Poseidon”",
+    "url": "https://sealevel.nasa.gov/missions/topex-poseidon"
   },
   "carte": {
-    "punch": "Since 1992, a satellite has measured the level of the whole sea, not just a harbor's.",
-    "idee": "On August 10, 1992, the French-American satellite TOPEX/Poseidon begins measuring sea height from space, with a precision of 4.2 cm, across nearly the whole globe. Since then, satellites have measured a rise of 118.3 mm since 1993, at a pace that has more than doubled.",
-    "source_courte": "NASA JPL / NASA Sea Level Change Portal"
+    "punch": "Since 1992, satellites have timed radar echoes to measure the height of the sea.",
+    "idee": "On August 10, 1992, the French-American satellite TOPEX/Poseidon sets out to measure the ocean surface from space, to within 4.2 cm, by timing radar pulses. Planned for three years, it delivers more than ten years of data, then hands the baton to Jason-1.",
+    "source_courte": "NASA Sea Level Change Portal / Wikipedia"
   },
   "pour_aller_plus_loin": [],
   "quiz": {
@@ -31,11 +31,11 @@
       "It measures water temperature, from which it infers height through thermal expansion"
     ],
     "bonne_reponse": 1,
-    "explication": "The satellite sends a radar pulse toward the surface and measures how long the echo takes to return; combined with precise knowledge of its own orbital altitude, this timing gives the exact height of the water. No photograph, buoy or temperature measurement is involved in this principle."
+    "explication": "The satellite sends a radar pulse toward the surface and measures how long the echo takes to return to it; combined with precise knowledge of its own altitude and of the terrestrial reference frame, this timing gives the height of the water. No photography, buoys or temperature measurements are involved in this principle."
   },
   "quiz_supplementaire": [
     {
-      "question": "What measurement precision does NASA credit to TOPEX/Poseidon?",
+      "question": "What precision does NASA attribute to TOPEX/Poseidon's measurements?",
       "choix": [
         "About 4.2 centimeters",
         "About 50 centimeters",
@@ -43,29 +43,29 @@
         "About 10 meters"
       ],
       "bonne_reponse": 0,
-      "explication": "NASA states that TOPEX/Poseidon measured ocean surface topography with a precision of 4.2 centimeters, better than 5 centimeters, a remarkable figure for a satellite observing from more than 1,300 kilometers up."
+      "explication": "NASA states that TOPEX/Poseidon measured the topography of the ocean surface with a precision of 4.2 centimeters, unprecedented at the time."
     },
     {
-      "question": "Planned to last three years, how long did the TOPEX/Poseidon mission actually run?",
+      "question": "Planned for three years, how much data did the TOPEX/Poseidon mission finally deliver?",
       "choix": [
         "A little under two years",
-        "About five years, as planned by its reserve of consumables",
-        "More than thirteen years, until January 2006",
-        "More than thirty years, and it is still running"
+        "About three years, as planned",
+        "More than ten years",
+        "More than thirty years, and it is still operating"
       ],
       "bonne_reponse": 2,
-      "explication": "Designed for a three-year primary mission, with a reserve of consumables for five, TOPEX/Poseidon ultimately delivered more than thirteen years of data, until the mission ended in January 2006."
+      "explication": "The prime mission was planned for three years; the satellite delivered more than ten years of data, before being turned off on January 18, 2006 after a momentum wheel failure in October 2005."
     },
     {
-      "question": "What does satellite measurement reveal that coastal tide gauges cannot show on their own?",
+      "question": "What did TOPEX/Poseidon contribute to our knowledge of tides?",
       "choix": [
-        "Nothing: tide gauges alone are enough to describe the level of the whole sea",
-        "Nearly global, continuous coverage, rather than scattered fixed points",
-        "The temperature of deep water",
-        "The number of fish present at the surface"
+        "It mapped tides across the whole globe for the first time",
+        "It removed the need for any tide forecasting",
+        "It showed that tides do not exist in the open ocean",
+        "It measured tides only near the coasts"
       ],
-      "bonne_reponse": 1,
-      "explication": "According to NASA, coastal tide gauges only cover fixed, scattered points on the globe's surface; satellites provide nearly global, continuous coverage since 1993, which alone makes it possible to measure an average trend for the sea as a whole."
+      "bonne_reponse": 0,
+      "explication": "Among its results, TOPEX/Poseidon mapped tides across the whole globe for the first time, by measuring the ocean surface along its entire path."
     }
   ]
 }
