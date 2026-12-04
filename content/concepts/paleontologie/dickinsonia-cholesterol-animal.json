@@ -66,10 +66,27 @@
     "statut": "brouillon"
   },
   "quiz_supplementaire": [],
-  "statut": "brouillon",
+  "statut": "en_retouche",
   "date_publication_prevue": null,
-  "validation": { "decide_par": null, "decide_le": null, "historique": [] },
-  "controle": null,
+  "validation": {
+    "decide_par": null,
+    "decide_le": null,
+    "historique": []
+  },
+  "controle": {
+    "fait_le": "2026-12-04",
+    "verdict": "a_revoir",
+    "empreinte": "a1b8a494cd216176",
+    "notes": [
+      "Accroche et corps présentent l'étude de 2018 (Bobrovskiy et al., Science) comme ayant tranché la nature animale de Dickinsonia. Or Wikipedia (Dickinsonia, section Modern classification) indique que ce lien cholestérol/fossile a été remis en question depuis (Love & Zumberge 2021, jugé non concluant) et que l'affiliation animale, bien que majoritaire, reste débattue (« still highly contentious »). À nuancer : ne pas présenter 2018 comme ayant définitivement clos le débat.",
+      "Le corps dit « En 1947... Sprigg découvre » : les recoupements (Wikipedia, GBIF) situent la découverte sur le terrain en 1946 et la description publiée en 1947. À préciser.",
+      "Confirmés par ailleurs : pourcentages de cholestérol (85-93%, recoupés via recherche externe sur le texte intégral), lieu et âge du prélèvement (CORDIS), et le fond du repère/carte/quiz."
+    ]
+  },
   "controle_juridique": null,
-  "meta": { "genere_le": "2026-12-04", "genere_par": "claude-code", "version": 1 }
+  "meta": {
+    "genere_le": "2026-12-04",
+    "genere_par": "claude-code",
+    "version": 1
+  }
 }
