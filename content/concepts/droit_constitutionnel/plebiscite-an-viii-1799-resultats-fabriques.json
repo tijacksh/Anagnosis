@@ -71,7 +71,7 @@
     ],
     "bonne_reponse": 0,
     "explication": "Les votes réels ne comptent qu'environ 1,55 million de voix favorables ; Lucien Bonaparte, ministre de l'Intérieur, en annonce plus du double. Les sources lues attribuent la falsification à Lucien, pas à son frère, et elle gonfle le oui au lieu de le réduire ; la Constitution a bien été soumise à un vote.",
-    "statut": "valide"
+    "statut": "en_retouche"
   },
   "quiz_supplementaire": [
     {
@@ -108,11 +108,11 @@
       "explication": "Langlois montre en 1972 que Lucien Bonaparte a ajouté jusqu'à 20 000 voix « oui » dans certaines localités, ce qui laisse environ 1 550 000 votes réellement favorables au lieu des 3 011 007 annoncés."
     }
   ],
-  "statut": "valide",
+  "statut": "en_retouche",
   "date_publication_prevue": null,
   "validation": {
-    "decide_par": "routine-reparation",
-    "decide_le": "2026-12-04T05:02:06.425Z",
+    "decide_par": "routine-controle",
+    "decide_le": "2026-12-04T08:15:04.034Z",
     "historique": [
       {
         "action": "valider",
@@ -121,6 +121,14 @@
         "par": "routine-reparation",
         "le": "2026-12-04T05:02:06.425Z",
         "note": "Sources rouvertes : Wikipedia 1800 French constitutional referendum, Constitution of the Year VIII, Lucien Bonaparte ; livre de Crook non consulté (cité seulement pour la conclusion de Langlois). Retirés car non sourcés : « première constitution ratifiée par tous les citoyens », vote de l'armée en bloc, « nombre de non non mis en cause », registres conservés, question quiz armée (remplacée par la question sur les 20 000 voix). Ajoutés, sourcés : 99,9 %, 53,74 % d'abstentions, 6 millions d'inscrits, composition en 11 jours, plébiscite sur 15 jours, trois consuls, trois assemblées."
+      },
+      {
+        "action": "retoucher",
+        "de": "valide",
+        "vers": "en_retouche",
+        "par": "routine-controle",
+        "le": "2026-12-04T08:15:04.034Z",
+        "note": "Contrôle : rédaction attribuée à Napoléon avec Sieyès, la source dit Daunou (voir notes de contrôle)."
       }
     ]
   },
@@ -132,10 +140,9 @@
   "controle": {
     "fait_le": "2026-12-04",
     "verdict": "a_revoir",
-    "empreinte": "8ec92d9025a4df41",
+    "empreinte": "e3a2137fe577548c",
     "notes": [
-      "« Première [constitution] en France à se présenter comme ratifiée par l'ensemble des citoyens » : faux ou non sourcé (les constitutions de 1793 et de l'an III ont été soumises à référendum). Aucune source de la fiche ne le dit.",
-      "Vote de l'armée « compté en bloc » attribué à Crook, et « le nombre de non n'est pas mis en cause » : absents des pages Wikipedia lues (qui disent seulement : Langlois 1972, jusqu'à 20 000 oui ajoutés par localité, environ 1 550 000 voix réelles). Idem la question quiz_supplementaire sur l'armée. Confirmés : 3 011 007 / 1 562, 7 février 1800, 13 décembre 1799, ministre 25 décembre 1799 - 7 novembre 1800."
+      "Corps : « Napoléon Bonaparte rédige alors, avec Sieyès, un nouveau texte » contredit Wikipedia Constitution of the Year VIII (rédigée en 11 jours, initialement par Sieyès puis déléguée à Daunou, principalement Daunou). Attribution à corriger. Source Open Library (Crook 1998) : page bloquée (vérification humaine), livre non consulté ; la conclusion Langlois/Crook ne repose que sur Wikipedia. Confirmés : 3 011 007 / 1 562, 99,9 %, 53,74 %, ~1 550 000, jusqu'à 20 000 oui, Lucien ministre 25 déc. 1799 - 7 nov. 1800, 13 déc. 1799, 15 jours, 6 millions d'inscrits, trois consuls 10 ans."
     ]
   }
 }

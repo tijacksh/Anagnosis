@@ -72,7 +72,7 @@
     ],
     "bonne_reponse": 1,
     "explication": "Plusieurs députés, dont Arthur Haselrig et Thomas Scot, refusent de signer la reconnaissance de l'Instrument et sont écartés ; les autres discutent surtout de le réviser plutôt que de voter, et Cromwell dissout l'assemblée le 22 janvier 1655 sans qu'aucun projet ne soit adopté.",
-    "statut": "valide"
+    "statut": "en_retouche"
   },
   "quiz_supplementaire": [
     {
@@ -109,11 +109,11 @@
       "explication": "L'Instrument of Government est remplacé le 25 mai 1657 par la Humble Petition and Advice, second et dernier texte constitutionnel codifié de l'Angleterre ; le Petition of Right date de 1628, avant l'Instrument, et aucune Magna Carta n'est restaurée en 1660."
     }
   ],
-  "statut": "valide",
+  "statut": "en_retouche",
   "date_publication_prevue": null,
   "validation": {
-    "decide_par": "routine-reparation",
-    "decide_le": "2026-12-04T05:02:06.322Z",
+    "decide_par": "routine-controle",
+    "decide_le": "2026-12-04T08:15:04.032Z",
     "historique": [
       {
         "action": "valider",
@@ -122,6 +122,14 @@
         "par": "routine-reparation",
         "le": "2026-12-04T05:02:06.322Z",
         "note": "Sources rouvertes : Wikisource Instrument of Government (42 clauses, art. 1, 27, 32, 33 recomptés dans l'ordre), Wikipedia Instrument of Government, First Protectorate Parliament, Humble Petition and Advice. Corrigé : « première » et non « seule » constitution écrite (accroche, carte) ; conseil de 13 à 21 membres ; consentement du conseil pour la milice (et non lever une armée) ; revenu pour 10 000 cavaliers et dragons et 20 000 fantassins ; exclusions du vote précisées ; serment à Westminster et « quelques semaines » retirés (non sourcés) ; distracteur Parlement croupion remplacé."
+      },
+      {
+        "action": "retoucher",
+        "de": "valide",
+        "vers": "en_retouche",
+        "par": "routine-controle",
+        "le": "2026-12-04T08:15:04.032Z",
+        "note": "Contrôle : affirmation sur la révision du texte par les députés non sourcée (voir notes de contrôle)."
       }
     ]
   },
@@ -133,10 +141,9 @@
   "controle": {
     "fait_le": "2026-12-04",
     "verdict": "a_revoir",
-    "empreinte": "61abfe028a529a77",
+    "empreinte": "42562b7f9b93aab1",
     "notes": [
-      "Accroche et carte disent « seule constitution (écrite) que l'Angleterre ait jamais eue » : contredit le corps (Humble Petition and Advice, 1657, second texte codifié) et Wikipedia, qui dit « première » constitution écrite, pas seule. Reformuler en « première ».",
-      "Numérotation des articles (1, 27, 32, 33, 42) : la transcription Wikisource lue ne montre pas les numéros, à recouper sur une édition numérotée. Confirmés : 10 000 cavaliers et 20 000 fantassins, cens de 200 livres, exclusion des catholiques, conseil de 13 à 21 membres, 15 décembre (Conseil des officiers), 84 projets de loi, Haselrig et Scot, dissolution 22 janvier 1655."
+      "Corps (§Parlement) : « ceux qui restent passent des mois à discuter des moyens de réviser le texte à l'avantage du Parlement » et réponse du quiz principal (« discutent surtout de le réviser ») absents de Wikipedia First Protectorate Parliament, qui dit seulement : 84 projets de loi, députés peu enclins à coopérer ou à signer, Haselrig et Scot écartés, dissolution dès que permis. À sourcer (Journal des Communes, Firth, Wikipedia) ou reformuler. Confirmés : art. 1, 32, 33 (à vie), 27 (10 000 cavaliers et dragons, 20 000 fantassins), 13 à 21 conseillers, 200 livres, exclusion catholiques, 15 déc. Conseil des officiers, Lambert, 22 janv. 1655, HPA 25 mai 1657."
     ]
   }
 }
