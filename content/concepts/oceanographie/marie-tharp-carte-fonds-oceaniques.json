@@ -82,7 +82,7 @@
     ],
     "bonne_reponse": 1,
     "explication": "Wegener était mort depuis 1930 et n'a donc pas pu être consulté ; aucune plongée ni calcul théorique n'intervient dans cet épisode. C'est la carte, indépendante, des épicentres de séismes sous-marins, dont les points tombent dans la vallée dessinée par Tharp, qui a transformé une interprétation contestée en une mesure difficile à écarter.",
-    "statut": "valide"
+    "statut": "rejete"
   },
   "quiz_supplementaire": [
     {
@@ -122,11 +122,11 @@
       "statut": "valide"
     }
   ],
-  "statut": "en_retouche",
+  "statut": "rejete",
   "date_publication_prevue": null,
   "validation": {
     "decide_par": "routine-reparation",
-    "decide_le": "2026-12-03T19:17:44.261Z",
+    "decide_le": "2026-12-04T07:09:45.585Z",
     "historique": [
       {
         "action": "valider",
@@ -143,6 +143,14 @@
         "par": "routine-reparation",
         "le": "2026-12-03T19:17:44.261Z",
         "note": "Essai de Tharp (Columbia) et blog EGU restaient hors du réseau autorisé de cette session (demande d'ajout refusée, personne pour l'approuver en routine automatisée) : impossible de les rouvrir une troisième fois. Rouvert à la place The Conversation (déjà en pour_aller_plus_loin, hôte autorisé), qui confirme sans équivoque les trois points du contrôle : « Women couldn't go on research ships » (aucun règlement de laboratoire cité — retiré partout, remplacé par la restriction simple, corps et quiz supplémentaire) ; « the earthquake epicenters fell inside the rift valley » (pas d'alignement exact — « s'alignent exactement » retiré du corps, de la carte et des deux explications de quiz, remplacé par « tombent dans la vallée ») ; la carte World Ocean Floor de 1977 est dite conservée à la Library of Congress, sans mention de « première image » ni de « référence encore utilisée aujourd'hui » — ces deux qualificatifs non soutenus retirés du corps et du quiz supplémentaire. The Conversation ajoutée aux sources avec note détaillée. Reste de la fiche (six profils, 'girl talk' mot pour mot, 1956 Bell Telephone, 1957 Princeton, 64 000 km) déjà confirmé par le contrôle, non retouché."
+      },
+      {
+        "action": "rejeter",
+        "de": "en_retouche",
+        "vers": "rejete",
+        "par": "routine-reparation",
+        "le": "2026-12-04T07:09:45.585Z",
+        "note": "Troisième sortie du contrôle après deux réparations déjà tentées (2026-08-02 et 2026-12-03) : conformément à la règle « ne pas réparer une fois de plus », rejetée sans nouvelle tentative. Le point resté non réglé (« vingt ans de collecte », « la plus longue structure montagneuse de la planète », « moquée depuis la proposition de Wegener en 1912 » non soutenus par les sources ouvertes) aurait nécessité une troisième correction sur une fiche qui revient pour la troisième fois."
       }
     ]
   },

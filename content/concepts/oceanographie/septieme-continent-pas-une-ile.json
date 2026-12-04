@@ -86,7 +86,7 @@
     ],
     "bonne_reponse": 0,
     "explication": "94 % des fragments qui composent la zone sont des microplastiques de moins de 5 mm, dispersés sur plus d'un million de km², rien de comparable à une masse solide et repérable. Le nettoyage reste très partiel, et la vitesse de dérive de la zone n'a rien à voir avec sa faible visibilité, qui tient uniquement à la dispersion des fragments.",
-    "statut": "valide"
+    "statut": "rejete"
   },
   "quiz_supplementaire": [
     {
@@ -123,11 +123,11 @@
       "explication": "Moore raconte que, s'attendant à un océan vierge, il n'a trouvé, à perte de vue, que du plastique, un témoignage repris depuis pour nourrir l'image erronée d'un « septième continent »."
     }
   ],
-  "statut": "en_retouche",
+  "statut": "rejete",
   "date_publication_prevue": null,
   "validation": {
     "decide_par": "routine-reparation",
-    "decide_le": "2026-08-03T15:06:04.893Z",
+    "decide_le": "2026-12-04T07:09:50.521Z",
     "historique": [
       {
         "action": "valider",
@@ -144,6 +144,14 @@
         "par": "routine-reparation",
         "le": "2026-08-03T15:06:04.893Z",
         "note": "Point signalé par le contrôle du 2026-08-03 : le corps date la découverte de Moore de 1997, mais le chapeau éditorial (ajouté en 2014) de naturalhistorymag.com/features/172720/trash-revisited situe l'anecdote en 1999 — seule source citée pour cette date. Rouvert l'article de Moore lui-même (WebFetch) : le chapeau dit bien « In 1999, Charles Moore discovered a sea of plastic... Commemorating the 15th Anniversary... July 1 - August 15, 2014 », mais le corps signé par Moore ne donne aucune année pour la traversée Transpac. Recherché et rouvert deux sources indépendantes de naturalhistorymag.com qui datent l'évènement explicitement : algalita.org/accomplishments/ (organisation fondée par Moore, retour de la Trans-Pac LA-Honolulu en 1997) et surtout slate.com/technology/2016/09/the-great-pacific-garbage-patch-was-the-myth-we-needed-to-save-our-oceans.html (enquête indépendante de Christie Aschwanden, 2016) qui écrit mot pour mot : « In early August 1997, Charles Moore found himself floating through the North Pacific... had just finished up a two-week race and was heading back from Honolulu to Santa Barbara, California ». Les deux confirment 1997 et expliquent l'écart : 1999 dans le chapeau de Natural History Magazine correspond au 15e anniversaire éditorial (2014-15=1999), pas à l'année réelle de la traversée. Ajouté la source Slate dans sources[] (avec note explicative sur l'écart), et complété la note de la source Trash Revisited pour signaler le chapeau erroné et renvoyer vers la source Slate. Gardé 1997 dans le corps, désormais appuyé par une source indépendante et vérifiable. Relu le reste de la fiche (numéros du gyre, Lebreton et al. 2018, quiz, carte, pour_aller_plus_loin) sans y toucher : rien n'est affecté par ce changement. npm run validate : 0 erreur, 0 alerte. npm test : 44/44. Point réellement tranché, pas de troisième passage nécessaire sur ce sujet."
+      },
+      {
+        "action": "rejeter",
+        "de": "en_retouche",
+        "vers": "rejete",
+        "par": "routine-reparation",
+        "le": "2026-12-04T07:09:50.521Z",
+        "note": "Troisième sortie du contrôle après deux réparations déjà tentées (2026-08-02 et 2026-08-03) : conformément à la règle « ne pas réparer une fois de plus », rejetée sans nouvelle tentative. Le point resté non réglé (« quatre courants tournant dans le sens horaire » non soutenu par Moore, qui ne parle que de courants en spirale horaire sans les dénombrer) aurait nécessité une troisième correction sur une fiche qui revient pour la troisième fois."
       }
     ]
   },
