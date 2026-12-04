@@ -735,3 +735,4 @@ Bloc ajouté aux consignes de produire, contrôler, contrôler-droit, réparer, 
 | 2026-12-04 14:03 | questionner | arnaud | rattrapage terminé : rien à faire, 1017 fiches servies ont déjà au moins 2 questions de plus ; aucune fiche modifiée |
 | 2026-12-04 14:34 | relire | arnaud | rien à faire : aucun brouillon décidable (6 en attente de contrôle) |
 | 2026-12-04 16:24 | controle-en | arnaud | rien à faire : 5 fiches signalées, toutes droit_* (voie de Vincent), aucune touchée |
+| 2026-12-04 18:03 | reparer | arnaud | 3 fiches en retouche revalidées : instrument-of-government (affirmation « révision du texte » non sourcée remplacée), plebiscite-an-viii (rédaction Sieyès puis Daunou), burgess-hallucigenia (repère rebasé sur Wikipedia, détails non sourcés retirés, Hallucigenia « redécrit »). EN mises à jour. |
