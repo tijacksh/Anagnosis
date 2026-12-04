@@ -2,7 +2,7 @@
   "id": "pal-ida-darwinius-masillae-chainon-manquant",
   "slug": "ida-darwinius-masillae-chainon-manquant",
   "langue": "en",
-  "empreinte_fr": "48d19ea57101f80f",
+  "empreinte_fr": "85d23c06d3f2c128",
   "traduit_le": "2026-12-04",
   "moteur": "claude-code",
   "relu": false,
@@ -40,5 +40,34 @@
     "explication": "The fossil did not disappear anywhere, and no one admitted to fraud: what happened was a normal scientific debate. A team published arguments in 2010 placing Ida on the lemur side rather than with the great apes, and the original authors replied in defense of their reading, with neither side backing down.",
     "statut": "brouillon"
   },
-  "quiz_supplementaire": []
+  "quiz_supplementaire": [
+    {
+      "question": "Who led the team that presented Ida in 2009?",
+      "choix": ["Richard Kay", "Jørn Hurum", "Blythe Williams", "Robert Martin"],
+      "bonne_reponse": 1,
+      "explication": "The team that presented Ida was led by Norwegian paleontologist Jørn Hurum. The other three names belong to researchers who challenged its classification afterward, not to the one who led the presentation."
+    },
+    {
+      "question": "What happened to the fossil between its discovery in 1983 and its unveiling in 2009?",
+      "choix": [
+        "It was kept intact in a private collection, unstudied until 2009",
+        "It was handed over to the University of Oslo as soon as it was found, which studied it for twenty years",
+        "It was split into two slabs sold separately, one described as early as 1994 under the name Godinotia neglecta",
+        "It was exhibited at the American Museum of Natural History as soon as it was discovered in 1983"
+      ],
+      "bonne_reponse": 2,
+      "explication": "The fossil was sold as two separate slabs: the less complete one, bought in 1991, was described in 1994 under another name, before the second, intact slab joined the University of Oslo in 2007."
+    },
+    {
+      "question": "What objection did Robert Martin and Richard Kay raise as early as summer 2009?",
+      "choix": [
+        "The absence in Ida of the postorbital bony wall found in apes and humans",
+        "The presence in Ida of a tooth comb typical of living lemurs",
+        "A dating of the fossil inconsistent with the Messel pit",
+        "The complete absence of fossilized teeth across the whole skeleton"
+      ],
+      "bonne_reponse": 0,
+      "explication": "The two researchers noted that Ida lacks the bony wall behind the eye socket, a trait found in apes and humans, which weakens the idea of a link to our own lineage rather than to lemurs."
+    }
+  ]
 }
