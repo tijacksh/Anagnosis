@@ -62,17 +62,34 @@
       "Elle a permis de dater précisément l'extinction des dinosaures à la fin du Crétacé"
     ],
     "bonne_reponse": 2,
-    "explication": "Le squelette de Deinonychus, au corps svelte et à la griffe en faux démesurée, a convaincu Ostrom qu'il s'agissait d'un prédateur actif et agile, à l'opposé de l'image des géants reptiliens lents et à sang froid qui prévalait jusque-là chez les paléontologues comme dans les musées."
+    "explication": "Le squelette de Deinonychus, au corps svelte et à la griffe en faux démesurée, a convaincu Ostrom qu'il s'agissait d'un prédateur actif et agile, à l'opposé de l'image des géants reptiliens lents et à sang froid qui prévalait jusque-là chez les paléontologues comme dans les musées.",
+    "statut": "en_retouche"
   },
   "quiz_supplementaire": [],
-  "statut": "brouillon",
+  "statut": "en_retouche",
   "date_publication_prevue": null,
   "validation": {
-    "decide_par": null,
-    "decide_le": null,
-    "historique": []
+    "decide_par": "routine-controle",
+    "decide_le": "2026-12-05T00:00:00.000Z",
+    "historique": [
+      {
+        "action": "retoucher",
+        "de": "brouillon",
+        "vers": "en_retouche",
+        "par": "routine-controle",
+        "le": "2026-12-05T00:00:00.000Z",
+        "note": "Signalé par la routine controler : source citée pour la date de février 1969 incorrecte (voir controle.notes)."
+      }
+    ]
   },
-  "controle": null,
+  "controle": {
+    "fait_le": "2026-12-05",
+    "verdict": "a_revoir",
+    "empreinte": "318fc047c46f4be8",
+    "notes": [
+      "La date « février 1969 » (corps et repere) est attribuée au Bulletin of the Peabody Museum n°30, « Osteology of Deinonychus antirrhopus... » — seule source citée pour ce fait. Or ce Bulletin 30 n'est daté que de « 1969 » sans mois (vérifié sur la page elischolar elle-même), et c'est la monographie d'anatomie détaillée, publiée plus tard dans l'année (couramment donné comme juillet 1969 en littérature secondaire). Le nom Deinonychus antirrhopus a en réalité été proposé dans un autre article du même auteur, daté lui très précisément du 25 février 1969 (confirmé sur elischolar) : John H. Ostrom, « A new theropod dinosaur from the Lower Cretaceous of Montana », Postilla n°128, Peabody Museum, https://elischolar.library.yale.edu/peabody_museum_natural_history_postilla/128. La fiche confond donc les deux publications de 1969 : la date est juste, la source citée pour cette date ne l'est pas. À corriger en ajoutant Postilla 128 aux sources et en distinguant les deux textes (nomination en février, monographie d'anatomie plus tard dans l'année), plutôt qu'en laissant croire qu'un seul article de 1969 a tout fait. Reste du corps et des deux sources (Ostrom 1969 Bulletin 30, Bakker Scientific American avril 1975) confirmé par ouverture directe des pages."
+    ]
+  },
   "controle_juridique": null,
   "meta": {
     "genere_le": "2026-12-05",
