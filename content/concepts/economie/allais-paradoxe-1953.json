@@ -1,0 +1,102 @@
+{
+  "id": "econ-allais-paradoxe-1953",
+  "slug": "allais-paradoxe-1953",
+  "titre": "Le paradoxe d'Allais : quand la certitude pèse plus que les probabilités",
+  "accroche": "En 1952, un économiste français propose deux choix à ses collègues. La plupart d'entre eux, sans le voir, se contredisent.",
+  "discipline": "economie",
+  "theme": null,
+  "theme_ordre": null,
+  "niveau": "intermediaire",
+  "duree_lecture_min": 3,
+  "contenu_vulgarise": "En 1952, lors d'un colloque international du CNRS à Paris, l'économiste français Maurice Allais soumet à ses collègues, parmi lesquels figurent plusieurs futurs lauréats du prix Nobel, une série de choix entre des loteries. Il publie le résultat l'année suivante dans la revue *Econometrica*. Ce qu'il observe allait devenir l'une des premières fissures sérieuses dans la théorie de l'utilité espérée, le cadre qui dominait alors l'analyse des choix en situation de risque.\n\n## Deux paires de loteries\n\nDans une première paire, on propose de choisir entre 1A, un million de dollars reçus avec certitude, et 1B, une loterie qui donne un million de dollars avec 89 % de chances, cinq millions avec 10 % de chances, et rien avec 1 % de chances. Dans une seconde paire, on choisit entre 2A, qui donne un million de dollars avec 11 % de chances et rien avec 89 % de chances, et 2B, qui donne cinq millions avec 10 % de chances et rien avec 90 % de chances. En espérance mathématique, 1B rapporte plus que 1A (1,39 million contre 1 million), et 2B rapporte plus que 2A (0,5 million contre 0,11 million).\n\n## Une contradiction qu'on ne voit pas venir\n\nLa majorité des personnes interrogées choisit 1A dans la première paire, par goût de la certitude, puis 2B dans la seconde, où la certitude n'est plus en jeu. Or la théorie de l'utilité espérée impose de choisir soit 1A et 2A, soit 1B et 2B : aucune fonction d'utilité cohérente ne peut à la fois préférer 1A à 1B et préférer 2B à 2A, parce que les deux paires partagent la même probabilité commune de 89 %, qui, selon l'axiome d'indépendance de von Neumann et Morgenstern, ne devrait influencer aucun des deux choix. Allais ne conclut pas que les gens raisonnent mal : il soutient que c'est la théorie qui ignore un effet réel, la préférence pour la certitude elle-même, aujourd'hui appelée l'effet de certitude. L'idée sera reprise en 1979 par Daniel Kahneman et Amos Tversky dans leur article fondateur sur la théorie des perspectives, qui cite explicitement les travaux d'Allais. Maurice Allais reçoit en 1988 le prix de la Banque de Suède en sciences économiques, pour l'ensemble de ses travaux sur les marchés et l'utilisation efficace des ressources, bien avant que son paradoxe ne devienne un classique enseigné dans tous les cours de théorie de la décision.",
+  "citation": null,
+  "repere": {
+    "texte": "Entre un million de dollars certain et une loterie qui en espère 1,39 million, la plupart des gens choisissent la certitude. Mais face à deux loteries incertaines qui rapportent en espérance 0,11 et 0,5 million, ils choisissent soudain celle qui rapporte le plus. Aucune théorie de l'utilité cohérente ne peut justifier les deux choix à la fois.",
+    "source": "Wikipedia, « Allais paradox »",
+    "url": "https://en.wikipedia.org/wiki/Allais_paradox"
+  },
+  "carte": {
+    "punch": "Face à un choix, on préfère la certitude. Face à l'autre, on préfère soudain le plus gros gain.",
+    "idee": "En 1952, Maurice Allais propose à des économistes deux paires de loteries. Dans l'une, ils préfèrent la certitude ; dans l'autre, ils préfèrent le gain le plus élevé. Ce renversement contredit la théorie de l'utilité espérée et annonce la théorie des perspectives de Kahneman et Tversky.",
+    "source_courte": "Allais, Econometrica, 1953"
+  },
+  "sources": [
+    {
+      "type": "web",
+      "auteur": "Wikipedia (contributeurs)",
+      "titre": "Allais paradox",
+      "publication": "Wikipedia",
+      "annee": null,
+      "url": "https://en.wikipedia.org/wiki/Allais_paradox",
+      "note": "Confirme la présentation du paradoxe en 1952 lors d'un colloque du CNRS à Paris, sa publication en 1953 dans Econometrica, le détail exact des quatre loteries et de leurs probabilités, la contradiction avec l'axiome d'indépendance de von Neumann-Morgenstern, et l'interprétation d'Allais en termes de limite de la théorie plutôt que d'irrationalité."
+    },
+    {
+      "type": "institution",
+      "auteur": "Fondation Nobel",
+      "titre": "Maurice Allais : facts",
+      "publication": "NobelPrize.org",
+      "annee": 1988,
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1988/allais/facts/",
+      "note": "Confirme le prix de la Banque de Suède en sciences économiques 1988 attribué à Maurice Allais pour ses contributions pionnières à la théorie des marchés et à l'utilisation efficace des ressources."
+    },
+    {
+      "type": "web",
+      "auteur": "The Decision Lab",
+      "titre": "Allais Paradox",
+      "publication": "The Decision Lab",
+      "annee": null,
+      "url": "https://thedecisionlab.com/reference-guide/economics/allais-paradox",
+      "note": "Confirme que Kahneman et Tversky citent les travaux d'Allais dans leur article fondateur de 1979 sur la théorie des perspectives, et que l'effet de certitude qu'ils popularisent en est directement issu."
+    }
+  ],
+  "pour_aller_plus_loin": [
+    {
+      "titre": "Maurice Allais",
+      "url": "https://en.wikipedia.org/wiki/Maurice_Allais",
+      "note": "Le parcours de Maurice Allais, économiste et ingénieur français, prix Nobel d'économie 1988."
+    }
+  ],
+  "illustration": {
+    "prompt": "Composition en aplats : deux balances dessinées de façon minimaliste, penchant chacune d'un côté différent bien que leurs poids soient disposés selon la même logique géométrique, contours nets, une seule encre sur fond clair, aucun dégradé.",
+    "alt": "Deux balances minimalistes penchant chacune d'un côté différent",
+    "url": null,
+    "statut": "a_generer"
+  },
+  "quiz": {
+    "question": "Dans l'expérience d'Allais, quel choix contredit la théorie de l'utilité espérée ?",
+    "choix": [
+      "Préférer systématiquement la loterie au gain espéré le plus élevé, dans les deux paires",
+      "Préférer la certitude dans la première paire de loteries, puis le gain espéré le plus élevé dans la seconde",
+      "Préférer systématiquement la certitude, dans les deux paires de loteries",
+      "Refuser de choisir entre les deux loteries de chaque paire"
+    ],
+    "bonne_reponse": 1,
+    "explication": "La théorie de l'utilité espérée impose de choisir de façon cohérente entre les deux paires. Préférer la certitude dans la première, puis le gain espéré le plus élevé dans la seconde, viole l'axiome d'indépendance, alors que les deux choix inverses restent, eux, cohérents.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": [
+    {
+      "question": "En quelle année Maurice Allais présente-t-il son paradoxe, avant sa publication dans Econometrica ?",
+      "choix": ["1952", "1944", "1968", "1979"],
+      "bonne_reponse": 0,
+      "explication": "Allais présente son paradoxe en 1952 lors d'un colloque international du CNRS à Paris, avant de le publier en 1953 dans la revue Econometrica."
+    },
+    {
+      "question": "Quel article de 1979, consacré à la théorie des perspectives, cite explicitement les travaux d'Allais ?",
+      "choix": [
+        "L'article de Kahneman et Tversky sur la théorie des perspectives",
+        "L'article de Friedman sur le rôle de la politique monétaire",
+        "L'article d'Akerlof sur le marché des citrons",
+        "L'article de Phillips sur le chômage et les salaires"
+      ],
+      "bonne_reponse": 0,
+      "explication": "L'article de 1979 de Daniel Kahneman et Amos Tversky sur la théorie des perspectives cite les travaux d'Allais et en reprend l'effet de certitude."
+    }
+  ],
+  "statut": "brouillon",
+  "date_publication_prevue": null,
+  "validation": { "decide_par": null, "decide_le": null, "historique": [] },
+  "controle": null,
+  "controle_juridique": null,
+  "meta": { "genere_le": "2026-12-05", "genere_par": "claude-code", "version": 1 }
+}

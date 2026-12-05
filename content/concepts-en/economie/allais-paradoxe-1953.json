@@ -1,0 +1,62 @@
+{
+  "id": "econ-allais-paradoxe-1953",
+  "slug": "allais-paradoxe-1953",
+  "langue": "en",
+  "empreinte_fr": "10f56c0e51557abf",
+  "traduit_le": "2026-12-05",
+  "moteur": "claude-code",
+  "relu": false,
+  "drapeaux": [],
+  "titre": "The Allais Paradox: When Certainty Outweighs Probabilities",
+  "accroche": "In 1952, a French economist puts two choices to his colleagues. Most of them, without noticing it, contradict themselves.",
+  "contenu_vulgarise": "In 1952, at an international CNRS colloquium in Paris, the French economist Maurice Allais puts to his colleagues, several of them future Nobel laureates, a series of choices between lotteries. He publishes the result the following year in the journal *Econometrica*. What he observes would become one of the first serious cracks in expected utility theory, the framework that then dominated the analysis of choice under risk.\n\n## Two Pairs of Lotteries\n\nIn a first pair, one is offered a choice between 1A, one million dollars received with certainty, and 1B, a lottery giving one million dollars with 89% probability, five million with 10% probability, and nothing with 1% probability. In a second pair, one chooses between 2A, which gives one million dollars with 11% probability and nothing with 89% probability, and 2B, which gives five million with 10% probability and nothing with 90% probability. In expected value, 1B pays more than 1A (1.39 million versus 1 million), and 2B pays more than 2A (0.5 million versus 0.11 million).\n\n## A Contradiction No One Sees Coming\n\nMost people asked choose 1A in the first pair, out of a preference for certainty, then 2B in the second, where certainty is no longer at stake. Yet expected utility theory requires choosing either 1A and 2A, or 1B and 2B: no consistent utility function can prefer 1A to 1B while also preferring 2B to 2A, because the two pairs share the same 89% common probability, which, under the independence axiom of von Neumann and Morgenstern, should not influence either choice. Allais does not conclude that people reason badly: he argues that it is the theory that overlooks a real effect, the preference for certainty itself, now known as the certainty effect. The idea would be taken up in 1979 by Daniel Kahneman and Amos Tversky in their founding paper on prospect theory, which explicitly cites Allais's work. Maurice Allais receives the Sveriges Riksbank Prize in Economic Sciences in 1988, for the whole of his work on markets and the efficient use of resources, well before his paradox became a classic taught in every course on decision theory.",
+  "citation": null,
+  "repere": {
+    "texte": "Between one million dollars for certain and a lottery expecting 1.39 million, most people choose certainty. But faced with two uncertain lotteries expecting, respectively, 0.11 and 0.5 million, they suddenly choose the one that pays the most. No consistent utility theory can justify both choices at once.",
+    "source": "Wikipedia, “Allais paradox”",
+    "url": "https://en.wikipedia.org/wiki/Allais_paradox"
+  },
+  "carte": {
+    "punch": "Facing one choice, people prefer certainty. Facing the other, they suddenly prefer the bigger prize.",
+    "idee": "In 1952, Maurice Allais puts two pairs of lotteries to economists. In one, they prefer certainty; in the other, they prefer the higher payoff. This reversal contradicts expected utility theory and foreshadows Kahneman and Tversky's prospect theory.",
+    "source_courte": "Allais, Econometrica, 1953"
+  },
+  "pour_aller_plus_loin": [
+    {
+      "titre": "Maurice Allais",
+      "url": "https://en.wikipedia.org/wiki/Maurice_Allais",
+      "note": "The life of Maurice Allais, French economist and engineer, 1988 Nobel laureate in economics."
+    }
+  ],
+  "quiz": {
+    "question": "In Allais's experiment, which choice contradicts expected utility theory?",
+    "choix": [
+      "Always preferring the lottery with the higher expected payoff, in both pairs",
+      "Preferring certainty in the first pair of lotteries, then the higher expected payoff in the second",
+      "Always preferring certainty, in both pairs of lotteries",
+      "Refusing to choose between the two lotteries in each pair"
+    ],
+    "bonne_reponse": 1,
+    "explication": "Expected utility theory requires choosing consistently between the two pairs. Preferring certainty in the first, then the higher expected payoff in the second, violates the independence axiom, while the two reverse choices remain, themselves, consistent.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": [
+    {
+      "question": "In what year does Maurice Allais present his paradox, before its publication in Econometrica?",
+      "choix": ["1952", "1944", "1968", "1979"],
+      "bonne_reponse": 0,
+      "explication": "Allais presents his paradox in 1952 at an international CNRS colloquium in Paris, before publishing it in 1953 in the journal Econometrica."
+    },
+    {
+      "question": "Which 1979 paper on prospect theory explicitly cites Allais's work?",
+      "choix": [
+        "Kahneman and Tversky's paper on prospect theory",
+        "Friedman's paper on the role of monetary policy",
+        "Akerlof's paper on the market for lemons",
+        "Phillips's paper on unemployment and wages"
+      ],
+      "bonne_reponse": 0,
+      "explication": "Daniel Kahneman and Amos Tversky's 1979 paper on prospect theory cites Allais's work and builds on it with the certainty effect."
+    }
+  ]
+}

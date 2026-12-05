@@ -1,0 +1,61 @@
+{
+  "id": "econ-dilemme-prisonnier-1950",
+  "slug": "dilemme-prisonnier-1950",
+  "langue": "en",
+  "empreinte_fr": "0a2fddbc811cd98a",
+  "traduit_le": "2026-12-05",
+  "moteur": "claude-code",
+  "relu": false,
+  "drapeaux": [],
+  "titre": "The Prisoner's Dilemma, or the Rationality That Harms Both Players",
+  "accroche": "In 1950, a game designed at the RAND Corporation shows that two players, each choosing for themselves, can end up worse off than if they had cooperated.",
+  "contenu_vulgarise": "At the start of 1950, at the RAND Corporation, the mathematicians Merrill Flood and Melvin Dresher have the economist Armen Alchian and the mathematician John Williams play about a hundred rounds of a two-player game they have just designed; the two of them often choose to cooperate. Their results appear in a RAND report in 1952. The discovery is generally credited to them, even though other researchers, including John Nash, were working on related ideas around the same time. It is a third RAND mathematician, Albert Tucker, who gives the game its prison framing, in a talk to psychologists at Stanford University, in 1950: the phrase “prisoner's dilemma” itself does not appear in print for the first time until 1957, in a book by Duncan Luce and Howard Raiffa.\n\n## Two Accomplices, Two Possible Outcomes\n\nIn Tucker's version, two accomplices are arrested and questioned separately, unable to communicate with each other. Each can stay silent (cooperate with their accomplice) or testify against them (betray them). If both stay silent, each gets one year in prison. If one testifies and the other stays silent, the one who talked goes free and the other gets three years. If both testify, each gets two years.\n\n## A Rationality That Harms Both Players\n\nWhatever their accomplice chooses, each player has an interest in testifying: if the other stays silent, testifying frees them instead of landing them a year; if the other talks, testifying spares them three years in favor of two. Testifying is therefore, in every case, the best response to the other's choice, what economists call a dominant strategy. By each following their own self-interest, the two players arrive at the game's only stable equilibrium, the one where both testify and get two years each, when they could have gotten only one year each by both staying silent.\n\n## When the Game Repeats, Cooperation Becomes Possible Again\n\nIf the two players know they will play again an uncertain number of times, cooperation can hold: each can punish a past betrayal by betraying in turn on the next round. In 1979, the political scientist Robert Axelrod organizes a computer tournament in which programs compete at this repeated game; the results appear the following year in the *Journal of Conflict Resolution*. Among fourteen entries, the simplest strategy of all wins: tit for tat, submitted by the mathematician Anatol Rapoport, cooperate on the first move, then copy the opponent's last move.",
+  "citation": null,
+  "repere": {
+    "texte": "At the computer tournament organized by Robert Axelrod in 1979, tit for tat, the simplest of the fourteen strategies submitted, won it: cooperate on the first move, then copy the opponent's last move.",
+    "source": "Wikipedia, “Prisoner's dilemma”",
+    "url": "https://en.wikipedia.org/wiki/Prisoner's_dilemma"
+  },
+  "carte": {
+    "punch": "Two accomplices each choose for themselves. Together, they end up worse off than if they had cooperated.",
+    "idee": "In 1950, at RAND, a two-player game shows that each player has an interest in betraying the other, whatever the other does, and that both lose more than they would by cooperating. Repeated, the game changes nature: in 1979, the simplest strategy in an Axelrod tournament, cooperate then copy the opponent, won.",
+    "source_courte": "Flood, Dresher, Tucker, RAND, 1950"
+  },
+  "pour_aller_plus_loin": [],
+  "quiz": {
+    "question": "In the prisoner's dilemma, why do both players end up betraying each other, even though it is worse for both of them?",
+    "choix": [
+      "Because the game's rules explicitly forbid either of them to stay silent",
+      "Because betraying remains the best response, whatever the other player chooses",
+      "Because both players are unaware of the consequences of each possible choice",
+      "Because an outside referee forces them to testify against each other"
+    ],
+    "bonne_reponse": 1,
+    "explication": "Testifying is a dominant strategy: it remains the best response whether the other cooperates or betrays. Both players, each following it, arrive at mutual betrayal, which is worse for both of them than if they had cooperated.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": [
+    {
+      "question": "Who invents the game at the RAND Corporation, at the start of 1950?",
+      "choix": [
+        "Merrill Flood and Melvin Dresher",
+        "Albert Tucker and John Nash",
+        "Robert Axelrod and Anatol Rapoport",
+        "Duncan Luce and Howard Raiffa"
+      ],
+      "bonne_reponse": 0,
+      "explication": "The game's discovery is generally credited to Merrill Flood and Melvin Dresher, who have it played at RAND at the start of 1950, before Albert Tucker gives it its prison framing that same year."
+    },
+    {
+      "question": "In Robert Axelrod's computer tournament, which strategy wins over the other thirteen?",
+      "choix": [
+        "Tit for tat, which cooperates on the first move then copies the opponent's last move",
+        "A strategy that always betrays, every single move, without exception",
+        "A strategy that always cooperates, whatever the opponent does",
+        "A strategy that chooses at random between cooperating and betraying"
+      ],
+      "bonne_reponse": 0,
+      "explication": "Tit for tat, submitted by Anatol Rapoport, cooperates on the first move then copies the opponent's last move. It is the simplest of the fourteen strategies submitted, and it wins the tournament."
+    }
+  ]
+}

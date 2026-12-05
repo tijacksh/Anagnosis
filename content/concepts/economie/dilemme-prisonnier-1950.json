@@ -1,0 +1,101 @@
+{
+  "id": "econ-dilemme-prisonnier-1950",
+  "slug": "dilemme-prisonnier-1950",
+  "titre": "Le dilemme du prisonnier, ou la rationalité qui dessert les deux joueurs",
+  "accroche": "En 1950, un jeu conçu à la RAND Corporation montre que deux joueurs, en choisissant chacun pour soi, peuvent finir plus mal lotis que s'ils avaient coopéré.",
+  "discipline": "economie",
+  "theme": null,
+  "theme_ordre": null,
+  "niveau": "introductif",
+  "duree_lecture_min": 3,
+  "contenu_vulgarise": "Au début de l'année 1950, à la RAND Corporation, les mathématiciens Merrill Flood et Melvin Dresher font jouer une centaine de parties d'un jeu à deux qu'ils viennent de concevoir à l'économiste Armen Alchian et au mathématicien John Williams, qui choisissent souvent de coopérer. Leurs résultats paraissent dans un rapport de la RAND en 1952. La découverte leur est généralement attribuée, même si d'autres chercheurs, dont John Nash, travaillaient à la même époque sur des idées voisines. C'est un troisième mathématicien de la RAND, Albert Tucker, qui donne au jeu sa mise en scène carcérale, lors d'un exposé à des psychologues de l'université Stanford, en 1950 : l'expression « dilemme du prisonnier » elle-même n'apparaît par écrit pour la première fois qu'en 1957, dans un ouvrage de Duncan Luce et Howard Raiffa.\n\n## Deux complices, deux issues possibles\n\nDans la version de Tucker, deux complices sont arrêtés et interrogés séparément, sans pouvoir se concerter. Chacun peut se taire (coopérer avec son complice) ou témoigner contre lui (le trahir). S'ils se taisent tous les deux, ils écopent d'un an de prison chacun. Si l'un témoigne et l'autre se taille, celui qui a parlé est libéré et l'autre prend trois ans. Si les deux témoignent, ils prennent deux ans chacun.\n\n## Une logique individuelle qui dessert les deux joueurs\n\nQuel que soit le choix de son complice, chaque joueur a intérêt à témoigner : s'il se taille, témoigner le libère au lieu de lui faire prendre un an ; s'il parle, témoigner lui évite trois ans au profit de deux. Témoigner est donc, dans tous les cas, la meilleure réponse au choix de l'autre, ce que les économistes appellent une stratégie dominante. En suivant chacun son intérêt individuel, les deux joueurs aboutissent au seul équilibre stable du jeu, celui où ils témoignent tous les deux et prennent deux ans chacun, alors qu'ils auraient pu, en se taisant tous les deux, n'en prendre qu'un.\n\n## Quand le jeu se répète, la coopération redevient possible\n\nSi les deux joueurs savent qu'ils rejoueront un nombre incertain de fois, la coopération peut tenir : chacun peut punir une trahison passée en trahissant à son tour au coup suivant. En 1979, le politologue Robert Axelrod organise un tournoi informatique où des programmes s'affrontent à ce jeu répété ; les résultats paraissent l'année suivante dans le *Journal of Conflict Resolution*. Parmi quatorze participants, c'est la stratégie la plus simple de toutes, le donnant-donnant soumis par le mathématicien Anatol Rapoport, coopérer au premier coup puis reproduire le dernier coup de l'adversaire, qui l'emporte.",
+  "citation": null,
+  "repere": {
+    "texte": "Au tournoi informatique organisé par Robert Axelrod en 1979, le donnant-donnant, la plus simple des quatorze stratégies soumises, l'a remporté : coopérer au premier coup, puis reproduire le dernier coup de l'adversaire.",
+    "source": "Wikipedia, « Prisoner's dilemma »",
+    "url": "https://en.wikipedia.org/wiki/Prisoner's_dilemma"
+  },
+  "carte": {
+    "punch": "Deux complices choisissent chacun pour soi. Ensemble, ils s'en sortent plus mal qu'en coopérant.",
+    "idee": "En 1950, à la RAND, un jeu à deux montre que chaque joueur a intérêt à trahir l'autre, quoi qu'il fasse, et que les deux y perdent plus qu'en coopérant. Répété, le jeu change de nature : en 1979, la stratégie la plus simple d'un tournoi d'Axelrod, coopérer puis imiter l'adversaire, l'a emporté.",
+    "source_courte": "Flood, Dresher, Tucker, RAND, 1950"
+  },
+  "sources": [
+    {
+      "type": "web",
+      "auteur": "Wikipedia (contributeurs)",
+      "titre": "Prisoner's dilemma",
+      "publication": "Wikipedia",
+      "annee": null,
+      "url": "https://en.wikipedia.org/wiki/Prisoner's_dilemma",
+      "note": "Confirme l'invention du jeu en 1950 par Merrill Flood et Melvin Dresher à la RAND, la mise en scène carcérale et le nom donnés par Albert Tucker lors d'un exposé à Stanford, la matrice des gains (1 an, 3 ans, libre, 2 ans), le caractère de stratégie dominante de la trahison, et le tournoi d'Axelrod remporté par le donnant-donnant d'Anatol Rapoport."
+    },
+    {
+      "type": "institution",
+      "auteur": "Stanford Encyclopedia of Philosophy (Steven Kuhn)",
+      "titre": "Prisoner's Dilemma",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "annee": null,
+      "url": "https://plato.stanford.edu/entries/prisoner-dilemma/",
+      "note": "Confirme que l'expérience de Flood et Dresher a eu lieu au début de 1950 à la RAND, publiée dans un rapport RAND en 1952, que la découverte leur est généralement attribuée bien que d'autres chercheurs (dont Nash) aient travaillé sur des idées voisines à la même époque, que la mise en scène carcérale revient à Tucker lors d'un exposé à des psychologues de Stanford en 1950, et que la première occurrence imprimée connue de l'expression « dilemme du prisonnier » se trouve chez Luce et Raiffa en 1957."
+    },
+    {
+      "type": "article",
+      "auteur": "Barreda-Tarrazona, I. et al.",
+      "titre": "Replicating Axelrod's Tournament (PMC4520619)",
+      "publication": "PubMed Central (NIH)",
+      "annee": null,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4520619",
+      "note": "Confirme que Robert Axelrod invite 14 scientifiques en 1979 à soumettre un programme pour un tournoi informatique de dilemme du prisonnier itéré, que le donnant-donnant (Tit for Tat) remporte le plus de points, et que les résultats sont publiés en 1980 dans le Journal of Conflict Resolution."
+    }
+  ],
+  "pour_aller_plus_loin": [],
+  "illustration": {
+    "prompt": "Composition en aplats : deux formes isolées dans des cases séparées, chacune tournée vers l'extérieur de sa case plutôt que l'une vers l'autre, contours nets, une seule encre sur fond sombre, aucun dégradé.",
+    "alt": "Deux formes isolées dans des cases séparées, tournées vers l'extérieur plutôt que l'une vers l'autre",
+    "url": null,
+    "statut": "a_generer"
+  },
+  "quiz": {
+    "question": "Dans le dilemme du prisonnier, pourquoi les deux joueurs finissent-ils par se trahir, même si cela leur est défavorable à tous les deux ?",
+    "choix": [
+      "Parce que la règle du jeu interdit explicitement à chacun de se taire",
+      "Parce que trahir reste la meilleure réponse possible, quel que soit le choix de l'autre joueur",
+      "Parce que les deux joueurs ignorent les conséquences de chaque choix possible",
+      "Parce qu'un arbitre extérieur les force à témoigner l'un contre l'autre"
+    ],
+    "bonne_reponse": 1,
+    "explication": "Témoigner est une stratégie dominante : elle reste la meilleure réponse que l'autre coopère ou trahisse. Les deux joueurs, en la suivant chacun, aboutissent à la trahison mutuelle, pire pour eux deux que s'ils avaient coopéré.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": [
+    {
+      "question": "Qui invente le jeu à la RAND Corporation, au début de l'année 1950 ?",
+      "choix": [
+        "Merrill Flood et Melvin Dresher",
+        "Albert Tucker et John Nash",
+        "Robert Axelrod et Anatol Rapoport",
+        "Duncan Luce et Howard Raiffa"
+      ],
+      "bonne_reponse": 0,
+      "explication": "La découverte du jeu est généralement attribuée à Merrill Flood et Melvin Dresher, qui le font jouer au début de 1950 à la RAND, avant qu'Albert Tucker ne lui donne sa mise en scène carcérale la même année."
+    },
+    {
+      "question": "Dans le tournoi informatique organisé par Robert Axelrod, quelle stratégie l'emporte sur les treize autres ?",
+      "choix": [
+        "Le donnant-donnant, qui coopère au premier coup puis imite le dernier coup de l'adversaire",
+        "Une stratégie qui trahit systématiquement à chaque coup, sans exception",
+        "Une stratégie qui coopère systématiquement, quoi que fasse l'adversaire",
+        "Une stratégie qui choisit au hasard entre coopérer et trahir"
+      ],
+      "bonne_reponse": 0,
+      "explication": "Le donnant-donnant, soumis par Anatol Rapoport, coopère au premier coup puis reproduit le dernier coup de l'adversaire. C'est la plus simple des quatorze stratégies soumises, et elle remporte le tournoi."
+    }
+  ],
+  "statut": "brouillon",
+  "date_publication_prevue": null,
+  "validation": { "decide_par": null, "decide_le": null, "historique": [] },
+  "controle": null,
+  "controle_juridique": null,
+  "meta": { "genere_le": "2026-12-05", "genere_par": "claude-code", "version": 1 }
+}
