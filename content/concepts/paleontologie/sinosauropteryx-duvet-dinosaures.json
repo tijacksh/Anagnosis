@@ -99,7 +99,7 @@
     ],
     "bonne_reponse": 1,
     "explication": "Certains chercheurs, dont Alan Feduccia, proposaient que les filaments soient des fibres de collagène formant une crête dorsale plutôt que des plumes. Il a fallu une analyse fine de leur structure interne, en 2017, pour départager les deux hypothèses en faveur des plumes. Le fossile, lui, n'a jamais été perdu : il reste étudié aujourd'hui.",
-    "statut": "valide"
+    "statut": "rejete"
   },
   "quiz_supplementaire": [
     {
@@ -136,11 +136,11 @@
       "explication": "Les dizaines de fossiles trouvés depuis 1996 dans le gisement du Liaoning montrent que le duvet est répandu chez les petits théropodes, dont descendent les oiseaux."
     }
   ],
-  "statut": "en_retouche",
+  "statut": "rejete",
   "date_publication_prevue": null,
   "validation": {
     "decide_par": "routine-reparation",
-    "decide_le": "2026-12-05T17:02:28.115Z",
+    "decide_le": "2026-12-05T19:15:56.756Z",
     "historique": [
       {
         "action": "valider",
@@ -165,6 +165,14 @@
         "par": "routine-reparation",
         "le": "2026-12-05T17:02:28.115Z",
         "note": "Sources rouvertes : Wikipedia Sinosauropteryx (premier taxon hors Avialae avec indices de plumes, août 1996 par un agriculteur, hypothèse collagène non largement acceptée), Yixian Formation (125,8-124,1 Ma) et Feathered dinosaur (dozens of genera) déjà ajoutées. Point 2 : la phrase « dizaines de milliers de fossiles de dinosaures découverts jusque-là » n'a aucune source, remplacée par « aucun dinosaure extérieur à la lignée des oiseaux n'avait été trouvé jusque-là avec des traces de ce type » (Wikipedia Sinosauropteryx) ; « trente ans » de l'accroche remplacé par « des décennies ». 68 cm toujours non rouvert dans Nature (accès payant) mais Wikipedia l'indique pour l'holotype ; Nature 1998 et Current Biology 2017 non rouverts (accès payant)."
+      },
+      {
+        "action": "rejeter",
+        "de": "en_retouche",
+        "vers": "rejete",
+        "par": "routine-reparation",
+        "le": "2026-12-05T19:15:56.756Z",
+        "note": "Troisième sortie par le contrôle après deux réparations déjà tentées : conformément à la consigne, pas de troisième tentative de réparation. Rejetée sans retouche supplémentaire."
       }
     ]
   },
