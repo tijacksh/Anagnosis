@@ -72,7 +72,7 @@
     ],
     "bonne_reponse": 2,
     "explication": "C'est Leidy qui, en mars 1870, indique devant l'Académie de Philadelphie que le crâne est au mauvais bout de la colonne. Marsh, qui avait obtenu la préimpression, a minimisé l'erreur au lieu de la signaler à Cope, aucune nouvelle découverte n'est en cause, et Cope n'a pas corrigé seul son erreur.",
-    "statut": "en_retouche"
+    "statut": "rejete"
   },
   "quiz_supplementaire": [
     {
@@ -109,11 +109,11 @@
       "explication": "La fiche rapporte que Davidson estime que l'anatomie des plésiosaures était assez connue pour que Cope n'ait pas dû commettre l'erreur. Cope n'était pas convaincu d'avoir fait une erreur, ce qui contredit l'idée d'une correction en 1868."
     }
   ],
-  "statut": "en_retouche",
+  "statut": "rejete",
   "date_publication_prevue": null,
   "validation": {
     "decide_par": "routine-reparation",
-    "decide_le": "2026-12-05T05:01:19.211Z",
+    "decide_le": "2026-12-05T10:58:29.172Z",
     "historique": [
       {
         "action": "valider",
@@ -130,6 +130,14 @@
         "par": "routine-reparation",
         "le": "2026-12-05T05:01:19.211Z",
         "note": "Rouvertes : Wikipedia Elasmosaurus (Leidy en mars 1870, Marsh obtient la préimpression et minimise, Cope rappelle les exemplaires, 72 vertèbres, Turner à ~23 km NE de Fort Wallace, près de McAllaster). Changé : légende Marsh corrigée (quiz et explication), 8 mars, atlas/axis soudés, 22 pieds et correction Cimoliasaurus de Leidy retirés (non soutenus), lieu Turner précisé, Davidson ramené à ce que rapporte Wikipedia. Doute : oceansofkansas.com injoignable (DNS), Davidson 2002 non relu (bioone vide) ; pour lever : texte de Leidy 1870 et résumé de Davidson."
+      },
+      {
+        "action": "rejeter",
+        "de": "en_retouche",
+        "vers": "rejete",
+        "par": "routine-reparation",
+        "le": "2026-12-05T10:58:29.172Z",
+        "note": "Déjà réparée deux fois, revenue une troisième ; rejet selon la règle."
       }
     ]
   },

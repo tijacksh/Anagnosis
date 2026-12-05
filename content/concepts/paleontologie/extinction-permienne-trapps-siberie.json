@@ -63,7 +63,7 @@
     ],
     "bonne_reponse": 1,
     "explication": "Un stress environnemental cumulatif, gaz à effet de serre, acidification, anoxie, met du temps à atteindre un seuil critique, contrairement au choc instantané d'un impact d'astéroïde. Ce décalage correspond justement à ce temps d'accumulation, ce que confirment plusieurs études indépendantes sur la chronologie précise des éruptions.",
-    "statut": "en_retouche"
+    "statut": "rejete"
   },
   "quiz_supplementaire": [
     {
@@ -100,11 +100,11 @@
       "explication": "Un commentaire scientifique de 2022 propose que le signal isotopique du nickel s'explique par un échange chimique local avec les sédiments marins, plutôt que par un transport d'aérosols depuis la Sibérie, laissant l'interprétation discutée."
     }
   ],
-  "statut": "en_retouche",
+  "statut": "rejete",
   "date_publication_prevue": null,
   "validation": {
     "decide_par": "routine-reparation",
-    "decide_le": "2026-12-05T05:01:19.314Z",
+    "decide_le": "2026-12-05T10:58:29.272Z",
     "historique": [
       {
         "action": "valider",
@@ -121,6 +121,14 @@
         "par": "routine-reparation",
         "le": "2026-12-05T05:01:19.314Z",
         "note": "Rouvert : MIT News 2015 (300 000 ans avant l'extinction, 252 Ma, région taille des États-Unis sous un kilomètre de magma, >90 % espèces marines). Changé : « en un peu plus d'un million d'années » retiré (accroche, corps, repère, carte), « plusieurs kilomètres de lave » ramené à un kilomètre de magma. Doutes : Li et al. 2021 (paywall) et PMC « great catastrophe » (captcha) non lus ; « aucune couche d'iridium ni cratère », « bassins riches en charbon et évaporites » non sourcés ; commentaire de 2022 sans référence."
+      },
+      {
+        "action": "rejeter",
+        "de": "en_retouche",
+        "vers": "rejete",
+        "par": "routine-reparation",
+        "le": "2026-12-05T10:58:29.272Z",
+        "note": "Déjà réparée deux fois ; affirmations sur l'activité volcanique, l'iridium et les bassins toujours non soutenues par les sources."
       }
     ]
   },
