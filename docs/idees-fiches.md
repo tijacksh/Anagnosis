@@ -690,3 +690,7 @@ peut rouvrir directement le texte du décret.)*
 | Paléontologie | Darwinius masillae, « Ida » (2009) : un fossile annoncé en conférence de presse comme chaînon manquant, contesté dès 2010 par Williams et al. | fait | routine-production | 2026-12-04 |
 | Paléontologie | Dickinsonia : la classification tranchée en 2018 par des biomarqueurs stéroïdiens (jusqu'à 93 % de cholestérol), Bobrovskiy et al., Science | fait | routine-production | 2026-12-04 |
 | Paléontologie | Maiasaura peeblesorum (Horner & Makela, 1979) : le nid d'Egg Mountain, Montana, et la première preuve de soins parentaux chez les dinosaures | fait | routine-production | 2026-12-04 |
+| Paléontologie | Pakicetus (Gingerich & Russell, 1981) : un mammifère terrestre du Pakistan classé parmi les premiers cétacés, et l'astragale (Thewissen et al., 2001) qui rattache les baleines aux artiodactyles | fait | routine-production | 2026-12-05 |
+| Paléontologie | Richard Owen invente le mot « Dinosauria » en 1842, dix-sept ans après la description de Megalosaurus (1824), à partir du seul critère du sacrum soudé | fait | routine-production | 2026-12-05 |
+| Paléontologie | Deinonychus (Ostrom, 1969) et la « Dinosaur Renaissance » de Robert Bakker (Scientific American, 1975) : du reptile lent au prédateur actif | fait | routine-production | 2026-12-05 |
+| Paléontologie | Une queue de dinosaure emplumée retrouvée dans l'ambre birman (Xing, McKellar et al., 2016, Current Biology) : la plume en volume plutôt qu'en silhouette aplatie | fait | routine-production | 2026-12-05 |
