@@ -72,7 +72,7 @@
     ],
     "bonne_reponse": 1,
     "explication": "Clarkson et Levi-Setti montrent en 1975 que la lentille en doublet, avec son interface non sphérique précisément calculée, corrige l'aberration sphérique selon le même principe que les surfaces aplanétiques de Descartes et Huygens. Les autres explications ne sont pas celles retenues par les auteurs.",
-    "statut": "valide"
+    "statut": "en_retouche"
   },
   "quiz_supplementaire": [
     {
@@ -109,11 +109,11 @@
       "explication": "Le texte situe les phacopidés, porteurs des yeux schizochroaux à lentilles de calcite, entre l'Ordovicien et le Dévonien, soit environ 490 à 360 millions d'années, bien après l'apparition du groupe des trilobites."
     }
   ],
-  "statut": "valide",
+  "statut": "en_retouche",
   "date_publication_prevue": null,
   "validation": {
-    "decide_par": "routine-reparation",
-    "decide_le": "2026-10-19T07:27:04.004Z",
+    "decide_par": "routine-controle",
+    "decide_le": "2026-12-05T12:14:50.774Z",
     "historique": [
       {
         "action": "valider",
@@ -122,15 +122,23 @@
         "par": "routine-reparation",
         "le": "2026-10-19T07:27:04.004Z",
         "note": "Sources rouvertes : Clarkson & Levi-Setti 1975 et Lindgren et al. 2019 (textes intégraux paywallés, résumés et littérature secondaire vérifiés), Schoenemann & Clarkson 2021 (Nature Communications, PMC, texte intégral lu en entier). Corrigé : (1) 'deux éléments de calcite' -> 'deux éléments' (repère, corps, carte) car seule l'unité supérieure est positivement calcitique, la composition du second élément n'est pas établie dans les sources ; (2) causalité biréfringence/doublet refaite : la phrase attribuant au doublet la correction de la biréfringence (non soutenue par le résumé 1975, qui ne parle que d'aberration sphérique) est retirée du corps et du quiz, dont la question et l'explication sont réécrites sur la seule aberration sphérique ; (3) 'Clarkson lui-même en 2021' reformulé et sourcé : ajout de Schoenemann & Clarkson 2021 (Nat. Commun. 12:2081) comme source, dont le texte intégral confirme qu'ils défendent l'origine minérale des lentilles en réponse à un point voisin (cônes cristallins, Scholtz et al. 2019), en jugeant insuffisantes les preuves de la remise en cause (dont Lindgren 2019) ; (4) âge précisé : '500 millions d'années' recentré sur l'apparition des trilobites, et âge des phacopidés/yeux schizochroaux ajouté (Ordovicien-Dévonien, ~490-360 Ma, vérifié par recherche). Quiz principal vérifié faux pour les trois distracteurs. npm run validate et npm test corrigés et passants."
+      },
+      {
+        "action": "retoucher",
+        "de": "valide",
+        "vers": "en_retouche",
+        "par": "routine-controle",
+        "le": "2026-12-05T12:14:50.774Z",
+        "note": "Signalé par la routine controler : affirmations à resourcer ou reformuler (voir controle.notes)."
       }
     ]
   },
   "controle": {
-    "fait_le": "2026-10-18",
+    "fait_le": "2026-12-05",
     "verdict": "a_revoir",
-    "empreinte": "2c5b1bc041506d76",
+    "empreinte": "4fc0b7ea4d25edcf",
     "notes": [
-      "Résumés Nature 1975 et Nature 2019 rouverts, textes intégraux inaccessibles. À vérifier : (1) le repère et le corps disent « deux éléments de calcite, d'indices de réfraction différents » : le résumé de 1975 parle seulement de « double structures » ; la littérature indique une unité supérieure de calcite (axe c normal à la surface) et un « bol » intralentille de composition non établie. (2) Le mécanisme du quiz (« un seul cristal brouille l'image par biréfringence, le doublet la corrige ») est la bonne réponse attendue, mais la biréfringence est évitée par l'orientation de l'axe c ; le doublet corrige l'aberration sphérique (résumé 1975) : la causalité du quiz est à reprendre. (3) « Clarkson lui-même en 2021 défend l'interprétation d'origine » : non sourcé (existe : Schoenemann & Clarkson, Nat. Commun. 2021, mais réponse à Scholtz et al. 2019, pas à Lindgren) ; à ajouter comme source ou retirer. (4) « plus de cinq cents millions d'années » (premiers trilobites) vs yeux schizochroaux d'environ 400-450 Ma : à préciser. Lindgren 2019 confirmé (mouches du genre tipule de 54 Ma, calcification secondaire, calcite des trilobites probablement artefact). Corrigé seul : liste d'auteurs Lindgren (Lindgren, Nilsson, Sjövall…)."
+      "Affirmations non retrouvées dans les sources ouvertes : (1) apparition du groupe « plus de 500 Ma » ; (2) doublet, indices de réfraction, Dioptrique 1637, aplanétique (seul résumé 1975 via recherche : interface correctrice, Descartes/Huygens) ; (3) « élimine l'aberration sphérique » (résumé : corrige) ; (4) « mesurée au micromètre près depuis cinquante ans » ; (5) Lindgren 2019 dit « principalement organiques de leur vivant », plus fort que « probablement ». Nature 1975, 2019 illisibles. Quiz exacts."
     ]
   },
   "controle_juridique": null,

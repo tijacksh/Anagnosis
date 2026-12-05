@@ -90,7 +90,7 @@
     ],
     "bonne_reponse": 3,
     "explication": "Sur les sept séquences de collagène obtenues par l'équipe d'Asara, trois se rapprochent le plus de celles du poulet parmi les organismes comparés, un indice moléculaire allant dans le sens de la parenté entre dinosaures et oiseaux : il ne s'agit pas d'ADN, et l'alligator, plus proche phylogénétiquement, n'était pas encore dans les bases de comparaison utilisées en 2007.",
-    "statut": "valide"
+    "statut": "en_retouche"
   },
   "quiz_supplementaire": [
     {
@@ -127,11 +127,11 @@
       "explication": "Schweitzer et son équipe montrent que le fer libéré par l'hémoglobine, combiné à un environnement pauvre en oxygène, prolonge expérimentalement la conservation de vaisseaux sanguins d'autruche bien au-delà de leur durée normale."
     }
   ],
-  "statut": "valide",
+  "statut": "en_retouche",
   "date_publication_prevue": null,
   "validation": {
-    "decide_par": "routine-reparation",
-    "decide_le": "2026-10-19T07:31:58.069Z",
+    "decide_par": "routine-controle",
+    "decide_le": "2026-12-05T12:14:50.774Z",
     "historique": [
       {
         "action": "valider",
@@ -140,15 +140,23 @@
         "par": "routine-reparation",
         "le": "2026-10-19T07:31:58.069Z",
         "note": "Sources rouvertes : Schweitzer et al. 2005 et Asara et al. 2007 (résumés + littérature secondaire vérifiée), Kaye et al. 2008, Bertazzo et al. 2015 (PMC, texte intégral) et Schweitzer et al. 2014 (résumé) consultés et ajoutés comme sources. Corrigé : (1) chronologie de la découverte refaite (squelette MOR 1125 découvert en 2000, ~2 ans de dégagement, fémur remis à Schweitzer ensuite) ; retiré le détail invérifiable 'cassé en deux pour l'hélicoptère', absent des sources disponibles ; (2) accroche et carte ne disent plus que la démineralisation a eu lieu 'en 2005' (année de publication, pas de traitement) ; (3) paragraphe 'débat' réécrit et entièrement sourcé : Kaye et al. 2008 (hypothèse du biofilm bactérien), Bertazzo et al. 2015 (fibres et structures proches de globules rouges dans d'autres os crétacés non exceptionnellement préservés), Schweitzer et al. 2014 (fer de l'hémoglobine + milieu pauvre en oxygène prolongeant la conservation, vérifié expérimentalement sur vaisseaux d'autruche) ; (4) comparaison poulet nuancée (sur 7 séquences, 3 proches du poulet, les autres de la grenouille/triton/plusieurs espèces ; alligator pas encore dans les bases de comparaison en 2007), quiz et son explication alignés (distracteur et note corrigés : alligator au lieu de crocodile). npm run validate et npm test passants."
+      },
+      {
+        "action": "retoucher",
+        "de": "valide",
+        "vers": "en_retouche",
+        "par": "routine-controle",
+        "le": "2026-12-05T12:14:50.774Z",
+        "note": "Signalé par la routine controler : affirmations à resourcer ou reformuler (voir controle.notes)."
       }
     ]
   },
   "controle": {
-    "fait_le": "2026-10-18",
+    "fait_le": "2026-12-05",
     "verdict": "a_revoir",
-    "empreinte": "2edc8bbdff6a769b",
+    "empreinte": "121b0b3149a51c0a",
     "notes": [
-      "Résumés Science 2005 et 2007 rouverts ; contenu du résumé 2005 conforme (MOR 1125, vaisseaux transparents, souples, creux, microstructures, comparaison autruche). Chicken confirmé pour 2007 (alligator indisponible, SciAm). À vérifier : (1) « En 2003, l'équipe de Horner extrait… le fémur, cassé en deux pour l'hélicoptère » : le squelette est découvert en 2000, récupéré sur ~2 ans, le fémur remis à Schweitzer en 2003 ; le cassage est un détail de presse (Washington Post) non couvert par les sources de la fiche. (2) Accroche et carte : « en 2005 … dissout le minéral » : 2005 est l'année de publication, pas du traitement. (3) Paragraphe « débat » (biofilm bactérien, réplications, structures retrouvées jusqu'au Crétacé, fer de l'hémoglobine, milieu pauvre en oxygène) : aucune source de la fiche ne le porte ; ajouter Kaye et al. 2008, Schweitzer et al. (2007-2014) ou retirer. (4) Le texte parle de « tissus » alors que le résumé 2007 ne porte que sur des séquences peptidiques ; la comparaison poulet (7 séquences, dont 3 propres au poulet, les autres allant à la grenouille, au triton ou à plusieurs espèces ; alligator non disponible) mérite d'être nuancée."
+      "À vérifier : (1) « dans un environnement pauvre en oxygène » (corps, sources[4].note, quiz suppl. 3) non retrouvé dans Schweitzer 2014 (fer/hémoglobine confirmé). (2) « En 2000 » pour la découverte : date absente des sources ouvertes. (3) « décomposer en quelques dizaines de milliers d'années » et « acide faible » non confirmés. (4) « point par point » avec l'autruche : le résumé dit « similaires ». (5) Asara 2007 : pagination 280-285 vs 280-284. Kaye 2008 et Bertazzo 2015 conformes ; Science/RSPB en 403."
     ]
   },
   "controle_juridique": null,
