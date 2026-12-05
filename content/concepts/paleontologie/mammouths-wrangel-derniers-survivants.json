@@ -28,7 +28,7 @@
       "publication": "Nature, vol. 362, n° 6418, p. 337-340",
       "annee": 1993,
       "url": "https://doi.org/10.1038/362337a0",
-      "note": "Référence, auteurs, titre et pagination confirmés par la notice Crossref du DOI. Le texte de l'article n'a pas pu être ouvert (accès par identification) ; le titre et l'hypothèse d'une taille plus petite des mammouths de Wrangel sont rapportés par Nyström et al. (2010) ; l'attribution du nanisme à l'insularité vient d'un résumé de recherche non listé."
+      "note": "Référence, auteurs, titre et pagination confirmés par la notice Crossref du DOI. Le texte intégral reste bloqué par une identification, mais l'abstract (NASA ADS, 1993Natur.362..337V) confirme : nanisme attribué à l'effet d'insularité combiné à la dégradation des conditions de l'Holocène, dents nanisées datées d'environ 7000 à 4000 ans avant le présent, île isolée du continent vers 12 000 ans avant le présent."
     },
     {
       "type": "revue",
@@ -55,7 +55,16 @@
       "publication": "Proceedings of the Royal Society B, vol. 277, n° 1692, p. 2331-2337",
       "annee": 2010,
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2894910",
-      "note": "Texte intégral lu sur PubMed Central : date la plus récente 3685 ± 60 ans avant le présent (dent), isolement de l'île vers 9 000 ans, survie de plus de 5 000 ans, première présence humaine datée de 3360 ± 155 ans sans preuve de chasse, hypothèses (maladie, climat, génétique), mécanisme non résolu."
+      "note": "Texte intégral lu sur PubMed Central : date la plus récente 3685 ± 60 ans avant le présent (dent), isolement de l'île vers 9 000 ans, survie de plus de 5 000 ans, première présence humaine datée de 3360 ± 155 ans sans preuve de chasse, hypothèses (maladie, climat, génétique), mécanisme non résolu. Attribue cette date à Vartanyan et al. (2008)."
+    },
+    {
+      "type": "revue",
+      "auteur": "Vartanyan, S. L. ; Arslanov, Kh. A. ; Karhu, J. A. ; Possnert, G. ; Sulerzhitsky, L. D.",
+      "titre": "Collection of radiocarbon dates on the mammoths (Mammuthus primigenius) and other genera of Wrangel Island, northeast Siberia, Russia",
+      "publication": "Quaternary Research, vol. 70, n° 1, p. 51-59",
+      "annee": 2008,
+      "url": "https://doi.org/10.1016/j.yqres.2008.03.005",
+      "note": "Référence et contenu confirmés par le résumé indexé (Cambridge Core / recherche) : compile 124 datations radiocarbone sur l'île, dont la molaire Ua-13366 datée 3685 ± 60 ans avant le présent, la date la plus récente connue, reprise ensuite par Nyström et al. (2010)."
     }
   ],
   "pour_aller_plus_loin": [
@@ -118,7 +127,7 @@
       "explication": "L'étude de 2010 estime la capacité de charge de l'île entre 149 et 819 individus, une population assez petite pour que des effets génétiques soient une hypothèse d'extinction."
     }
   ],
-  "statut": "en_retouche",
+  "statut": "valide",
   "date_publication_prevue": null,
   "meta": {
     "genere_le": "2026-11-03",
@@ -134,8 +143,8 @@
     ]
   },
   "validation": {
-    "decide_par": "routine-relecture",
-    "decide_le": "2026-11-13T10:12:06.911Z",
+    "decide_par": "routine-reparation",
+    "decide_le": "2026-12-05T07:21:16.090Z",
     "historique": [
       {
         "action": "valider",
@@ -144,6 +153,14 @@
         "par": "routine-relecture",
         "le": "2026-11-13T10:12:06.911Z",
         "note": "Sources rouvertes : Vartanyan et al. 1995 (Cambridge, texte complet) confirme titre, auteurs, collecte 1989-1991 et 'refuge unique de l'Holocène'. Martin & Stuart 1995 (Cambridge, texte complet) confirme la chronologie étirée de six millénaires jusqu'au temps des pharaons et la date de 10000 BP sur la côte arctique sibérienne (avant Wrangel). Nyström et al. 2010 (PMC) reconfirme 3685±60 BP, isolement vers 9000 BP, première présence humaine 3360±155 BP sans trace de chasse, capacité de charge 149-819, mécanisme non résolu. Vartanyan et al. 1993 (Nature, DOI) reste paywallé (idp.nature.com), comme déjà noté. Carte et quiz conformes. Rien à corriger."
+      },
+      {
+        "action": "valider",
+        "de": "en_retouche",
+        "vers": "valide",
+        "par": "routine-reparation",
+        "le": "2026-12-05T07:21:16.090Z",
+        "note": "Sources rouvertes/recoupées : abstract NASA ADS de Vartanyan, Garutt & Sher (1993, Nature) confirme l'attribution du nanisme à l'insularité combinée à la dégradation des conditions de l'Holocène (texte intégral toujours bloqué par identification) ; recherche indépendante identifie et confirme la référence exacte de 'Vartanyan 2008' (Quaternary Research, vol. 70, DOI 10.1016/j.yqres.2008.03.005, molaire Ua-13366 datée 3685±60 BP), ajoutée aux sources. Notes du contrôle traitées, rien d'autre à corriger dans le texte."
       }
     ]
   }
