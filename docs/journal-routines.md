@@ -764,3 +764,4 @@ Bloc ajouté aux consignes de produire, contrôler, contrôler-droit, réparer, 
 | 2026-12-06 00:34 | relire | arnaud | rien à faire (0 brouillon décidable, 2 en attente de contrôle) |
 | 2026-12-06 02:04 | questionner | arnaud | 1 fiche de Paléontologie (pal-piltdown-canular-demonte-1953) : 2 questions supplémentaires, FR et EN ; aucune fiche signalée |
 | 2026-12-06 02:30 | corriger-cartes | arnaud | liste terminée : 147 fiches de l'audit 2026-10-07 toutes au suivi, rien à corriger ; routine désactivée |
+| 2026-12-06 03:24 | controle-en | arnaud | rien à faire : les 5 fiches signalées sont toutes en droit_* (voie de Vincent), dont 4 erreur-possible-fr et 1 texte-officiel-a-verifier ; aucune touchée |
