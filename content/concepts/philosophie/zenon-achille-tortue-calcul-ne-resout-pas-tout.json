@@ -1,0 +1,83 @@
+{
+  "id": "phi-zenon-achille-tortue-calcul-ne-resout-pas-tout",
+  "slug": "zenon-achille-tortue-calcul-ne-resout-pas-tout",
+  "titre": "Achille et la tortue",
+  "accroche": "Le calcul infinitésimal explique pourquoi Achille rattrape la tortue. Il ne répond pas à toute la question que posait Zénon.",
+  "discipline": "philosophie",
+  "theme": null,
+  "theme_ordre": null,
+  "niveau": "introductif",
+  "duree_lecture_min": 4,
+  "contenu_vulgarise": "Achille, le plus rapide des guerriers grecs, fait la course contre une tortue, à laquelle il laisse une avance. Au signal, dit Zénon d'Élée, philosophe du Ve siècle avant notre ère, Achille ne la rattrapera jamais : le temps qu'il atteigne le point de départ de la tortue, celle-ci a déjà avancé un peu plus loin ; le temps qu'il atteigne ce nouveau point, elle a encore avancé, moins loin, mais avancé tout de même. L'écart se réduit sans fin, mais à chaque étape nommée dans ce raisonnement, il reste un écart. Aucun texte de Zénon n'a survécu directement : l'argument n'est connu que par Aristote, qui le rapporte dans sa *Physique* pour le réfuter, et par le commentateur Simplicius, six siècles plus tard, qui conserve par endroits les mots mêmes de Zénon.\n\n## Un découpage sans fin, une somme qui reste finie\n\nAristote résume ainsi le second argument de Zénon : « le plus rapide ne peut jamais rattraper le plus lent, puisque le poursuivant doit d'abord atteindre le point d'où est parti le poursuivi, si bien que le plus lent garde toujours une avance. » Pendant plus de deux mille ans, cette conclusion a semblé contredire ce que montrent les yeux : Achille rattrape bel et bien les tortues. La réponse standard vient du calcul infinitésimal, fixé au XIXe siècle par la définition de Cauchy de la somme d'une série infinie. Si la tortue part avec 0,9 mètre d'avance et qu'Achille comble cette avance dix fois plus vite qu'elle n'avance, les étapes de poursuite valent 0,9 mètre, puis 0,09, puis 0,009, et ainsi de suite sans fin. Cette suite infinie d'étapes de plus en plus courtes s'additionne pourtant à un total parfaitement fini, 1 mètre exactement, atteint après un temps lui aussi fini. Une infinité d'étapes n'implique donc pas une durée infinie : Achille rattrape la tortue à un instant précis, calculable, et la dépasse l'instant suivant.\n\n## Ce que la somme ne tranche pas\n\nCe calcul répond à une question précise, celle de la somme d'une série géométrique, et il y répond sans appel. Mais, comme le relève l'*Encyclopédie de philosophie de Stanford*, il ne répond pas à tout ce que l'argument de Zénon mettait sur la table. Que la somme mathématique d'une infinité de distances soit finie ne prouve pas qu'une infinité d'actions distinctes, parcourir le premier segment, puis le second, puis le troisième, puisse réellement s'achever : la question de savoir si une telle tâche infinie, ce que les philosophes appellent une « tâche surhumaine », peut être menée à son terme reste discutée. De même, que les nombres se divisent sans fin ne dit rien sur la nature réelle de l'espace et du temps physiques : qu'ils forment un continuum de points, comme la droite des nombres, ou une structure plus grenue à très petite échelle, demeure une question empirique ouverte en physique. Le calcul a désamorcé un paradoxe arithmétique ; il a laissé entière une question sur ce que peut vraiment contenir un intervalle de temps.",
+  "citation": {
+    "texte": "The second is the so-called \"Achilles\", and it amounts to this, that in a race the quickest runner can never overtake the slowest, since the pursuer must first reach the point whence the pursued started, so that the slower must always hold a lead.",
+    "auteur": "Aristote (rapportant l'argument de Zénon)",
+    "source": "Physique, Livre VI, chapitre 9 (trad. Hardie et Gaye)",
+    "url": "https://classics.mit.edu/Aristotle/physics.6.vi.html"
+  },
+  "repere": null,
+  "carte": {
+    "punch": "Le calcul répond à Zénon sur les nombres, pas sur le mouvement.",
+    "idee": "Le paradoxe d'Achille et la tortue, connu seulement par Aristote, semble interdire tout mouvement. Le calcul infinitésimal du XIXe siècle montre qu'une infinité d'étapes qui rétrécissent s'additionne en un temps fini. Il ne dit rien, en revanche, sur la nature réelle de l'espace et du temps.",
+    "source_courte": "Aristote, Physique, Livre VI"
+  },
+  "sources": [
+    {
+      "type": "livre",
+      "auteur": "Aristote",
+      "titre": "Physique, Livre VI, chapitre 9 (trad. R. P. Hardie et R. K. Gaye)",
+      "publication": "MIT Internet Classics Archive",
+      "annee": null,
+      "url": "https://classics.mit.edu/Aristotle/physics.6.vi.html",
+      "note": "Texte intégral relu en ligne : contient la citation exacte du second argument de Zénon, dit « Achille », au chapitre 9 du Livre VI."
+    },
+    {
+      "type": "institution",
+      "auteur": "Stanford Encyclopedia of Philosophy",
+      "titre": "Zeno's Paradoxes",
+      "publication": "plato.stanford.edu, révision substantielle du 6 mars 2024 (auteur : Nick Huggett)",
+      "annee": 2024,
+      "url": "https://plato.stanford.edu/entries/paradox-zeno/",
+      "note": "Confirme que l'argument d'Achille n'est connu que par Aristote et par les extraits conservés par Simplicius, détaille la résolution par les séries convergentes (définition de Cauchy) et explique ce qu'elle laisse ouvert : la possibilité réelle d'achever une infinité d'actions (« tâches surhumaines ») et la structure effective, continue ou non, de l'espace et du temps physiques."
+    }
+  ],
+  "pour_aller_plus_loin": [
+    {
+      "titre": "Zeno's Paradoxes — Stanford Encyclopedia of Philosophy",
+      "note": "Le détail des quatre arguments de Zénon contre le mouvement et de ce que chacun laisse en suspens malgré les réponses mathématiques modernes.",
+      "url": "https://plato.stanford.edu/entries/paradox-zeno/"
+    }
+  ],
+  "illustration": {
+    "prompt": "Composition graphique en aplats saturés : une ligne horizontale segmentée en portions qui rétrécissent de moitié à chaque fois vers la droite, sans jamais atteindre le bord du cadre. Une petite forme triangulaire (Achille) avance le long de cette ligne, une forme ovale plus petite (la tortue) juste devant elle, toujours à une distance qui diminue sans se refermer visuellement. Fond jaune moutarde uni, formes bleu nuit, contours nets, aucun dégradé, pas d'inscription dans l'image.",
+    "alt": "Une ligne segmentée en portions qui rétrécissent sans fin vers le bord du cadre, avec deux formes qui s'en approchent",
+    "url": null,
+    "statut": "a_generer"
+  },
+  "quiz": {
+    "question": "Que montre exactement la résolution par le calcul infinitésimal du paradoxe d'Achille et la tortue ?",
+    "choix": [
+      "Qu'Achille et la tortue n'existent pas réellement, ce qui rend le paradoxe sans objet",
+      "Que Zénon s'est trompé de calcul en estimant la vitesse d'Achille par rapport à celle de la tortue",
+      "Qu'une infinité d'étapes qui rétrécissent peut s'additionner en une distance et un temps finis",
+      "Que l'espace et le temps sont nécessairement continus, ce qui tranche la question posée par Zénon"
+    ],
+    "bonne_reponse": 2,
+    "explication": "Le calcul montre qu'une somme de distances infiniment nombreuses mais de plus en plus courtes converge vers un total fini, atteint en un temps fini : c'est ce qui permet à Achille de rattraper la tortue à un instant précis. Il ne prouve en revanche rien sur la structure réelle, continue ou non, de l'espace et du temps, ni sur la possibilité d'achever une infinité d'actions distinctes."
+  },
+  "quiz_supplementaire": [],
+  "statut": "brouillon",
+  "date_publication_prevue": null,
+  "validation": {
+    "decide_par": null,
+    "decide_le": null,
+    "historique": []
+  },
+  "controle": null,
+  "controle_juridique": null,
+  "meta": {
+    "genere_le": "2026-12-06",
+    "genere_par": "claude-code",
+    "version": 1
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "phi-zenon-achille-tortue-calcul-ne-resout-pas-tout",
+  "slug": "zenon-achille-tortue-calcul-ne-resout-pas-tout",
+  "langue": "en",
+  "empreinte_fr": "8741dcbe5dd62be2",
+  "traduit_le": "2026-12-06",
+  "moteur": "claude-code",
+  "relu": false,
+  "drapeaux": [
+    {
+      "chemin": "citation",
+      "type": "citation-originale-anglaise",
+      "note": "La citation est déjà donnée en anglais dans la fiche française elle-même (traduction Hardie & Gaye de la Physique d'Aristote) : recopiée à l'identique, non retraduite."
+    }
+  ],
+  "titre": "Achilles and the Tortoise",
+  "accroche": "Calculus explains why Achilles catches the tortoise. It does not answer all of the question Zeno was asking.",
+  "contenu_vulgarise": "Achilles, the fastest of the Greek warriors, races a tortoise, to which he gives a head start. At the signal, says Zeno of Elea, a philosopher of the 5th century BCE, Achilles will never catch up to it: by the time he reaches the tortoise's starting point, it has already moved a little further ahead; by the time he reaches that new point, it has moved again, less far, but still moved. The gap keeps shrinking without end, but at every step named in this reasoning, a gap remains. No text by Zeno himself has survived: the argument is known only through Aristotle, who reports it in his *Physics* (*Physique*) in order to refute it, and through the commentator Simplicius, six centuries later, who in places preserves Zeno's own words.\n\n## An Endless Division, a Finite Sum\n\nAristotle sums up Zeno's second argument this way: “the quickest runner can never overtake the slowest, since the pursuer must first reach the point whence the pursued started, so that the slower must always hold a lead.” For more than two thousand years, this conclusion seemed to contradict what the eyes show: Achilles does, in fact, catch up with tortoises. The standard answer comes from calculus, fixed in the 19th century by Cauchy's definition of the sum of an infinite series. If the tortoise starts with a 0.9-meter lead and Achilles closes that lead ten times faster than it advances, the catch-up steps measure 0.9 meters, then 0.09, then 0.009, and so on without end. This endless sequence of ever-shorter steps nonetheless adds up to a perfectly finite total, exactly 1 meter, reached after a finite time as well. An infinity of steps does not, therefore, imply an infinite duration: Achilles catches the tortoise at a precise, calculable instant, and passes it the very next moment.\n\n## What the Sum Does Not Settle\n\nThis calculation answers one precise question, that of the sum of a geometric series, and it answers it conclusively. But, as the *Stanford Encyclopedia of Philosophy* notes, it does not answer everything Zeno's argument put on the table. That the mathematical sum of infinitely many distances is finite does not prove that infinitely many distinct actions, crossing the first segment, then the second, then the third, can really be completed: whether such an infinite task, what philosophers call a “supertask,” can be carried through to its end remains debated. Likewise, that numbers can be divided without end says nothing about the real nature of physical space and time: whether they form a continuum of points, like the number line, or a grainier structure at very small scales, remains an open empirical question in physics. Calculus defused an arithmetical paradox; it left untouched a question about what a stretch of time can really contain.",
+  "citation": {
+    "texte": "The second is the so-called \"Achilles\", and it amounts to this, that in a race the quickest runner can never overtake the slowest, since the pursuer must first reach the point whence the pursued started, so that the slower must always hold a lead.",
+    "auteur": "Aristotle (reporting Zeno's argument)",
+    "source": "Physics, Book VI, chapter 9 (trans. Hardie and Gaye)",
+    "url": "https://classics.mit.edu/Aristotle/physics.6.vi.html"
+  },
+  "repere": null,
+  "carte": {
+    "punch": "Calculus answers Zeno about numbers, not about motion.",
+    "idee": "The paradox of Achilles and the tortoise, known only through Aristotle, seems to rule out all motion. Nineteenth-century calculus shows that infinitely many shrinking steps add up to a finite time. It says nothing, however, about the real nature of space and time.",
+    "source_courte": "Aristotle, Physics, Book VI"
+  },
+  "pour_aller_plus_loin": [
+    {
+      "titre": "Zeno's Paradoxes — Stanford Encyclopedia of Philosophy",
+      "note": "A detailed look at Zeno's four arguments against motion, and at what each one leaves unresolved despite modern mathematical answers.",
+      "url": "https://plato.stanford.edu/entries/paradox-zeno/"
+    }
+  ],
+  "quiz": {
+    "question": "What exactly does the calculus resolution of the Achilles and the tortoise paradox show?",
+    "choix": [
+      "That Achilles and the tortoise do not really exist, which makes the paradox pointless",
+      "That Zeno miscalculated Achilles's speed relative to the tortoise's",
+      "That infinitely many shrinking steps can add up to a finite distance and a finite time",
+      "That space and time are necessarily continuous, which settles the question Zeno raised"
+    ],
+    "bonne_reponse": 2,
+    "explication": "Calculus shows that a sum of infinitely many, ever-shorter distances converges to a finite total, reached in a finite time: that is what lets Achilles catch the tortoise at a precise instant. It proves nothing, however, about the real structure, continuous or not, of space and time, nor about the possibility of completing infinitely many distinct actions."
+  },
+  "quiz_supplementaire": []
+}

@@ -1,0 +1,43 @@
+{
+  "id": "phi-gettier-1963-croyance-vraie-justifiee",
+  "slug": "gettier-1963-croyance-vraie-justifiee",
+  "langue": "en",
+  "empreinte_fr": "6948f13176605d24",
+  "traduit_le": "2026-12-06",
+  "moteur": "claude-code",
+  "relu": false,
+  "drapeaux": [],
+  "titre": "The Gettier Problem",
+  "accroche": "In three pages published in 1963, Edmund Gettier undoes a definition of knowledge more than two thousand years old.",
+  "contenu_vulgarise": "Two candidates, Smith and Jones, apply for the same job. Smith has good reason to believe Jones will get it: the company's director told him so the day before. He has also seen Jones count ten coins in his pocket, earlier that same day. From these two pieces of information, Smith draws a logical conclusion: “The person who will get this job has ten coins in his pocket.” In the end, it is Smith himself who is hired, and it turns out, unbeknownst to him at the moment he formed his belief, that he too has ten coins in his pocket. His belief was true. It was justified by good evidence. No one, however, would say that he knew, on that day, that he would get the job.\n\n## A Definition Inherited from Plato\n\nSince Plato's *Theaetetus* (*Théétète*), philosophy has held onto three conditions for a person to know something: that it be true, that they believe it, and that their belief be justified. Plato himself, in that dialogue, hesitates to settle on this formula alone; it nonetheless became the bedrock of Western epistemology, taken up for centuries with little debate.\n\nIn June 1963, in the journal *Analysis*, the American philosopher Edmund Gettier spent three pages showing that this bedrock does not hold. His second example builds on the first: Smith justifiably believes that his colleague Jones owns a Ford, having seen him drive one for years. By simple logic, he infers a sentence that costs him nothing: “Jones owns a Ford, or Brown is in Barcelona,” picking Barcelona at random, with no information at all about where his friend Brown might be. Jones, in fact, is driving a rented car: the first half of the sentence is false. But Brown, by a coincidence Smith could not have known about, happens to be in Barcelona that very day. The whole sentence is therefore true, and Smith believed it for good reasons. Does he, then, know that Brown is in Barcelona? No: he had no information about Brown at all, and his true belief owes nothing but coincidence.\n\n## What a Short Proof Can Overturn\n\nNeither case rests on any empirical discovery. Gettier builds two logically coherent stories where Plato's three conditions are met to the letter, yet no one accepts calling the result knowledge: these are cases of luck, not of knowing. The paper, barely longer than a letter, opened a debate in English-language philosophy that has run for more than sixty years. Every attempt to patch the tripartite definition, whether by adding a clause against false accessory premises, or by replacing it with a causal theory, a reliability condition on the believing process, or an intellectual virtue of the believer, has in turn faced new cases built on the same principle. None of the definitions proposed since 1963 has won consensus. What has stuck, instead, is the name given to these situations: a “Gettier case” remains, to this day, the test that any theory of knowledge claiming to replace Plato's must pass.",
+  "citation": null,
+  "repere": {
+    "texte": "Edmund Gettier publishes his refutation of justified true belief in three pages, in the June 1963 issue of the journal Analysis (volume 23, issue 6, pp. 121-123). None of the definitions of knowledge proposed since to replace it has won consensus.",
+    "source": "Analysis, vol. 23, no. 6 (June 1963)",
+    "url": "https://academic.oup.com/analysis/article-lookup/doi/10.1093/analys/23.6.121"
+  },
+  "carte": {
+    "punch": "Three pages were enough to overturn a two-thousand-year-old definition of knowledge.",
+    "idee": "In 1963, Edmund Gettier constructs two cases where a belief is true, believed, and justified, yet no one accepts calling it knowledge: luck, not knowing. Since then, no definition proposed to replace Plato's has survived new “Gettier cases.”",
+    "source_courte": "Gettier, Analysis, 1963"
+  },
+  "pour_aller_plus_loin": [
+    {
+      "titre": "The Analysis of Knowledge — Stanford Encyclopedia of Philosophy",
+      "note": "The section on Gettier traces the history of the tripartite definition since Plato and the main attempts made since 1963 to repair it.",
+      "url": "https://plato.stanford.edu/entries/knowledge-analysis/"
+    }
+  ],
+  "quiz": {
+    "question": "In the Ford example, why does Gettier hold that Smith does not know that “Jones owns a Ford, or Brown is in Barcelona,” even though the sentence is true and Smith believes it for good reasons?",
+    "choix": [
+      "Because Smith never actually saw Jones drive a Ford, contrary to what he claims",
+      "Because the truth of the sentence rests only on a coincidence about Brown, of which Smith knew nothing",
+      "Because a logical disjunction can never be the object of a justified belief",
+      "Because Smith changes his mind about Brown's location once he gets the job"
+    ],
+    "bonne_reponse": 1,
+    "explication": "The sentence is true only because Brown happens, by pure chance, to be in Barcelona, a fact Smith had no information about: his belief is true and justified by his premise about the Ford, which is in fact false, but its truth owes everything to a coincidence entirely independent of his reasons. It is exactly this gap between justification and the reason for truth that Gettier is targeting."
+  },
+  "quiz_supplementaire": []
+}
