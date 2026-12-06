@@ -77,19 +77,34 @@
   "quiz_supplementaire": [
     {
       "question": "Pourquoi la logique seule ne peut-elle pas justifier le principe d'uniformité de la nature ?",
-      "choix": ["Parce qu'imaginer que la nature change demain n'est pas contradictoire", "Parce que la logique ne s'applique pas aux phénomènes naturels", "Parce qu'aucun philosophe n'a formalisé cette démonstration avant Hume", "Parce que la logique exige des preuves expérimentales préalables"],
+      "choix": [
+        "Parce qu'imaginer que la nature change demain n'est pas contradictoire",
+        "Parce que la logique ne s'applique pas aux phénomènes naturels",
+        "Parce qu'aucun philosophe n'a formalisé cette démonstration avant Hume",
+        "Parce que la logique exige des preuves expérimentales préalables"
+      ],
       "bonne_reponse": 0,
       "explication": "Il n'y a aucune contradiction à imaginer qu'à l'avenir les choses changent : un monde où le soleil ne se lève pas reste logiquement concevable."
     },
     {
       "question": "Que propose Karl Popper pour se passer du problème de l'induction ?",
-      "choix": ["Remplacer la science par les mathématiques pures", "Fonder la science sur la réfutabilité plutôt que sur la confirmation", "Prouver définitivement chaque théorie par l'expérience", "Abandonner toute prétention de la science à parler de l'avenir"],
+      "choix": [
+        "Remplacer la science par les mathématiques pures",
+        "Fonder la science sur la réfutabilité plutôt que sur la confirmation",
+        "Prouver définitivement chaque théorie par l'expérience",
+        "Abandonner toute prétention de la science à parler de l'avenir"
+      ],
       "bonne_reponse": 1,
       "explication": "Popper propose que la science n'ait jamais à prouver ses théories, mais seulement à les exposer à une réfutation possible par l'observation."
     },
     {
       "question": "Quel est le coût de la solution de Popper, selon la fiche ?",
-      "choix": ["Elle rend toute expérimentation scientifique impossible en pratique", "Elle a été rejetée par la totalité de la communauté scientifique", "Elle ne dit pas pourquoi une théorie corroborée mérite la confiance", "Elle interdit désormais de construire des ponts ou des machines"],
+      "choix": [
+        "Elle rend toute expérimentation scientifique impossible en pratique",
+        "Elle a été rejetée par la totalité de la communauté scientifique",
+        "Elle ne dit pas pourquoi une théorie corroborée mérite la confiance",
+        "Elle interdit désormais de construire des ponts ou des machines"
+      ],
       "bonne_reponse": 2,
       "explication": "Popper parle de corroboration sans expliquer pourquoi une théorie corroborée mérite la confiance : le problème de Hume est déplacé, non résolu."
     }
@@ -116,11 +131,11 @@
     "version": 1
   },
   "controle": {
-    "fait_le": "2026-07-31",
-    "verdict": "corrige",
-    "empreinte": "09ecac70f08c75be",
+    "fait_le": "2026-12-06",
+    "verdict": "ok",
+    "empreinte": "82ef56c4ef2115d4",
     "notes": [
-      "Sources revérifiées en ligne : citation Hume confirmée mot pour mot dans le texte anglais original (Gutenberg #9662, Section V, Part I, §36 : 'All inferences from experience, therefore, are effects of custom, not of reasoning'), sections IV et V bien présentes, traduction française fidèle. Popper/Logik der Forschung (1934, Vienne) confirmé via OpenLibrary. Correction : la note de la source SEP affirmait à tort que l'article traite des limites de la réponse poppérienne — l'article ne mentionne pas Popper ; note corrigée pour refléter son contenu réel (les deux voies fermées de Hume). Carte et quiz conformes au contenu."
+      "Recontrôle après ajout du quiz_supplementaire. Les trois nouvelles questions (impossibilité logique de contredire l'uniformité, proposition de Popper, coût de la corroboration) reprennent des points du corps déjà vérifiés (Gutenberg Hume, OpenLibrary Popper, SEP Problem of Induction). Rien de nouveau."
     ]
   }
 }
