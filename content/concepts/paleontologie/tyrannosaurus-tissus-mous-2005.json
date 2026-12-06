@@ -108,7 +108,7 @@
     ],
     "bonne_reponse": 3,
     "explication": "L'analyse de fragments de collagène du T. rex et d'un mastodonte place le mastodonte avec l'éléphant et le T. rex avec les oiseaux, conformément aux prédictions fondées sur la morphologie. Il s'agit de protéines, non d'ADN.",
-    "statut": "en_retouche"
+    "statut": "rejete"
   },
   "quiz_supplementaire": [
     {
@@ -145,11 +145,11 @@
       "explication": "Dans leur modèle de vaisseau d'autruche, Schweitzer et son équipe montrent que l'hémoglobine multiplie la stabilité du tissu par plus de 200, de trois jours environ à plus de deux ans à température ambiante, et identifient des particules de fer associées aux tissus mous de deux dinosaures."
     }
   ],
-  "statut": "en_retouche",
+  "statut": "rejete",
   "date_publication_prevue": null,
   "validation": {
-    "decide_par": "routine-controle",
-    "decide_le": "2026-12-06T12:16:37.763Z",
+    "decide_par": "routine-reparation",
+    "decide_le": "2026-12-06T17:02:59.411Z",
     "historique": [
       {
         "action": "valider",
@@ -182,6 +182,14 @@
         "par": "routine-controle",
         "le": "2026-12-06T12:16:37.763Z",
         "note": "Signalé par la routine controler : affirmations à resourcer ou reformuler (voir controle.notes)."
+      },
+      {
+        "action": "rejeter",
+        "de": "en_retouche",
+        "vers": "rejete",
+        "par": "routine-reparation",
+        "le": "2026-12-06T17:02:59.411Z",
+        "note": "Déjà réparée deux fois et revenue : rejet selon la règle. Points non levés : âge de 68 millions d'années attribué à Schweitzer 2005 alors que seul Asara 2007 le donne, formulations sur la morphologie absentes d'Organ 2008, textes intégraux Science et Royal Society inaccessibles (403)."
       }
     ]
   },
