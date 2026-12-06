@@ -108,7 +108,7 @@
     ],
     "bonne_reponse": 3,
     "explication": "L'analyse de fragments de collagène du T. rex et d'un mastodonte place le mastodonte avec l'éléphant et le T. rex avec les oiseaux, conformément aux prédictions fondées sur la morphologie. Il s'agit de protéines, non d'ADN.",
-    "statut": "valide"
+    "statut": "en_retouche"
   },
   "quiz_supplementaire": [
     {
@@ -145,11 +145,11 @@
       "explication": "Dans leur modèle de vaisseau d'autruche, Schweitzer et son équipe montrent que l'hémoglobine multiplie la stabilité du tissu par plus de 200, de trois jours environ à plus de deux ans à température ambiante, et identifient des particules de fer associées aux tissus mous de deux dinosaures."
     }
   ],
-  "statut": "valide",
+  "statut": "en_retouche",
   "date_publication_prevue": null,
   "validation": {
-    "decide_par": "routine-reparation",
-    "decide_le": "2026-12-06T11:02:55.288Z",
+    "decide_par": "routine-controle",
+    "decide_le": "2026-12-06T12:16:37.763Z",
     "historique": [
       {
         "action": "valider",
@@ -174,15 +174,23 @@
         "par": "routine-reparation",
         "le": "2026-12-06T11:02:55.288Z",
         "note": "Sources rouvertes : résumés Schweitzer 2005, Asara 2007, Organ 2008, Schweitzer 2014, Kaye 2008, Bertazzo 2015 (Europe PMC, lus), texte intégral Ullmann 2021 (lu) ; Science et Royal Society en 403, textes intégraux non lus. Corrigé : retirés tous les points non étayés (En 2000/Horner, acide faible, dizaines de milliers d'années, point par point avec l'autruche, université, trois des sept séquences/poulet) ; fouille 2001-2003 et Hell Creek/Montana sourcés par Ullmann 2021 ; poulet remplacé par Organ 2008 (T. rex groupé avec les oiseaux), quiz refait ; 2014 reformulé sur le résumé (fer, hémoglobine x200, trois jours à plus de deux ans) sans 'pauvre en oxygène' ; Bertazzo : un échantillon sur huit ; pagination Asara 280-285 (Crossref) ; sources ajoutées Organ 2008 et Ullmann 2021."
+      },
+      {
+        "action": "retoucher",
+        "de": "valide",
+        "vers": "en_retouche",
+        "par": "routine-controle",
+        "le": "2026-12-06T12:16:37.763Z",
+        "note": "Signalé par la routine controler : affirmations à resourcer ou reformuler (voir controle.notes)."
       }
     ]
   },
   "controle": {
-    "fait_le": "2026-12-05",
+    "fait_le": "2026-12-06",
     "verdict": "a_revoir",
-    "empreinte": "5c2bf9c296c41e88",
+    "empreinte": "5fa76a12b70863ba",
     "notes": [
-      "Toujours à vérifier : (1) « environnement pauvre en oxygène » (corps, sources[4].note, quiz suppl. 3) non confirmé par le résumé de Schweitzer 2014 ; (2) « En 2000 » sans source ; (3) « quelques dizaines de milliers d'années » et « acide faible » sans source ; (4) « point par point » avec l'autruche : les sources disent « similaires » ; (5) Asara 2007 : pagination 280-284 selon PubMed ; (6) « trois des sept séquences » proches du poulet : sources secondaires disent la majorité. Science et Royal Society en 403 (texte intégral non lu)."
+      "(1) « vieux de 68 millions d'années » attribué à Schweitzer 2005 (repère, carte) : ni son résumé ni Ullmann 2021 ne donnent l'âge ; seul Asara 2007 le dit. (2) « ce que la forme des os laissait déjà prévoir » et « conformément aux prédictions fondées sur la morphologie » (contenu, quiz) absents d'Organ 2008 : interprétation du rédacteur. (3) quiz suppl. 1 : « après sa démineralisation » à remplacer par « une fois dissous hors de l'os » (Kaye 2008). Textes intégraux Science et Royal Society non lus (403)."
     ]
   },
   "controle_juridique": null,

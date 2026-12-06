@@ -73,33 +73,48 @@
     ],
     "bonne_reponse": 1,
     "explication": "La phrase se lit mot pour mot dans le chapitre « Tipperary » de Soliloquies in England, publié en 1922 : c'est le texte le plus ancien que cite la fiche. Wikipédia relève que le discours de MacArthur (1962) la donne à Platon, quarante ans après la publication de 1922, et Santayana est mort en 1952.",
-    "statut": "valide"
+    "statut": "en_retouche"
   },
   "quiz_supplementaire": [
     {
       "question": "Dans quel chapitre de Soliloquies in England and Later Soliloquies se lit la phrase sur les morts et la fin de la guerre ?",
-      "choix": ["Armistice", "Tipperary", "West Point", "Platon"],
+      "choix": [
+        "Armistice",
+        "Tipperary",
+        "West Point",
+        "Platon"
+      ],
       "bonne_reponse": 1,
       "explication": "La phrase se lit dans le chapitre 25, intitulé Tipperary, du recueil publié en 1922 : c'est là que Santayana l'écrit, au sortir des cloches de l'Armistice."
     },
     {
       "question": "Selon ce chapitre, d'où viennent les officiers blessés que Santayana observe chanter dans un café d'Oxford ?",
-      "choix": ["D'un hôpital de Somerville", "De West Point", "De New York", "De la ville de Tipperary en Irlande"],
+      "choix": [
+        "D'un hôpital de Somerville",
+        "De West Point",
+        "De New York",
+        "De la ville de Tipperary en Irlande"
+      ],
       "bonne_reponse": 0,
       "explication": "Le chapitre dit qu'ils viennent d'un hôpital de Somerville, et chantent le vieil air de Tipperary dans un café d'Oxford, aux cloches de l'Armistice."
     },
     {
       "question": "Juste après avoir écrit que seuls les morts ont vu la fin de la guerre, quelle nuance Santayana ajoute-t-il ?",
-      "choix": ["Que le non-être ne mérite pas le nom de paix", "Qu'il faut se réjouir de l'Armistice sans réserve", "Que cette guerre sera vraiment la dernière de toutes", "Que Platon avait raison de le dire avant lui"],
+      "choix": [
+        "Que le non-être ne mérite pas le nom de paix",
+        "Qu'il faut se réjouir de l'Armistice sans réserve",
+        "Que cette guerre sera vraiment la dernière de toutes",
+        "Que Platon avait raison de le dire avant lui"
+      ],
       "bonne_reponse": 0,
       "explication": "Santayana écrit que le non-être ne mérite pas le nom de paix, et que c'est par une illusion de contraste qu'on est tenté de l'appeler ainsi."
     }
   ],
-  "statut": "valide",
+  "statut": "en_retouche",
   "date_publication_prevue": null,
   "validation": {
-    "decide_par": "routine-reparation",
-    "decide_le": "2026-11-08T17:02:44.210Z",
+    "decide_par": "routine-controle",
+    "decide_le": "2026-12-06T12:16:37.764Z",
     "historique": [
       {
         "action": "valider",
@@ -108,15 +123,23 @@
         "par": "routine-reparation",
         "le": "2026-11-08T17:02:44.210Z",
         "note": "Sources rouvertes : Gutenberg #48429 (chapitre 25 Tipperary : phrase mot pour mot, contexte de l'Armistice, Oxford, officiers de Somerville, « perhaps the last of all wars », réserve sur le non-être, paix avec le fait de la guerre), métadonnées archive.org cu31924014314946 (Scribner's New York 1922, Cornell PS2772 .S6 1922), Wikipédia George Santayana (aphorisme, attribution fréquente à Platon, discours MacArthur 1962 comme exemple ancien, mort 1952, né en Espagne, parti à huit ans). Retiré car non soutenu : H. G. Wells, date du 12 mai, « le plus sage de tous les philosophes », « aucun commentateur sérieux », discours filmé et repris dans les manuels, Einstein/Twain/Lincoln, « attribution déjà en circulation » (Wikipédia dit seulement « early example »). Corps réécrit sur ce que le chapitre dit; la fiche ne prétend plus expliquer pourquoi Platon. Quiz refait avec distractors faux au vu des sources."
+      },
+      {
+        "action": "retoucher",
+        "de": "valide",
+        "vers": "en_retouche",
+        "par": "routine-controle",
+        "le": "2026-12-06T12:16:37.764Z",
+        "note": "Signalé par la routine controler : affirmations à resourcer ou reformuler (voir controle.notes)."
       }
     ]
   },
   "controle": {
-    "fait_le": "2026-11-08",
+    "fait_le": "2026-12-06",
     "verdict": "a_revoir",
-    "empreinte": "37606933fac8d2db",
+    "empreinte": "2341eb2660665fa1",
     "notes": [
-      "Citation et attribution à Santayana confirmées : la phrase exacte 'Only the dead are safe; only the dead have seen the end of war' se trouve mot pour mot dans le chapitre 25 ('Tipperary') de Soliloquies in England (Gutenberg #48429). Wikipédia (George Santayana, section In popular culture) confirme l'attribution erronée répandue à Platon et cite le discours de MacArthur à West Point en 1962 comme un exemple ancien de cette confusion déjà répandue avant lui. En revanche, la phrase du corps 'Santayana écrit au sortir de la Première Guerre mondiale, contre l'idée, popularisée par H. G. Wells, d'une guerre qui aurait mis fin à toutes les guerres' n'est soutenue par aucune des trois sources de la fiche : le chapitre Tipperary lui-même ne mentionne ni Wells ni cette expression (seul un 'perhaps the last of all wars' ironique et non attribué), et l'article Wikipédia sur Santayana ne mentionne pas Wells non plus. C'est une attribution historique ajoutée sans source dans la fiche — soit retirer la mention de Wells, soit ajouter une source qui l'établit (par ex. sur son livre The War That Will End War, 1914)."
+      "(1) La réserve « si c'est bien une erreur » est attribuée à Wikipédia, qui dit seulement que la phrase est fréquemment attribuée à tort à Platon (exemple ancien : MacArthur, West Point, 1962). (2) quiz suppl. 2, explication : « dans un café d'Oxford » : Santayana ne situe pas le café ; Oxford ne concerne que les rues pavoisées. Citation « only the dead have seen the end of war » vérifiée (ch. 25, Gutenberg 48429)."
     ]
   },
   "controle_juridique": null,

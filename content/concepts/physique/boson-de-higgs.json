@@ -84,7 +84,7 @@
     ],
     "bonne_reponse": 1,
     "explication": "Le champ de Higgs donne leur masse aux quarks pris individuellement, mais ceux-ci ne pèsent presque rien à eux seuls. L'essentiel de la masse du proton vient de l'énergie de liaison de la force forte qui retient ses quarks et ses gluons ensemble, un mécanisme distinct de celui découvert en 2012.",
-    "statut": "valide"
+    "statut": "en_retouche"
   },
   "quiz_supplementaire": [
     {
@@ -121,11 +121,11 @@
       "explication": "Brout avait proposé le mécanisme avec François Englert en 1964, indépendamment de Peter Higgs. Mort en 2011, il ne pouvait pas figurer parmi les lauréats de 2013, le Nobel n'étant jamais attribué à titre posthume."
     }
   ],
-  "statut": "valide",
+  "statut": "en_retouche",
   "date_publication_prevue": null,
   "validation": {
-    "decide_par": "routine-relecture",
-    "decide_le": "2026-08-05T14:21:01.516Z",
+    "decide_par": "routine-controle",
+    "decide_le": "2026-12-06T12:16:37.765Z",
     "historique": [
       {
         "action": "valider",
@@ -134,15 +134,23 @@
         "par": "routine-relecture",
         "le": "2026-08-05T14:21:01.516Z",
         "note": "Sources rouvertes : CERN (communiqué 4 juillet 2012, citation Gianotti confirmée mot pour mot et chiffre pour chiffre), page CERN 'The Higgs boson' (1 collision sur un milliard, spin nul confirmé mars 2013), Symmetry Magazine (masse du proton issue de la force forte, pas du Higgs, confirmé texte à l'appui). Nobel Prize press release bloqué en direct (403) mais faits croisés et confirmés par plusieurs sources indépendantes (CERN Courier, Physics World, Imperial College) : Englert/Higgs lauréats 2013, Brout mort en 2011, règle de non-attribution posthume. Carte et quiz conformes."
+      },
+      {
+        "action": "retoucher",
+        "de": "valide",
+        "vers": "en_retouche",
+        "par": "routine-controle",
+        "le": "2026-12-06T12:16:37.765Z",
+        "note": "Signalé par la routine controler : affirmations à resourcer ou reformuler (voir controle.notes)."
       }
     ]
   },
   "controle": {
-    "fait_le": "2026-08-04",
-    "verdict": "ok",
-    "empreinte": "7fe5bc5a6199b72d",
+    "fait_le": "2026-12-06",
+    "verdict": "a_revoir",
+    "empreinte": "8b6f9620dc2fd700",
     "notes": [
-      "Sources rouvertes : CERN (x2), Nobel Prize, Symmetry Magazine. Citation de Gianotti vérifiée mot pour mot et chiffre pour chiffre. Toutes les dates confirmées (4 juillet 2012, 1964, mars 2013, octobre 2013)."
+      "(1) « l'essentiel de la masse d'un proton ou d'un neutron vient de l'énergie de liaison de la force forte » (contenu, quiz principal) : seule source Symmetry Magazine, en 403. (2) Nobel 2013 (Englert, Higgs, Brout mort en 2011), base du quiz suppl. 3 : page Nobel en 403. (3) « deux collaborations d'environ 3 000 physiciens » et « salle comble » absents des sources ouvertes. (4) spin nul « tranche la question » en mars 2013 : non associé à cette date par la page CERN. CERN 2012 et page Higgs vérifiés."
     ]
   },
   "meta": {
