@@ -694,3 +694,7 @@ peut rouvrir directement le texte du décret.)*
 | Paléontologie | Richard Owen invente le mot « Dinosauria » en 1842, dix-sept ans après la description de Megalosaurus (1824), à partir du seul critère du sacrum soudé | fait | routine-production | 2026-12-05 |
 | Paléontologie | Deinonychus (Ostrom, 1969) et la « Dinosaur Renaissance » de Robert Bakker (Scientific American, 1975) : du reptile lent au prédateur actif | fait | routine-production | 2026-12-05 |
 | Paléontologie | Une queue de dinosaure emplumée retrouvée dans l'ambre birman (Xing, McKellar et al., 2016, Current Biology) : la plume en volume plutôt qu'en silhouette aplatie | fait | routine-production | 2026-12-05 |
+| Philosophie | L'anneau de Gygès (Platon, République II, 359c-360d) : l'expérience de pensée de Glaucon sur la justice sans témoin | fait | routine-production | 2026-12-06 |
+| Philosophie | Le paradoxe du tas (Eubulide de Mégare, IVe siècle av. J.-C., via Diogène Laërce et Victor Brochard) | fait | routine-production | 2026-12-06 |
+| Philosophie | Le rêve du papillon de Tchouang-tseu (chapitre II, trad. Léon Wieger, 1913) | fait | routine-production | 2026-12-06 |
+| Philosophie | La machine à expériences de Robert Nozick (Anarchy, State, and Utopia, 1974, chap. 3, p. 42-45) | fait | routine-production | 2026-12-06 |
