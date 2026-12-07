@@ -72,19 +72,34 @@
   "quiz_supplementaire": [
     {
       "question": "Selon Wikipedia, qui a montré en 1984 que la légende de Giffen sur la pomme de terre irlandaise contredit les données historiques ?",
-      "choix": ["Gerald Dwyer et Cotton Lindsey", "George Stigler", "Etsusuke Masuda et Peter Newman", "Robert Jensen et Nolan Miller"],
+      "choix": [
+        "Gerald Dwyer et Cotton Lindsey",
+        "George Stigler",
+        "Etsusuke Masuda et Peter Newman",
+        "Robert Jensen et Nolan Miller"
+      ],
       "bonne_reponse": 0,
       "explication": "La fiche attribue explicitement cette démonstration de 1984 à Dwyer et Lindsey, distincte de la correction d'attribution de Stigler en 1947."
     },
     {
       "question": "Dans l'expérience de Jensen et Miller en 2006, dans laquelle des deux provinces chinoises l'effet de Giffen est-il le plus net ?",
-      "choix": ["Les deux provinces montrent un effet strictement identique", "Le Hunan, où le riz est l'aliment de base", "Le Gansu, où le blé est l'aliment de base", "Aucune des deux ne montre d'effet mesurable"],
+      "choix": [
+        "Les deux provinces montrent un effet strictement identique",
+        "Le Hunan, où le riz est l'aliment de base",
+        "Le Gansu, où le blé est l'aliment de base",
+        "Aucune des deux ne montre d'effet mesurable"
+      ],
       "bonne_reponse": 1,
       "explication": "La fiche précise que l'effet est net au Hunan pour le riz, mais plus faible et moins net au Gansu pour le blé."
     },
     {
       "question": "Combien d'années séparent le paragraphe de Marshall en 1895 et la mesure de terrain de Jensen et Miller ?",
-      "choix": ["Cinquante ans", "Vingt ans", "Cent treize ans", "Deux cents ans"],
+      "choix": [
+        "Cinquante ans",
+        "Vingt ans",
+        "Cent treize ans",
+        "Deux cents ans"
+      ],
       "bonne_reponse": 2,
       "explication": "La fiche le dit explicitement : cent treize ans séparent le texte de 1895 et l'expérience chinoise publiée en 2008."
     }
@@ -115,11 +130,10 @@
   },
   "controle": {
     "fait_le": "2026-12-07",
-    "verdict": "a_revoir",
-    "empreinte": "94512949513e93af",
+    "verdict": "ok",
+    "empreinte": "fb6bb8d152da401a",
     "notes": [
-      "Sources rouvertes : Marshall (archive.org, citation conforme au texte connu), Jensen & Miller 2008 (PMC, dispositif et résultats conformes), Wikipedia Giffen good (lu en entier).",
-      "Wikipedia ne soutient pas l'affirmation telle qu'écrite : la page attribue le paradoxe à Giffen via la citation de Marshall et dit seulement que Stigler 1947 a « corrigé une erreur d'attribution » et que Dwyer et Lindsey 1984 ont contesté la « légende » sur la pomme de terre irlandaise précisément — rien sur une absence totale de trace chez Giffen lui-même sur le pain. À atténuer (dire ce que Stigler et Dwyer/Lindsey ont montré, pas plus) ou à étayer en ouvrant directement Stigler 1947 et Dwyer et Lindsey 1984. Déjà en_retouche, verdict confirmé."
+      "Sources rouvertes : Marshall (archive.org, citation exacte, Mr Giffen a bien relevé), Jensen & Miller (PMC : Hunan fort, Gansu faible, bons 5 mois), Wikipedia Giffen good (Stigler 1947, Masuda et Newman, Gray 1815, Dwyer et Lindsey 1984). L'affirmation signalée plus tôt a été remplacée par ce que la source dit."
     ]
   },
   "controle_juridique": null,

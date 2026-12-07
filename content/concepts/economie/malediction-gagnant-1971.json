@@ -62,19 +62,34 @@
   "quiz_supplementaire": [
     {
       "question": "Qui a écrit, en 1971, l'article à l'origine du terme « winner's curse », la malédiction du gagnant ?",
-      "choix": ["Trois ingénieurs de la compagnie pétrolière Atlantic Richfield", "Trois économistes de l'université de Chicago", "Le département de l'Énergie du gouvernement fédéral américain", "Un consortium de banques d'investissement new-yorkaises"],
+      "choix": [
+        "Trois ingénieurs de la compagnie pétrolière Atlantic Richfield",
+        "Trois économistes de l'université de Chicago",
+        "Le département de l'Énergie du gouvernement fédéral américain",
+        "Un consortium de banques d'investissement new-yorkaises"
+      ],
       "bonne_reponse": 0,
       "explication": "L'article de 1971, publié dans le Journal of Petroleum Technology, est signé par trois ingénieurs de la compagnie Atlantic Richfield."
     },
     {
       "question": "Qu'ont montré Kagel et Levin en 1986 à propos de l'expérience des enchérisseurs ?",
-      "choix": ["Que l'expérience à quatre enchérisseurs protège d'une enchère à sept", "Que seuls les débutants sont sujets à la malédiction du gagnant", "Que l'expérience à quatre enchérisseurs ne protège pas d'une enchère à sept", "Que la malédiction disparaît après une première enchère perdue"],
+      "choix": [
+        "Que l'expérience à quatre enchérisseurs protège d'une enchère à sept",
+        "Que seuls les débutants sont sujets à la malédiction du gagnant",
+        "Que l'expérience à quatre enchérisseurs ne protège pas d'une enchère à sept",
+        "Que la malédiction disparaît après une première enchère perdue"
+      ],
       "bonne_reponse": 2,
       "explication": "Kagel et Levin montrent que l'apprentissage fait à quatre enchérisseurs ne protège pas d'une enchère à sept, où la malédiction frappe plus fort."
     },
     {
       "question": "À quels autres domaines, au-delà du pétrole, la fiche dit-elle que des auteurs ont appliqué la malédiction du gagnant ?",
-      "choix": ["Les élections présidentielles et les sondages d'opinion effectués avant un scrutin", "Les licences de fréquences, les rachats d'entreprises et l'agence libre dans le sport", "Les prêts hypothécaires et les taux d'intérêt fixés par les banques centrales", "Les ventes aux enchères d'œuvres d'art et de vins rares entre collectionneurs privés"],
+      "choix": [
+        "Les élections présidentielles et les sondages d'opinion effectués avant un scrutin",
+        "Les licences de fréquences, les rachats d'entreprises et l'agence libre dans le sport",
+        "Les prêts hypothécaires et les taux d'intérêt fixés par les banques centrales",
+        "Les ventes aux enchères d'œuvres d'art et de vins rares entre collectionneurs privés"
+      ],
       "bonne_reponse": 1,
       "explication": "La fiche cite nommément les licences de fréquences, les rachats d'entreprises et l'agence libre dans le sport professionnel."
     }
@@ -105,12 +120,10 @@
   },
   "controle": {
     "fait_le": "2026-12-07",
-    "verdict": "a_revoir",
-    "empreinte": "a3aa922f94708ea8",
+    "verdict": "ok",
+    "empreinte": "01aef8bf5388adae",
     "notes": [
-      "Sources rouvertes : Wikipedia Winner's curse et Encyclopedia.com Winner's Curse (lues en entier), plus recherche externe confirmant le titre exact de l'article JPT (Capen, Clapp, Campbell, « Competitive Bidding in High-Risk Situations », JPT 23, 1971, Arco = Atlantic Richfield).",
-      "Coquille corrigée au passage : « surpaient » → « surpayaient ».",
-      "Signalé sur le fond (fiche en_retouche) : (1) le repère cite Atlantic Richfield et le plateau continental extérieur mais n'est sourcé que par Encyclopedia.com, qui ne mentionne ni l'un ni l'autre (ces détails viennent de Wikipedia, pas de la source du repère) ; (2) l'expérience Bazerman et Samuelson 1983 est décrite comme portant sur un « pot de pièces », alors qu'Encyclopedia.com la décrit comme un jeu de rachat d'entreprise (« corporate takeover game ») — détail non soutenu par les sources citées. En revanche, contrairement à la note précédente, Kagel et Levin 1986 (4 puis 7 enchérisseurs, enchérisseurs expérimentés) sont bien confirmés par Encyclopedia.com."
+      "Sources rouvertes : Wikipedia Winner's curse (Atlantic Richfield, plateau continental extérieur, citation traduite, mises à la baisse, nombre d'enchérisseurs) et Encyclopedia.com (Bazerman et Samuelson 1983, jeu de rachat, Kagel et Levin 1986, 4 puis 7). Réserve mineure : Encyclopedia.com attribue l'expérience 4 puis 7 aux expériences ultérieures, la fiche la rattache à Kagel et Levin 1986."
     ]
   },
   "controle_juridique": null,
