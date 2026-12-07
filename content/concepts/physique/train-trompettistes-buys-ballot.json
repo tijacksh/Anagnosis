@@ -68,7 +68,7 @@
     ],
     "bonne_reponse": 2,
     "explication": "Buys Ballot était un adversaire déclaré de Doppler et espérait le prendre en défaut. L'expérience confirma pourtant le décalage acoustique, tandis que l'objection de fond de Buys Ballot, elle, était juste : la couleur des étoiles ne s'explique pas par leur mouvement. La vitesse du son, quant à elle, était mesurée depuis le XVIIe siècle.",
-    "statut": "valide"
+    "statut": "en_retouche"
   },
   "quiz_supplementaire": [
     {
@@ -105,11 +105,11 @@
       "explication": "Buys Ballot fonde en 1854 l'institut météorologique néerlandais, le KNMI, et laisse son nom à une loi reliant la direction du vent à la répartition des pressions, une carrière distincte de son épisode avec Doppler."
     }
   ],
-  "statut": "valide",
+  "statut": "en_retouche",
   "date_publication_prevue": null,
   "validation": {
-    "decide_par": "arnaud@louvigny.pro",
-    "decide_le": "2026-07-29T19:34:48.946Z",
+    "decide_par": "routine-controle",
+    "decide_le": "2026-12-07T03:15:12.991Z",
     "historique": [
       {
         "action": "valider",
@@ -126,6 +126,14 @@
         "par": "claude-code",
         "le": "2026-07-29T22:37:24.575Z",
         "note": "Ajout de la carte partageable — le texte validé de la fiche est inchangé."
+      },
+      {
+        "action": "retoucher",
+        "de": "valide",
+        "vers": "en_retouche",
+        "par": "routine-controle",
+        "le": "2026-12-07T03:15:12.991Z",
+        "note": "Signalé par la routine controler : affirmations à resourcer ou reformuler (voir controle.notes)."
       }
     ]
   },
@@ -140,11 +148,11 @@
     "source_courte": "KNMI · Université d'Utrecht, 3 juin 1845"
   },
   "controle": {
-    "fait_le": "2026-07-31",
-    "verdict": "corrige",
-    "empreinte": "baebae197d44d4c4",
+    "fait_le": "2026-12-07",
+    "verdict": "a_revoir",
+    "empreinte": "066f44e776e1ba16",
     "notes": [
-      "Sources rouvertes (KNMI, Utrecht University muurformules, Physics Today) : 3 juin 1845, essai raté de février 1845 (grêle/neige), mémoire de Doppler du 25 mai 1842 devant 5 membres, erreur de Doppler sur la couleur des étoiles, fondation du KNMI en 1854 — tout confirmé. Citation de Feynman vérifiée : authentique, chapitre 7 'Seeking New Laws' de The Character of Physical Law (1965), traduction fidèle sur le fond. Correction : la note de la source Utrecht University attribuait à tort la date du 3 juin et l'essai de février à cette page, qui ne les mentionne pas (ce sont KNMI et Physics Today qui les soutiennent) ; notes des trois sources réajustées pour refléter exactement ce que chacune démontre. Point non tranché signalé pour info : KNMI (texte NL) parle d'un seul 'hoornist' (corniste), alors que Physics Today et Utrecht University décrivent plusieurs musiciens/trompettistes — 2 sources sur 3 soutiennent la formulation de la fiche, écart mineur non corrigé ni signalé."
+      "Aucune source ouverte (KNMI, Utrecht, Physics Today) ne dit que Buys Ballot cherchait à réfuter ou enterrer Doppler : KNMI dit qu'il voulait démontrer l'effet, Physics Today qu'il doutait seulement du changement de couleur des étoiles. L'intention porte accroche, carte.punch, contenu, quiz.bonne_reponse et explication. « Professionnels » et « jeune docteur » non soutenus ; KNMI parle d'un seul cor. Citation de Feynman : « ou votre réputation » absent de l'original anglais, traduction à resserrer."
     ]
   }
 }

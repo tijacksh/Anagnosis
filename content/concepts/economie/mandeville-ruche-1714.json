@@ -67,17 +67,33 @@
     ],
     "bonne_reponse": 2,
     "explication": "Le scandale de 1723 vient des deux essais ajoutés cette année-là, qui attaquent les écoles de charité et la philosophie de Shaftesbury, non de l'identité de l'auteur ni d'un contexte financier extérieur.",
-    "statut": "valide"
+    "statut": "en_retouche"
   },
   "quiz_supplementaire": [],
-  "statut": "brouillon",
+  "statut": "en_retouche",
   "date_publication_prevue": null,
   "validation": {
-    "decide_par": null,
-    "decide_le": null,
-    "historique": []
+    "decide_par": "routine-relecture",
+    "decide_le": "2026-12-07T03:15:01.707Z",
+    "historique": [
+      {
+        "action": "retoucher",
+        "de": "brouillon",
+        "vers": "en_retouche",
+        "par": "routine-relecture",
+        "le": "2026-12-07T03:15:01.707Z",
+        "note": "Plusieurs affirmations non sourcées et édition Gutenberg datée de 1806."
+      }
+    ]
   },
-  "controle": null,
+  "controle": {
+    "fait_le": "2026-12-07",
+    "verdict": "a_revoir",
+    "empreinte": "9c8c4da7b470979d",
+    "notes": [
+      "URLs ouvertes. Gutenberg 57260 est l'édition de 1806, pas 1714 (sources[0].annee et citation.source à corriger ; vers cités bien présents). Non soutenus par les sources : première édition de 1714 sans grand bruit, Cour du Banc du Roi, paraphrase du présentment (luxe, avarice, orgueil), Keynes revenant sur 1723 dans le chapitre sur le sous-emploi, rang des auteurs écartés. Mineur : Jupiter est Jove dans le poème."
+    ]
+  },
   "controle_juridique": null,
   "meta": {
     "genere_le": "2026-12-07",

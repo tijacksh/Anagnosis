@@ -80,19 +80,34 @@
   "quiz_supplementaire": [
     {
       "question": "Quelle anecdote répandue sur la découverte de 1911 les carnets originaux du laboratoire ont-ils démentie ?",
-      "choix": ["Qu'un assistant endormi aurait laissé l'hélium se réchauffer par accident", "Que Kamerlingh Onnes aurait volé l'idée à un collègue allemand", "Que la première mesure aurait été réalisée avec du plomb, non du mercure", "Que l'expérience aurait échoué à trois reprises avant de réussir"],
+      "choix": [
+        "Qu'un assistant endormi aurait laissé l'hélium se réchauffer par accident",
+        "Que Kamerlingh Onnes aurait volé l'idée à un collègue allemand",
+        "Que la première mesure aurait été réalisée avec du plomb, non du mercure",
+        "Que l'expérience aurait échoué à trois reprises avant de réussir"
+      ],
       "bonne_reponse": 0,
       "explication": "Deux chercheurs ont montré, en rouvrant les carnets du musée Boerhaave, que la mesure du 23 mai 1911 fut menée délibérément, sans assistant endormi."
     },
     {
       "question": "Que récompense officiellement, à la lettre, le prix Nobel de physique 1913 attribué à Kamerlingh Onnes ?",
-      "choix": ["La découverte de la supraconductivité elle-même, nommément citée", "Ses recherches sur les propriétés de la matière aux basses températures", "L'invention du premier fil supraconducteur industriel", "Sa collaboration avec Albert Einstein sur la thermodynamique"],
+      "choix": [
+        "La découverte de la supraconductivité elle-même, nommément citée",
+        "Ses recherches sur les propriétés de la matière aux basses températures",
+        "L'invention du premier fil supraconducteur industriel",
+        "Sa collaboration avec Albert Einstein sur la thermodynamique"
+      ],
       "bonne_reponse": 1,
       "explication": "L'intitulé officiel du prix porte sur ses recherches sur les propriétés de la matière aux basses températures, sans citer nommément la supraconductivité."
     },
     {
       "question": "À quelle date et à quelle température la transition du mercure est-elle précisément mesurée ?",
-      "choix": ["Le 8 avril 1911, à 0 kelvin exactement", "Le 10 juillet 1908, à 2,17 kelvins", "Le 26 octobre 1911, à 4,20 kelvins", "Le 11 décembre 1913, à 10 kelvins"],
+      "choix": [
+        "Le 8 avril 1911, à 0 kelvin exactement",
+        "Le 10 juillet 1908, à 2,17 kelvins",
+        "Le 26 octobre 1911, à 4,20 kelvins",
+        "Le 11 décembre 1913, à 10 kelvins"
+      ],
       "bonne_reponse": 2,
       "explication": "C'est une nouvelle expérience du 26 octobre 1911 qui fixe la température de transition à 4,20 kelvins, sur un intervalle inférieur à un centième de degré."
     }
@@ -122,11 +137,11 @@
     ]
   },
   "controle": {
-    "fait_le": "2026-08-06",
+    "fait_le": "2026-12-07",
     "verdict": "ok",
-    "empreinte": "814a02a44899fdda",
+    "empreinte": "1b300ea16db9c196",
     "notes": [
-      "Contrôle après retouche de routine-relecture (empreinte modifiée depuis le dernier contrôle). Sources rouvertes intégralement : nobelprize.org/prizes/physics/1913/onnes/facts (motivation exacte du prix : « for his investigations on the properties of matter at low temperatures which led, inter alia, to the production of liquid helium », sans mention de la supraconductivité), le PDF du discours Nobel d'Onnes (récupéré via curl + pdftotext après 403 sur fetch direct ; citation « Thus the mercury at 4.2°K has entered a new state... » retrouvée mot pour mot p.633, discours daté du 11 décembre 1913 en en-tête), et van Delft & Kes 2010 (PDF intégral, 6 pages, via Leiden) — carnet du 8 avril 1911 'Kwik nagenoeg nul', mesure du 26 octobre 1911 (4,20 K, saut sur moins de 0,01 K), choix du mercure (pente de R(T) sans palier à 14 K contrairement au platine/or, purification par distillation sans étirage de fil), liquéfaction de l'hélium le 10 juillet 1908, et démenti de l'anecdote de l'assistant endormi (mesure du 23 mai 1911 délibérément en température croissante) : tous confirmés mot pour mot. Vérifié aussi le point corrigé par la relecture précédente : Dirk van Delft est bien 'professor of science history' (historien), Peter Kes est 'professor of physics' (physicien, pas historien) — 'deux chercheurs de Leyde' est donc exact, la correction tenait. Citation et repère authentiques et bien attribués. Carte (punch/idée/source_courte) tient debout seule. Quiz conforme : bonne réponse et distracteurs vérifiés contre les sources. Aucune erreur détectée, aucune correction nécessaire."
+      "Texte inchangé depuis le contrôle du 2026-08-06 ; faits de base (Nobel 1913, 8 avril 1911, mercure, 4,2 K) reconfirmés via Wikipedia. Sources primaires (nobelprize.org, Leiden) inaccessibles à ce passage."
     ]
   },
   "meta": {
