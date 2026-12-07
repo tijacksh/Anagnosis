@@ -60,12 +60,21 @@
     "statut": "valide"
   },
   "quiz_supplementaire": [],
-  "statut": "brouillon",
+  "statut": "valide",
   "date_publication_prevue": null,
   "validation": {
-    "decide_par": null,
-    "decide_le": null,
-    "historique": []
+    "decide_par": "routine-relecture",
+    "decide_le": "2026-12-07T22:12:07.247Z",
+    "historique": [
+      {
+        "action": "valider",
+        "de": "brouillon",
+        "vers": "valide",
+        "par": "routine-relecture",
+        "le": "2026-12-07T22:12:07.247Z",
+        "note": "Sources rouvertes : PNAS 1941 (PubMed PMID 16588492, PMC1078370) et Strauss 2016 (PMC4858768). Confirmé mot pour mot : méthode (irradiation X, milieu minimal/complet), mutants B6/B1(thiazole)/PABA, un seul gène par mutant, extension à E. coli par Tatum en 1945, lien avec la découverte de Lederberg. Attribution « un gène, une enzyme » à Horowitz 1948 confirmée indépendamment (article Wikipédia dédié) ; Strauss situe la formulation la plus explicite en 1951 sans contredire la paternité 1948. Carte et quiz conformes aux sources."
+      }
+    ]
   },
   "controle": {
     "fait_le": "2026-12-07",

@@ -69,12 +69,21 @@
     "statut": "valide"
   },
   "quiz_supplementaire": [],
-  "statut": "brouillon",
+  "statut": "valide",
   "date_publication_prevue": null,
   "validation": {
-    "decide_par": null,
-    "decide_le": null,
-    "historique": []
+    "decide_par": "routine-relecture",
+    "decide_le": "2026-12-07T22:13:14.349Z",
+    "historique": [
+      {
+        "action": "valider",
+        "de": "brouillon",
+        "vers": "valide",
+        "par": "routine-relecture",
+        "le": "2026-12-07T22:13:14.349Z",
+        "note": "Sources rouvertes : Saiki 1985 (PMID 2999980), Kleppe 1971 (PMID 4927950), Wikipédia Kary Mullis et History of polymerase chain reaction. Confirmé mot pour mot : multiplication par 220 000, génotypage en moins d'un jour sur moins d'un microgramme d'ADN, signal de novembre 1984 (fragment 110 pb, Southern blot), adoption de la Taq polymérase début 1985, refus du manuscrit par Nature faute de résultats, précédent Kleppe 1971 (deux amorces, pas de résultat expérimental, enzyme rajoutée à chaque cycle), Nobel chimie 1993 partagé avec Michael Smith. Quiz : ratio longueur bonne réponse/distracteur le plus long = 1,25, sous le seuil de 1,4. Carte conforme."
+      }
+    ]
   },
   "controle": {
     "fait_le": "2026-12-07",
