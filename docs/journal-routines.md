@@ -799,3 +799,4 @@ Bloc ajouté aux consignes de produire, contrôler, contrôler-droit, réparer, 
 | 2026-12-07 14:34 | relire | arnaud | rien à faire : aucun brouillon décidable (6 en attente de contrôle) |
 | 2026-12-07 16:24 | controle-en | arnaud | rien à faire : 5 fiches à vérifier, toutes en droit_* (voie de Vincent), non touchées ; 0 traitée |
 | 2026-12-07 17:58 | reparer | arnaud | rien à faire : aucune fiche en retouche (1074 en base) |
+| 2026-12-07 18:13 | controler | arnaud | 8 fiches de psychologie revérifiées (psy-boite-probleme-thorndike-1898, psy-dissonance-cognitive, psy-effet-dunning-kruger, psy-effet-mozart, psy-effet-spectateur, psy-effet-stroop-1935, psy-effet-zeigarnik, psy-experience-de-milgram) : toutes ok, aucune modification de fond, aucune signalée en retouche, aucune version EN à mettre à jour. 75 restent à contrôler. |
