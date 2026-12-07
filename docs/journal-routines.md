@@ -797,3 +797,4 @@ Bloc ajouté aux consignes de produire, contrôler, contrôler-droit, réparer, 
 | 2026-12-07 13:14 | controler | arnaud | 8 fiches contrôlées, sources rouvertes, 0 signalée en retouche : 6 ok (tonomura-1989-electron-par-electron, motion-censure-constructive-allemagne-1949, nye-1990-soft-power-bound-to-lead, olson-1965-logique-action-collective, origine-gerrymander-1812 [Smithsonian bloqué, non rouvert], rousseau-1762-peuple-anglais-libre-pologne-1772), 2 corrigées (train-trompettistes-buys-ballot : explication de quiz resourcée ; loi-duverger-1951 : repère reformulé) ; versions EN mises à jour |
 | 2026-12-07 14:03 | questionner | arnaud | rien à faire : 1026 fiches servies, toutes ont au moins 2 questions de plus |
 | 2026-12-07 14:34 | relire | arnaud | rien à faire : aucun brouillon décidable (6 en attente de contrôle) |
+| 2026-12-07 16:24 | controle-en | arnaud | rien à faire : 5 fiches à vérifier, toutes en droit_* (voie de Vincent), non touchées ; 0 traitée |
