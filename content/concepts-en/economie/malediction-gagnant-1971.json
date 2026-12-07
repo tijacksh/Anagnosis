@@ -2,7 +2,7 @@
  "id": "econ-malediction-gagnant-1971",
  "slug": "malediction-gagnant-1971",
  "langue": "en",
- "empreinte_fr": "e103a371cddf155c",
+ "empreinte_fr": "44c8da140046a4f7",
  "traduit_le": "2026-12-07",
  "moteur": "claude-sonnet-5-5",
  "relu": false,
@@ -40,5 +40,24 @@
   "explication": "In a common-value auction, every bidder estimates the same true value with some margin of error; the winner is systematically the one whose error ran most optimistic, not the one who was right.",
   "statut": "valide"
  },
- "quiz_supplementaire": []
+ "quiz_supplementaire": [
+  {
+   "question": "Who wrote the 1971 article that gave rise to the term \"winner's curse\"?",
+   "choix": ["Three engineers at the oil company Atlantic Richfield", "Three economists at the University of Chicago", "The U.S. federal government's Department of Energy", "A consortium of New York investment banks"],
+   "bonne_reponse": 0,
+   "explication": "The 1971 article, published in the Journal of Petroleum Technology, is signed by three engineers at Atlantic Richfield."
+  },
+  {
+   "question": "What did Kagel and Levin show in 1986 about bidders' experience?",
+   "choix": ["That experience in a four-bidder auction protects against a seven-bidder one", "That only inexperienced bidders are susceptible to the winner's curse", "That experience in a four-bidder auction does not protect against a seven-bidder one", "That the curse disappears after a single lost auction"],
+   "bonne_reponse": 2,
+   "explication": "Kagel and Levin show that lessons learned in a four-bidder auction do not carry over to a seven-bidder one, where the curse strikes harder."
+  },
+  {
+   "question": "Beyond oil, what other fields does the entry say authors have applied the winner's curse to?",
+   "choix": ["Presidential elections and pre-election opinion polls", "Spectrum license auctions, corporate takeovers, and free agency in sports", "Home mortgages and interest rates set by central banks", "Art and rare wine auctions among private collectors"],
+   "bonne_reponse": 1,
+   "explication": "The entry names spectrum license auctions, corporate takeover battles, and free agency in professional sports."
+  }
+ ]
 }
