@@ -1,0 +1,38 @@
+{
+ "id": "econ-malediction-gagnant-1971",
+ "slug": "malediction-gagnant-1971",
+ "langue": "en",
+ "empreinte_fr": "5ae83df52abd9ac8",
+ "traduit_le": "2026-12-07",
+ "moteur": "claude-sonnet-5-5",
+ "relu": false,
+ "drapeaux": [],
+ "titre": "The Winner's Curse: Losing Money by Winning the Auction",
+ "accroche": "In the early 1970s, oil companies win drilling auctions and lose money, year after year. Three engineers figure out why.",
+ "contenu_vulgarise": "In the early 1970s, oil companies win, year after year, the auctions the U.S. federal government runs to lease offshore drilling rights on the Outer Continental Shelf. They win, and yet they lose money: the returns on these leases turn out to be consistently lower than expected. Three engineers at the Atlantic Richfield Company, Edward Capen, Robert Clapp, and William Campbell, notice the pattern and publish it in 1971 in the Journal of Petroleum Technology, under a title that will become famous across all of economics: \"Competitive Bidding in High-Risk Situations.\" That is where the phrase \"winner's curse\" appears for the first time.\n\n## Winning Means Having Been Wrong in the Right Direction\n\nThe mechanism comes from the particular nature of this kind of auction. The oil buried under a field has, fundamentally, the same value for every company bidding on it: no one knows that value for certain before drilling, but this is not a matter of personal taste, as with a work of art; it is an objective fact that each bidder tries to estimate. Each company therefore produces its own estimate, generally without systematic bias: some overestimate, others underestimate, and the average of all these estimates hovers around the true value. But the auction does not go to the average; it goes to the highest bidder. The company that wins the auction has not necessarily evaluated the field more carefully than the others; it has simply, by construction, produced the most optimistic estimate of the lot. Ignoring this selection effect leads to paying, on average, more than the field is actually worth. Capen, Clapp, and Campbell show that there is a fix: lower your estimate before bidding, and lower it more the larger the number of competitors, since the bias toward the maximum gets worse as more estimates are drawn.\n\n## Beyond Oil\n\nExperimental economics confirms, starting in the 1980s, that this reflex does not come naturally. In 1983, Max Bazerman and William Samuelson have students bid on the value of a jar of coins they cannot examine directly: most of them overpaid, exactly like the oil companies a decade earlier. In 1986, John Kagel and Dan Levin show that the lessons learned in a four-bidder auction do not carry over to a seven-bidder one: the more people involved, the harder the curse strikes, even among bidders who have already been warned. The same reasoning applies today to spectrum auctions, to corporate takeovers in which the acquirer pays a premium to beat out rival bidders, and to free agency in professional sports, where the team offering the biggest contract is statistically the one that most overestimated the player. In every case, the question to ask before bidding is not only what the item is worth, but what winning itself would reveal about how reliable one's own estimate really is.",
+ "citation": null,
+ "repere": {
+  "texte": "The term \"winner's curse\" first appears in 1971, in an article by three engineers at the Atlantic Richfield Company on auctions for oil leases on the U.S. Outer Continental Shelf.",
+  "source": "Encyclopedia.com, \"Winner's Curse\"",
+  "url": "https://www.encyclopedia.com/social-sciences/applied-and-social-sciences-magazines/winners-curse"
+ },
+ "carte": {
+  "punch": "Win the auction, and still lose money.",
+  "idee": "In 1971, three Atlantic Richfield engineers coin the term \"winner's curse\" for a pattern observed in oil lease auctions: the winner of a common-value auction is often the bidder who most overestimated the lot, and who therefore pays more than it is really worth.",
+  "source_courte": "Capen, Clapp & Campbell, JPT, 1971"
+ },
+ "pour_aller_plus_loin": [],
+ "quiz": {
+  "question": "Why might the winner of a common-value auction, such as one for an oil field, end up paying more than the lot is really worth?",
+  "choix": [
+   "Because the auction organizers deliberately pick the bid that is most disadvantageous to the bidder",
+   "Because winning simply means having produced, by chance, the most optimistic estimate of the lot, not the most accurate one",
+   "Because the field's value changes after the sale, once drilling begins",
+   "Because competitors collude beforehand to artificially drive up prices"
+  ],
+  "bonne_reponse": 1,
+  "explication": "In a common-value auction, every bidder estimates the same true value with some margin of error; the winner is systematically the one whose error ran most optimistic, not the one who was right.",
+  "statut": "valide"
+ },
+ "quiz_supplementaire": []
+}
