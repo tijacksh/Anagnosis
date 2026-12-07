@@ -783,3 +783,4 @@ Bloc ajouté aux consignes de produire, contrôler, contrôler-droit, réparer, 
 | 2026-12-06 22:13 | controler | arnaud | 8 fiches de Physique contrôlées, toutes ok (michelson-morley, mouvement-brownien, mur-du-son, pauli-1930, penzias-wilson-1965, ciel-bleu, romer-1676, rutherford-geiger-marsden) ; aucune signalée en retouche ; 103 restent à contrôler ; 15 alertes de validation préexistantes hors de ces fiches |
 | 2026-12-07 00:34 | relire | arnaud | RIEN À FAIRE : aucun brouillon décidable (2 en attente de contrôle), aucune fiche touchée |
 | 2026-12-07 00:39 | questionner | vincent | RIEN À FAIRE : 1022 fiches servies, toutes à au moins 2 questions de plus ; rattrapage terminé, aucune fiche écrite ni signalée |
+| 2026-12-07 02:03 | questionner | arnaud | RIEN À FAIRE : 1022 fiches servies, toutes à au moins 2 questions de plus ; rattrapage terminé, aucune fiche écrite ni signalée |
