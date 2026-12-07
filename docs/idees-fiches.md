@@ -573,6 +573,10 @@ peut rouvrir directement le texte du décret.)*
 | Génétique | Mary Lyon (1961) : l'inactivation au hasard de l'un des deux X chez la femelle, des neurones de chat de Barr (1949) à la mosaïque de Beutler (1962) | fait | routine-production-arnaud | 2026-10-31 |
 | Génétique | Le « dogme central » de Crick (1958, 1970) : ce qu'il interdit vraiment, et pourquoi la transcriptase inverse ne le réfute pas | fait | routine-production-arnaud | 2026-10-31 |
 | Génétique | Gusella et al. (1983) : le marqueur de la maladie de Huntington sur le chromosome 4, repéré avant le gène | fait | routine-production-arnaud | 2026-10-31 |
+| Génétique | Beadle et Tatum (1941) : un champignon de pain irradié révèle ce que fait un gène, et une méthode plus qu'un slogan | fait | routine-production | 2026-12-07 |
+| Génétique | La PCR (1983) : Mullis imagine la méthode dans sa voiture, mais le premier article publié (1985) ne porte même pas son nom en premier auteur | fait | routine-production | 2026-12-07 |
+| Génétique | Dolly (1996) : clonée par transfert nucléaire, elle n'est pas une copie génétique parfaite — son ADN mitochondrial vient d'une autre brebis (Evans et al., 1999) | fait | routine-production | 2026-12-07 |
+| Génétique | Les premiers ciseaux moléculaires (Smith 1970, Nathans 1971) : une défense bactérienne contre les virus devient l'outil de base du génie génétique | fait | routine-production | 2026-12-07 |
 | Géographie | Peak XV devient « Mont Everest » (1856) : Waugh nomme le sommet faute d'avoir trouvé un nom local, et la Société asiatique du Bengale propose de l'appeler Waugh | fait | routine-production-arnaud | 2026-11-01 |
 | Géographie | Le Tonlé Sap (Cambodge) : le fleuve qui change de sens chaque année, et le lac qui passe de 2 500 à plus de 10 000 km² | fait | routine-production-arnaud | 2026-11-01 |
 | Géographie | La poussière du Sahara (dépression du Bodélé) fertilise l'Amazonie : 27,7 millions de tonnes par an, 22 000 tonnes de phosphore (Yu et al., 2015) | fait | routine-production-arnaud | 2026-11-01 |
