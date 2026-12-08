@@ -57,7 +57,7 @@
     ],
     "bonne_reponse": 1,
     "explication": "La lettre à Albert de Brandebourg est attestée. Aucune impression de Wittenberg des thèses ne nous est parvenue, et le récit de l'affichage ne vient que de Melanchthon, après la mort de Luther ; rien n'indique que l'université l'ait ordonné.",
-    "statut": "valide"
+    "statut": "en_retouche"
   },
   "quiz_supplementaire": [
     {
@@ -83,11 +83,11 @@
       "explication": "Proposer un texte par affichage était une pratique universitaire ordinaire pour annoncer une dispute. Aucun exemplaire affiché n'a survécu, et ce n'est pas un témoignage direct qui l'établit."
     }
   ],
-  "statut": "valide",
+  "statut": "en_retouche",
   "date_publication_prevue": null,
   "validation": {
-    "decide_par": "routine-reparation",
-    "decide_le": "2026-10-05T19:51:24.070Z",
+    "decide_par": "routine-controle",
+    "decide_le": "2026-12-08T16:18:35.654Z",
     "historique": [
       {
         "action": "valider",
@@ -96,16 +96,25 @@
         "par": "routine-reparation",
         "le": "2026-10-05T19:51:24.070Z",
         "note": "Rouvert : page uoregon (lettre 'Vigil of All Saints, MDXVII', joint les 'Disputations' : conforme) et Wikipedia EN Ninety-five Theses (titre de la Disputation, Melanchthon publié 1548 après la mort de Luther en 1546, aucune impression de Wittenberg conservée, conflit avec les déclarations de Luther, usage universitaire de l'affichage, hypothèse de la mi-novembre). Corrigé : 'aucun témoin n'a laissé de récit' (non établi) remplacé, 'une trentaine d'années' précisé en 1548, 'université de Wittenberg' ramené à 'les universités', explication du quiz supplémentaire (bulle 1520/réponse d'Albert non vérifiées) retirée, date 1548 ajoutée au repère et à la carte."
+      },
+      {
+        "action": "retoucher",
+        "de": "valide",
+        "vers": "en_retouche",
+        "par": "routine-controle",
+        "le": "2026-12-08T16:18:35.654Z",
+        "note": "Contrôle : source sources[0] (pages.uoregon.edu, lettre de Luther à Albert de Brandebourg en traduction) toujours inaccessible depuis cet environnement (DNS hors liste blanche réseau de la session, confirmé une seconde fois après le contrôle du 2026-10-05) — pas une preuve que le lien est mort. Reste du contenu revérifié intégralement sur en.wikipedia.org/wiki/Ninety-five_Theses : lettre du 31 oct. 1517 à Albert de Brandebourg confirmée, récit de Melanchthon (1548, après la mort de Luther en 1546) confirmé, absence de tout exemplaire imprimé de Wittenberg confirmée, conflit de date avec les déclarations de Luther confirmé, pratique universitaire de l affichage confirmée. Recommandation : rouvrir pages.uoregon.edu depuis un accès réseau non restreint, ou remplacer cette source fragile (page de cours personnelle) par une édition plus stable de la lettre."
       }
     ]
   },
   "controle": {
-    "fait_le": "2026-10-05",
+    "fait_le": "2026-12-08",
     "verdict": "a_revoir",
-    "empreinte": "96adb3d593a2b863",
+    "empreinte": "e8a8067385e1914c",
     "notes": [
-      "Source Wikipedia (repere + sources[1]) vérifiée intégralement : confirme la lettre du 31 oct. 1517 à Albert de Brandebourg, le récit de Melanchthon publié en 1548 (après la mort de Luther en 1546), l'absence d'exemplaire imprimé de Wittenberg conservé, et le conflit de date avec les propres déclarations de Luther. Contenu, carte et quiz tiennent debout au vu de cette source.",
-      "Impossible d'ouvrir sources[0] (pages.uoregon.edu, lettre en traduction) : bloqué par le proxy réseau de cette session (EGRESS_BLOCKED + CONNECT 403 en curl direct), pas une preuve que le lien est mort. À réessayer depuis un accès réseau non restreint ; si la page ne contient pas le texte de la lettre du 31 oct. 1517 à Albert de Brandebourg, ou si l'accès reste impossible, remplacer par une source plus stable (une page personnelle de cours est fragile dans la durée)."
+      "Source sources[0] (pages.uoregon.edu) inaccessible depuis cet environnement (hors liste blanche réseau de la session) : ni confirmée ni réfutée, deuxième fois après le contrôle du 2026-10-05.",
+      "Reste intégralement revérifié sur en.wikipedia.org/wiki/Ninety-five_Theses : lettre du 31 oct. 1517, récit de Melanchthon (1548, après la mort de Luther en 1546), absence d'exemplaire imprimé de Wittenberg, conflit de date avec les déclarations de Luther, pratique universitaire de l'affichage — tout conforme.",
+      "Recommandation : ajouter pages.uoregon.edu à la liste blanche réseau pour un futur contrôle, ou remplacer cette source par une édition plus stable de la lettre de Luther."
     ]
   },
   "controle_juridique": null,

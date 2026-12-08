@@ -84,7 +84,7 @@
     ],
     "bonne_reponse": 0,
     "explication": "Un cimetière qui compte des femmes et des lectures concurrentes du site (forteresse, villa, poterie) fragilisent l'hypothèse essénienne. Les manuscrits eux-mêmes ne sont pas en cause : leur ancienneté est établie par paléographie et carbone 14. Pline l'Ancien décrit bien une tribu d'esséniens au-dessus d'En-Gedi, c'est même ce passage qui fonde l'hypothèse. Et la langue des manuscrits est connue : surtout l'hébreu, avec de l'araméen et du grec.",
-    "statut": "valide"
+    "statut": "en_retouche"
   },
   "quiz_supplementaire": [
     {
@@ -110,11 +110,11 @@
       "explication": "Golb soutient que les rouleaux ne sont pas le produit des esséniens mais de nombreux courants et communautés juifs."
     }
   ],
-  "statut": "valide",
+  "statut": "en_retouche",
   "date_publication_prevue": null,
   "validation": {
-    "decide_par": "routine-reparation",
-    "decide_le": "2026-10-11T19:21:32.305Z",
+    "decide_par": "routine-controle",
+    "decide_le": "2026-12-08T16:18:50.295Z",
     "historique": [
       {
         "action": "valider",
@@ -123,15 +123,25 @@
         "par": "routine-reparation",
         "le": "2026-10-11T19:21:32.305Z",
         "note": "Sources rouvertes : Pliny V.73 via Wikisource (en.wikisource.org, traduction Rackham/Jones/Eichholz) après échec réseau sur attalus.org (bloqué par la politique de l'environnement) -- confirme mot pour mot 'has no women... has no money, and has only palm-trees for company' et 'Lying below the Essenes was formerly the town of Engedi', donc esséniens bien situés au-dessus d'En-Gedi. en.wikipedia Dead_Sea_Scrolls : 981 manuscrits/11 grottes/1946-1956 confirmés, 'about 40%' livres bibliques confirmés, 'all but one... the Book of Esther has not yet been found' confirme qu'Esther est bien LE livre manquant (doute sur Néhémie levé : non mentionné comme manquant), Great Isaiah Scroll (1QIsaa) confirmé. en.wikipedia Qumran : fouilles de Vaux 1951-1956 confirmées, 1100 tombes/de Vaux/surtout hommes avec femmes/tombes possiblement médiévales confirmés mot pour mot, scriptorium/encriers confirmés, les trois lectures concurrentes (forteresse Bar-Adon, villa rustica Donceel, poterie Magen et Peleg) confirmées. en.wikipedia Norman_Golb confirme la thèse (pluralité de courants juifs) et l'affiliation. Corrections : repere.url ne soutenait pas ses propres chiffres (981/1100) alors qu'il citait Pline -- repere réécrit et resourcé sur Wikipedia Dead Sea Scrolls seul ; source Pline déplacée d'attalus.org (inaccessible) vers Wikisource (même traduction Rackham, vérifiée) ; ajout d'une source savante sur Golb (notice Open Library du livre, 1995, Scribner) en plus de la page Wikipedia biographique ; distracteurs du quiz 1 remplacés par des méprises plausibles (faux modernes, absence de base antique, langue non identifiée) toutes réfutées par le corps du texte ; paragraphe sur les théories alternatives resserré (origine jérusalémite de Golb, groupe dissident sadducéen selon Schiffman, au lieu de 'prêtres de Jérusalem' non confirmé). Carte et corps revérifiés entièrement, rien d'autre à signaler."
+      },
+      {
+        "action": "retoucher",
+        "de": "valide",
+        "vers": "en_retouche",
+        "par": "routine-controle",
+        "le": "2026-12-08T16:18:50.295Z",
+        "note": "Contrôle : (1) contenu_vulgarise dit \"environ quatre sur dix\" (40%) de livres bibliques, mais en.wikipedia.org/wiki/Dead_Sea_Scrolls dit aujourd hui \"about 25%\" (le reste : ~30% textes du Second Temple non canonisés, ~45% manuscrits sectaires) -- chiffre a corriger ou source a retrouver si elle a change depuis la redaction. (2) Le paragraphe sur Golb affirme qu il developpera \"une origine jerusalemite, les manuscrits venant de bibliotheques de Jerusalem mises a l abri avant le siege romain\" : cette these n est confirmee par aucune des sources citees (en.wikipedia.org/wiki/Norman_Golb ne la mentionne pas) -- a sourcer ou retirer."
       }
     ]
   },
   "controle": {
-    "fait_le": "2026-10-07",
+    "fait_le": "2026-12-08",
     "verdict": "a_revoir",
-    "empreinte": "8e2390e7601b5dae",
+    "empreinte": "497c3393ca03b571",
     "notes": [
-      "Repère : 981 manuscrits et 1 100 tombes mais url = Pline, qui ne les soutient pas. Trois sources sur quatre sont des pages Wikipedia, Golb 1995 non ouvert : à compléter par une source savante. « Esther seul livre manquant » à vérifier (Néhémie). « Grand Rouleau d'Isaïe » non confirmé. Distracteurs du quiz 1 faibles ; champ statut parasite dans quiz 1 ; publication Loeb/Attalus à rectifier."
+      "contenu_vulgarise dit 'environ quatre sur dix' (40%) de livres bibliques ; en.wikipedia.org/wiki/Dead_Sea_Scrolls dit aujourd'hui 'about 25%' (reste : ~30% textes du Second Temple non canonisés, ~45% sectaires). Chiffre à vérifier/corriger, ou à resourcer si une autre source le confirmait à 40%.",
+      "Le passage sur Golb ('il développera plus tard une origine jérusalémite...') n'est soutenu par aucune des sources citées : en.wikipedia.org/wiki/Norman_Golb ne mentionne pas cette thèse. À sourcer ou retirer.",
+      "Reste entièrement revérifié et conforme : Pline (Wikisource, mot pour mot), découverte 1946-1947, 981 manuscrits/11 grottes, Esther seul livre manquant, Grand Rouleau d'Isaïe, fouilles de Vaux 1951-1956, cimetière ~1100 tombes, scriptorium/encriers, lectures concurrentes du site (fortresse, villa, poterie), notice Open Library de Golb 1995."
     ]
   },
   "controle_juridique": null,
