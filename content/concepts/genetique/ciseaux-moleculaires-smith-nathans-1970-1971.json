@@ -69,12 +69,21 @@
     "statut": "valide"
   },
   "quiz_supplementaire": [],
-  "statut": "brouillon",
+  "statut": "valide",
   "date_publication_prevue": null,
   "validation": {
-    "decide_par": null,
-    "decide_le": null,
-    "historique": []
+    "decide_par": "routine-relecture",
+    "decide_le": "2026-12-08T07:38:26.911Z",
+    "historique": [
+      {
+        "action": "valider",
+        "de": "brouillon",
+        "vers": "valide",
+        "par": "routine-relecture",
+        "le": "2026-12-08T07:38:26.911Z",
+        "note": "Rouvert : communiqué Nobel 1978 en entier (Arber 1960s, Smith 1970 Haemophilus, 6 paires de bases coupées au milieu, fragments ~1000 pb, tentatives antérieures sans succès, Nathans SV40 onze fragments 1971, carte 1973 avec trois enzymes, première par méthode chimique, source d'inspiration) ; résumé PubMed de Danna & Nathans 1971 (onze fragments, huit équimolaires, 6,5x10^5 à 7,4x10^4 daltons) ; référence Smith & Wilcox 1970 via PubMed. Aucun changement."
+      }
+    ]
   },
   "controle": {
     "fait_le": "2026-12-08",

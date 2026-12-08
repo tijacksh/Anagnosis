@@ -69,12 +69,21 @@
     "statut": "valide"
   },
   "quiz_supplementaire": [],
-  "statut": "brouillon",
+  "statut": "valide",
   "date_publication_prevue": null,
   "validation": {
-    "decide_par": null,
-    "decide_le": null,
-    "historique": []
+    "decide_par": "routine-relecture",
+    "decide_le": "2026-12-08T07:38:26.807Z",
+    "historique": [
+      {
+        "action": "valider",
+        "de": "brouillon",
+        "vers": "valide",
+        "par": "routine-relecture",
+        "le": "2026-12-08T07:38:26.807Z",
+        "note": "Rouvert : Strauss 2016 (PMC4858768, texte intégral : rayons X sur spores, milieu minimal sels + biotine, mutants B6/B1 thiazole/PABA, un seul gène par croisements, Horowitz 1948 et Horowitz-Leupold 1951, Beadle 'une réaction', Tatum 1945 E. coli et Lederberg) ; PubMed (eutils) pour Beadle & Tatum 1941 (PNAS 27(11):499-506) et Horowitz 1948 (Genetics 33(6):612) ; biographie Nobel de Beadle pour Stanford. Aucun changement, carte et quiz cohérents."
+      }
+    ]
   },
   "controle": {
     "fait_le": "2026-12-08",
