@@ -2,7 +2,7 @@
   "id": "gen-beadle-tatum-1941-un-gene-une-enzyme",
   "slug": "beadle-tatum-1941-un-gene-une-enzyme",
   "langue": "en",
-  "empreinte_fr": "e83959fa479b2144",
+  "empreinte_fr": "3c89fa92f4466952",
   "traduit_le": "2026-12-08",
   "moteur": "claude-code",
   "relu": false,
@@ -33,5 +33,30 @@
     "explication": "X-rays cause mutations; normal growth on the complete medium but not on the minimal one signals an interrupted manufacturing step. Genetic analysis shows a single gene is responsible, not several, and it is neither a poison nor a halt in cell division.",
     "statut": "valide"
   },
-  "quiz_supplementaire": []
+  "quiz_supplementaire": [
+    {
+      "question": "Who first coined the phrase “one gene, one enzyme,” and when?",
+      "choix": [
+        "George Beadle and Edward Tatum, in their 1941 paper on Neurospora crassa",
+        "Norman Horowitz, in a note published in 1948",
+        "Joshua Lederberg, in demonstrating the exchange of genetic material between bacteria",
+        "Archibald Garrod, in his work on inborn errors of metabolism"
+      ],
+      "bonne_reponse": 1,
+      "explication": "The title of the 1941 paper, “Genetic Control of Biochemical Reactions in Neurospora,” does not contain this phrase; it is Norman Horowitz who coins it in a 1948 note, while Beadle preferred to speak of a reaction.",
+      "statut": "valide"
+    },
+    {
+      "question": "What did Beadle and Tatum's mutant-screening method make possible, once Tatum extended it to the bacterium Escherichia coli in 1945?",
+      "choix": [
+        "It led Joshua Lederberg to discover the exchange of genetic material between bacteria",
+        "It allowed the first human gene to be cloned into a bacterium",
+        "It allowed the first restriction enzyme to be made in the laboratory",
+        "It allowed a virus's genome to be sequenced for the first time"
+      ],
+      "bonne_reponse": 0,
+      "explication": "While working on the Escherichia coli mutant strains obtained by this method, Joshua Lederberg demonstrates that bacteria can exchange genetic material with each other, a form of microbial sexuality until then unsuspected.",
+      "statut": "valide"
+    }
+  ]
 }

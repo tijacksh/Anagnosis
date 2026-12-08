@@ -2,7 +2,7 @@
   "id": "gen-ciseaux-moleculaires-smith-nathans-1970-1971",
   "slug": "ciseaux-moleculaires-smith-nathans-1970-1971",
   "langue": "en",
-  "empreinte_fr": "5652b34977032606",
+  "empreinte_fr": "226dcb9a544c50b4",
   "traduit_le": "2026-12-08",
   "moteur": "claude-code",
   "relu": false,
@@ -33,5 +33,30 @@
     "explication": "A restriction enzyme recognizes a short, precise sequence and always cuts at the same spot on that sequence, which yields fragments of reproducible size from one digestion to the next, unlike a random mechanical cut, which does not destroy all the DNA it meets and does not apply only to RNA.",
     "statut": "valide"
   },
-  "quiz_supplementaire": []
+  "quiz_supplementaire": [
+    {
+      "question": "What had Werner Arber established in Geneva in the 1960s, before Smith purified a restriction enzyme?",
+      "choix": [
+        "That the restriction of a bacteriophage involves a breakdown of DNA and a methylation that opposes it",
+        "That bacteriophages always escape breakdown by their host bacterium",
+        "That restriction only affects bacteriophages of Haemophilus influenzae",
+        "That a bacteriophage's broken-down DNA always repairs itself afterward"
+      ],
+      "bonne_reponse": 0,
+      "explication": "Arber establishes that the restriction of a bacteriophage by its host splits into two components, a breakdown of DNA and a methylation that prevents that breakdown, a hypothesis Smith would then verify in a test tube.",
+      "statut": "valide"
+    },
+    {
+      "question": "What does Nathans achieve in 1973, in completing his work on the SV40 virus's genome?",
+      "choix": [
+        "He combines three restriction enzymes to build the first complete map of SV40",
+        "He discovers that SV40 has no cutting site for any restriction enzyme",
+        "He shows that SV40 can replicate without any help from its host",
+        "He isolates a new restriction enzyme that is unique to the SV40 virus itself"
+      ],
+      "bonne_reponse": 0,
+      "explication": "Nathans pieces together the fragments obtained with three different restriction enzymes and builds the complete map of SV40 DNA, the first obtained by a chemical method.",
+      "statut": "valide"
+    }
+  ]
 }

@@ -2,7 +2,7 @@
   "id": "gen-pcr-1983-mullis-cetus",
   "slug": "pcr-1983-mullis-cetus",
   "langue": "en",
-  "empreinte_fr": "5c97af3e3ecdb9b0",
+  "empreinte_fr": "e2c5fe0593529403",
   "traduit_le": "2026-12-08",
   "moteur": "claude-code",
   "relu": false,
@@ -33,5 +33,30 @@
     "explication": "The paper by Saiki and his coauthors, published in Science in December 1985, presents two methods for a fast prenatal test for sickle cell anemia: amplification of beta-globin sequences with primers, then analysis with a restriction enzyme. The manuscript in which Mullis detailed PCR alone had been rejected, according to the history of PCR, for lack of results.",
     "statut": "valide"
   },
-  "quiz_supplementaire": []
+  "quiz_supplementaire": [
+    {
+      "question": "What had the 1971 paper by Kjell Kleppe, Khorana, and their coauthors already described, twelve years before Mullis's idea?",
+      "choix": [
+        "A two-primer setup sketching out a chain of replications, with no experimental demonstration",
+        "The first thermostable polymerase, isolated from the bacterium Thermus aquaticus",
+        "The first prenatal test for sickle cell anemia based on DNA amplification",
+        "A complete heating-and-cooling cycle automated by a machine"
+      ],
+      "bonne_reponse": 0,
+      "explication": "Kleppe, Khorana, and their coauthors describe, at the end of their paper, a two-primer setup capable in principle of triggering a chain of replications, without presenting any experimental result or thermostable enzyme.",
+      "statut": "valide"
+    },
+    {
+      "question": "What had to be obtained, in the fall of 1985, to solve the problem that the original enzyme did not survive the heating cycles?",
+      "choix": [
+        "A thermostable polymerase from the bacterium Thermus aquaticus, isolated by Stoffel and Gelfand",
+        "A new primer able to attach to DNA without ever detaching",
+        "A device able to keep DNA at a constant temperature without ever heating it",
+        "A synthetic version of Thermus aquaticus DNA, manufactured in the laboratory"
+      ],
+      "bonne_reponse": 0,
+      "explication": "In early 1985, the team chooses to test a thermostable polymerase in place of the enzyme destroyed at each heating step, the one from Thermus aquaticus, obtained in the fall of 1985 by Susanne Stoffel and David Gelfand.",
+      "statut": "valide"
+    }
+  ]
 }
