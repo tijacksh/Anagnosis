@@ -78,12 +78,21 @@
     "statut": "valide"
   },
   "quiz_supplementaire": [],
-  "statut": "brouillon",
+  "statut": "valide",
   "date_publication_prevue": null,
   "validation": {
-    "decide_par": null,
-    "decide_le": null,
-    "historique": []
+    "decide_par": "routine-relecture",
+    "decide_le": "2026-12-08T10:13:30.438Z",
+    "historique": [
+      {
+        "action": "valider",
+        "de": "brouillon",
+        "vers": "valide",
+        "par": "routine-relecture",
+        "le": "2026-12-08T10:13:30.438Z",
+        "note": "Saiki 1985 et Kleppe 1971 rouverts via PubMed/eutils : amplification x220000, moins d'un jour, moins d'un microgramme, conformes ; référence Kleppe conforme (pas d'abstract indexé, contenu attribué à la source Wikipédia History of PCR qui le commente, comme déjà noté). Wikipédia History of PCR et Kary Mullis rouverts : refus par Nature confirmé, Taq obtenue à l'automne 1985 par Stoffel/Gelfand confirmé, trajet Mendocino et date du 16 décembre 1983 confirmés. Page Nobel Lecture de Mullis inaccessible dans cette passe (403, hors des domaines autorisés du bac à sable) ; le fait qu'elle attribue invoque un refus par Science, déjà rouverte et confirmée au contrôle de ce matin (même date), et la fiche distingue bien les deux versions (Nature selon l'historique, Science selon Mullis) sans les confondre."
+      }
+    ]
   },
   "controle": {
     "fait_le": "2026-12-08",
