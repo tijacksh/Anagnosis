@@ -63,7 +63,7 @@
     ],
     "bonne_reponse": 1,
     "explication": "Albert est effrayé par un lapin, un chien, un manteau de fourrure et un masque de Père Noël à barbe de coton, rien de tout cela n'ayant été associé au bruit : la peur a dépassé le seul rat, vers des objets proches par le poil ou la fourrure, animaux ou non, sans s'étendre à tout ce qui est poilu.",
-    "statut": "valide"
+    "statut": "en_retouche"
   },
   "quiz_supplementaire": [
     {
@@ -100,11 +100,11 @@
       "explication": "Powell, Digdon, Harris et Smithson contestent la piste Merritte et proposent en 2014 William Albert Barger, né à un jour d'écart, dont la mère travaillait aussi à l'hôpital."
     }
   ],
-  "statut": "valide",
+  "statut": "en_retouche",
   "date_publication_prevue": null,
   "validation": {
-    "decide_par": "routine-reparation",
-    "decide_le": "2026-12-08T17:00:10.165Z",
+    "decide_par": "routine-controler",
+    "decide_le": "2026-12-08T17:15:57.084Z",
     "historique": [
       {
         "action": "retoucher",
@@ -129,15 +129,23 @@
         "par": "routine-reparation",
         "le": "2026-12-08T17:00:10.165Z",
         "note": "Rouverts : psychclassics Watson & Rayner 1920 (11 mois 3 jours, rat, marteau sur barre d'acier, lapin, chien, manteau, masque ; Albert joue avec les cheveux des expérimentateurs), en.wikipedia Little Albert experiment (Merritte mère nourrice, mort à 6 ans hydrocéphalie ; Barger né à moins d'un jour d'écart, mère employée de l'hôpital sans mention de nourrice, mort 2007 à 87 ans, nièce, aversion aux chiens). Corrigé : 'autre nourrice' remplacé par 'mère travaillant aussi à l'hôpital' dans le corps et quiz_supplementaire[2] (choix et explication) ; généralisation 'toute une catégorie poilue' ramenée à ce que Watson décrit (objets à poil ou fourrure, pas tout ce qui est poilu), corps et explication du quiz. Beck 2009 et Powell 2014 non ouvrables (doi.apa.org bloqué)."
+      },
+      {
+        "action": "retoucher",
+        "de": "valide",
+        "vers": "en_retouche",
+        "par": "routine-controler",
+        "le": "2026-12-08T17:15:57.084Z",
+        "note": "Signalée par le contrôle du 2026-12-08 (voir la note de contrôle)."
       }
     ]
   },
   "controle": {
     "fait_le": "2026-12-08",
     "verdict": "a_revoir",
-    "empreinte": "4e7594dc13954f10",
+    "empreinte": "17fa66a2b756d61c",
     "notes": [
-      "Corps et quiz_supplementaire (q3) affirment deux fois que Barger est 'fils d'une autre nourrice du même hôpital' [Johns Hopkins], en symétrie avec Merritte. Vérifié sur en.wikipedia.org/wiki/Little_Albert_experiment (seule source accessible depuis cet environnement, psychclassics.yorku.ca, zenodo.org, doi.apa.org, apa.org, appstate.edu et bps.org.uk tous bloqués par la politique réseau) : l'article dit qu'Arvilla Merritte (mère de Merritte) était bien 'a wet nurse at the Harriet Lane Home', mais pour Barger, il dit seulement que sa mère 'had also worked at the hospital where the experiment was conducted', sans jamais la qualifier de nourrice. L'affirmation 'nourrice' pour la mère de Barger n'est donc pas soutenue par la source secondaire disponible ; à vérifier sur le texte intégral de Powell, Digdon, Harris & Smithson 2014 (inaccessible ici) avant de la garder, la nuancer ou la retirer, dans le corps et dans quiz_supplementaire[1]. Reste confirmé indépendamment (PMC7433398 et en.wikipedia.org) : conditionnement de 1920 (rat, marteau/barre d'acier, généralisation lapin/chien/manteau/masque), absence de groupe témoin, départ avant déconditionnement, Merritte mort à 6 ans d'hydrocéphalie, Barger mort en 2007 à 87 ans, nièce et aversion aux chiens, naissance à un jour d'écart."
+      "À vérifier : la généralisation de la peur d'Albert (« objets proches par le poil ou la fourrure », réponse du quiz « partagent une texture »). Wikipedia « Little Albert experiment » rappelle, d'après Harris 1979, que le rapport de 1920 ne montre pas de généralisation par la couleur ou la texture et que la peur n'était ni forte ni durable ; la critique manque à la fiche. Sources APA (DOI) en 403, Watson 1920, Beck 2009 et Powell 2014 non rouvrables : à confronter au texte. Le reste (Merritte, Barger, 2007, nièce, chiens) concorde avec Wikipedia."
     ]
   },
   "controle_juridique": null,
