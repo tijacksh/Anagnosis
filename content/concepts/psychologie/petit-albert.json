@@ -63,7 +63,7 @@
     ],
     "bonne_reponse": 1,
     "explication": "Albert est effrayé par un lapin, un chien, un manteau de fourrure et un masque de Père Noël à barbe de coton, rien de tout cela n'ayant été associé au bruit : la peur a dépassé le seul rat, vers des objets proches par le poil ou la fourrure, animaux ou non, sans s'étendre à tout ce qui est poilu.",
-    "statut": "en_retouche"
+    "statut": "rejete"
   },
   "quiz_supplementaire": [
     {
@@ -100,11 +100,11 @@
       "explication": "Powell, Digdon, Harris et Smithson contestent la piste Merritte et proposent en 2014 William Albert Barger, né à un jour d'écart, dont la mère travaillait aussi à l'hôpital."
     }
   ],
-  "statut": "en_retouche",
+  "statut": "rejete",
   "date_publication_prevue": null,
   "validation": {
-    "decide_par": "routine-controler",
-    "decide_le": "2026-12-08T17:15:57.084Z",
+    "decide_par": "routine-reparation",
+    "decide_le": "2026-12-08T19:13:14.852Z",
     "historique": [
       {
         "action": "retoucher",
@@ -137,6 +137,14 @@
         "par": "routine-controler",
         "le": "2026-12-08T17:15:57.084Z",
         "note": "Signalée par le contrôle du 2026-12-08 (voir la note de contrôle)."
+      },
+      {
+        "action": "rejeter",
+        "de": "en_retouche",
+        "vers": "rejete",
+        "par": "routine-reparation",
+        "le": "2026-12-08T19:13:14.852Z",
+        "note": "Troisième passage en contrôle après deux réparations déjà tentées (10-11 et 08-12 octobre/décembre 2026) : conformément à la règle « une fiche qui revient une troisième fois est rejetée plutôt que réparée encore », je ne retouche pas une troisième fois. Le point de fond reste non résolu depuis le premier contrôle (10-10-2026) : la fiche et son quiz décrivent la généralisation de la peur d'Albert comme s'étendant aux objets à poil ou à fourrure, sans la nuance que Wikipedia (d'après Harris 1979) rapporte — à savoir que le rapport original de 1920 ne montre pas de généralisation par la couleur ou la texture et que la peur n'était ni forte ni durable. Les sources primaires (Beck 2009, Powell 2014, DOI APA) restent inaccessibles (403) pour trancher ce point depuis le début. Rejetée."
       }
     ]
   },
