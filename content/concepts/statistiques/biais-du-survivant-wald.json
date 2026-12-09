@@ -81,7 +81,7 @@
     ],
     "bonne_reponse": 0,
     "explication": "Les données ne portent que sur les avions revenus au sol. Un impact sur une zone vitale a plus de chances de faire tomber l'avion avant son retour, ce qui explique pourquoi ces zones apparaissent peu endommagées dans les statistiques des survivants, alors qu'elles sont en réalité les plus vulnérables. C'est le mécanisme même du biais du survivant : ce qui manque dans les données en dit parfois plus que ce qu'elles montrent.",
-    "statut": "valide"
+    "statut": "en_retouche"
   },
   "quiz_supplementaire": [
     {
@@ -118,11 +118,11 @@
       "explication": "Casselman ne trouve que deux mentions brèves de ce travail chez W. Allen Wallis, ancien directeur du groupe, qui ne cite même pas le nom de Wald, et les mémorandums eux-mêmes. Tout le reste relève selon lui de la reconstruction plausible."
     }
   ],
-  "statut": "valide",
+  "statut": "en_retouche",
   "date_publication_prevue": null,
   "validation": {
-    "decide_par": "routine-reparation",
-    "decide_le": "2026-08-03T17:14:07.412Z",
+    "decide_par": "routine-controler",
+    "decide_le": "2026-12-09T12:16:11.029Z",
     "historique": [
       {
         "action": "valider",
@@ -131,17 +131,23 @@
         "par": "routine-reparation",
         "le": "2026-08-03T17:14:07.412Z",
         "note": "Sources rouvertes : Casselman (AMS Feature Column, texte intégral récupéré via curl après 403 sur WebFetch) confirme mot pour mot la citation Wallis et les 'two short and rather vague mentions' + memoranda, mais ne mentionne ni 2005 ni designer pour le schéma à points rouges — seulement une moquerie sur le choix d'avion (DC-3/C-47) et l'absence d'origine documentée. Cameron Moll (cameronmoll.com/journal/abraham-wald-red-bullet-holes-origin-story, 24/03/2022) confirme avoir dessiné ce schéma vers 2005 pour ses présentations sur la résolution de problèmes. Mangel & Samaniego 1984 confirmé par Crossref (JASA vol.79 n°386 p.259-267, DOI résolvant vers tandfonline malgré 403 anti-bot). Archive.org DTIC_ADA091073 confirmé (200, 101 pages scannées, huit mémorandums de 1943). Corrections : dernière phrase du corps reformulée pour attribuer 'designer, 2005, présentation' à Cameron Moll (ajouté aux sources) et non à Casselman, en gardant le constat de Casselman sur l'absence de documentation d'origine ; source Cameron Moll ajoutée à sources[]. En relisant le reste, corrigé aussi une mécaractérisation trouvée en cours de route : Marc Mangel était qualifié d''historien des mathématiques', alors qu'il est biomathématicien (théoricien de l'écologie, UC Santa Cruz) — corrigé. Reste de la fiche (mécanisme du biais, citation, carte, quiz) vérifié cohérent avec les sources. npm run validate et npm test passent sans erreur ni alerte."
+      },
+      {
+        "action": "retoucher",
+        "de": "valide",
+        "vers": "en_retouche",
+        "par": "routine-controler",
+        "le": "2026-12-09T12:16:11.029Z",
+        "note": "Signalé par le contrôle du 2026-12-09 : voir les notes de contrôle."
       }
     ]
   },
   "controle": {
-    "fait_le": "2026-08-03",
+    "fait_le": "2026-12-09",
     "verdict": "a_revoir",
-    "empreinte": "b9871374b077fa2f",
+    "empreinte": "22d1726926129e0c",
     "notes": [
-      "Sources rouvertes intégralement : citation de Wallis vérifiée mot pour mot dans Casselman, « The Legend of Abraham Wald » (AMS Feature Column, texte complet récupéré) ; Mangel & Samaniego 1984 (JASA vol. 79 n°386 p.259-267) confirmé existant par recherche croisée (accès payant, abstract cohérent) ; mémorandums de Wald sur archive.org (DTIC_ADA091073) confirmés — réédition 1980 de huit mémorandums de 1943, texte intégral libre. Le corps est bien confirmé mot pour mot par Casselman sur le point central : 'we have (1) two short and rather vague mentions in Wallis' memoir... and (2) the collection of the actual memoranda... That's it!' — exactement ce que dit la fiche sur les deux mentions et l'absence du nom de Wald chez Wallis.",
-      "Mais la dernière phrase du corps attribue à cette même enquête de Casselman le fait que le schéma d'avion à points rouges qui illustre la légende en ligne a été 'produit par un designer en 2005 pour une présentation, et non par Wald'. J'ai lu le texte intégral de l'article de Casselman : il ne mentionne ni 2005, ni un designer, ni aucune origine précise du schéma — il dit seulement que les images en ligne ne correspondent à rien de documenté et se moque du choix d'avion (un DC-3/C-47). Le fait '2005, designer, présentation' est réel et vérifiable (Cameron Moll, sur son propre blog cameronmoll.com/journal/abraham-wald-red-bullet-holes-origin-story, raconte avoir créé ce schéma vers 2005 pour ses propres présentations) — mais ce n'est pas dans la source citée, et la fiche attribue ce fait précis 'selon lui' (Casselman) alors qu'il vient d'ailleurs. À corriger : soit ajouter la source Cameron Moll et reformuler l'attribution, soit retirer le détail 2005/designer si on ne veut pas ajouter de source.",
-      "Reste de la fiche (carte, quiz) cohérent et non affecté."
+      "Moll (24 mars 2022), Mangel et Samaniego (Crossref) et DTIC rouverts. La source centrale Casselman (ams.org, fc-2016-06) répond 403 : citation de Wallis (JASA 75, 1980, p. 323) et les deux mentions brèves non reverifiées. À relire avec un accès plein texte. Carte : le 1943 est la date des mémorandums, pas d'une décision de l'armée."
     ]
   },
   "meta": {

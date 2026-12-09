@@ -63,33 +63,48 @@
     ],
     "bonne_reponse": 1,
     "explication": "Le modèle ne prouve ni discrimination organisée ni imposition d'une minorité, et il montre au contraire que la tolérance d'une part importante de voisins différents ne suffit pas à empêcher la ségrégation : une préférence pour la moitié de voisins semblables, qui tolère pourtant encore un voisinage à moitié différent, suffit à produire, collectivement, une séparation quasi complète.",
-    "statut": "valide"
+    "statut": "en_retouche"
   },
   "quiz_supplementaire": [
     {
       "question": "Selon la fiche, à quoi la ségrégation réelle des villes américaines doit-elle énormément, historiquement ?",
-      "choix": ["À des pratiques discriminatoires documentées, comme le redlining bancaire", "Uniquement aux préférences individuelles modérées modélisées par Schelling", "À l'absence totale de politiques de logement social", "À des lois fédérales interdisant explicitement la mixité"],
+      "choix": [
+        "À des pratiques discriminatoires documentées, comme le redlining bancaire",
+        "Uniquement aux préférences individuelles modérées modélisées par Schelling",
+        "À l'absence totale de politiques de logement social",
+        "À des lois fédérales interdisant explicitement la mixité"
+      ],
       "bonne_reponse": 0,
       "explication": "Le texte précise que la ségrégation des villes américaines doit énormément à des pratiques discriminatoires documentées, comme le tracé de zones jugées peu solvables par les banques."
     },
     {
       "question": "Avec quels objets Schelling représente-t-il les ménages sur son damier, en 1971 ?",
-      "choix": ["Des jetons de poker de deux couleurs", "Des pièces de un cent et des pièces de cinq cents", "Des grains de riz et des grains de maïs", "Des cartes à jouer rouges et noires"],
+      "choix": [
+        "Des jetons de poker de deux couleurs",
+        "Des pièces de un cent et des pièces de cinq cents",
+        "Des grains de riz et des grains de maïs",
+        "Des cartes à jouer rouges et noires"
+      ],
       "bonne_reponse": 1,
       "explication": "Schelling pose des pièces de un cent et des pièces de cinq cents sur un damier, chaque pièce représentant un ménage et chaque type une appartenance de groupe."
     },
     {
       "question": "Quel est le ratio de voisins semblables à voisins différents quand la préférence exigée passe d'un tiers à la moitié ?",
-      "choix": ["Il reste identique aux deux seuils, autour de 2 pour 1", "Il diminue, passant de 4 pour 1 à moins de 1,5 pour 1", "Il passe de moins de 1,5 pour 1 à plus de 4 pour 1", "Il devient infini dès que le seuil dépasse un tiers"],
+      "choix": [
+        "Il reste identique aux deux seuils, autour de 2 pour 1",
+        "Il diminue, passant de 4 pour 1 à moins de 1,5 pour 1",
+        "Il passe de moins de 1,5 pour 1 à plus de 4 pour 1",
+        "Il devient infini dès que le seuil dépasse un tiers"
+      ],
       "bonne_reponse": 2,
       "explication": "À un tiers, le ratio reste inférieur à 1,5 pour 1 ; porté à la moitié, cette même préférence fait grimper le ratio au-delà de 4 pour 1."
     }
   ],
-  "statut": "valide",
+  "statut": "en_retouche",
   "date_publication_prevue": null,
   "validation": {
-    "decide_par": "routine-reparation",
-    "decide_le": "2026-08-04T07:03:57.774Z",
+    "decide_par": "routine-controler",
+    "decide_le": "2026-12-09T12:16:11.027Z",
     "historique": [
       {
         "action": "retoucher",
@@ -114,15 +129,23 @@
         "par": "routine-reparation",
         "le": "2026-08-04T07:03:57.774Z",
         "note": "Sources rouvertes indépendamment : PDF original Schelling 1971 (suz.uzh.ch, JMS 1(2):143-186) lu en intégralité section 'Intensity of Demand for Like Neighbors' p.158-159 — confirmé mot pour mot : 'the segregation that results is slight when the demand is for about one-third... and striking when the demand is as high as one-half', ratios 'less than 1.5' à un tiers et 'upwards of four to one' à la moitié, 'rapidly rising function of demands in the range from about 35% to 50%'. Corps, repère, explication du quiz et note de sources[0] réécrits pour distinguer le seuil d'un tiers (légère, <1,5:1) du seuil d'une moitié (frappante, >4:1) et ne plus attribuer au seul tiers un résultat de ségrégation quasi complète. Pièces de un cent/cinq cents (déjà corrigées lors du passage précédent) reconfirmées p.156. Hegselmann JASSS 20(3)15 2017 revérifié (titre, auteur, année, reconnaît l'antériorité de Sakoda sans exclusivité pour Schelling). Simulation Stanford (nifty.stanford.edu) revérifiée fonctionnelle. Carte, quiz (distracteurs, position) et reste du corps conformes, non touchés."
+      },
+      {
+        "action": "retoucher",
+        "de": "valide",
+        "vers": "en_retouche",
+        "par": "routine-controler",
+        "le": "2026-12-09T12:16:11.027Z",
+        "note": "Signalé par le contrôle du 2026-12-09 : voir les notes de contrôle."
       }
     ]
   },
   "controle": {
-    "fait_le": "2026-08-04",
+    "fait_le": "2026-12-09",
     "verdict": "a_revoir",
-    "empreinte": "655d9f184adaf05c",
+    "empreinte": "5b96841218c8535d",
     "notes": [
-      "Sources rouvertes indépendamment et confrontées au texte original (PDF, Journal of Mathematical Sociology 1971, Vol.1, pp.143-186, via DOI -> tandfonline puis copie suz.uzh.ch) : pièces de un cent et de cinq cents confirmées mot pour mot p.156 ('a roll of pennies, a roll of nickels') -- la correction déjà posée par les passages précédents est donc bien fondée. En revanche, en lisant la section 'Intensity of Demand for Like Neighbors' (p.158-159) dans son intégralité, le corps et le repère surinterprètent le seuil d'un tiers : Schelling écrit explicitement que le résultat est 'slight' (leger) pour une exigence d'environ un tiers de voisins semblables, et 'striking' (frappant) seulement pour une exigence allant jusqu'à la moitié -- avec des ratios de voisins semblables/différents inférieurs à 1,5:1 pour une demande d'un tiers, contre plus de 4:1 pour une demande d'un demi ou plus ; la hausse est qualifiée de 'fonction rapidement croissante des demandes dans l'intervalle 35%-50%', donc progressive sur une plage, pas un basculement net juste au-dessus d'un tiers. Or le corps affirme 'au-dessus, elle se sépare presque entièrement' dès le seuil d'un tiers dépassé, et le repère affirme qu'une préférence 'pour un peu plus d'un tiers... suffit à faire basculer... vers une ségrégation quasi complète' : ces deux formulations attribuent au seuil d'un tiers un résultat (quasi-total) que Schelling réserve explicitement à une demande proche de la moitié, alors qu'il qualifie lui-même le résultat à un tiers de simplement 'léger'. A revoir : reformuler le corps et le repère pour distinguer le seuil d'un tiers (segregation legere, ratio <1,5:1) du seuil d'un demi (segregation frappante, ratio >4:1), sans changer le reste de la fiche qui est conforme. Par ailleurs, DOI Schelling 1971 résout bien vers l'article correct ; Hegselmann JASSS 20(3)15 2017 confirmé (titre, auteur, année, revue, historique Sakoda/Schelling sans revendication de primauté) ; simulation Stanford (nifty.stanford.edu) fonctionnelle et conforme à sa note. Carte (punch/idee/source_courte) et quiz (bonne réponse en position 2, distracteurs faux, pas de biais de longueur) conformes aux sources et laissés en l'état. Aucune mention du prix Nobel de Schelling (2005) dans la fiche, donc pas de problème d'attribution/datation sur ce point -- rien à vérifier ici, il n'y a rien à corriger."
+      "Schelling 1971 relu (copie Berkeley) : pièces, seuils 1/3 et 1/2, ratios, intervalle 35-50 % confirmés. Mais le tracé des zones jugées peu solvables par les banques (redlining), dans Ce que ça déplace et la question supplémentaire 1, n'est soutenu ni par Schelling ni par Hegselmann : ajouter une source (Rothstein, HOLC) ou reformuler sans détail. DOI tandfonline en 403."
     ]
   },
   "meta": {

@@ -61,7 +61,7 @@
     ],
     "bonne_reponse": 3,
     "explication": "Pearson vérifie lui-même la précision mécanique de la roue : le défaut n'est pas là. Les recherches postérieures d'Adam Kucharski (2016) montrent que l'anomalie venait probablement des rédacteurs du Monaco, qui auraient fabriqué des séries de numéros trop régulières pour être un vrai tirage au hasard, plutôt que de la roue elle-même.",
-    "statut": "valide"
+    "statut": "en_retouche"
   },
   "quiz_supplementaire": [
     {
@@ -98,7 +98,7 @@
       "explication": "Le texte dit que Pearson formalise, six ans plus tard, le critère du chi-carré, qui généralise la question posée sur la roulette."
     }
   ],
-  "statut": "valide",
+  "statut": "en_retouche",
   "date_publication_prevue": null,
   "meta": {
     "genere_le": "2026-11-12",
@@ -106,16 +106,16 @@
     "version": 1
   },
   "controle": {
-    "fait_le": "2026-11-12",
-    "verdict": "ok",
-    "empreinte": "473a59cca26a5a79",
+    "fait_le": "2026-12-09",
+    "verdict": "a_revoir",
+    "empreinte": "21c3b2c4a04b458a",
     "notes": [
-      "Texte intégral de Pearson (archive.org) rouvert : 16 563 coups, 148 groupes, écart-type 7,2 contre 10,34, probabilité ~2 000 000 contre 1, phrase « once in 167,000 years » confirmée, relevé indépendant de Whalley (16 019 tirages, ~50,27% de rouge) confirmé, citation finale « Roulette as played at Monte Carlo is not a scientific game of chance » retrouvée mot pour mot (p.56), appel à l'Académie des sciences et à la fermeture des salles de jeu confirmés (p.62). Open Library confirme l'existence du livre de Kucharski (2016, Basic Books). Rien à redire."
+      "Pearson (archive.org) relu : 16 563 coups, 148 groupes, 167 000 ans, citation exacte. À corriger sur le sens : (1) Whalley n'est pas la vérification de non-malchance, Pearson maintient sa conclusion et cite d'autres quinzaines ; (2) Pearson admet la précision mécanique, il ne la vérifie pas (texte et explication du quiz) ; (3) carte : ni truquée ni malhonnête, 'not a scientific game of chance' ; (4) « comme le prétend le casino » introuvable ; (5) « six ans après » : 1900 est 8 ans après 1892 ; (6) pagination 183-193, vol. 55 non vérifiée."
     ]
   },
   "validation": {
-    "decide_par": "routine-relecture",
-    "decide_le": "2026-11-14T22:12:42.572Z",
+    "decide_par": "routine-controler",
+    "decide_le": "2026-12-09T12:16:11.029Z",
     "historique": [
       {
         "action": "valider",
@@ -124,6 +124,14 @@
         "par": "routine-relecture",
         "le": "2026-11-14T22:12:42.572Z",
         "note": "archive.org/stream/chancesdeathand00peargoog rouvert en texte intégral : 16 563 coups, 148 groupes, écart-type 7,2 contre 10,34 confirmés mot pour mot, « once in 167,000 years » confirmé, relevé de Whalley confirmé, citation finale « Roulette as played at Monte Carlo is not a scientific game of chance » retrouvée p.56 avec son contexte (appel à l'Académie des sciences française et à la fermeture des salles de jeu). openlibrary.org/works/OL20023967W rouvert : métadonnées du livre de Kucharski (2016, Basic Books) confirmées. Recherche croisée indépendante (LSHTM, et recensions convergentes) confirme la thèse de Kucharski : les rédacteurs du Monaco auraient inventé les numéros plutôt que de les observer — texte intégral du livre inaccessible depuis cette session (accès restreint), attribution reposant sur plusieurs recensions indépendantes convergentes, comme au contrôle. Rien à corriger."
+      },
+      {
+        "action": "retoucher",
+        "de": "valide",
+        "vers": "en_retouche",
+        "par": "routine-controler",
+        "le": "2026-12-09T12:16:11.029Z",
+        "note": "Signalé par le contrôle du 2026-12-09 : voir les notes de contrôle."
       }
     ]
   }
