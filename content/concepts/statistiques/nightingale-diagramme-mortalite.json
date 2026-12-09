@@ -70,7 +70,7 @@
     ],
     "bonne_reponse": 3,
     "explication": "Nightingale s'adressait à un gouvernement et une opinion publique qui n'avaient ni le temps ni la formation pour décortiquer une colonne de chiffres. La surface colorée des secteurs de son diagramme rendait immédiatement visible la baisse spectaculaire des décès par maladie après la réforme sanitaire, un argument que des chiffres seuls auraient rendu invisible au premier regard.",
-    "statut": "valide"
+    "statut": "en_retouche"
   },
   "quiz_supplementaire": [
     {
@@ -118,11 +118,11 @@
       "explication": "Nightingale entre en 1858 à la Statistical Society de Londres, aujourd'hui Royal Statistical Society, qui revendique cette distinction."
     }
   ],
-  "statut": "valide",
+  "statut": "en_retouche",
   "date_publication_prevue": null,
   "validation": {
-    "decide_par": "routine-reparation",
-    "decide_le": "2026-08-05T15:34:54.630Z",
+    "decide_par": "routine-controler",
+    "decide_le": "2026-12-09T17:16:27.933Z",
     "historique": [
       {
         "action": "retoucher",
@@ -139,15 +139,23 @@
         "par": "routine-reparation",
         "le": "2026-08-05T15:34:54.630Z",
         "note": "Vérification indépendante complète, sans correction supplémentaire. Veysey, Science Museum Group Journal (2016), rouvert en entier : confirme mot pour mot '21,097, of which 16,323 were deaths by disease', la description du diagramme (douze secteurs mensuels, bleu/rouge/noir, deux périodes 1854-55 et 1855-56 comparées), et que Nightingale 'later became the first female fellow' de la Royal Statistical Society. rss.org.uk (page bicentenaire 2020) rouverte : confirme mot pour mot qu'elle fut 'the first female member of the RSS... in 1858' et 'remained a member until her death more than 50 years later'. La correction déjà apportée par la relecture (source_courte de la carte réattribuée à Veysey 2016, source réelle du chiffre du punch, plutôt qu'à RSS 2020) reste cohérente avec le corps. Wellcome Collection (notice catalographique) non re-rouverte indépendamment mais déjà vérifiée à deux reprises (relecture puis contrôle) sans divergence relevée. Aucun changement de texte, décision seule."
+      },
+      {
+        "action": "retoucher",
+        "de": "valide",
+        "vers": "en_retouche",
+        "par": "routine-controler",
+        "le": "2026-12-09T17:16:27.933Z",
+        "note": "Signalé par le contrôle du 2026-12-09 : le dernier paragraphe (effet du diagramme sur la politique publique) n'est soutenu par aucune source de la fiche."
       }
     ]
   },
   "controle": {
-    "fait_le": "2026-08-05",
-    "verdict": "ok",
-    "empreinte": "f06c06f1945f3879",
+    "fait_le": "2026-12-09",
+    "verdict": "a_revoir",
+    "empreinte": "58c529b50954246a",
     "notes": [
-      "Sources revérifiées indépendamment : journal.sciencemuseum.ac.uk (Iris Veysey, Science Museum Group Journal, mars 2016) confirme mot pour mot '21,097, of which 16,323 were deaths by disease' et le diagramme à douze secteurs mensuels bleu/rouge/noir. rss.org.uk confirme mot pour mot que Nightingale fut 'the first female member of the RSS... in 1858' et resta membre 'until her death over 50 years later'. wellcomecollection.org confirme titre exact, auteure et année (1858) de l'ouvrage catalogué. La correction de la relecture (source_courte de la carte réattribuée à Veysey 2016, source réelle du chiffre-clé du punch, plutôt qu'à RSS 2020) est cohérente. Rien à corriger."
+      "Trace reposée après passage en en_retouche : dernier paragraphe (effet du diagramme sur réformes et politique d'État) non sourcé ; Veysey 2016 décrit des réformes retardées et une campagne privée via Martineau ; carte à nuancer."
     ]
   },
   "meta": {
