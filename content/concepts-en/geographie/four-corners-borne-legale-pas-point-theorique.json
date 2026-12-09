@@ -1,0 +1,67 @@
+{
+ "id": "ggr-four-corners-borne-legale-pas-point-theorique",
+ "slug": "four-corners-borne-legale-pas-point-theorique",
+ "langue": "en",
+ "empreinte_fr": "7ea59edfe8a01ccb",
+ "traduit_le": "2026-12-09",
+ "moteur": "claude-code",
+ "relu": false,
+ "drapeaux": [
+  {
+   "chemin": "citation",
+   "type": "citation-originale-anglaise",
+   "note": "Direct quote from the National Geodetic Survey (NOAA) page, originally in English; the French entry already keeps the same English wording. Checked against https://www.ngs.noaa.gov/INFO/fourcorners.shtml."
+  }
+ ],
+ "titre": "The Four Corners Marker, 550 Meters From Its Theoretical Point",
+ "accroche": "At the meeting point of four American states, the marker tourists photograph is not quite where the original survey meant to place it.",
+ "contenu_vulgarise": "At the Four Corners Monument, in the American Southwest desert, tourists line up to plant one foot and one hand in four states at once, standing on a bronze disk set into the ground. Few know that this disk does not mark quite the spot the original survey was aiming for.\n\n## The Mechanism\n\nIn 1863, Congress fixed the boundary between the Arizona and New Mexico territories at 109 degrees and 3 minutes of longitude west, measured from the Washington meridian then in use for federal texts, at the point where it meets the 37th parallel north that already separated Colorado from New Mexico. In 1868, surveyor Ehud N. Darling traced this 37th parallel. In 1875, Chandler Robbins, commissioned by the General Land Office to survey the Arizona-New Mexico boundary, worked north from the Mexican border and relied on the coordinates, already approximate given the instruments of the time, of the Ship Rock landmark. Where the two lines met, he planted a sandstone post: this is the marker that still stands today, relocated in 1878 by Rollin J. Reeves to survey the Colorado-Utah line, then confirmed by the boundary survey completed in 1901.\n\nA modern GPS survey makes it possible to recalculate where the point Congress actually had in mind would fall, given the reference meridian used in 1863. According to the National Geodetic Survey (NOAA), the gap is about 1,800 feet, or 550 meters, east of the existing marker, not the 2.5 miles often repeated in the press since 2009: that more dramatic figure comes from confusing the Washington meridian, the real 1863 reference, with the Greenwich meridian.\n\n## What That Changes\n\nRobbins did not botch his survey: he faithfully carried out imprecise instructions, with the instruments of his day, starting from a point that was already approximate. But the National Geodetic Survey settles the matter with a principle that reaches beyond this one case: “in surveying, monuments rule.” Once a marker is set and accepted by the parties concerned, it is the marker, not the theoretical calculation it was meant to represent, that legally defines the boundary. The U.S. Supreme Court confirmed this in 1925 in *New Mexico v. Colorado* (267 U.S. 30): an original boundary line stands even when misplaced, once it has been surveyed and accepted by the states concerned.\n\nThe Four Corners case is not an isolated one. The Colorado-Utah border also strays about 1.5 miles from its theoretical definition at one point. Most borders in the world rest less on an abstract coordinate than on a physical marker that the parties eventually accepted. The Four Corners bronze disk does not, then, mark an error that needs correcting: it marks the exact spot where four states once chose to stop arguing.",
+ "citation": {
+  "texte": "In surveying, monuments rule!",
+  "auteur": "National Geodetic Survey (NOAA)",
+  "source": "“Why the Four Corners Monument is in Exactly the Right Place”",
+  "url": "https://www.ngs.noaa.gov/INFO/fourcorners.shtml"
+ },
+ "carte": {
+  "punch": "The marker shared by four U.S. states is not quite where it should be.",
+  "idee": "Set in 1875 by surveyor Chandler Robbins, the Four Corners marker sits about 550 meters from the point Congress had fixed in 1863. It hardly matters: in surveying, a marker accepted by all parties outranks the calculation it was meant to represent.",
+  "source_courte": "NOAA, National Geodetic Survey"
+ },
+ "pour_aller_plus_loin": [],
+ "quiz": {
+  "question": "Why is the Four Corners marker, about 550 meters from the spot the 1863 survey was aiming for, still the legal boundary of the four states?",
+  "choix": [
+   "Because a federal law passed in 2009 officially redefined the border at the location of the bronze disk",
+   "Because in surveying, a marker set and accepted by the parties legally outranks the theoretical point it was meant to represent",
+   "Because modern GPS measurements ultimately confirmed that there had never been any gap",
+   "Because the four states held a vote in 1925 to move their shared border to the marker"
+  ],
+  "bonne_reponse": 1,
+  "explication": "The National Geodetic Survey sums up the principle as “in surveying, monuments rule”: once set and accepted by the four states, the marker becomes the legal boundary, regardless of the accuracy of the calculation it was meant to represent. The Supreme Court confirmed this in 1925 in New Mexico v. Colorado. The GPS survey did not erase the gap, it measured it, and no state ever held a vote.",
+  "statut": "valide"
+ },
+ "quiz_supplementaire": [
+  {
+   "question": "Which geographic landmark did surveyor Chandler Robbins rely on in 1875 to fix the marker's position?",
+   "choix": [
+    "The coordinates, already approximate, of the Ship Rock landmark",
+    "A satellite triangulation carried out from Santa Fe",
+    "The summit of Mount Hesperus, visible from all four states",
+    "The center of Meteor Crater, used as a regional zero point"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Chandler Robbins worked north from the Mexican border relying on the coordinates of the Ship Rock landmark, already approximate with the instruments of the time: it is this initial approximation, not an error at the meeting point itself, that explains most of the final gap."
+  },
+  {
+   "question": "Where does the figure of 2.5 miles, often repeated since 2009, for the Four Corners marker's offset come from?",
+   "choix": [
+    "A GPS reading error during the 2009 survey",
+    "A mistranslation of Chandler Robbins's original report",
+    "Confusion between the Washington meridian, the real 1863 reference, and the Greenwich meridian",
+    "A shift introduced by the Bureau of Land Management in 1992"
+   ],
+   "bonne_reponse": 2,
+   "explication": "The 2.5-mile figure wrongly assumes that Congress meant the Greenwich meridian in 1863; the text of the time actually referred to the Washington meridian, then in use. Recalculated with the correct reference, the real gap drops to about 1,800 feet (550 m), according to the National Geodetic Survey."
+  }
+ ]
+}
