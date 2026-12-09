@@ -1,82 +1,82 @@
 {
- "id": "sta-chi-carre-pearson-roulette-monte-carlo",
- "slug": "chi-carre-pearson-roulette-monte-carlo",
- "langue": "en",
- "empreinte_fr": "1cbb7362193e2e9b",
- "traduit_le": "2026-11-23",
- "moteur": "claude-code",
- "relu": false,
- "drapeaux": [
-  {
-   "chemin": "citation",
-   "type": "citation-originale-anglaise",
-   "note": "Quotation was already in English in the French entry; copied unchanged. The url points to the English source (archive.org copy of The Chances of Death, 1897)."
-  }
- ],
- "titre": "The Monte Carlo Roulette Wheel Was Too Regular to Be Honest",
- "accroche": "In 1892, Karl Pearson goes through sixteen thousand roulette spins published by a Paris newspaper, and finds chance abnormally well behaved.",
- "contenu_vulgarise": "In 1892, the Paris weekly *Le Monaco* publishes, table by table, the numbers that came up at the roulette tables of the Monte Carlo casinos. Karl Pearson, professor of applied mathematics at University College London, obtains four weeks of these records and asks himself a simple question: do these numbers really obey the laws of chance, as the casino claims?\n\n## A Chance Too Regular to Be Honest\n\nPearson goes through 16,563 spins, which he divides into 148 groups, one per number per week, to measure, group by group, how far the results depart from what a truly random draw would produce. The standard deviation he observes, 7.2, is markedly smaller than the 10.34 expected in theory: the numbers come up too regularly, with too few runs and too few long absences, to be the product of real chance. He calculates that the odds of such a narrowing are about two million to one, and that a month this atypical should, on average, recur only once every one hundred sixty-seven thousand years of continuous play. To check that he has not simply been unlucky enough to land on an out-of-the-ordinary sample, he compares his calculation with a second record, unrelated to his own, kept over four other weeks by an independent correspondent, a Mr. de Whalley: nothing comparable appears in it. Pearson concludes, in the *Fortnightly Review* of 1894, that roulette as played at Monte Carlo is not a scientific game of chance, and urges the French Academy of Sciences to check his calculations, then the French government to close the gaming rooms if it confirms them.\n\n## Neither the Wheel nor Chance, but the Newspaper Itself\n\nPearson considers a faulty wheel, but he himself notes the mechanical precision of the instrument. More than a century later, the mathematician Adam Kucharski reopens the case and shifts the suspicion: it was not the wheel, but *Le Monaco*. The editors in charge of recording each number at the table, rather than observing them one by one, are said to have preferred to invent most of them. Kucharski explains it this way: someone who makes up a sequence of numbers at random almost always produces a version that is too regular, because he instinctively avoids the long repeated runs that a real draw tolerates without difficulty. This is precisely the anomaly Pearson had measured without knowing its cause: a chance too well behaved to be true.\n\n## One Tool for Two Very Different Culprits\n\nSix years after this episode, Pearson formalizes the chi-square criterion, which generalizes the question he had already asked about roulette: is an observed deviation too large, or here too small, to come from chance alone? The same test that could have unmasked a rigged wheel ended up unmasking journalists too lazy to observe what they claimed to report, which says as much about roulette wheels as about how hard it is, for anyone, to truly imitate chance.",
- "citation": {
-  "texte": "Roulette as played at Monte Carlo is not a scientific game of chance.",
-  "auteur": "Karl Pearson",
-  "source": "The Scientific Aspect of Monte Carlo Roulette (The Fortnightly Review, new series, vol. 55, pp. 183-193, 1894; reprinted in The Chances of Death and Other Studies in Evolution, vol. 1, London, Edward Arnold, 1897)",
-  "url": "https://archive.org/details/chancesdeathand00peargoog"
- },
- "repere": {
-  "texte": "Of the 16,563 spins that he goes through himself (four weeks, 1892), Pearson measures a standard deviation of 7.2 against the 10.34 expected from chance: a regularity so improbable that, by his own calculation, it should recur only once every one hundred sixty-seven thousand years of continuous play.",
-  "source": "Pearson, The Scientific Aspect of Monte Carlo Roulette, 1894/1897",
-  "url": "https://archive.org/details/chancesdeathand00peargoog"
- },
- "carte": {
-  "punch": "Pearson judged the Monte Carlo roulette rigged. The real culprit was not the wheel.",
-  "idee": "In 1892, Karl Pearson goes through 16,563 roulette results published by a Paris newspaper and concludes that Monte Carlo is not an honest game of chance. More than a century later, another explanation emerges: the journalists in charge of recording the numbers are said to have simply made them up.",
-  "source_courte": "Pearson, 1894/1897 · Kucharski, 2016"
- },
- "quiz": {
-  "question": "Why does the anomaly Pearson measures on the Monte Carlo roulette in 1892 not prove, in hindsight, that the wheel was biased?",
-  "choix": [
-   "Because the standard deviation he calculates turns out, on review, to be within the normal limits of chance",
-   "Because the casino is said to have set the wheel differently from table to table, which Pearson would not have detected",
-   "Because Le Monaco published the results of only one table out of several, which would bias his average",
-   "Because the editors in charge of recording the numbers are said, according to later research, to have made them up rather than observed them"
+  "id": "sta-chi-carre-pearson-roulette-monte-carlo",
+  "slug": "chi-carre-pearson-roulette-monte-carlo",
+  "langue": "en",
+  "empreinte_fr": "3a798b03018775af",
+  "traduit_le": "2026-12-09",
+  "moteur": "claude-code",
+  "relu": false,
+  "drapeaux": [
+    {
+      "chemin": "citation",
+      "type": "citation-originale-anglaise",
+      "note": "Quotation was already in English in the French entry; copied unchanged. The url points to the English source (archive.org copy of The Chances of Death, 1897)."
+    }
   ],
-  "bonne_reponse": 3,
-  "explication": "Pearson himself checks the mechanical precision of the wheel: the flaw is not there. Adam Kucharski's later research (2016) shows that the anomaly probably came from the editors of Le Monaco, who are said to have fabricated runs of numbers too regular to be a real random draw, rather than from the wheel itself.",
-  "statut": "valide"
- },
- "quiz_supplementaire": [
-  {
-   "question": "How many roulette spins does Pearson go through himself, and over what period?",
-   "choix": [
-    "165,630 spins, over the whole of 1892",
-    "1,656 spins, over a single week of play",
-    "16,563 spins, divided into 148 groups over four weeks",
-    "16,563 spins, but spread over ten years of records"
-   ],
-   "bonne_reponse": 2,
-   "explication": "The text specifies that Pearson goes through 16,563 spins, which he divides into 148 groups, one per number per week, over four weeks."
+  "titre": "The Monte Carlo Roulette Wheel Was Too Regular to Be Honest",
+  "accroche": "In 1892, Karl Pearson goes through sixteen thousand roulette spins published by a Paris newspaper, and finds chance abnormally well behaved.",
+  "contenu_vulgarise": "In 1892, the Paris weekly *Le Monaco* publishes, table by table, the numbers that came up at the roulette tables of the Monte Carlo casinos. Karl Pearson, professor of applied mathematics at University College London, obtains four weeks of these records and asks himself a simple question: do these numbers really obey the laws of chance, as the casino claims?\n\n## A Chance Too Regular to Be Honest\n\nPearson goes through 16,563 spins, which he divides into 148 groups, one per number per week, to measure, group by group, how far the results depart from what a truly random draw would produce. The standard deviation he observes, 7.2, is markedly smaller than the 10.34 expected in theory: the numbers come up too regularly, with too few runs and too few long absences, to be the product of real chance. He calculates that the odds of such a narrowing are about two million to one, and that a month this atypical should, on average, recur only once every one hundred sixty-seven thousand years of continuous play. He admits that he may have landed on an exceptionally improbable month, and a second record, compiled by a Mr. de Whalley over four other weeks, shows nothing comparable in the distribution of the numbers. Pearson does not withdraw his conclusion, however: he turns to the runs of red and black, where three fortnights (his own, that of his pupil Giblin, and Whalley's) all depart from theory. He judges, in the *Fortnightly Review* of 1894, that roulette as played at Monte Carlo is not a scientific game of chance, and urges the French Academy of Sciences to check his calculations, then the French government to close the gaming rooms if the Academy confirms them.\n\n## Neither the Wheel nor Chance, but the Newspaper Itself\n\nPearson suspects the wheel, while acknowledging that it is supposed to be built and adjusted with extreme precision. More than a century later, the mathematician Adam Kucharski reopens the case and shifts the suspicion: it was not the wheel, but *Le Monaco*. The editors in charge of recording each number at the table, rather than observing them one by one, are said to have preferred to invent most of them. Kucharski explains it this way: someone who makes up a sequence of numbers at random almost always produces a version that is too regular, because he instinctively avoids the long repeated runs that a real draw tolerates without difficulty. This is precisely the anomaly Pearson had measured without knowing its cause: a chance too well behaved to be true.\n\n## One Tool for Two Very Different Culprits\n\nEight years after the episode, in 1900, Pearson formalizes the chi-square criterion, which generalizes the question he had already asked about roulette: is an observed deviation too large, or here too small, to come from chance alone? The same kind of test, designed to spot a faulty wheel, ended up betraying journalists too lazy to observe what they claimed to report, which says as much about roulette wheels as about how hard it is, for anyone, to truly imitate chance.",
+  "citation": {
+    "texte": "Roulette as played at Monte Carlo is not a scientific game of chance.",
+    "auteur": "Karl Pearson",
+    "source": "The Scientific Aspect of Monte Carlo Roulette (The Fortnightly Review, February 1894; reprinted in The Chances of Death and Other Studies in Evolution, vol. 1, London, Edward Arnold, 1897)",
+    "url": "https://archive.org/details/chancesdeathand00peargoog"
   },
-  {
-   "question": "How does Pearson check that he has not been unlucky enough to land on an out-of-the-ordinary sample?",
-   "choix": [
-    "He redoes the calculation himself a second time on the same data",
-    "He asks the casino for an official record of the same weeks",
-    "He waits four more weeks and republishes the same Le Monaco record",
-    "He compares his calculation with an independent record by a Mr. de Whalley, in which nothing comparable appears"
-   ],
-   "bonne_reponse": 3,
-   "explication": "The text says that Pearson compares his calculation with a second, independent record, kept by a Mr. de Whalley, in which nothing comparable appears."
+  "repere": {
+    "texte": "Of the 16,563 spins that he goes through himself (four weeks, 1892), Pearson measures a standard deviation of 7.2 against the 10.34 expected from chance: a regularity so improbable that, by his own calculation, it should recur only once every one hundred sixty-seven thousand years of continuous play.",
+    "source": "Pearson, The Scientific Aspect of Monte Carlo Roulette, 1894/1897",
+    "url": "https://archive.org/details/chancesdeathand00peargoog"
   },
-  {
-   "question": "What does Pearson do six years after this roulette episode, according to the text?",
-   "choix": [
-    "He republishes his 1894 article unchanged in a French journal",
-    "He formalizes the chi-square criterion, which generalizes his question about a deviation that is too large or too small",
-    "He permanently abandons the study of games of chance",
-    "He joins the scientific team of the Monte Carlo casino"
-   ],
-   "bonne_reponse": 1,
-   "explication": "The text says that Pearson, six years later, formalizes the chi-square criterion, which generalizes the question asked about roulette."
-  }
- ]
+  "carte": {
+    "punch": "Pearson suspected the Monte Carlo wheel. The real culprit was not the wheel.",
+    "idee": "In 1892, Karl Pearson goes through 16,563 roulette results published by a Paris newspaper and concludes that Monte Carlo is not a scientific game of chance. A century later, another explanation emerges: the journalists in charge of recording the numbers are said to have made them up.",
+    "source_courte": "Pearson, 1894/1897 · Kucharski, 2016"
+  },
+  "quiz": {
+    "question": "Why does the anomaly Pearson measures on the Monte Carlo roulette in 1892 not prove, in hindsight, that the wheel was biased?",
+    "choix": [
+      "Because the standard deviation he calculates turns out, on review, to be within the normal limits of chance",
+      "Because the casino is said to have set the wheel differently from table to table, which Pearson would not have detected",
+      "Because Le Monaco published the results of only one table out of several, which would bias his average",
+      "Because the editors in charge of recording the numbers are said, according to later research, to have made them up rather than observed them"
+    ],
+    "bonne_reponse": 3,
+    "explication": "Pearson himself acknowledges the wheel's supposed mechanical precision, yet suspects it of deviance. Adam Kucharski's research (2016) suggests the anomaly more likely came from the editors of Le Monaco, who are said to have fabricated runs of numbers too regular to be a genuine random draw, rather than from the wheel itself.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": [
+    {
+      "question": "How many roulette spins does Pearson go through himself, and over what period?",
+      "choix": [
+        "165,630 spins, over the whole of 1892",
+        "1,656 spins, over a single week of play",
+        "16,563 spins, divided into 148 groups over four weeks",
+        "16,563 spins, but spread over ten years of records"
+      ],
+      "bonne_reponse": 2,
+      "explication": "The text specifies that Pearson goes through 16,563 spins, which he divides into 148 groups, one per number per week, over four weeks."
+    },
+    {
+      "question": "What does M. de Whalley's independent record show about the distribution of the numbers, according to Pearson?",
+      "choix": [
+        "Exactly the same excessive regularity as in Pearson's record",
+        "A strong excess of red numbers, which ruins Pearson's conclusion",
+        "Nothing comparable to the improbability of Pearson's record, without Pearson withdrawing his conclusion",
+        "A wheel clearly rigged by the bank, according to Whalley"
+      ],
+      "bonne_reponse": 2,
+      "explication": "Pearson writes that Whalley's analysis shows nothing of the same improbability for the numbers, but he maintains his conclusion on the strength of the colour runs."
+    },
+    {
+      "question": "When does Pearson formalize the chi-square criterion, relative to his roulette study?",
+      "choix": [
+        "He publishes it the same year, in 1892",
+        "Eight years after the record, in 1900",
+        "He never formalized it",
+        "He publishes it before studying roulette"
+      ],
+      "bonne_reponse": 1,
+      "explication": "The text says Pearson formalizes the criterion eight years after the episode, in 1900, and the 1900 source confirms it."
+    }
+  ]
 }

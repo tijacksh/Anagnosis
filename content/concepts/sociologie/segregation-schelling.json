@@ -63,7 +63,7 @@
     ],
     "bonne_reponse": 1,
     "explication": "Le modèle ne prouve ni discrimination organisée ni imposition d'une minorité, et il montre au contraire que la tolérance d'une part importante de voisins différents ne suffit pas à empêcher la ségrégation : une préférence pour la moitié de voisins semblables, qui tolère pourtant encore un voisinage à moitié différent, suffit à produire, collectivement, une séparation quasi complète.",
-    "statut": "en_retouche"
+    "statut": "rejete"
   },
   "quiz_supplementaire": [
     {
@@ -100,11 +100,11 @@
       "explication": "À un tiers, le ratio reste inférieur à 1,5 pour 1 ; porté à la moitié, cette même préférence fait grimper le ratio au-delà de 4 pour 1."
     }
   ],
-  "statut": "en_retouche",
+  "statut": "rejete",
   "date_publication_prevue": null,
   "validation": {
-    "decide_par": "routine-controler",
-    "decide_le": "2026-12-09T12:16:11.027Z",
+    "decide_par": "routine-reparation",
+    "decide_le": "2026-12-09T17:01:14.806Z",
     "historique": [
       {
         "action": "retoucher",
@@ -137,6 +137,14 @@
         "par": "routine-controler",
         "le": "2026-12-09T12:16:11.027Z",
         "note": "Signalé par le contrôle du 2026-12-09 : voir les notes de contrôle."
+      },
+      {
+        "action": "rejeter",
+        "de": "en_retouche",
+        "vers": "rejete",
+        "par": "routine-reparation",
+        "le": "2026-12-09T17:01:14.806Z",
+        "note": "Déjà réparée deux fois, revenue en retouche : règle de rejet appliquée sans troisième tentative. Motif du contrôle du 2026-12-09 : le tracé des zones jugées peu solvables par les banques (redlining) n'est soutenu ni par Schelling ni par Hegselmann, et aucune source (Rothstein, HOLC) n'est ajoutée."
       }
     ]
   },

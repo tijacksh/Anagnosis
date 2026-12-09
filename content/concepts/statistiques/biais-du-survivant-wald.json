@@ -18,7 +18,7 @@
   "repere": null,
   "carte": {
     "punch": "Blinder là où les avions revenus montrent des impacts ? Un statisticien a démontré l'inverse.",
-    "idee": "En 1943, l'armée américaine veut blinder les avions là où les impacts abondent sur les appareils revenus. Le mathématicien Abraham Wald objecte : les avions absents des statistiques sont justement ceux touchés ailleurs, là où l'impact ne pardonne pas.",
+    "idee": "Pendant la guerre, l'armée américaine veut blinder les avions là où les impacts abondent sur les appareils revenus. Le mathématicien Abraham Wald objecte, dans ses mémorandums de 1943 : les avions absents des statistiques sont justement ceux touchés ailleurs, là où l'impact ne pardonne pas.",
     "source_courte": "Mangel & Samaniego, JASA, 1984"
   },
   "sources": [
@@ -121,8 +121,8 @@
   "statut": "en_retouche",
   "date_publication_prevue": null,
   "validation": {
-    "decide_par": "routine-controler",
-    "decide_le": "2026-12-09T12:16:11.029Z",
+    "decide_par": "routine-reparation",
+    "decide_le": "2026-12-09T17:01:09.498Z",
     "historique": [
       {
         "action": "valider",
@@ -139,6 +139,14 @@
         "par": "routine-controler",
         "le": "2026-12-09T12:16:11.029Z",
         "note": "Signalé par le contrôle du 2026-12-09 : voir les notes de contrôle."
+      },
+      {
+        "action": "retoucher",
+        "de": "en_retouche",
+        "vers": "en_retouche",
+        "par": "routine-reparation",
+        "le": "2026-12-09T17:01:09.498Z",
+        "note": "Carte corrigée (1943 = date des mémorandums, plus une décision de l'armée). Doute non levé : la page Casselman (ams.org/fc-2016-06) renvoie 403 à toute lecture automatisée (WebFetch, navigateur intégré, curl : mur anti-bot), donc la citation de Wallis (JASA 75, 1980, p. 323), les deux mentions brèves chez Wallis et le DC-3 ne peuvent être revérifiés en texte intégral. Pour le lever : lire cette page, ou le texte de Wallis, depuis un accès qui l'autorise."
       }
     ]
   },
