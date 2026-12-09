@@ -81,7 +81,7 @@
     ],
     "bonne_reponse": 0,
     "explication": "Les données ne portent que sur les avions revenus au sol. Un impact sur une zone vitale a plus de chances de faire tomber l'avion avant son retour, ce qui explique pourquoi ces zones apparaissent peu endommagées dans les statistiques des survivants, alors qu'elles sont en réalité les plus vulnérables. C'est le mécanisme même du biais du survivant : ce qui manque dans les données en dit parfois plus que ce qu'elles montrent.",
-    "statut": "en_retouche"
+    "statut": "rejete"
   },
   "quiz_supplementaire": [
     {
@@ -118,11 +118,11 @@
       "explication": "Casselman ne trouve que deux mentions brèves de ce travail chez W. Allen Wallis, ancien directeur du groupe, qui ne cite même pas le nom de Wald, et les mémorandums eux-mêmes. Tout le reste relève selon lui de la reconstruction plausible."
     }
   ],
-  "statut": "en_retouche",
+  "statut": "rejete",
   "date_publication_prevue": null,
   "validation": {
     "decide_par": "routine-reparation",
-    "decide_le": "2026-12-09T17:01:09.498Z",
+    "decide_le": "2026-12-09T19:09:02.873Z",
     "historique": [
       {
         "action": "valider",
@@ -147,6 +147,14 @@
         "par": "routine-reparation",
         "le": "2026-12-09T17:01:09.498Z",
         "note": "Carte corrigée (1943 = date des mémorandums, plus une décision de l'armée). Doute non levé : la page Casselman (ams.org/fc-2016-06) renvoie 403 à toute lecture automatisée (WebFetch, navigateur intégré, curl : mur anti-bot), donc la citation de Wallis (JASA 75, 1980, p. 323), les deux mentions brèves chez Wallis et le DC-3 ne peuvent être revérifiés en texte intégral. Pour le lever : lire cette page, ou le texte de Wallis, depuis un accès qui l'autorise."
+      },
+      {
+        "action": "rejeter",
+        "de": "en_retouche",
+        "vers": "rejete",
+        "par": "routine-reparation",
+        "le": "2026-12-09T19:09:02.873Z",
+        "note": "Revient pour la troisième réparation (deux tentatives déjà : validation du 03/08, puis retouche du 09/12 laissant un doute sur Casselman) ; même si le contrôle du 09/12 dit avoir levé ce doute via une copie Wayback, la règle du dépôt interdit une troisième réparation. Rejetée sans nouvelle vérification de fond, conformément à la consigne « ne pas réparer une fois de plus »."
       }
     ]
   },
