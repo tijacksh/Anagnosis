@@ -431,6 +431,10 @@ peut rouvrir directement le texte du décret.)*
 | Statistiques | La main chaude au basket : « mythe » selon Gilovich, Vallone & Tversky (1985), effet réel retrouvé par la correction de biais de Miller & Sanjurjo (2018) | fait | routine-production | 2026-11-12 |
 | Statistiques | Von Bortkiewicz, « Das Gesetz der kleinen Zahlen » (1898) : les morts par coup de sabot de cheval dans 14 corps de l'armée prussienne suivent la loi de Poisson | fait | routine-production | 2026-11-12 |
 | Statistiques | Pearson (1894) dépouille 16 563 coups de roulette de Monte-Carlo et les juge trop réguliers pour être honnêtes ; Kucharski (2016) soupçonne les journalistes du Monaco, pas la roue | fait | routine-production | 2026-11-12 |
+| Statistiques | La loi de Benford (Newcomb 1881, Benford 1938, démonstration de Hill 1995) : le premier chiffre des nombres réels n'est pas uniforme | fait | routine-production | 2026-12-09 |
+| Statistiques | Le problème des chars allemands (Ruggles & Brodie, 1947) : un échantillon de numéros de série bat le renseignement classique | fait | routine-production | 2026-12-09 |
+| Statistiques | Le phénomène Will Rogers (Feinstein, Sosin & Wells, NEJM 1985) : la migration de stade en cancérologie améliore les statistiques sans soigner personne | fait | routine-production | 2026-12-09 |
+| Statistiques | *A Million Random Digits with 100,000 Normal Deviates* (RAND, 1955) : la roulette électronique biaisée, corrigée modulo 10 | fait | routine-production | 2026-12-09 |
 | Biologie | Le caméléon change de couleur pour se montrer : cristaux de guanine accordables (Teyssier 2015) et signal social (Stuart-Fox 2008) | fait | routine-production-arnaud | 2026-10-18 |
 | Biologie | Mimivirus : la « bactérie » de Bradford (1992) identifiée comme virus géant en 2003 | fait | routine-production-arnaud | 2026-10-18 |
 | Biologie | Requin du Groenland : dater un vertébré sans anneaux par le radiocarbone du cristallin (Nielsen 2016) | fait | routine-production-arnaud | 2026-10-18 |

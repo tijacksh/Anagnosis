@@ -1,0 +1,112 @@
+{
+  "id": "sta-probleme-chars-allemands-numeros-serie",
+  "slug": "probleme-chars-allemands-numeros-serie",
+  "titre": "Un numéro de série sur une boîte de vitesses a mieux renseigné que l'espionnage",
+  "accroche": "En pleine guerre, un numéro de série gravé sur une pièce de char a donné aux Alliés une meilleure estimation que leurs espions.",
+  "discipline": "statistiques",
+  "theme": null,
+  "theme_ordre": null,
+  "niveau": "intermediaire",
+  "duree_lecture_min": 3,
+  "contenu_vulgarise": "Une boîte de vitesses de char récupérée sur le champ de bataille porte un numéro de série, gravé par l'usine pour la seule gestion de l'atelier. Ce chiffre sans intérêt apparent va devenir, pendant la Seconde Guerre mondiale, l'un des outils de renseignement les plus fiables des Alliés pour estimer la production allemande de chars.\n\n## Un numéro qui compte\n\nLes usines allemandes numérotaient en série plusieurs pièces détachées de leurs chars : boîtes de vitesses, roues, moteurs de tourelle. Chaque pièce détruite, capturée ou abandonnée porte donc un numéro qui dit combien de pièces du même type avaient déjà été fabriquées avant elle. Après la guerre, les statisticiens Richard Ruggles et Henry Brodie documentent la méthode par laquelle un petit échantillon de ces numéros a permis d'estimer le total produit, à condition de raisonner correctement sur l'échantillon.\n\nPrendre simplement le numéro le plus élevé observé comme estimation du total sous-estime systématiquement la production : il est peu probable d'avoir justement récupéré la toute dernière pièce fabriquée. La correction retenue ajoute l'écart moyen séparant deux numéros consécutifs de l'échantillon. Si k pièces ont été observées et que la plus grande porte le numéro m, cet écart moyen vaut approximativement m divisé par k. L'estimation devient alors le plus grand numéro observé, augmenté de cet écart, diminué d'une unité. Avec quelques dizaines de pièces, la marge d'erreur reste étroite.\n\n## Deux chiffres, un seul proche du vrai\n\nPour juin 1940, la méthode statistique donne 169 chars produits ; le renseignement classique, fondé sur l'espionnage, les interrogatoires de prisonniers et la reconnaissance aérienne, en annonce 1 000. Les archives allemandes, ouvertes après la guerre, montrent que la production réelle était de 122. Pour juin 1941 : 244 contre 1 550, pour un chiffre réel de 271. Pour août 1942 : 327 contre 1 550, pour un chiffre réel de 342. Dans les trois cas, l'estimation statistique reste du bon ordre de grandeur ; l'estimation du renseignement la dépasse d'un facteur de quatre à huit.\n\n## Pourquoi l'espionnage se trompait autant\n\nLe renseignement classique agrège des témoignages disparates : un même convoi aperçu deux fois compte pour deux convois, une rumeur de production massive se propage sans jamais se corriger elle-même, et personne n'a intérêt, en temps de guerre, à transmettre une estimation revue à la baisse. Le numéro de série, lui, ne raconte rien : il existe sur une pièce de métal, indépendamment de qui le regarde, et son seul défaut est d'être mesuré sur un échantillon restreint, un défaut qu'une formule sait précisément quantifier.\n\nLe déplacement que l'épisode impose n'est pas qu'il faudrait préférer les chiffres aux humains en général. C'est que la quantité d'informations ne vaut rien sans un modèle qui la corrige de ses propres biais, et qu'un seul numéro correctement interprété peut dire plus qu'une masse de témoignages qui s'additionnent sans jamais se vérifier entre eux.",
+  "citation": null,
+  "repere": {
+    "texte": "Pour juin 1940, l'estimation statistique donne 169 chars produits, l'estimation du renseignement classique 1 000, et les archives allemandes d'après-guerre 122.",
+    "source": "Ruggles & Brodie, « An Empirical Approach to Economic Intelligence in World War II », Journal of the American Statistical Association, 1947",
+    "url": "https://doi.org/10.1080/01621459.1947.10501915"
+  },
+  "carte": {
+    "punch": "Un numéro de série sur une boîte de vitesses a mieux renseigné que l'espionnage.",
+    "idee": "Pendant la Seconde Guerre mondiale, un petit échantillon de numéros de série relevés sur des pièces de chars allemands a donné aux Alliés une estimation de la production plus proche du réel que celle de leurs espions : 169 contre 1 000 en juin 1940, pour un chiffre réel de 122.",
+    "source_courte": "Ruggles & Brodie, JASA, 1947"
+  },
+  "sources": [
+    {
+      "type": "revue",
+      "auteur": "Ruggles, Richard & Brodie, Henry",
+      "titre": "An Empirical Approach to Economic Intelligence in World War II",
+      "publication": "Journal of the American Statistical Association, vol. 42, n°237",
+      "annee": 1947,
+      "url": "https://doi.org/10.1080/01621459.1947.10501915",
+      "note": "Article académique à l'origine de l'estimateur et de la table de comparaison statistique / renseignement / archives allemandes. Référence (titre, volume, DOI 10.1080/01621459.1947.10501915, notice JSTOR 2280189) confirmée via l'article Wikipédia « German tank problem », qui la cite intégralement."
+    },
+    {
+      "type": "web",
+      "auteur": "Bischoff, Manon",
+      "titre": "How Math Helped the Allies Win World War II",
+      "publication": "Scientific American",
+      "annee": 2026,
+      "url": "https://www.scientificamerican.com/article/how-math-helped-the-allies-win-world-war-ii/",
+      "note": "Reprend indépendamment la même table de comparaison (juin 1940 : 169/1 000/122 ; juin 1941 : 244/1 550/271 ; août 1942 : 327/1 550/342) et détaille, sur un exemple chiffré, pourquoi l'estimateur retenu (plus grand numéro + écart moyen) a une variance plus faible que d'autres estimateurs simples."
+    }
+  ],
+  "pour_aller_plus_loin": [
+    {
+      "titre": "German tank problem — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/German_tank_problem",
+      "note": "Formule de l'estimateur, dérivation et renvoi complet à Ruggles & Brodie (1947)."
+    }
+  ],
+  "illustration": {
+    "operation": "rapport",
+    "encre": "#AC936E",
+    "intention": "Une estimation resserrée obtenue à partir d'un petit nombre de pièces, contre une estimation beaucoup plus large et fausse.",
+    "prompt": "Composition sur grille 8×8 modules, opération « rapport ». Une rangée de petits carrés pleins alignés en diagonale, de taille légèrement croissante, représentant un échantillon de numéros repérés. Au-dessus, décalée, une forme bien plus grande, débordant du cadre en haut à droite, représentant une estimation surdimensionnée. Aplats pleins uniquement, aucun dégradé, aucune ombre. Deux encres : #AC936E (statistiques) et noir.",
+    "alt": "Une rangée de petits carrés croissants en diagonale, dominée par une forme bien plus grande qui déborde du cadre",
+    "url": null,
+    "statut": "a_generer"
+  },
+  "quiz": {
+    "question": "Pourquoi l'estimation statistique à partir des numéros de série est-elle plus proche de la vérité que l'estimation du renseignement classique ?",
+    "choix": [
+      "Parce que les espions alliés avaient un accès direct aux usines de production allemandes",
+      "Parce qu'une formule corrige le biais d'un petit échantillon, alors que les témoignages s'additionnent sans se corriger",
+      "Parce que chaque numéro de série indiquait directement le total exact de chars produits",
+      "Parce que les prisonniers interrogés donnaient systématiquement des chiffres sous-estimés"
+    ],
+    "bonne_reponse": 1,
+    "explication": "Les témoignages du renseignement s'additionnent et se répètent sans se corriger entre eux, tandis que la formule statistique tient compte explicitement de la taille de l'échantillon et du biais qu'elle introduit.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": [
+    {
+      "question": "Quel était approximativement l'écart, pour juin 1940, entre l'estimation statistique et l'estimation du renseignement classique ?",
+      "choix": [
+        "Un facteur d'environ 6",
+        "Un facteur d'environ 2",
+        "Un facteur d'environ 15",
+        "Aucun écart notable"
+      ],
+      "bonne_reponse": 0,
+      "explication": "L'estimation statistique donnait 169 chars pour juin 1940, le renseignement classique 1 000 : un facteur proche de 6, pour un chiffre réel de 122 selon les archives allemandes."
+    },
+    {
+      "question": "Sur quelles pièces des chars les numéros de série exploités par les statisticiens étaient-ils le plus souvent relevés ?",
+      "choix": [
+        "Les canons principaux uniquement",
+        "Les boîtes de vitesses, les roues et les tourelles",
+        "Les plaques d'immatriculation extérieures",
+        "Les munitions stockées à bord"
+      ],
+      "bonne_reponse": 1,
+      "explication": "Plusieurs composants numérotés en série, boîtes de vitesses, roues, moteurs de tourelle, fournissaient des numéros exploitables, à la différence des numéros de châssis, répartis en blocs disjoints."
+    },
+    {
+      "question": "Qui a documenté cette méthode dans un article académique de référence, après la guerre ?",
+      "choix": [
+        "Alan Turing et Gordon Welchman, en 1943",
+        "Ronald Fisher, en 1938",
+        "Richard Ruggles et Henry Brodie, en 1947",
+        "Abraham Wald, en 1944"
+      ],
+      "bonne_reponse": 2,
+      "explication": "Richard Ruggles et Henry Brodie ont publié « An Empirical Approach to Economic Intelligence in World War II » en 1947 dans le Journal of the American Statistical Association."
+    }
+  ],
+  "statut": "brouillon",
+  "date_publication_prevue": null,
+  "validation": { "decide_par": null, "decide_le": null, "historique": [] },
+  "controle": null,
+  "controle_juridique": null,
+  "meta": { "genere_le": "2026-12-09", "genere_par": "claude-code", "version": 1 }
+}

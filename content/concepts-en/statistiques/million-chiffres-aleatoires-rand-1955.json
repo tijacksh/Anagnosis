@@ -1,0 +1,78 @@
+{
+  "id": "sta-million-chiffres-aleatoires-rand-1955",
+  "slug": "million-chiffres-aleatoires-rand-1955",
+  "langue": "en",
+  "empreinte_fr": "416edd8f75c85959",
+  "traduit_le": "2026-12-09",
+  "moteur": "claude-code",
+  "relu": false,
+  "drapeaux": [],
+  "titre": "An Electronic Roulette Wheel Manufactures Randomness, and It Has to Be Corrected",
+  "accroche": "In 1947, RAND builds a machine whose only task is to produce randomness. It turns out to be biased.",
+  "contenu_vulgarise": "Santa Monica, 1947. Researchers at the RAND Corporation run into a concrete problem: their operations-research calculations, carried out through repeated random draws (what will soon be called Monte Carlo methods), require random digits by the hundreds of thousands. No existing table provides enough, and a human tasked with inventing them by hand almost always introduces regularities invisible to himself. RAND therefore decides to build a machine whose only task is to produce randomness.\n\n## An Electronic Roulette Wheel\n\nThe device, which the institute itself calls its “electronic roulette wheel,” relies on a source of electrical pulses emitted at a random frequency, averaging one hundred thousand per second. A regular pulse, timed once per second, samples one of them on the fly: in principle, it is a thirty-two-position wheel that spins about three thousand times before each draw. The engineers have to rework and refine the circuits several times before obtaining a stable device. In May and June 1947, the machine prints a million digits onto twenty thousand punched cards, fifty digits per card.\n\n## A Machine Built for Randomness, Poorly Tuned\n\nIt remained to check that this manufactured randomness kept its promises. RAND's statisticians split the output into blocks of one hundred twenty-five thousand digits and run the same tests they would apply to any suspect data. One of these blocks, produced after a month of continuous operation without adjustment, shows an imbalance between even and odd digits with only one chance in a hundred of being due to chance. RAND's own explanation is plain: the machine, it writes, had apparently been running down.\n\nRather than rebuild the device, the team corrects the table after the fact. Each digit on a card is added, modulo ten, to the corresponding digit on the preceding card: a “rerandomization” that scrambles the drift without touching the machine's underlying principle. It is this corrected table, not the raw one, that becomes the 1955 book published by the Free Press under the title *A Million Random Digits with 100,000 Normal Deviates*.\n\n## Randomness Is Not to Be Assumed\n\nWhat this episode shows has nothing to do with the machine itself, which eventually produced a table judged satisfactory. It has to do with the fact that it still had to be put through the same statistical tests as any ordinary piece of data, rather than being trusted simply because it had been built for the job. A device built for the sole purpose of manufacturing randomness does not automatically produce randomness that withstands scrutiny: it has to be checked afterward, like any other numerical claim, and sometimes the output has to be repaired rather than the machine.",
+  "citation": null,
+  "repere": {
+    "texte": "Produced in May and June 1947 by RAND's “electronic roulette wheel” on twenty thousand punched cards, the table of a million digits had to be corrected afterward: one block of one hundred twenty-five thousand digits showed an even/odd imbalance with only one chance in a hundred of being due to chance.",
+    "source": "RAND Corporation, A Million Random Digits with 100,000 Normal Deviates (1955)",
+    "url": "https://archive.org/details/bwb_P8-AIH-432"
+  },
+  "carte": {
+    "punch": "The machine RAND built to produce randomness, in 1947, turned out to be biased.",
+    "idee": "In 1947, RAND builds an electronic roulette wheel to manufacture a million random digits for its calculations. Statistical tests find a bias: the digits have to be corrected afterward, by adding them in pairs, modulo ten.",
+    "source_courte": "RAND Corporation, 1955"
+  },
+  "pour_aller_plus_loin": [
+    {
+      "titre": "RAND Corporation (1955) — A Million Random Digits with 100,000 Normal Deviates, full text",
+      "url": "https://archive.org/details/bwb_P8-AIH-432",
+      "note": "The complete introduction, detailing the construction of the electronic roulette wheel and the statistical correction of the table."
+    }
+  ],
+  "quiz": {
+    "question": "Why did the digits produced by RAND's electronic roulette wheel have to be corrected afterward?",
+    "choix": [
+      "Because the machine produced multi-digit numbers instead of one digit at a time",
+      "Because the punched cards used for printing contained human typing errors",
+      "Because the total number of digits produced fell short of the million announced in the book's title",
+      "Because statistical tests revealed an even/odd imbalance, a sign that the machine was drifting out of tune over time"
+    ],
+    "bonne_reponse": 3,
+    "explication": "Blocks of digits tested statistically showed a significant even/odd imbalance, which RAND attributes to the machine's gradual drift. The digits were not reprinted: they were corrected afterward by adding them modulo ten.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": [
+    {
+      "question": "What did RAND's “electronic roulette wheel” actually produce?",
+      "choix": [
+        "A sequence of prime numbers, generated by a deterministic algorithm and then checked",
+        "One digit per second, drawn from a source emitting about one hundred thousand random pulses each second",
+        "One digit per minute, copied by hand from an existing table of prime numbers",
+        "A sequence of random letters, later converted into digits by a human operator"
+      ],
+      "bonne_reponse": 1,
+      "explication": "The machine sampled, once per second, a pulse from a source emitting on average one hundred thousand pulses per second: this repeated draw supplied, in principle, each digit."
+    },
+    {
+      "question": "How did RAND correct the bias found in the table of a million digits?",
+      "choix": [
+        "By discarding the entire table and starting production over from scratch",
+        "By having statisticians manually remove digits judged suspect",
+        "By adding, digit by digit and modulo ten, each punched card to the preceding card",
+        "By rounding each even digit to the nearest odd digit"
+      ],
+      "bonne_reponse": 2,
+      "explication": "The correction, called “rerandomization,” added each digit of a card modulo ten to the corresponding digit of the preceding card, without rebuilding the machine or discarding the table."
+    },
+    {
+      "question": "Why did RAND need such a large quantity of random digits in 1947?",
+      "choix": [
+        "To feed calculations based on repeated random draws, soon called Monte Carlo methods",
+        "To encrypt classified military communications",
+        "To generate unique serial numbers for its internal publications",
+        "To replace the logarithm tables its engineers had used until then"
+      ],
+      "bonne_reponse": 0,
+      "explication": "The demand came from the repeated-random-draw calculations that operations research was beginning to use, soon to be called Monte Carlo methods."
+    }
+  ]
+}

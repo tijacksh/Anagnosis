@@ -1,0 +1,78 @@
+{
+  "id": "sta-phenomene-will-rogers-migration-stade",
+  "slug": "phenomene-will-rogers-migration-stade",
+  "langue": "en",
+  "empreinte_fr": "2209f736c1265745",
+  "traduit_le": "2026-12-09",
+  "moteur": "claude-code",
+  "relu": false,
+  "drapeaux": [],
+  "titre": "A Survival Statistic That Improves While No Patient Gets Better",
+  "accroche": "In 1985, two cohorts of lung cancer patients show better survival at every stage, with no therapeutic progress between them.",
+  "contenu_vulgarise": "In a cancer registry, survival statistics by stage improve decade after decade. People read this as progress in treatment. Part of that progress is not progress at all.\n\n## Two Cohorts, One Difference\n\nIn 1985, Alvan Feinstein, David Sosin, and Carolyn Wells publish in the *New England Journal of Medicine* a comparison between two groups of lung cancer patients, treated at the same institutions: one between 1953 and 1964, the other in 1977. The classification used is the TNM system, which ranks the disease into stages by its extent, from a localized tumor to distant metastases.\n\nBetween the two periods, only one thing truly changed: diagnostic tools. By 1977, physicians have access to bone scans and imaging exams that reveal metastases that stayed invisible twenty years earlier. A patient who, in 1960, would have been classified in the lightest stage for lack of better detection is now spotted and reclassified into the advanced stage that actually matches their condition.\n\nThis migration moves patients around; it does not cure them. But it shifts two averages at once. The lightest stage loses its most severe cases, hidden before 1977: its average survival rises. The advanced stage gains cases caught earlier in their course than the ones it already held: its average survival rises too. In the study, six-month survival rises this way in each of the three main TNM stages between the two cohorts, even though no patient received a more effective treatment than twenty years before.\n\n## Proof Through a Classification That Does Not Move\n\nFeinstein needs a classification unaffected by advances in imaging, to isolate the effect. He reclassifies both cohorts using stages based solely on clinical symptoms, which technology does not change. Under this second classification, the two cohorts show comparable survival. The gap seen under the TNM classification came entirely from patients being moved between stages, not from any therapeutic progress.\n\nFeinstein names the effect after a line attributed to humorist Will Rogers: when farmers left Oklahoma for California during the Great Depression, they supposedly raised the average intelligence of both states at once, simply by switching columns. No one's level changed; the columns did.\n\nThe same mechanism threatens any statistic computed by category, whenever a finer tool redraws the boundaries between categories: a school ranking, a credit score, a severity index. Before reading progress into a per-group average, one must first ask whether the groups themselves stayed the same.",
+  "citation": null,
+  "repere": {
+    "texte": "Between the cohort treated in 1977 and the one treated between 1953 and 1964, six-month survival rises in each of the three main TNM stages. Reclassified using stages based solely on symptoms, unaffected by advances in imaging, the two cohorts show comparable survival.",
+    "source": "Feinstein, Sosin & Wells, The Will Rogers Phenomenon, New England Journal of Medicine, 1985",
+    "url": "https://doi.org/10.1056/NEJM198506203122504"
+  },
+  "carte": {
+    "punch": "Cancer survival improved at every stage, without a single patient getting better treatment.",
+    "idee": "In 1985, Feinstein shows that better diagnostic tools reclassify patients into more severe stages, raising average survival in every stage even though no one received better treatment: an effect named after a quip attributed to humorist Will Rogers.",
+    "source_courte": "Feinstein, Sosin & Wells, NEJM, 1985"
+  },
+  "pour_aller_plus_loin": [
+    {
+      "titre": "Feinstein, Sosin & Wells (1985) — The Will Rogers Phenomenon",
+      "url": "https://doi.org/10.1056/NEJM198506203122504",
+      "note": "The full article: the detail of the two cohorts and the symptom-based control classification."
+    }
+  ],
+  "quiz": {
+    "question": "Why does lung cancer survival improve at every TNM stage between the two cohorts Feinstein studied, with no therapeutic progress at all?",
+    "choix": [
+      "Because the treatments available in 1977 were genuinely more effective against this cancer",
+      "Because the 1977 sample was too small to properly represent each stage",
+      "Because finer diagnosis reclassifies patients into a more severe stage, raising both averages without curing anyone",
+      "Because the patients treated in 1977 were on average younger than those treated in 1953-1964"
+    ],
+    "bonne_reponse": 2,
+    "explication": "The diagnostic tools of 1977 spot metastases invisible in 1953-1964 and reclassify these patients into a more severe stage: the lighter stage loses its most severe cases, the advanced stage gains cases less advanced than its own, and both averages rise even though no treatment changed.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": [
+    {
+      "question": "How does Feinstein isolate the effect of stage migration in his study?",
+      "choix": [
+        "He simply removes patients diagnosed before the mid-1960s",
+        "He reclassifies both cohorts using stages based solely on clinical symptoms, unaffected by imaging",
+        "He recalculates survival only for operated patients, excluding other treatments",
+        "He compares the two cohorts stage by stage without changing any classification method"
+      ],
+      "bonne_reponse": 1,
+      "explication": "By reclassifying patients using stages based on symptoms, unaffected by technical advances, Feinstein observes comparable survival between the two cohorts: the gap came from patients moving between TNM stages, not from therapeutic progress."
+    },
+    {
+      "question": "What does the lightest TNM stage lose, between the 1953-1964 cohort and the 1977 cohort, according to the study?",
+      "choix": [
+        "It loses patients to the intermediate stage, through diagnostic error",
+        "It loses its most severe cases, now detected and reclassified into a more advanced stage",
+        "It loses half its numbers, for lack of newly diagnosed patients",
+        "It loses nothing: only the advanced stage is affected by migration"
+      ],
+      "bonne_reponse": 1,
+      "explication": "The most severe cases of the lightest stage, previously undetected, are spotted by 1977 imaging and reclassified into a more advanced stage: only genuinely less severe cases remain in the lightest stage, hence a rising average survival with no therapeutic progress at all."
+    },
+    {
+      "question": "Where does Feinstein draw the name he gives this phenomenon from?",
+      "choix": [
+        "From a quip attributed to humorist Will Rogers about Oklahomans who moved to California",
+        "From the name of the first patient reclassified in his study",
+        "From a U.S. senator who had denounced this statistical bias in 1950",
+        "From an acronym naming the symptom-based classification method"
+      ],
+      "bonne_reponse": 0,
+      "explication": "Feinstein names the effect after a line attributed to humorist Will Rogers, according to which farmers who left Oklahoma for California during the Great Depression raised the average intelligence of both states, simply by switching columns."
+    }
+  ]
+}

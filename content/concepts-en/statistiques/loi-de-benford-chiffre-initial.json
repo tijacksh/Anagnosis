@@ -1,0 +1,78 @@
+{
+  "id": "sta-loi-de-benford-chiffre-initial",
+  "slug": "loi-de-benford-chiffre-initial",
+  "langue": "en",
+  "empreinte_fr": "05446de681d338ba",
+  "traduit_le": "2026-12-09",
+  "moteur": "claude-code",
+  "relu": false,
+  "drapeaux": [],
+  "titre": "In Worn Logarithm Tables, the First Pages Fade Fastest",
+  "accroche": "In 1881, an astronomer notices that pages starting with 1 are dirtier than the others. Chance does not explain that.",
+  "contenu_vulgarise": "Boston, 1881. Astronomer Simon Newcomb consults the logarithm tables on his desk, the era's calculating tool before calculators existed. He notices a detail that should mean nothing: the first pages, the ones starting with the digit 1, are noticeably dirtier and more worn than the last ones, the ones starting with 8 or 9. If the numbers people looked up were distributed at random, every page would wear out the same way.\n\nNewcomb publishes a two-page note in the *American Journal of Mathematics*: among the numbers found in nature, the first significant digit is not evenly spread between 1 and 9. He proposes a formula, then the note fades from memory.\n\n## Found Again Fifty-Seven Years Later\n\nIn 1938, physicist Frank Benford stumbles on the same phenomenon, unaware of Newcomb's work. He gathers 20,229 numbers drawn from twenty unrelated sets: river basin areas, baseball statistics, atomic weights of the elements, street address numbers, figures published in scientific journals. In almost every case, the same curve appears: the digit 1 opens about 30% of the numbers, 2 about 18%, and so on down to 9, which opens just under 5%. The law has carried his name ever since, even though it predates his publication by fifty-seven years.\n\nThe formula, now called Benford's law, gives the probability that a number begins with digit d: P(d) equals the base-ten logarithm of (1 + 1/d). It does not describe every set of numbers: a phone directory or a list of serial numbers, bounded and assigned in an arbitrary order, do not follow it. It shows up in data sets that span several orders of magnitude and that do not depend on the unit chosen: a river measured in meters or in feet must give the same law, or else the choice of unit would change the measured physical reality. This property, called scale invariance, remained an empirical observation for more than a century: it was only in 1995 that mathematician Theodore Hill gave a rigorous statistical proof of it, showing that mixing numbers drawn from different, independent distributions makes their first digits converge toward Benford's law.\n\n## What Intuition Gets Wrong\n\nThe spontaneous idea is that “real” numbers, drawn from the world, should have no reason to favor one digit over another: 1, 2, 3, and so on up to 9 should each appear about as often as the others in the lead position. That is false for most physical, economic, or demographic quantities, and true only for numbers drawn from a fixed, arbitrary range, like a lottery number. Benford's law thus overturns a reflex of uniformity that never had any mathematical basis: what the eye takes for formless chance has, for many quantities, a precise and calculable shape, one that stayed invisible in the wear of a logarithm book for nearly a century before being proven.",
+  "citation": null,
+  "repere": {
+    "texte": "Of 20,229 numbers recorded by Frank Benford in 1938 across twenty unrelated sets, the digit 1 opens about 30.6% of the numbers, the digit 9 barely 4.7%.",
+    "source": "Frank Benford, “The Law of Anomalous Numbers,” Proceedings of the American Philosophical Society, vol. 78, no. 4, 1938, pp. 551-572",
+    "url": "https://www.jstor.org/stable/984802"
+  },
+  "carte": {
+    "punch": "The digit 1 opens 30% of real-world numbers, 9 barely 5%.",
+    "idee": "In rivers, atomic weights, or street addresses, the first digit of a number is not spread at random: 1 dominates, 9 is rare. Newcomb saw it in worn logarithm tables in 1881, then it was forgotten; Benford found it again in 1938 across 20,229 numbers.",
+    "source_courte": "Newcomb, 1881; Benford, 1938"
+  },
+  "pour_aller_plus_loin": [
+    {
+      "titre": "Hill (1995) — A Statistical Derivation of the Significant-Digit Law",
+      "url": "https://doi.org/10.1214/ss/1177009869",
+      "note": "The first rigorous statistical proof, showing that mixing independent distributions converges toward Benford's law."
+    }
+  ],
+  "quiz": {
+    "question": "Why does the digit 1 open about 30% of the numbers in many real-world data sets, far more often than the digit 9?",
+    "choix": [
+      "Because the frequency of each leading digit follows a logarithmic law tied to scale invariance, not a uniform spread between 1 and 9",
+      "Because measuring instruments round down more often, which artificially favors small digits",
+      "Because the decimal numbering system assigns more possible values to numbers starting with 1",
+      "Because most real-world data sets come from sequences that all start at 1, like serial numbers"
+    ],
+    "bonne_reponse": 0,
+    "explication": "Benford's law comes from the scale invariance of real-world quantities, proven by Hill in 1995, not from instrument rounding, the decimal system itself, or sequences that would all start at 1: Benford's rivers, atomic weights, and directories have none of that.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": [
+    {
+      "question": "What puts Simon Newcomb onto this law in 1881?",
+      "choix": [
+        "A census he is tabulating for the U.S. government",
+        "A disagreement with a colleague over lottery digit odds",
+        "The uneven wear of his logarithm tables, the first pages far more worn than the last",
+        "A series of astronomical measurements that refused to converge"
+      ],
+      "bonne_reponse": 2,
+      "explication": "Newcomb starts from a physical observation: the pages of his logarithm tables starting with 1 are noticeably more worn than those starting with 8 or 9, a sign that the numbers looked up there are not evenly spread."
+    },
+    {
+      "question": "What does Frank Benford's 1938 investigation cover?",
+      "choix": [
+        "A single very large data set, successive U.S. censuses",
+        "20,229 numbers drawn from twenty unrelated sets, from rivers to atomic weights",
+        "Winning lottery numbers over several decades",
+        "Exam grades from several American universities"
+      ],
+      "bonne_reponse": 1,
+      "explication": "Benford gathers 20,229 observations from twenty unrelated fields, and finds the same curve in nearly every case, unaware of Newcomb's note published 57 years earlier."
+    },
+    {
+      "question": "What does Theodore Hill's 1995 proof contribute?",
+      "choix": [
+        "It invalidates Benford's law for economic data",
+        "It proposes a new, larger data collection than Benford's",
+        "It shows the logarithm tables' wear was due to a printing defect",
+        "It statistically demonstrates that mixing independent distributions converges toward Benford's law"
+      ],
+      "bonne_reponse": 3,
+      "explication": "Hill gives the first rigorous statistical proof of the law in 1995, more than a century after Newcomb's observation, by relying on the mixing of independent distributions rather than on a new data collection."
+    }
+  ]
+}

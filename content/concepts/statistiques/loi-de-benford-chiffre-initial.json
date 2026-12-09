@@ -1,0 +1,120 @@
+{
+  "id": "sta-loi-de-benford-chiffre-initial",
+  "slug": "loi-de-benford-chiffre-initial",
+  "titre": "Dans les tables de logarithmes usées, les premières pages s'effacent plus vite",
+  "accroche": "En 1881, un astronome remarque que les pages commençant par 1 sont plus sales que les autres. Le hasard n'explique pas ça.",
+  "discipline": "statistiques",
+  "theme": null,
+  "theme_ordre": null,
+  "niveau": "intermediaire",
+  "duree_lecture_min": 3,
+  "contenu_vulgarise": "Boston, 1881. L'astronome Simon Newcomb consulte les tables de logarithmes de son bureau, l'outil de calcul de l'époque avant les calculatrices. Il remarque un détail qui ne devrait rien dire : les premières pages, celles qui commencent par le chiffre 1, sont nettement plus sales et plus usées que les dernières, celles qui commencent par 8 ou 9. Si les nombres qu'on cherche à calculer étaient répartis au hasard, toutes les pages s'useraient pareil.\n\nNewcomb publie une note de deux pages dans l'American Journal of Mathematics : parmi les nombres qu'on rencontre dans la nature, le premier chiffre significatif n'est pas uniformément réparti entre 1 et 9. Il propose une formule, puis la note disparaît des mémoires.\n\n## Retrouvée cinquante-sept ans plus tard\n\nEn 1938, le physicien Frank Benford retombe sur le même phénomène, sans connaître le travail de Newcomb. Il réunit 20 229 nombres pris dans vingt séries sans rapport entre elles : surfaces de bassins de rivières, statistiques du baseball, poids atomiques des éléments, numéros d'adresses dans un annuaire, chiffres publiés dans des revues scientifiques. Dans presque tous les cas, la même courbe apparaît : le chiffre 1 ouvre environ 30 % des nombres, le 2 environ 18 %, et ainsi de suite jusqu'au 9, qui n'en ouvre qu'un peu moins de 5 %. La loi porte depuis son nom, alors qu'elle est antérieure de cinquante-sept ans à sa publication.\n\nLa formule, aujourd'hui dite loi de Benford, donne la probabilité qu'un nombre commence par le chiffre d : P(d) égale le logarithme décimal de (1 + 1/d). Elle ne décrit pas tous les nombres : un annuaire téléphonique ou une liste de numéros de série, bornés et attribués dans un ordre arbitraire, n'y obéissent pas. Elle apparaît dans les jeux de données qui s'étendent sur plusieurs ordres de grandeur et qui ne dépendent pas de l'unité choisie : une rivière mesurée en mètres ou en pieds doit donner la même loi, sans quoi le choix de l'unité changerait la réalité physique mesurée. Cette propriété, dite invariance d'échelle, est restée une observation empirique pendant plus d'un siècle : ce n'est qu'en 1995 que le mathématicien Theodore Hill en donne une démonstration statistique rigoureuse, en montrant qu'un mélange de nombres pris dans des distributions différentes et indépendantes fait converger leurs premiers chiffres vers la loi de Benford.\n\n## Ce que l'intuition rate\n\nL'idée spontanée veut que des nombres « réels », pris sur le monde, n'aient aucune raison de préférer un chiffre à un autre : 1, 2, 3, et ainsi de suite jusqu'à 9 devraient apparaître à peu près aussi souvent les uns que les autres en tête d'un nombre. C'est faux pour la plupart des grandeurs physiques, économiques ou démographiques, et vrai seulement pour des nombres choisis dans un intervalle fixe et arbitraire, comme un numéro de loterie. La loi de Benford renverse ainsi un réflexe d'uniformité qui n'a jamais eu de fondement mathématique : ce que l'œil prend pour un hasard sans forme a, pour beaucoup de grandeurs, une forme précise et calculable, restée invisible dans l'usure d'un livre de logarithmes pendant près d'un siècle avant d'être démontrée.",
+  "citation": null,
+  "repere": {
+    "texte": "Sur 20 229 nombres relevés par Frank Benford en 1938 dans vingt séries sans rapport entre elles, le chiffre 1 ouvre environ 30,6 % des nombres, le chiffre 9 à peine 4,7 %.",
+    "source": "Frank Benford, « The Law of Anomalous Numbers », Proceedings of the American Philosophical Society, vol. 78, n°4, 1938, p. 551-572",
+    "url": "https://www.jstor.org/stable/984802"
+  },
+  "carte": {
+    "punch": "Le chiffre 1 ouvre 30 % des nombres réels, le 9 à peine 5 %.",
+    "idee": "Dans des rivières, des poids atomiques ou des numéros d'adresse, le premier chiffre d'un nombre n'est pas réparti au hasard : 1 domine, 9 est rare. Newcomb l'a vu sur des tables de logarithmes usées en 1881, oublié ; Benford l'a retrouvé en 1938 sur 20 229 nombres.",
+    "source_courte": "Newcomb, 1881 ; Benford, 1938"
+  },
+  "sources": [
+    {
+      "type": "revue",
+      "auteur": "Newcomb, Simon",
+      "titre": "Note on the Frequency of Use of the Different Digits in Natural Numbers",
+      "publication": "American Journal of Mathematics, vol. 4, n°1",
+      "annee": 1881,
+      "url": "https://doi.org/10.2307/2369148",
+      "note": "Note de deux pages : l'observation de l'usure inégale des tables de logarithmes et la première formule de la loi, publiée 57 ans avant Benford."
+    },
+    {
+      "type": "revue",
+      "auteur": "Benford, Frank",
+      "titre": "The Law of Anomalous Numbers",
+      "publication": "Proceedings of the American Philosophical Society, vol. 78, n°4",
+      "annee": 1938,
+      "url": "https://www.jstor.org/stable/984802",
+      "note": "20 229 observations réunies dans vingt séries de données (rivières, baseball, poids atomiques, annuaires), confirmant indépendamment la loi de Newcomb."
+    }
+  ],
+  "pour_aller_plus_loin": [
+    {
+      "titre": "Hill (1995) — A Statistical Derivation of the Significant-Digit Law",
+      "url": "https://doi.org/10.1214/ss/1177009869",
+      "note": "La première démonstration statistique rigoureuse, montrant que le mélange de distributions indépendantes converge vers la loi de Benford."
+    }
+  ],
+  "illustration": {
+    "operation": "repetition_ecart",
+    "encre": "#AC936E",
+    "intention": "Neuf colonnes pleines de hauteur décroissante, de 1 à 9, montrant un écart régulier par rapport à une hauteur uniforme attendue.",
+    "prompt": "Composition sur grille 8×8 modules, opération « répétition & écart ». Neuf colonnes verticales pleines, alignées sur la grille, de hauteur strictement décroissante de gauche à droite, la première débordant largement en haut du cadre, la dernière minuscule. Une fine ligne horizontale pointillée traverse le cadre à mi-hauteur pour suggérer la hauteur uniforme qu'on attendrait, sans la toucher. Aplats pleins uniquement, aucun dégradé, aucune inscription. Deux encres : #AC936E (statistiques) et noir.",
+    "alt": "Neuf colonnes pleines de hauteur décroissante, très inégale par rapport à une hauteur uniforme attendue",
+    "url": null,
+    "statut": "a_generer"
+  },
+  "quiz": {
+    "question": "Pourquoi le chiffre 1 ouvre-t-il environ 30 % des nombres dans de nombreux jeux de données réels, bien plus souvent que le chiffre 9 ?",
+    "choix": [
+      "Parce que la fréquence de chaque premier chiffre suit une loi logarithmique liée à l'invariance d'échelle, non une répartition uniforme entre 1 et 9",
+      "Parce que les instruments de mesure arrondissent plus souvent vers le bas, ce qui favorise artificiellement les petits chiffres",
+      "Parce que la numérotation décimale attribue davantage de valeurs possibles aux nombres commençant par 1",
+      "Parce que la plupart des jeux de données réels proviennent de suites qui commencent toutes à 1, comme des numéros de série"
+    ],
+    "bonne_reponse": 0,
+    "explication": "La loi de Benford tient à l'invariance d'échelle des grandeurs réelles, démontrée par Hill en 1995, pas à un arrondi des instruments, à la numérotation décimale elle-même, ou à des suites qui commenceraient toutes à 1 : les rivières, poids atomiques et annuaires de Benford n'ont rien de tel.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": [
+    {
+      "question": "Qu'est-ce qui met Simon Newcomb sur la piste de cette loi en 1881 ?",
+      "choix": [
+        "Un recensement démographique qu'il dépouille pour l'administration américaine",
+        "Un désaccord avec un collègue sur la probabilité des chiffres au loto",
+        "L'usure inégale des pages de ses tables de logarithmes, les premières bien plus salies que les dernières",
+        "Une série de mesures astronomiques qui refusaient de converger"
+      ],
+      "bonne_reponse": 2,
+      "explication": "Newcomb part d'une observation matérielle : les pages de ses tables de logarithmes commençant par 1 sont nettement plus usées que celles commençant par 8 ou 9, signe que les nombres qu'on y cherche ne sont pas uniformément répartis."
+    },
+    {
+      "question": "Sur quoi porte l'enquête de Frank Benford en 1938 ?",
+      "choix": [
+        "Un seul très grand jeu de données, les recensements américains successifs",
+        "20 229 nombres pris dans vingt séries sans rapport entre elles, des rivières aux poids atomiques",
+        "Les chiffres gagnants de loteries sur plusieurs décennies",
+        "Les notes d'examens de plusieurs universités américaines"
+      ],
+      "bonne_reponse": 1,
+      "explication": "Benford réunit 20 229 observations issues de vingt domaines sans rapport entre eux, et retrouve la même courbe dans presque tous les cas, sans connaître la note de Newcomb publiée 57 ans plus tôt."
+    },
+    {
+      "question": "Qu'apporte la démonstration de Theodore Hill en 1995 ?",
+      "choix": [
+        "Elle invalide la loi de Benford pour les données économiques",
+        "Elle propose une nouvelle collecte de données plus large que celle de Benford",
+        "Elle montre que l'usure des tables de logarithmes était due à un défaut d'impression",
+        "Elle démontre statistiquement que mélanger des distributions indépendantes fait converger vers la loi de Benford"
+      ],
+      "bonne_reponse": 3,
+      "explication": "Hill donne en 1995 la première démonstration statistique rigoureuse de la loi, plus d'un siècle après l'observation de Newcomb, en s'appuyant sur le mélange de distributions indépendantes plutôt que sur une nouvelle collecte de données."
+    }
+  ],
+  "statut": "brouillon",
+  "date_publication_prevue": null,
+  "meta": {
+    "genere_le": "2026-12-09",
+    "genere_par": "claude-code",
+    "version": 1
+  },
+  "controle": null,
+  "controle_juridique": null,
+  "validation": {
+    "decide_par": null,
+    "decide_le": null,
+    "historique": []
+  }
+}

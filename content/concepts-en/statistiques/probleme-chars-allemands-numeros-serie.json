@@ -1,0 +1,78 @@
+{
+  "id": "sta-probleme-chars-allemands-numeros-serie",
+  "slug": "probleme-chars-allemands-numeros-serie",
+  "langue": "en",
+  "empreinte_fr": "bf3bdfbb32e0353a",
+  "traduit_le": "2026-12-09",
+  "moteur": "claude-code",
+  "relu": false,
+  "drapeaux": [],
+  "titre": "A Serial Number on a Gearbox Outperformed Military Intelligence",
+  "accroche": "In wartime, a serial number stamped on a tank part gave the Allies a better estimate than their own spies.",
+  "contenu_vulgarise": "A tank gearbox recovered from the battlefield carries a serial number, stamped by the factory for nothing more than workshop bookkeeping. This seemingly uninteresting figure would become, during the Second World War, one of the Allies' most reliable intelligence tools for estimating German tank production.\n\n## A Number That Counts\n\nGerman factories ran serial numbers across several tank parts: gearboxes, wheels, turret engines. Every destroyed, captured, or abandoned part therefore carries a number stating how many parts of the same type had already been made before it. After the war, statisticians Richard Ruggles and Henry Brodie documented the method by which a small sample of these numbers made it possible to estimate the total produced, provided the sample was reasoned about correctly.\n\nSimply taking the highest number observed as the estimate of the total systematically underestimates production: it is unlikely that the very last part made happened to be the one recovered. The correction used adds the average gap separating two consecutive numbers in the sample. If k parts have been observed and the largest carries the number m, that average gap is approximately m divided by k. The estimate then becomes the highest number observed, increased by this gap, minus one. With only a few dozen parts, the margin of error stays narrow.\n\n## Two Figures, Only One Close to the Truth\n\nFor June 1940, the statistical method gives 169 tanks produced; conventional intelligence, based on espionage, prisoner interrogation, and aerial reconnaissance, announces 1,000. German records, opened after the war, show that actual production was 122. For June 1941: 244 against 1,550, for an actual figure of 271. For August 1942: 327 against 1,550, for an actual figure of 342. In all three cases, the statistical estimate stays within the right order of magnitude; the intelligence estimate exceeds it by a factor of four to eight.\n\n## Why Espionage Was So Wrong\n\nConventional intelligence aggregates scattered reports: the same convoy spotted twice counts as two convoys, a rumor of massive production spreads without ever correcting itself, and in wartime no one has an interest in passing along a downward revision. The serial number, by contrast, tells no story: it exists on a piece of metal, independent of who looks at it, and its only flaw is being measured on a limited sample, a flaw a formula can quantify precisely.\n\nThe shift this episode forces is not that figures should always be preferred to human sources in general. It is that a quantity of information is worthless without a model that corrects for its own biases, and that a single correctly interpreted number can say more than a mass of reports that pile up without ever checking each other.",
+  "citation": null,
+  "repere": {
+    "texte": "For June 1940, the statistical estimate gives 169 tanks produced, the conventional intelligence estimate gives 1,000, and the postwar German records give 122.",
+    "source": "Ruggles & Brodie, “An Empirical Approach to Economic Intelligence in World War II,” Journal of the American Statistical Association, 1947",
+    "url": "https://doi.org/10.1080/01621459.1947.10501915"
+  },
+  "carte": {
+    "punch": "A serial number on a gearbox outperformed military intelligence.",
+    "idee": "During the Second World War, a small sample of serial numbers found on German tank parts gave the Allies a production estimate closer to reality than their own spies: 169 versus 1,000 for June 1940, for an actual figure of 122.",
+    "source_courte": "Ruggles & Brodie, JASA, 1947"
+  },
+  "pour_aller_plus_loin": [
+    {
+      "titre": "German tank problem — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/German_tank_problem",
+      "note": "The estimator's formula, its derivation, and a full reference back to Ruggles & Brodie (1947)."
+    }
+  ],
+  "quiz": {
+    "question": "Why is the statistical estimate from serial numbers closer to the truth than the conventional intelligence estimate?",
+    "choix": [
+      "Because Allied spies had direct access to German production plants",
+      "Because a formula corrects for the bias of a small sample, while reports pile up without correcting each other",
+      "Because each serial number directly stated the exact total of tanks produced",
+      "Because interrogated prisoners systematically gave underestimated figures"
+    ],
+    "bonne_reponse": 1,
+    "explication": "Intelligence reports pile up and repeat without correcting each other, while the statistical formula explicitly accounts for sample size and the bias it introduces.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": [
+    {
+      "question": "Roughly what was the gap, for June 1940, between the statistical estimate and the conventional intelligence estimate?",
+      "choix": [
+        "A factor of about 6",
+        "A factor of about 2",
+        "A factor of about 15",
+        "No notable gap"
+      ],
+      "bonne_reponse": 0,
+      "explication": "The statistical estimate gave 169 tanks for June 1940, conventional intelligence gave 1,000: a factor close to 6, against an actual figure of 122 according to German records."
+    },
+    {
+      "question": "On which tank parts were the serial numbers used by statisticians most often found?",
+      "choix": [
+        "Main guns only",
+        "Gearboxes, wheels, and turrets",
+        "External license plates",
+        "Ammunition stored on board"
+      ],
+      "bonne_reponse": 1,
+      "explication": "Several components carrying serial numbers, gearboxes, wheels, turret engines, provided usable numbers, unlike chassis numbers, which fell into disjoint blocks."
+    },
+    {
+      "question": "Who documented this method in a landmark academic paper after the war?",
+      "choix": [
+        "Alan Turing and Gordon Welchman, in 1943",
+        "Ronald Fisher, in 1938",
+        "Richard Ruggles and Henry Brodie, in 1947",
+        "Abraham Wald, in 1944"
+      ],
+      "bonne_reponse": 2,
+      "explication": "Richard Ruggles and Henry Brodie published “An Empirical Approach to Economic Intelligence in World War II” in 1947 in the Journal of the American Statistical Association."
+    }
+  ]
+}

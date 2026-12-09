@@ -1,0 +1,120 @@
+{
+  "id": "sta-million-chiffres-aleatoires-rand-1955",
+  "slug": "million-chiffres-aleatoires-rand-1955",
+  "titre": "Une roulette électronique fabrique le hasard, et il faut le corriger",
+  "accroche": "En 1947, la RAND construit une machine dont la seule tâche est de produire du hasard. Elle s'avère biaisée.",
+  "discipline": "statistiques",
+  "theme": null,
+  "theme_ordre": null,
+  "niveau": "introductif",
+  "duree_lecture_min": 3,
+  "contenu_vulgarise": "Santa Monica, 1947. Les chercheurs de la RAND Corporation butent sur un problème concret : leurs calculs de recherche opérationnelle, menés par tirages aléatoires répétés (ce qu'on appellera bientôt les méthodes de Monte-Carlo), réclament des chiffres aléatoires par centaines de milliers. Aucune table existante n'en fournit assez, et un humain chargé d'en inventer à la main introduit presque toujours des régularités invisibles à lui-même. La RAND décide donc de construire une machine dont la seule tâche est de produire du hasard.\n\n## Une roulette électronique\n\nL'appareil, que l'institut appelle lui-même sa « roulette électronique », s'appuie sur une source d'impulsions électriques émises à une fréquence aléatoire, en moyenne cent mille par seconde. Une impulsion régulière, cadencée une fois par seconde, vient en prélever une au vol : en principe, c'est une roue à trente-deux positions qui tourne environ trois mille fois avant chaque tirage. Les ingénieurs doivent reprendre et affiner les circuits à plusieurs reprises avant d'obtenir un dispositif stable. En mai et juin 1947, la machine imprime un million de chiffres sur vingt mille cartes perforées, cinquante chiffres par carte.\n\n## Une machine faite pour le hasard, mal réglée\n\nRestait à vérifier que ce hasard fabriqué tenait ses promesses. Les statisticiens de la RAND découpent la production en blocs de cent vingt-cinq mille chiffres et leur appliquent les tests qu'ils réservent habituellement à n'importe quelle donnée suspecte. Un de ces blocs, produit après un mois de fonctionnement continu sans réglage, présente un déséquilibre entre chiffres pairs et impairs qui n'a qu'une chance sur cent de devoir au hasard. L'explication retenue par la RAND est sobre : la machine, écrit-elle, s'était apparemment déréglée avec le temps.\n\nPlutôt que de reconstruire l'appareil, l'équipe corrige la table après coup. Chaque chiffre d'une carte est additionné, modulo dix, au chiffre correspondant de la carte précédente : une « rerandomisation » qui brouille la dérive sans toucher au principe de la machine. C'est cette table corrigée, et non la table brute, qui devient en 1955 le livre publié par Free Press sous le titre *A Million Random Digits with 100,000 Normal Deviates* (« Un million de chiffres aléatoires, avec cent mille déviées normales »).\n\n## Le hasard ne se présume pas\n\nCe que montre cet épisode ne tient pas à la machine elle-même, qui a fini par produire une table jugée satisfaisante. Il tient à ce qu'il a fallu la soumettre aux mêmes tests statistiques qu'une donnée ordinaire, plutôt que de lui faire confiance parce qu'elle avait été conçue pour ça. Un dispositif bâti dans le seul but de fabriquer du hasard n'en produit pas automatiquement un qui résiste à l'examen : il faut le vérifier après coup, comme n'importe quelle autre affirmation chiffrée, et parfois réparer la sortie plutôt que l'appareil.",
+  "citation": null,
+  "repere": {
+    "texte": "Produite en mai et juin 1947 par la « roulette électronique » de la RAND sur vingt mille cartes perforées, la table d'un million de chiffres a dû être corrigée après coup : un bloc de cent vingt-cinq mille chiffres montrait un déséquilibre pair/impair qui n'avait qu'une chance sur cent de devoir au hasard.",
+    "source": "RAND Corporation, A Million Random Digits with 100,000 Normal Deviates (1955)",
+    "url": "https://archive.org/details/bwb_P8-AIH-432"
+  },
+  "carte": {
+    "punch": "La machine construite par la RAND pour produire du hasard, en 1947, s'est révélée biaisée.",
+    "idee": "En 1947, la RAND construit une roulette électronique pour fabriquer un million de chiffres aléatoires destinés à ses calculs. Les tests statistiques y trouvent un biais : il faut corriger les chiffres après coup, en les additionnant deux à deux, modulo dix.",
+    "source_courte": "RAND Corporation, 1955"
+  },
+  "sources": [
+    {
+      "type": "institution",
+      "auteur": "RAND Corporation",
+      "titre": "A Million Random Digits with 100,000 Normal Deviates",
+      "publication": "The Free Press, Glencoe, Illinois",
+      "annee": 1955,
+      "url": "https://archive.org/details/bwb_P8-AIH-432",
+      "note": "Texte intégral numérisé : l'introduction (consultée en texte OCR, bwb_P8-AIH-432_djvu.txt) décrit la roulette électronique (source d'impulsions à 100 000/s en moyenne, roue à 32 positions), la production de la table sur 20 000 cartes perforées de 50 chiffres en mai et juin 1947, la découverte d'un biais pair/impair significatif sur un bloc de 125 000 chiffres après un mois de fonctionnement sans réglage, et la correction par addition modulo 10 des chiffres de cartes consécutives."
+    },
+    {
+      "type": "revue",
+      "auteur": "W.A.W.",
+      "titre": "Compte rendu de A Million Random Digits with 100,000 Normal Deviates",
+      "publication": "Journal of the American Statistical Association, vol. 50, n° 271, p. 987-988",
+      "annee": 1955,
+      "url": "https://doi.org/10.2307/2281186",
+      "note": "Confirme l'existence et la diffusion de l'ouvrage de la RAND dans la communauté statistique académique dès sa publication en 1955."
+    }
+  ],
+  "pour_aller_plus_loin": [
+    {
+      "titre": "RAND Corporation (1955) — A Million Random Digits with 100,000 Normal Deviates, texte intégral",
+      "url": "https://archive.org/details/bwb_P8-AIH-432",
+      "note": "L'introduction complète, qui détaille la construction de la roulette électronique et la correction statistique de la table."
+    }
+  ],
+  "illustration": {
+    "operation": "partition",
+    "encre": "#AC936E",
+    "intention": "Une grille régulière de petites cases égales, dont une rangée présente un décalage rythmique répété : l'ordre apparent cache un déséquilibre qu'il faut corriger.",
+    "prompt": "Composition sur grille 8×8 modules, opération « partition ». Une mosaïque dense de petits carrés identiques occupant la majorité du cadre, à l'aplat plein ; une bande horizontale, décalée d'un module vers le bas, rompt l'alignement sur toute sa longueur et déborde du cadre à droite. Aplats pleins uniquement, aucun dégradé, aucune inscription. Deux encres : #AC936E (statistiques) et noir.",
+    "alt": "Une mosaïque régulière de petits carrés dont une bande horizontale est décalée et déborde du cadre",
+    "url": null,
+    "statut": "a_generer"
+  },
+  "quiz": {
+    "question": "Pourquoi les chiffres produits par la roulette électronique de la RAND ont-ils dû être corrigés après coup ?",
+    "choix": [
+      "Parce que la machine produisait des nombres à plusieurs chiffres au lieu d'un seul chiffre à la fois",
+      "Parce que les cartes perforées utilisées pour l'impression contenaient des erreurs de frappe humaines",
+      "Parce que le nombre total de chiffres produits restait inférieur au million annoncé dans le titre du livre",
+      "Parce que des tests statistiques ont révélé un déséquilibre pair/impair, signe que la machine se déréglait avec le temps"
+    ],
+    "bonne_reponse": 3,
+    "explication": "Des blocs de chiffres testés statistiquement ont montré un déséquilibre pair/impair significatif, que la RAND attribue au dérèglement progressif de la machine. Les chiffres n'ont pas été réimprimés : ils ont été corrigés après coup par addition modulo 10.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": [
+    {
+      "question": "Que produisait concrètement la « roulette électronique » conçue par la RAND ?",
+      "choix": [
+        "Une suite de nombres premiers, générée par un algorithme déterministe puis vérifiée",
+        "Un chiffre par seconde, tiré d'une source émettant environ cent mille impulsions aléatoires chaque seconde",
+        "Un chiffre par minute, recopié à la main depuis un tableau de nombres premiers existant",
+        "Une suite de lettres aléatoires, converties ensuite en chiffres par un opérateur humain"
+      ],
+      "bonne_reponse": 1,
+      "explication": "La machine prélevait, une fois par seconde, une impulsion dans une source émettant en moyenne cent mille impulsions par seconde : c'est ce tirage répété qui fournissait, en principe, chaque chiffre."
+    },
+    {
+      "question": "Comment la RAND a-t-elle corrigé le biais découvert dans la table d'un million de chiffres ?",
+      "choix": [
+        "En jetant la table entière et en recommençant la production depuis le début",
+        "En demandant à des statisticiens de retirer à la main les chiffres jugés suspects",
+        "En additionnant, chiffre par chiffre et modulo dix, chaque carte perforée à la carte précédente",
+        "En arrondissant chaque chiffre pair au chiffre impair le plus proche"
+      ],
+      "bonne_reponse": 2,
+      "explication": "La correction, dite « rerandomisation », additionnait modulo dix chaque chiffre d'une carte au chiffre correspondant de la carte précédente, sans reconstruire la machine ni rejeter la table."
+    },
+    {
+      "question": "Pourquoi la RAND avait-elle besoin d'une telle quantité de chiffres aléatoires en 1947 ?",
+      "choix": [
+        "Pour alimenter des calculs par tirages répétés, bientôt appelés méthodes de Monte-Carlo",
+        "Pour chiffrer des communications militaires classifiées",
+        "Pour générer des numéros de série uniques pour ses publications internes",
+        "Pour remplacer les tables de logarithmes utilisées jusque-là par ses ingénieurs"
+      ],
+      "bonne_reponse": 0,
+      "explication": "La demande venait des calculs par tirages aléatoires répétés que la recherche opérationnelle commençait à utiliser, et que l'on appellera bientôt les méthodes de Monte-Carlo."
+    }
+  ],
+  "statut": "brouillon",
+  "date_publication_prevue": null,
+  "meta": {
+    "genere_le": "2026-12-09",
+    "genere_par": "claude-code",
+    "version": 1
+  },
+  "controle": null,
+  "controle_juridique": null,
+  "validation": {
+    "decide_par": null,
+    "decide_le": null,
+    "historique": []
+  }
+}
