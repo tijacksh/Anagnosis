@@ -706,3 +706,7 @@ peut rouvrir directement le texte du décret.)*
 | Psychologie | L'effet Pygmalion (Rosenthal & Jacobson, 1968) : un gain de QI construit sur sept élèves, et la méta-analyse de Raudenbush (1984) qui le fait disparaître dès deux semaines de contact enseignant-élève | fait | routine-production | 2026-12-08 |
 | Psychologie | L'effet de simple exposition (Zajonc, 1968) : 82 % sur 154 paires d'antonymes, confirmé par la méta-analyse de Bornstein (1989, 208 études) | fait | routine-production | 2026-12-08 |
 | Psychologie | L'insight de Sultan chez Köhler (Tenerife, 1914-1921) : le propre rapport de Köhler décrit un assemblage d'abord ludique, pas une solution réfléchie | fait | routine-production | 2026-12-08 |
+| Sociologie | Le mythe de la prison de Stanford (1971) : Le Texier (2019) retrouve des enregistrements où le « directeur » de l'étude pousse lui-même un gardien vers plus de dureté | fait | routine-production | 2026-12-10 |
+| Sociologie | Harriet Martineau et How to Observe: Morals and Manners (1838) : étudier les « choses » plutôt que les « personnes », une fondatrice négligée de la méthode sociologique | fait | routine-production | 2026-12-10 |
+| Sociologie | Durkheim et la solidarité organique (De la division du travail social, 1893) : la différence, pas la ressemblance, comme ciment des sociétés modernes | fait | routine-production | 2026-12-10 |
+| Sociologie | Les anneaux concentriques de Burgess (The City, 1925) : le modèle de Chicago et ses limites face aux villes européennes ou polycentriques | fait | routine-production | 2026-12-10 |
