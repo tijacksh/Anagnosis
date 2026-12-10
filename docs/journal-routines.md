@@ -849,3 +849,4 @@ Bloc ajouté aux consignes de produire, contrôler, contrôler-droit, réparer, 
 | 2026-12-10 00:34 | relire | arnaud | RIEN À FAIRE : aucun brouillon décidable (2 en attente de contrôle) ; aucune fiche touchée |
 | 2026-12-10 02:03 | questionner | arnaud | RIEN À FAIRE : 1031 fiches servies, toutes avec au moins 2 questions de plus ; aucune fiche touchée |
 | 2026-12-10 02:26 | corriger-cartes | arnaud | liste terminée : les 147 fiches signalées sont toutes au suivi, rien à traiter ; routine désactivée |
+| 2026-12-10 03:25 | controle-en | arnaud | RIEN À FAIRE : 5 fiches à vérifier, toutes en droit_* (voie de Vincent : statute-of-anne, mapp-v-ohio, ratio-de-blackstone, ronald-cotton, 1842-mines-act) ; aucune fiche touchée |
