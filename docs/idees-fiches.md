@@ -706,3 +706,7 @@ peut rouvrir directement le texte du décret.)*
 | Psychologie | L'effet Pygmalion (Rosenthal & Jacobson, 1968) : un gain de QI construit sur sept élèves, et la méta-analyse de Raudenbush (1984) qui le fait disparaître dès deux semaines de contact enseignant-élève | fait | routine-production | 2026-12-08 |
 | Psychologie | L'effet de simple exposition (Zajonc, 1968) : 82 % sur 154 paires d'antonymes, confirmé par la méta-analyse de Bornstein (1989, 208 études) | fait | routine-production | 2026-12-08 |
 | Psychologie | L'insight de Sultan chez Köhler (Tenerife, 1914-1921) : le propre rapport de Köhler décrit un assemblage d'abord ludique, pas une solution réfléchie | fait | routine-production | 2026-12-08 |
+| Sociologie | Harriet Martineau, How to Observe: Morals and Manners (1838) : la méthode « Things before Persons », et sa traduction-condensation du Cours de philosophie positive de Comte (1853) | fait | routine-production | 2026-12-10 |
+| Sociologie | Hull-House Maps and Papers (1895) : les cartes de nationalités et de salaires de Florence Kelley et Agnes Sinclair Holbrook, méthode empruntée à Charles Booth | fait | routine-production | 2026-12-10 |
+| Sociologie | L'expérience de la prison de Stanford (Zimbardo, 1971) revue par Thibault Le Texier (American Psychologist, 2019) et l'aveu de Douglas Korpi (2018) | fait | routine-production | 2026-12-10 |
+| Sociologie | C. Wright Mills, The Sociological Imagination (1959) : trouble personnel contre enjeu public, et le classement de l'ISA en 1998 | fait | routine-production | 2026-12-10 |
