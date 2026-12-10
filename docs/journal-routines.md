@@ -863,3 +863,5 @@ Bloc ajouté aux consignes de produire, contrôler, contrôler-droit, réparer, 
 | 2026-12-10 16:25 | controle-en | arnaud | Rien à faire : 5 fiches signalées, toutes droit_* (voie de Vincent : droit_pi_ia, droit_preuve x3, droit_social), aucune touchée |
 | 2026-12-10 17:58 | reparer | arnaud | RIEN À FAIRE : aucune fiche en retouche ; aucune fiche touchée |
 | 2026-12-10 18:14 | controler | arnaud | 4 fiches contrôlées : soc-solidarite-organique-durkheim ok ; 3 signalées en retouche (a_revoir) : soc-mythe-prison-stanford (directeur/Warden confondu avec le directeur de l'étude, référence 1972 vs reprint 1973), soc-zones-concentriques-burgess (repère « densification » absent de la source), soc-martineau-observer-societe (« premier manuel » et causes de l'oubli non sourcés) |
+
+| 2026-12-10 20:03 | questionner | arnaud | RIEN À FAIRE : 1031 fiches servies, toutes avec au moins 2 questions de plus ; aucune fiche touchée |
