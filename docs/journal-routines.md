@@ -867,3 +867,4 @@ Bloc ajouté aux consignes de produire, contrôler, contrôler-droit, réparer, 
 | 2026-12-10 20:03 | questionner | arnaud | RIEN À FAIRE : 1031 fiches servies, toutes avec au moins 2 questions de plus ; aucune fiche touchée |
 | 2026-12-10 21:05 | relire | arnaud | 1 fiche relue : soc-solidarite-organique-durkheim corrigée (analogie organique alignée sur le texte, membre non sourcé sur la thèse retiré), laissée en brouillon car l'empreinte a changé : repasse en /controler ; 0 validée |
 | 2026-12-10 22:14 | controler | arnaud | 4 fiches contrôlées, toutes ok (sources rouvertes) : soc-solidarite-organique-durkheim, soc-martineau-observer-societe, soc-mythe-prison-stanford, soc-zones-concentriques-burgess ; aucune correction, aucune retouche signalée |
+| 2026-12-11 00:34 | relire | arnaud | rien à faire (0 brouillon décidable, 2 en attente de contrôle) |
