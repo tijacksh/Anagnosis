@@ -851,3 +851,4 @@ Bloc ajouté aux consignes de produire, contrôler, contrôler-droit, réparer, 
 | 2026-12-10 02:26 | corriger-cartes | arnaud | liste terminée : les 147 fiches signalées sont toutes au suivi, rien à traiter ; routine désactivée |
 | 2026-12-10 03:25 | controle-en | arnaud | RIEN À FAIRE : 5 fiches à vérifier, toutes en droit_* (voie de Vincent : statute-of-anne, mapp-v-ohio, ratio-de-blackstone, ronald-cotton, 1842-mines-act) ; aucune fiche touchée |
 | 2026-12-10 04:12 | controler | arnaud | RIEN À FAIRE : 1078 fiches, 0 à contrôler (936 ok, 83 corrigées, 59 à revoir) ; aucune fiche touchée |
+| 2026-12-10 05:58 | reparer | arnaud | RIEN À FAIRE : 0 fiche en retouche sur 1078 ; aucune fiche touchée |
