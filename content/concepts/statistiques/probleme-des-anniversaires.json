@@ -60,7 +60,12 @@
   "quiz_supplementaire": [
     {
       "question": "Combien de paires distinctes de personnes faut-il comparer dans un groupe de 23, pour chercher une coïncidence d'anniversaire ?",
-      "choix": ["253", "23", "46", "506"],
+      "choix": [
+        "253",
+        "23",
+        "46",
+        "506"
+      ],
       "bonne_reponse": 0,
       "explication": "Avec 23 personnes, le nombre de paires distinctes est 23×22/2, soit 253. C'est ce nombre de comparaisons possibles, bien supérieur au nombre de personnes, qui fait grimper la probabilité d'une coïncidence au-delà de 50 %."
     },
@@ -99,6 +104,13 @@
     "decide_le": null,
     "historique": []
   },
-  "controle": null,
+  "controle": {
+    "fait_le": "2026-12-11",
+    "verdict": "ok",
+    "empreinte": "5a49f7301703eed3",
+    "notes": [
+      "Sources rouvertes (Wikipedia « Birthday problem », Scientific American 2012) : attribution Davenport ~1927, von Mises 1939, calcul à 23 personnes (253 paires, ~50,7%), analyse Coupe du monde 2014 (16/32 équipes, 5 avec deux paires) tous confirmés."
+    ]
+  },
   "controle_juridique": null
 }
