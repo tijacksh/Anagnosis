@@ -1,0 +1,104 @@
+{
+  "id": "sta-probleme-des-anniversaires",
+  "slug": "probleme-des-anniversaires",
+  "titre": "Il suffit de 23 personnes pour qu'un anniversaire se répète",
+  "accroche": "Dans une salle de 23 personnes, la probabilité que deux d'entre elles soient nées le même jour dépasse déjà 50 %, contre toute intuition.",
+  "discipline": "statistiques",
+  "theme": null,
+  "theme_ordre": null,
+  "niveau": "introductif",
+  "duree_lecture_min": 3,
+  "contenu_vulgarise": "Dans une salle de 23 personnes, il y a plus d'une chance sur deux que deux d'entre elles soient nées le même jour. La plupart des gens, interrogés, avancent un chiffre bien plus grand : la moitié de 365, soit 183, leur semble un minimum raisonnable. L'écart entre cette intuition et le calcul réel est devenu un classique des probabilités, au point de porter un nom : le problème des anniversaires.\n\n## Compter les paires, pas les personnes\n\nL'erreur d'intuition vient d'une confusion entre deux questions différentes. « Quelqu'un dans la salle partage-t-il mon anniversaire ? » a une réponse faible : avec 23 personnes, la probabilité n'est que d'environ 6 %. Mais « deux personnes de la salle, n'importe lesquelles, partagent-elles un anniversaire ? » change tout, parce que le nombre de paires possibles grandit bien plus vite que le nombre de personnes. Avec 23 personnes, il existe 253 paires distinctes à comparer, chacune avec sa petite chance de coïncidence. Le calcul passe par l'inverse : la probabilité qu'aucune des 253 paires ne coïncide tombe à environ 49,3 %, ce qui laisse 50,7 % de chances qu'au moins une coïncidence existe.\n\n## Une attribution incertaine, un calcul qui ne l'est pas\n\nL'historique du problème reste flou sur un point, net sur l'autre. Selon les sources rassemblées par Wikipédia, le mathématicien britannique Harold Davenport aurait posé le problème vers 1927, sans le publier, et sans jamais s'en revendiquer l'inventeur, parce qu'il ne pouvait pas croire que personne ne l'ait formulé plus tôt. La première publication connue d'une version du problème revient à Richard von Mises, en 1939, dans la Revue de la faculté des sciences de l'Université d'Istanbul. Le calcul lui-même, en revanche, ne dépend d'aucune attribution : il se vérifie sur n'importe quel groupe réel.\n\n## Vérifié sur le terrain, au mondial de football\n\nUne analyse des listes officielles de la Coupe du monde 2014 l'a confirmé en pratique. Chacune des 32 équipes qualifiées comptait 23 joueurs, exactement le seuil du problème : 16 des 32 équipes comptaient au moins une paire de joueurs nés le même jour, et cinq d'entre elles, l'Argentine, la France, l'Iran, la Corée du Sud et la Suisse, en comptaient même deux. Ce n'est pas un hasard particulièrement favorable : c'est, presque exactement, ce que prédit le calcul pour un échantillon de cette taille. Ce qui surprend dans le problème des anniversaires n'est donc pas la coïncidence elle-même, mais la vitesse à laquelle les paires s'accumulent dès qu'on compare tout le monde à tout le monde, et non plus chacun à soi seul.",
+  "citation": null,
+  "repere": {
+    "texte": "Sur les 32 équipes de 23 joueurs inscrites à la Coupe du monde 2014, 16 comptaient au moins une paire de joueurs nés le même jour, et cinq en comptaient deux, proche de ce que prédit le calcul pour un groupe de cette taille.",
+    "source": "Analyse des listes officielles de la Coupe du monde 2014, rapportée dans Wikipédia, « Birthday problem »",
+    "url": "https://en.wikipedia.org/wiki/Birthday_problem"
+  },
+  "carte": {
+    "punch": "23 personnes dans une salle, et déjà plus d'une chance sur deux qu'un anniversaire s'y répète.",
+    "idee": "Avec seulement 23 personnes, la probabilité que deux d'entre elles soient nées le même jour dépasse déjà 50 %. L'intuition réclame une salle bien plus grande, parce qu'elle confond deux questions : partager son propre anniversaire, ou le partager entre deux personnes quelconques.",
+    "source_courte": "Wikipédia ; Scientific American, 2012"
+  },
+  "sources": [
+    {
+      "type": "web",
+      "auteur": "Wikipedia",
+      "titre": "Birthday problem",
+      "annee": 2026,
+      "url": "https://en.wikipedia.org/wiki/Birthday_problem",
+      "note": "Page rouverte le 2026-12-11 : attribution à Harold Davenport vers 1927 confirmée mot pour mot (« he could not believe that it had not been stated earlier »), référence bibliographique de von Mises (1939, Revue de la faculté des sciences de l'Université d'Istanbul, vol. 4, p. 145-163) confirmée, calcul exact pour 23 personnes confirmé (253 paires, probabilité de non-coïncidence ≈ 49,3 %, probabilité de coïncidence ≈ 50,7 %), analyse de la Coupe du monde 2014 confirmée (16 équipes sur 32 avec au moins une paire, 5 avec deux paires : Argentine, France, Iran, Corée du Sud, Suisse), initialement rapportée par la BBC."
+    },
+    {
+      "type": "web",
+      "auteur": "Science Buddies, repris par Scientific American",
+      "titre": "Bring Science Home: Probability and the Birthday Paradox",
+      "annee": 2012,
+      "url": "https://www.scientificamerican.com/article/bring-science-home-probability-birthday-paradox/",
+      "note": "Page rouverte le 2026-12-11 : article du 29 mars 2012 confirmant le calcul pour 23 personnes (253 comparaisons possibles, probabilité de non-coïncidence ≈ 49,952 %, donc probabilité de coïncidence ≈ 50,048 %), présenté comme un exercice de probabilités vérifiable par l'expérience."
+    }
+  ],
+  "pour_aller_plus_loin": [],
+  "illustration": {
+    "prompt": "Composition sur grille 8×8 modules, opération « partition ». Un ensemble de points alignés sur le bord du cadre, reliés deux à deux par un réseau dense de traits fins qui occupe presque toute la surface, sauf une seule paire de points, isolée, reliée par un trait plus épais qui déborde du cadre. Aplats pleins uniquement, aucun dégradé. Deux encres : #AC936E (statistiques) et noir.",
+    "alt": "Des points alignés sur le bord, reliés par un réseau dense de traits fins, sauf une paire isolée reliée par un trait plus épais",
+    "url": null,
+    "statut": "a_generer"
+  },
+  "quiz": {
+    "question": "Pourquoi la plupart des gens sous-estiment-ils fortement la probabilité que deux personnes, dans un groupe de 23, partagent un anniversaire ?",
+    "choix": [
+      "Ils calculent la chance de partager leur propre anniversaire, plus faible que celle d'une paire quelconque",
+      "Ils ignorent l'existence des années bissextiles et de leur 366e jour",
+      "Ils confondent la probabilité d'une coïncidence avec celle d'une double coïncidence",
+      "Ils supposent, à tort, que les naissances ne sont jamais réparties également sur l'année"
+    ],
+    "bonne_reponse": 0,
+    "explication": "La probabilité qu'un membre du groupe partage précisément votre date de naissance reste faible avec seulement 23 personnes, autour de 6 %. Mais la question porte en réalité sur une coïncidence entre deux personnes quelconques, ce qui fait grimper le nombre de paires à comparer à 253, et la probabilité à plus de 50 %.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": [
+    {
+      "question": "Combien de paires distinctes de personnes faut-il comparer dans un groupe de 23, pour chercher une coïncidence d'anniversaire ?",
+      "choix": ["253", "23", "46", "506"],
+      "bonne_reponse": 0,
+      "explication": "Avec 23 personnes, le nombre de paires distinctes est 23×22/2, soit 253. C'est ce nombre de comparaisons possibles, bien supérieur au nombre de personnes, qui fait grimper la probabilité d'une coïncidence au-delà de 50 %."
+    },
+    {
+      "question": "Qui aurait, selon les sources rassemblées par Wikipédia, posé le problème des anniversaires le premier, sans le publier ?",
+      "choix": [
+        "Harold Davenport, vers 1927",
+        "Richard von Mises, en 1939",
+        "Pierre-Simon Laplace, au dix-huitième siècle",
+        "Jakob Bernoulli, au début du dix-huitième siècle"
+      ],
+      "bonne_reponse": 0,
+      "explication": "Le problème est généralement attribué à Harold Davenport vers 1927, qui ne l'a pas publié et ne s'en est jamais revendiqué l'inventeur. La première publication connue d'une version du problème revient à Richard von Mises, en 1939."
+    },
+    {
+      "question": "Que montre l'analyse des listes officielles des 32 équipes de 23 joueurs à la Coupe du monde 2014 ?",
+      "choix": [
+        "16 équipes comptaient au moins une paire de joueurs nés le même jour, et 5 en comptaient deux",
+        "Aucune équipe ne comptait de joueurs nés le même jour",
+        "Toutes les équipes comptaient au moins trois joueurs nés le même jour",
+        "Une seule équipe comptait une coïncidence de naissance entre deux joueurs"
+      ],
+      "bonne_reponse": 0,
+      "explication": "L'analyse des listes officielles de 2014 montre que 16 des 32 équipes, toutes composées de 23 joueurs, comptaient au moins une paire de joueurs nés le même jour, et que cinq d'entre elles en comptaient même deux : un résultat proche de ce que prédit le calcul."
+    }
+  ],
+  "statut": "brouillon",
+  "date_publication_prevue": null,
+  "meta": {
+    "genere_le": "2026-12-11",
+    "genere_par": "claude-code",
+    "version": 1
+  },
+  "validation": {
+    "decide_par": null,
+    "decide_le": null,
+    "historique": []
+  },
+  "controle": null,
+  "controle_juridique": null
+}

@@ -1,0 +1,66 @@
+{
+  "id": "sta-probleme-des-anniversaires",
+  "slug": "probleme-des-anniversaires",
+  "langue": "en",
+  "empreinte_fr": "3ae5326775fdb2a1",
+  "traduit_le": "2026-12-11",
+  "moteur": "claude-code",
+  "relu": false,
+  "drapeaux": [],
+  "titre": "It Only Takes 23 People for a Birthday to Repeat",
+  "accroche": "In a room of 23 people, the probability that two of them were born on the same day is already over 50%, against all intuition.",
+  "contenu_vulgarise": "In a room of 23 people, there is better than an even chance that two of them were born on the same day. Most people, when asked, guess a much higher number: half of 365, or 183, feels like a reasonable minimum to them. The gap between this intuition and the actual calculation has become a classic of probability, so much so that it has a name of its own: the birthday problem.\n\n## Counting Pairs, Not People\n\nThe intuitive error comes from confusing two different questions. “Does anyone in the room share my birthday?” has a weak answer: with 23 people, the probability is only about 6%. But “do any two people in the room, no matter which, share a birthday?” changes everything, because the number of possible pairs grows far faster than the number of people. With 23 people, there are 253 distinct pairs to compare, each with its own small chance of a match. The calculation works through the complement: the probability that none of the 253 pairs match falls to about 49.3%, which leaves a 50.7% chance that at least one match exists.\n\n## An Uncertain Attribution, an Undisputed Calculation\n\nThe problem's history is hazy on one point, clear on the other. According to the sources gathered by Wikipedia, the British mathematician Harold Davenport is thought to have posed the problem around 1927, without publishing it, and without ever claiming to be its discoverer, because he could not believe that no one had stated it earlier. The first known publication of a version of the problem belongs to Richard von Mises, in 1939, in the Revue de la faculté des sciences de l'Université d'Istanbul. The calculation itself, by contrast, depends on no attribution at all: it checks out on any real group.\n\n## Tested in the Field, at the World Cup\n\nAn analysis of the official squad lists at the 2014 World Cup confirmed it in practice. Each of the 32 qualified teams had exactly 23 players, precisely the problem's threshold: 16 of the 32 teams had at least one pair of players born on the same day, and five of them, Argentina, France, Iran, South Korea, and Switzerland, even had two. This is not an especially lucky coincidence: it is almost exactly what the calculation predicts for a sample of this size. What is surprising about the birthday problem, then, is not the coincidence itself, but how fast the pairs pile up once everyone is compared with everyone else, rather than each person with themselves alone.",
+  "citation": null,
+  "repere": {
+    "texte": "Of the 32 teams of 23 players entered in the 2014 World Cup, 16 had at least one pair of players born on the same day, and five had two, close to what the calculation predicts for a group of this size.",
+    "source": "Analysis of the official 2014 World Cup squad lists, reported in Wikipedia, “Birthday problem”",
+    "url": "https://en.wikipedia.org/wiki/Birthday_problem"
+  },
+  "carte": {
+    "punch": "Put 23 people in a room, and there is already better than an even chance a birthday repeats.",
+    "idee": "With just 23 people, the probability that two of them were born on the same day is already over 50%. Intuition demands a much bigger room, because it confuses two different questions: sharing your own birthday, or sharing one between any two people at all.",
+    "source_courte": "Wikipedia; Scientific American, 2012"
+  },
+  "quiz": {
+    "question": "Why do most people badly underestimate the probability that two people, in a group of 23, share a birthday?",
+    "choix": [
+      "They calculate the chance of sharing their own birthday, far lower than that of any pair at all",
+      "They are unaware that leap years add a 366th possible day",
+      "They confuse the probability of one match with that of a double match",
+      "They wrongly assume that births are never evenly spread across the year"
+    ],
+    "bonne_reponse": 0,
+    "explication": "The probability that some member of the group shares your exact date of birth stays low with only 23 people, around 6%. But the real question concerns a match between any two people at all, which raises the number of pairs to compare to 253, and the probability to over 50%.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": [
+    {
+      "question": "How many distinct pairs of people must be compared in a group of 23, to look for a birthday match?",
+      "choix": ["253", "23", "46", "506"],
+      "bonne_reponse": 0,
+      "explication": "With 23 people, the number of distinct pairs is 23×22/2, or 253. It is this number of possible comparisons, far greater than the number of people, that pushes the probability of a match above 50%."
+    },
+    {
+      "question": "Who, according to the sources gathered by Wikipedia, is thought to have first posed the birthday problem, without publishing it?",
+      "choix": [
+        "Harold Davenport, around 1927",
+        "Richard von Mises, in 1939",
+        "Pierre-Simon Laplace, in the eighteenth century",
+        "Jakob Bernoulli, in the early eighteenth century"
+      ],
+      "bonne_reponse": 0,
+      "explication": "The problem is generally attributed to Harold Davenport around 1927, who never published it and never claimed to be its discoverer. The first known publication of a version of the problem belongs to Richard von Mises, in 1939."
+    },
+    {
+      "question": "What does the analysis of the official squad lists of the 32 teams of 23 players at the 2014 World Cup show?",
+      "choix": [
+        "16 teams had at least one pair of players born on the same day, and 5 had two",
+        "No team had any players born on the same day",
+        "Every team had at least three players born on the same day",
+        "Only one team had a birthday match between two players"
+      ],
+      "bonne_reponse": 0,
+      "explication": "The 2014 analysis of official squad lists shows that 16 of the 32 teams, each made up of 23 players, had at least one pair of players born on the same day, and that five of them even had two: a result close to what the calculation predicts."
+    }
+  ]
+}

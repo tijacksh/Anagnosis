@@ -1,0 +1,71 @@
+{
+  "id": "sta-chars-allemands-numeros-de-serie-1943",
+  "slug": "chars-allemands-numeros-de-serie-1943",
+  "langue": "en",
+  "empreinte_fr": "339f57c68a445695",
+  "traduit_le": "2026-12-11",
+  "moteur": "claude-code",
+  "relu": false,
+  "drapeaux": [],
+  "titre": "German Tank Serial Numbers Gave Away Their Own Production",
+  "accroche": "In 1943, Allied statisticians worked out Germany's monthly tank production from nothing but the serial numbers stamped on captured parts.",
+  "contenu_vulgarise": "In February 1944, just months before the invasion, the Allied high command wants to know how many Panther tanks Germany is producing each month. Conventional intelligence, agents in the field and interrogated prisoners, gives one figure. A small team of economists and statisticians asks no one: it counts numbers instead.\n\n## Serial Numbers Instead of Spies\n\nGerman manufacturers stamp serial numbers on the parts of their vehicles, gearboxes, tires, engines, for their own factory management. These parts turn up on wrecked tanks on the battlefield and on equipment taken from prisoners. The analysts, whose method Richard Ruggles and Henry Brodie will publish after the war in the Journal of the American Statistical Association, set out a simple principle: if the numbers are assigned in order starting from 1, the largest number observed in a small sample of captured parts already carries information about the total produced. The calculation refines that largest number by the average gap that separated the numbers already seen from one another, to arrive at an estimate of the total.\n\n## Conventional Intelligence, Far Off the Mark\n\nThe gap with traditional intelligence estimates is stark. In June 1940, the statistical method calculates 169 tanks produced that month; conventional intelligence puts the figure at 1,000. German records, recovered after the war, will show 122. In June 1941: 244 against 1,550, for an actual figure of 271. Over the whole period from June 1940 to September 1942, the statistical method calculates an average of 246 tanks a month; conventional intelligence puts it at nearly 1,400; the records of Albert Speer's armaments ministry, recovered after the war, will show 245. Each time, the estimate built on serial numbers lands within a few units of the real figure, where traditional intelligence overshoots it by a factor of five or six.\n\n## Counting Without Spying on Anyone\n\nNone of this comes from a spy or a prisoner who talked. It rests on an unintentional administrative trace, a numbering scheme meant for factory management, not for hiding a secret, and on the reasoning one can draw from it in reverse: from a sample of numbers, work back to the size of the whole. The same reasoning is used today to estimate the size of an animal population from capture-mark-recapture numbers, or the size of a fleet of machines from the serial numbers that circulate on the second-hand market. What human intelligence tried to guess from the outside, the calculation read from the inside, on parts that no one had thought to hide.",
+  "citation": null,
+  "repere": {
+    "texte": "From June 1940 to September 1942, the estimate drawn from serial numbers gives an average of 246 German tanks produced per month; conventional intelligence put it at nearly 1,400; the records of Albert Speer's armaments ministry, recovered after the war, would confirm 245.",
+    "source": "Ruggles & Brodie, “An Empirical Approach to Economic Intelligence in World War II,” Journal of the American Statistical Association, 1947",
+    "url": "https://doi.org/10.1080/01621459.1947.10501915"
+  },
+  "carte": {
+    "punch": "Germany's tanks were counted without a single spy ever setting foot there.",
+    "idee": "In 1943, Allied statisticians estimate Germany's monthly tank production from nothing but the serial numbers stamped on captured parts. Their calculation lands within a few tanks of the truth, where conventional intelligence overstated it by a factor of five.",
+    "source_courte": "Ruggles & Brodie, 1947"
+  },
+  "quiz": {
+    "question": "What principle underlies the estimate of German tank production from captured serial numbers?",
+    "choix": [
+      "Each part directly bore the factory's monthly production total, stamped on it",
+      "Prisoners of war who were interrogated gave this figure with precision",
+      "Numbers, assigned in order starting from 1, place the total around the largest number observed, adjusted by the average gap between the parts seen",
+      "Every German factory produced exactly the same number of tanks each month, without any variation"
+    ],
+    "bonne_reponse": 2,
+    "explication": "Serial numbering, meant for factory management rather than for hiding a secret, makes it possible to work back from the largest number seen, in a small sample, to the likely total produced. It was this reasoning, not a prisoner's confession or a number stamped outright, that gave the estimate closest to the real figures.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": [
+    {
+      "question": "In June 1941, what is the gap between the statistical estimate and the figure later found in German wartime records?",
+      "choix": [
+        "244 against 271, a gap of 27 tanks",
+        "244 against 1,550, a gap of more than 1,300 tanks",
+        "1,550 against 271, a gap of more than 1,200 tanks",
+        "244 against 122, a gap of 122 tanks"
+      ],
+      "bonne_reponse": 0,
+      "explication": "In June 1941, the statistical method gives 244 tanks, German records recovered after the war 271: a gap of 27 units, far closer than the 1,550 announced by conventional intelligence."
+    },
+    {
+      "question": "What trace do the analysts rely on to estimate production, rather than on informants?",
+      "choix": [
+        "Serial numbers stamped at the factory on captured parts",
+        "Coded reports intercepted between factories and high command",
+        "The number of prisoners of war captured each month",
+        "Aerial photographs of assembly plants"
+      ],
+      "bonne_reponse": 0,
+      "explication": "The method starts from a serial numbering scheme meant for factory management, read off parts captured on the battlefield, gearboxes, tires, engines, rather than from informants, intercepts, or aerial photographs."
+    },
+    {
+      "question": "What does the average calculated for the period from June 1940 to September 1942 show?",
+      "choix": [
+        "246 tanks a month on average statistically, against 245 according to Speer's records",
+        "1,400 tanks a month on average statistically, matching conventional intelligence",
+        "1,000 tanks a month on average statistically, double the real figure",
+        "No average was calculated for this period, only monthly peaks"
+      ],
+      "bonne_reponse": 0,
+      "explication": "Over this period, the statistical method calculates an average of 246 tanks a month; the records of Albert Speer's armaments ministry, recovered after the war, will show 245, a gap of only one unit, against nearly 1,400 for conventional intelligence."
+    }
+  ]
+}

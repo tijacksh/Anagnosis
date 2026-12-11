@@ -1,0 +1,106 @@
+{
+  "id": "sta-intervalle-de-confiance-fausse-interpretation",
+  "slug": "intervalle-de-confiance-fausse-interpretation",
+  "titre": "Un intervalle de confiance à 95 % n'a pas 95 % de chances d'être le bon",
+  "accroche": "Depuis 1937, la théorie qui a inventé l'intervalle de confiance dit que le pourcentage affiché ne porte jamais sur l'intervalle qu'on vient de calculer.",
+  "discipline": "statistiques",
+  "theme": null,
+  "theme_ordre": null,
+  "niveau": "intermediaire",
+  "duree_lecture_min": 3,
+  "contenu_vulgarise": "Un sauveteur cherche une trappe de secours au milieu d'un sous-marin de dix mètres, dont il ne connaît que la position de deux bulles remontées à la surface. S'il calcule, à partir de ces deux bulles, un intervalle qui a « 50 % de chances de contenir la trappe », peut-il annoncer que cette trappe précise s'y trouve une fois sur deux ? La réponse, d'après la théorie même qui a inventé les intervalles de confiance, est non.\n\n## Une probabilité qui porte sur la méthode, pas sur le résultat\n\nEn 1937, le statisticien Jerzy Neyman formalise la théorie des intervalles de confiance. Sa définition porte sur la procédure, pas sur le résultat qu'elle produit un jour donné : un intervalle de confiance à 95 % est un intervalle construit par une méthode qui, répétée indéfiniment sur des échantillons différents, capture la vraie valeur dans 95 % des cas. Une fois les données observées et l'intervalle calculé, celui-ci contient la vraie valeur ou ne la contient pas : il n'y a plus de probabilité à proprement parler, seulement un fait encore inconnu de celui qui regarde.\n\n## Le piège du sous-marin\n\nL'exemple du sous-marin, décrit par Richard Morey et ses collègues en 2016, le montre sans ambiguïté. Deux bulles espacées de seulement un demi-mètre ne permettent, logiquement, de localiser la trappe qu'à l'intérieur d'une marge large. Mais si les deux bulles sont écartées de neuf mètres et demi, presque toute la longueur du sous-marin, elles ne peuvent venir que de la proue et de la poupe : la trappe, nécessairement entre les deux, est localisée avec certitude. Dans ce second cas, un intervalle calculé par une procédure de « confiance à 50 % » contient en réalité la trappe à coup sûr. La même étiquette, « 50 % », recouvre donc une fois une vraie incertitude et une fois une certitude totale : le pourcentage colle à la méthode utilisée sur le long terme, jamais à l'intervalle qu'on a sous les yeux ce jour-là.\n\n## Une confusion qui touche jusqu'aux chercheurs\n\nCette interprétation erronée, que Morey et ses collègues appellent la « Fundamental Confidence Fallacy », n'est pas réservée aux débutants. En 2014, Rink Hoekstra et ses collègues soumettent à 442 étudiants de première année, 34 étudiants de master et 120 chercheurs en psychologie six affirmations sur les intervalles de confiance, toutes fausses selon la théorie de Neyman. Les chercheurs, en moyenne, en approuvent 3,45 sur 6 ; les étudiants de première année 3,51, ceux de master 3,24. Le malentendu n'épargne donc pas les publications scientifiques elles-mêmes : la formule « 95 % de chances que la vraie valeur s'y trouve » continue d'y circuler, alors que la théorie qui a donné naissance à l'intervalle de confiance ne l'a jamais autorisée.",
+  "citation": null,
+  "repere": {
+    "texte": "En 2014, sur six affirmations fausses proposées à propos de l'intervalle de confiance, 120 chercheurs en psychologie en approuvent 3,45 en moyenne, et 442 étudiants de première année 3,51, à peine plus que leurs enseignants.",
+    "source": "Hoekstra, Morey, Rouder & Wagenmakers, Robust misinterpretation of confidence intervals, Psychonomic Bulletin & Review, 2014 (chiffres rapportés par García-Pérez & Alcalá-Quintana, 2016)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4937803/"
+  },
+  "carte": {
+    "punch": "Un intervalle de confiance calculé la contient, ou ne la contient pas : rien entre les deux.",
+    "idee": "Depuis 1937, la théorie de Neyman dit qu'un intervalle de confiance à 95 % vient d'une méthode qui réussit 95 % du temps sur le long terme, jamais que l'intervalle calculé a 95 % de chances d'être le bon. En 2014, des chercheurs en psychologie s'y trompent presque autant que leurs étudiants.",
+    "source_courte": "Morey et al., 2016 ; Hoekstra et al., 2014"
+  },
+  "sources": [
+    {
+      "type": "article",
+      "auteur": "Morey, Richard D. ; Hoekstra, Rink ; Rouder, Jeffrey N. ; Lee, Michael D. ; Wagenmakers, Eric-Jan",
+      "titre": "The Fallacy of Placing Confidence in Confidence Intervals",
+      "publication": "Psychonomic Bulletin & Review, vol. 23, n° 1",
+      "annee": 2016,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4742505/",
+      "note": "Texte intégral rouvert le 2026-12-11 (PubMed Central). Définition de Neyman confirmée (probabilité portant sur la procédure répétée, pas sur l'intervalle observé), nom de la « Fundamental Confidence Fallacy » confirmé, exemple du sous-marin confirmé en détail (bulles à 0,5 m : intervalle UMP [1 ; 1,5], compatible avec des jeux de bulles très différents ; bulles à 9,5 m : intervalles de 50 % contenant la trappe avec certitude), attribution à Neyman (1937) confirmée."
+    },
+    {
+      "type": "article",
+      "auteur": "García-Pérez, Miguel A. ; Alcalá-Quintana, Rocío",
+      "titre": "The Interpretation of Scholars' Interpretations of Confidence Intervals: Criticism, Replication, and Extension of Hoekstra et al. (2014)",
+      "publication": "Frontiers in Psychology, vol. 7, article 1042",
+      "annee": 2016,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4937803/",
+      "note": "Texte intégral rouvert le 2026-12-11 (PubMed Central). Chiffres de l'étude originale de Hoekstra et al. (2014) confirmés : 442 étudiants de première année, 34 étudiants de master, 120 chercheurs (118 analysés) ; six affirmations toutes fausses ; moyennes d'affirmations fausses approuvées de 3,51 (première année), 3,24 (master) et 3,45 (chercheurs). La réplication menée par les auteurs de cet article, avec un protocole légèrement différent, n'est pas reprise dans la fiche pour éviter de mélanger deux jeux de chiffres non directement comparables."
+    }
+  ],
+  "pour_aller_plus_loin": [],
+  "illustration": {
+    "prompt": "Composition sur grille 8×8 modules, opération « recouvrement ». Un rectangle en simple contour, et superposé à lui, légèrement décalé, un second rectangle plein de même taille : à l'endroit où les deux coïncident exactement, l'aplat est plus dense ; là où ils divergent, le contour reste vide. Aplats pleins uniquement, aucun dégradé. Deux encres : #AC936E (statistiques) et noir.",
+    "alt": "Deux rectangles de même taille, l'un en contour et l'autre plein, légèrement décalés, qui se recouvrent partiellement",
+    "url": null,
+    "statut": "a_generer"
+  },
+  "quiz": {
+    "question": "Un intervalle de confiance à 95 % vient d'être calculé à partir d'un échantillon. Que peut-on dire de la probabilité qu'il contienne la vraie valeur ?",
+    "choix": [
+      "Elle est de 95 %, par définition même de l'intervalle de confiance",
+      "Elle est exactement de 50 %, quel que soit le niveau de confiance choisi au départ",
+      "Elle dépend uniquement de la taille de l'échantillon utilisé, jamais du niveau de confiance affiché au départ",
+      "Elle décrit la fiabilité de la méthode sur le long terme, pas celle de cet intervalle précis, qui contient ou non la vraie valeur"
+    ],
+    "bonne_reponse": 3,
+    "explication": "Selon la théorie de Neyman (1937), les 95 % qualifient la procédure répétée sur de nombreux échantillons, pas l'intervalle particulier qu'on vient de calculer : une fois les données observées, celui-ci contient la vraie valeur ou ne la contient pas, sans probabilité intermédiaire.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": [
+    {
+      "question": "Dans l'exemple du sous-marin décrit par Morey et ses collègues, que montre le cas où les deux bulles sont espacées de neuf mètres et demi ?",
+      "choix": [
+        "Qu'un intervalle de « confiance à 50 % » peut, dans ce cas précis, contenir la trappe avec une certitude de 100 %",
+        "Que la méthode statistique devient inutilisable dès que les bulles sont trop écartées",
+        "Que la trappe se trouve alors forcément exactement au centre du sous-marin",
+        "Que les sauveteurs doivent recommencer la mesure avec un troisième relevé de bulles"
+      ],
+      "bonne_reponse": 0,
+      "explication": "Deux bulles séparées de presque toute la longueur du sous-marin ne peuvent venir que de la proue et de la poupe : la trappe, entre les deux, est localisée à coup sûr. Un intervalle affiché comme « 50 % de confiance » la contient alors avec certitude, ce qui montre que ce pourcentage ne porte pas sur l'intervalle lui-même."
+    },
+    {
+      "question": "En quelle année Jerzy Neyman formalise-t-il la théorie des intervalles de confiance ?",
+      "choix": ["1937", "1925", "1979", "1950"],
+      "bonne_reponse": 0,
+      "explication": "C'est en 1937 que Neyman publie la formalisation de la théorie des intervalles de confiance, reprise et discutée depuis par de nombreux statisticiens, dont Morey et ses collègues en 2016."
+    },
+    {
+      "question": "Dans l'étude de Hoekstra et ses collègues (2014), combien d'affirmations fausses sur six les chercheurs en psychologie approuvent-ils en moyenne ?",
+      "choix": [
+        "0,45 en moyenne, un chiffre proche de zéro sur six affirmations",
+        "3,45 en moyenne, à peine moins que les étudiants de première année (3,51)",
+        "6 sur 6, la totalité des affirmations proposées leur est soumise",
+        "1,2 en moyenne, nettement moins que les étudiants de première année"
+      ],
+      "bonne_reponse": 1,
+      "explication": "Hoekstra et ses collègues (2014) trouvent que les chercheurs en psychologie approuvent en moyenne 3,45 affirmations fausses sur les six proposées, soit à peine moins que les étudiants de première année (3,51) : le malentendu touche aussi les publications scientifiques."
+    }
+  ],
+  "statut": "brouillon",
+  "date_publication_prevue": null,
+  "meta": {
+    "genere_le": "2026-12-11",
+    "genere_par": "claude-code",
+    "version": 1
+  },
+  "validation": {
+    "decide_par": null,
+    "decide_le": null,
+    "historique": []
+  },
+  "controle": null,
+  "controle_juridique": null
+}

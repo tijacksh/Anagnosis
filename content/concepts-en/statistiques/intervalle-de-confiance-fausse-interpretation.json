@@ -1,0 +1,66 @@
+{
+  "id": "sta-intervalle-de-confiance-fausse-interpretation",
+  "slug": "intervalle-de-confiance-fausse-interpretation",
+  "langue": "en",
+  "empreinte_fr": "2b6a797dedaddaae",
+  "traduit_le": "2026-12-11",
+  "moteur": "claude-code",
+  "relu": false,
+  "drapeaux": [],
+  "titre": "A 95% Confidence Interval Does Not Have a 95% Chance of Being Right",
+  "accroche": "Since 1937, the very theory that invented the confidence interval has said the percentage shown never refers to the interval you just calculated.",
+  "contenu_vulgarise": "A rescuer is looking for an escape hatch somewhere along a ten-meter submarine, knowing only the position of two bubbles that rose to the surface. If he calculates, from these two bubbles, an interval that has a “50% chance of containing the hatch,” can he announce that this particular hatch is there one time out of two? According to the very theory that invented confidence intervals, the answer is no.\n\n## A Probability About the Method, Not the Result\n\nIn 1937, the statistician Jerzy Neyman formalized the theory of confidence intervals. His definition is precise, and it concerns the procedure, not the result it happens to produce on a given day: a 95% confidence interval is an interval built by a method that, repeated indefinitely on different samples, captures the true value in 95% of cases. Once the data have been observed and the interval calculated, it either contains the true value or it does not: there is no longer a probability in the strict sense, only a fact still unknown to whoever is looking at it.\n\n## The Submarine Trap\n\nThe submarine example, described by Richard Morey and colleagues in 2016, shows this without ambiguity. Two bubbles just half a meter apart logically allow the hatch to be located only within a wide margin. But if the two bubbles are nine and a half meters apart, nearly the whole length of the submarine, they can only have come from the bow and the stern: the hatch, necessarily between the two, is located with certainty. In this second case, an interval built by a “50% confidence” procedure actually contains the hatch for certain. The same label, “50%,” thus covers, once, a genuine uncertainty, and once, total certainty: the percentage sticks to the method used over the long run, never to the particular interval in front of you that day.\n\n## A Confusion That Reaches Researchers Themselves\n\nThis mistaken interpretation, which Morey and colleagues call the “Fundamental Confidence Fallacy,” is not confined to beginners. In 2014, Rink Hoekstra and colleagues put six statements about confidence intervals, all false under Neyman's theory, to 442 first-year students, 34 master's students, and 120 researchers in psychology. Researchers endorsed, on average, 3.45 of the 6 false statements; first-year students 3.51, master's students 3.24. The misunderstanding does not spare scientific publications themselves: the phrase “a 95% chance that the true value lies in here” keeps circulating in them, even though the theory that gave birth to the confidence interval never licensed it.",
+  "citation": null,
+  "repere": {
+    "texte": "In 2014, out of six false statements proposed about the confidence interval, 120 researchers in psychology endorsed 3.45 on average, and 442 first-year students 3.51, barely more than their teachers.",
+    "source": "Hoekstra, Morey, Rouder & Wagenmakers, Robust misinterpretation of confidence intervals, Psychonomic Bulletin & Review, 2014 (figures reported by García-Pérez & Alcalá-Quintana, 2016)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4937803/"
+  },
+  "carte": {
+    "punch": "A confidence interval, once calculated, either contains the true value or it does not: nothing in between.",
+    "idee": "Since 1937, Neyman's theory has said that a 95% confidence interval comes from a method that succeeds 95% of the time over the long run, never that the calculated interval has a 95% chance of being the right one. In 2014, researchers in psychology got it wrong almost as often as their students.",
+    "source_courte": "Morey et al., 2016; Hoekstra et al., 2014"
+  },
+  "quiz": {
+    "question": "A 95% confidence interval has just been calculated from a sample. What can be said about the probability that it contains the true value?",
+    "choix": [
+      "It is 95%, by the very definition of the confidence interval",
+      "It is exactly 50%, whatever confidence level was chosen at the start",
+      "It depends solely on the size of the sample used, never on the confidence level displayed at the start",
+      "It describes the method's reliability over the long run, not that of this particular interval, which either contains the true value or does not"
+    ],
+    "bonne_reponse": 3,
+    "explication": "Under Neyman's theory (1937), the 95% qualifies the procedure repeated over many samples, not the particular interval you just calculated: once the data are observed, it either contains the true value or it does not, with no probability in between.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": [
+    {
+      "question": "In the submarine example described by Morey and colleagues, what does the case where the two bubbles are nine and a half meters apart show?",
+      "choix": [
+        "That a “50% confidence” interval can, in this particular case, contain the hatch with 100% certainty",
+        "That the statistical method becomes unusable once the bubbles are too far apart",
+        "That the hatch must then be located exactly at the center of the submarine",
+        "That the rescuers must start over with a third bubble reading"
+      ],
+      "bonne_reponse": 0,
+      "explication": "Two bubbles separated by nearly the whole length of the submarine can only have come from the bow and the stern: the hatch, between the two, is located for certain. An interval labeled as “50% confidence” then contains it with certainty, which shows that this percentage does not refer to the interval itself."
+    },
+    {
+      "question": "In what year did Jerzy Neyman formalize the theory of confidence intervals?",
+      "choix": ["1937", "1925", "1979", "1950"],
+      "bonne_reponse": 0,
+      "explication": "It was in 1937 that Neyman published the formalization of confidence interval theory, taken up and discussed since by many statisticians, including Morey and colleagues in 2016."
+    },
+    {
+      "question": "In Hoekstra and colleagues' study (2014), how many of six false statements do researchers in psychology endorse on average?",
+      "choix": [
+        "0.45 on average, a figure close to zero out of six statements",
+        "3.45 on average, barely less than first-year students (3.51)",
+        "6 out of 6, every statement proposed to them",
+        "1.2 on average, markedly less than first-year students"
+      ],
+      "bonne_reponse": 1,
+      "explication": "Hoekstra and colleagues (2014) find that researchers in psychology endorse, on average, 3.45 false statements out of the six proposed, barely less than first-year students (3.51): the misunderstanding reaches scientific publications too."
+    }
+  ]
+}

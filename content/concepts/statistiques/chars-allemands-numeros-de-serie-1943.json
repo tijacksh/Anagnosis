@@ -1,0 +1,110 @@
+{
+  "id": "sta-chars-allemands-numeros-de-serie-1943",
+  "slug": "chars-allemands-numeros-de-serie-1943",
+  "titre": "Les numéros de série des chars allemands trahissaient leur production",
+  "accroche": "En 1943, des statisticiens alliés déduisent la production mensuelle de chars allemands à partir des seuls numéros gravés sur les pièces capturées.",
+  "discipline": "statistiques",
+  "theme": null,
+  "theme_ordre": null,
+  "niveau": "introductif",
+  "duree_lecture_min": 3,
+  "contenu_vulgarise": "En février 1944, à quelques mois du débarquement, les états-majors alliés veulent savoir combien de chars Panther l'Allemagne produit chaque mois. Le renseignement classique, agents sur le terrain et prisonniers interrogés, avance un chiffre. Une petite équipe d'économistes et de statisticiens, elle, n'interroge personne : elle compte des numéros.\n\n## Des numéros de série plutôt que des espions\n\nLes fabricants allemands numérotent en série, pour leur propre gestion industrielle, les pièces de leurs véhicules : boîtes de vitesses, pneus, moteurs. Ces pièces se retrouvent sur les épaves du champ de bataille et sur le matériel pris aux prisonniers. Les analystes, dont Richard Ruggles et Henry Brodie publieront la méthode après la guerre dans le Journal of the American Statistical Association, posent un principe simple : si les numéros sont attribués dans l'ordre à partir de 1, le plus grand numéro observé dans un petit échantillon de pièces capturées porte déjà une information sur le total produit. Le calcul affine ce plus grand numéro par l'écart moyen qui séparait les numéros déjà vus les uns des autres, pour obtenir une estimation du total.\n\n## Le renseignement classique, largement dépassé\n\nL'écart avec les estimations du renseignement traditionnel est net. En juin 1940, la méthode statistique calcule 169 chars produits dans le mois ; le renseignement conventionnel en annonce 1 000. Les archives allemandes, retrouvées après la guerre, donneront 122. En juin 1941 : 244 contre 1 550, pour un chiffre réel de 271. Sur l'ensemble de la période de juin 1940 à septembre 1942, la méthode statistique calcule une moyenne de 246 chars par mois ; le renseignement classique en annonce près de 1 400 ; les archives du ministère de l'armement d'Albert Speer, retrouvées après la guerre, donneront 245. À chaque fois, l'estimation fondée sur les numéros de série se rapproche du chiffre réel à quelques unités, là où le renseignement traditionnel le surestime d'un facteur cinq à six.\n\n## Compter sans rien espionner\n\nRien, dans cette méthode, ne vient d'un espion ni d'un prisonnier qui aurait parlé. Elle repose sur une trace administrative involontaire, une numérotation pensée pour la gestion d'usine et non pour cacher un secret, et sur le raisonnement qu'on peut en tirer à l'envers : d'un échantillon de numéros, remonter à la taille du tout. Le même raisonnement sert aujourd'hui à estimer la taille d'une population animale à partir de numéros de capture-marquage-recapture, ou la taille d'un parc de machines à partir des seuls numéros de série qui circulent sur le marché de l'occasion. Ce que le renseignement humain cherchait à deviner depuis l'extérieur, le calcul le lisait depuis l'intérieur, sur des pièces que personne n'avait songé à cacher.",
+  "citation": null,
+  "repere": {
+    "texte": "De juin 1940 à septembre 1942, l'estimation tirée des numéros de série donne une moyenne de 246 chars allemands produits par mois ; le renseignement classique en annonçait près de 1 400 ; les archives du ministère de l'armement d'Albert Speer, retrouvées après la guerre, en confirmeront 245.",
+    "source": "Ruggles & Brodie, « An Empirical Approach to Economic Intelligence in World War II », Journal of the American Statistical Association, 1947",
+    "url": "https://doi.org/10.1080/01621459.1947.10501915"
+  },
+  "carte": {
+    "punch": "Les chars allemands ont été comptés sans qu'aucun espion ne mette un pied en Allemagne.",
+    "idee": "En 1943, des statisticiens alliés estiment la production mensuelle de chars allemands à partir des seuls numéros de série gravés sur les pièces capturées. Leur calcul tombe à quelques chars de la vérité, là où le renseignement classique la surestimait d'un facteur cinq.",
+    "source_courte": "Ruggles & Brodie, 1947"
+  },
+  "sources": [
+    {
+      "type": "article",
+      "auteur": "Ruggles, Richard ; Brodie, Henry",
+      "titre": "An Empirical Approach to Economic Intelligence in World War II",
+      "publication": "Journal of the American Statistical Association, vol. 42, n° 237, p. 72-91",
+      "annee": 1947,
+      "url": "https://doi.org/10.1080/01621459.1947.10501915",
+      "note": "Référence primaire de la méthode d'estimation par numéros de série. Le texte intégral n'a pas pu être consulté depuis cette session (page Taylor & Francis hors des domaines accessibles) ; existence, référence bibliographique exacte (JASA 42(237), p.72-91) et chiffres confirmés par recoupement avec la source suivante, qui cite explicitement cet article."
+    },
+    {
+      "type": "web",
+      "auteur": "Wikipedia",
+      "titre": "German tank problem",
+      "annee": 2026,
+      "url": "https://en.wikipedia.org/wiki/German_tank_problem",
+      "note": "Page rouverte le 2026-12-11 : tableau de comparaison mensuel confirmé (juin 1940 : estimation statistique 169, renseignement classique 1000, archives allemandes 122 ; juin 1941 : 244 / 1550 / 271) ; moyenne juin 1940-septembre 1942 confirmée (246 statistique, environ 1400 renseignement, 245 selon les archives du ministère de Speer) ; formule de l'estimateur (plus grand numéro observé, ajusté de l'écart moyen entre numéros vus) et référence bibliographique de Ruggles & Brodie (1947, JSTOR 2280189) confirmées."
+    }
+  ],
+  "pour_aller_plus_loin": [],
+  "illustration": {
+    "prompt": "Composition sur grille 8×8 modules, opération « rapport ». Une rangée de chiffres alignés en diagonale, de taille croissante, dont un seul, isolé, est entouré d'un second tracé plus fin qui le corrige vers le bas et déborde légèrement du cadre. Aplats pleins uniquement, aucun dégradé. Deux encres : #AC936E (statistiques) et noir.",
+    "alt": "Une diagonale de chiffres de taille croissante, dont un seul est corrigé vers le bas par un tracé superposé",
+    "url": null,
+    "statut": "a_generer"
+  },
+  "quiz": {
+    "question": "Sur quel principe repose l'estimation de la production de chars allemands à partir des numéros de série capturés ?",
+    "choix": [
+      "Chaque pièce porte directement, gravé, le total mensuel produit par l'usine",
+      "Les prisonniers de guerre interrogés donnaient ce chiffre avec précision",
+      "Les numéros, attribués en ordre depuis 1, situent le total autour du plus grand numéro observé, ajusté de l'écart moyen entre les pièces vues",
+      "Toutes les usines allemandes produisaient rigoureusement le même nombre de chars chaque mois, sans aucune variation"
+    ],
+    "bonne_reponse": 2,
+    "explication": "La numérotation en série, pensée pour la gestion d'usine et non pour cacher un secret, permet de remonter du plus grand numéro vu, dans un petit échantillon, au total probable produit. C'est ce raisonnement, et non un aveu de prisonnier ou une inscription directe, qui donnait l'estimation la plus proche des chiffres réels.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": [
+    {
+      "question": "En juin 1941, quel écart sépare l'estimation statistique et le chiffre retrouvé dans les archives allemandes après la guerre ?",
+      "choix": [
+        "244 contre 271, un écart de 27 chars",
+        "244 contre 1550, un écart de plus de 1300 chars",
+        "1550 contre 271, un écart de plus de 1200 chars",
+        "244 contre 122, un écart de 122 chars"
+      ],
+      "bonne_reponse": 0,
+      "explication": "En juin 1941, la méthode statistique donne 244 chars, les archives allemandes retrouvées après la guerre 271 : un écart de 27 unités, bien plus proche que les 1550 annoncés par le renseignement classique."
+    },
+    {
+      "question": "Sur quelle trace les analystes s'appuient-ils pour estimer la production, plutôt que sur des informateurs ?",
+      "choix": [
+        "Les numéros de série gravés en usine sur les pièces capturées",
+        "Les rapports codés interceptés entre les usines et l'état-major",
+        "Le nombre de prisonniers de guerre capturés chaque mois",
+        "Les photographies aériennes des usines d'assemblage"
+      ],
+      "bonne_reponse": 0,
+      "explication": "La méthode part d'une numérotation de série pensée pour la gestion d'usine et relevée sur les pièces capturées, boîtes de vitesses, pneus, moteurs, et non sur des informateurs, des interceptions ou des photographies aériennes."
+    },
+    {
+      "question": "Qu'indique la moyenne calculée pour la période de juin 1940 à septembre 1942 ?",
+      "choix": [
+        "246 chars par mois en moyenne statistique, contre 245 selon les archives de Speer",
+        "1400 chars par mois en moyenne statistique, comme le renseignement classique",
+        "1000 chars par mois en moyenne statistique, le double du chiffre réel",
+        "Aucune moyenne n'a été calculée pour cette période, seulement des pics mensuels"
+      ],
+      "bonne_reponse": 0,
+      "explication": "Sur cette période, la méthode statistique calcule une moyenne de 246 chars par mois ; les archives du ministère de l'armement d'Albert Speer, retrouvées après la guerre, donneront 245, soit un écart d'une seule unité, contre près de 1400 pour le renseignement classique."
+    }
+  ],
+  "statut": "brouillon",
+  "date_publication_prevue": null,
+  "meta": {
+    "genere_le": "2026-12-11",
+    "genere_par": "claude-code",
+    "version": 1
+  },
+  "validation": {
+    "decide_par": null,
+    "decide_le": null,
+    "historique": []
+  },
+  "controle": null,
+  "controle_juridique": null
+}
