@@ -1,0 +1,76 @@
+{
+  "id": "sta-shewhart-carte-de-controle-hawthorne-1924",
+  "slug": "shewhart-carte-de-controle-hawthorne-1924",
+  "titre": "L'usine qui a inventé le contrôle qualité sans s'en servir",
+  "accroche": "Le 16 mai 1924, un ingénieur propose à ses supérieurs un outil qui deviendra un pilier du contrôle qualité. En 1941, son usine n'en affichait aucun exemplaire.",
+  "discipline": "statistiques",
+  "theme": null,
+  "theme_ordre": null,
+  "niveau": "intermediaire",
+  "duree_lecture_min": 3,
+  "contenu_vulgarise": "Le 16 mai 1924, dans l'usine Hawthorne de Western Electric, à Cicero dans l'Illinois, un ingénieur de 33 ans nommé Walter Shewhart remet à ses supérieurs un mémo d'environ une page. Un tiers de la page est occupé par un schéma simple : un trait central, deux lignes qui l'encadrent, quelques points dispersés. George Edwards, son supérieur, se souviendra plus tard de ce petit mémo. Ce schéma deviendra, sous le nom de carte de contrôle, l'un des outils les plus utilisés de l'histoire de l'industrie.\n\n## Deux sortes de variation, une seule à corriger\n\nShewhart travaille au département inspection de Western Electric, qui fabrique l'équipement téléphonique de Bell. Jusque-là, le contrôle qualité se limite à trier les pièces finies, les bonnes d'un côté, les défectueuses de l'autre, une fois la fabrication terminée. Shewhart propose une distinction différente, en amont du tri : toute variation observée dans un processus de fabrication a deux origines possibles. La variation due au hasard (chance cause), inhérente à tout processus et qu'aucune intervention ne fera disparaître. Et la variation due à une cause assignable (assignable cause), un dérèglement précis, une machine qui se désétalonne, un lot de matière première différent, qui mérite au contraire qu'on intervienne. La carte de contrôle sert à trancher entre les deux : tant que les mesures successives restent dans des limites calculées à partir de la variation passée du processus lui-même, celui-ci est dit « sous contrôle statistique », et il ne faut rien y changer. Une mesure qui franchit ces limites signale, elle, une cause précise à rechercher.\n\nLa question posée à l'ingénieur de production change alors de nature : non plus « ce résultat est-il bon ou mauvais », mais « ce résultat relève-t-il du bruit normal du processus, ou d'un problème réel à corriger ». Réagir à chaque fluctuation comme si elle avait une cause précise épuise les équipes pour rien ; ignorer toute fluctuation jusqu'à ce qu'elle devienne un problème majeur revient à ne rien contrôler du tout. La carte de contrôle donne le seuil entre les deux.\n\n## Oubliée chez elle, adoptée ailleurs sous un autre nom\n\nÀ Hawthorne même, l'usine où elle est née, la méthode s'impose pourtant à peine. Joseph Juran, qui y travaille jusqu'en 1941, se souviendra qu'on pouvait alors traverser l'usine, pourtant berceau de la méthode, sans y voir une seule carte de contrôle affichée. Les idées de Shewhart voyagent mieux ailleurs : en 1938, le statisticien W. Edwards Deming en prend connaissance, les reprend et les développe, puis les porte à partir de 1950 auprès des industriels japonais, où le contrôle statistique de la qualité devient un pilier de la reconstruction industrielle d'après-guerre, avant de revenir irriguer les usines occidentales des décennies plus tard. Deming appellera toujours sa méthode de révision continue le « cycle de Shewhart » ; la postérité a préféré y attacher son propre nom, et parle aujourd'hui du cycle de Deming. L'homme qui avait distingué le bruit normal d'un processus du signal qui compte a connu, sur son invention même, l'inverse : signalée chez lui sans être entendue, elle est devenue, une fois relayée ailleurs, le bruit de fond de toute une industrie.",
+  "citation": {
+    "texte": "you could walk through this plant, the seed bed of the quality revolution, without seeing any control charts",
+    "auteur": "Joseph M. Juran",
+    "source": "cité dans Best, M. & Neuhauser, D., « Walter A Shewhart, 1924, and the Hawthorne factory », Quality and Safety in Health Care, vol. 15, n° 2, 2006, p. 142-143",
+    "url": "https://doi.org/10.1136/qshc.2006.018093"
+  },
+  "repere": null,
+  "carte": {
+    "punch": "En 1941, l'usine qui avait inventé le contrôle qualité n'affichait encore aucune carte de contrôle.",
+    "idee": "Le 16 mai 1924, Walter Shewhart propose à Western Electric la carte de contrôle, qui distingue les fluctuations normales d'un processus de celles qui signalent un vrai problème. Son usine l'adopte à peine. C'est au Japon, dès 1950, qu'elle devient un pilier, sous le nom de Deming, pas le sien.",
+    "source_courte": "Best & Neuhauser, 2006"
+  },
+  "sources": [
+    {
+      "type": "article",
+      "auteur": "Best, Marc & Neuhauser, Duncan",
+      "titre": "Walter A Shewhart, 1924, and the Hawthorne factory",
+      "publication": "Quality and Safety in Health Care, vol. 15, n° 2, p. 142-143",
+      "annee": 2006,
+      "url": "https://doi.org/10.1136/qshc.2006.018093",
+      "note": "Retrace le mémo du 16 mai 1924, la distinction cause assignable / cause aléatoire, le constat de Juran sur l'absence de cartes à Hawthorne en 1941, et la diffusion ultérieure via Deming."
+    },
+    {
+      "type": "web",
+      "auteur": "Wikipédia (contributeurs)",
+      "titre": "Walter A. Shewhart",
+      "annee": 2026,
+      "url": "https://en.wikipedia.org/wiki/Walter_A._Shewhart",
+      "note": "Confirme la date du mémo, le souvenir de George Edwards, la rencontre de Deming avec les travaux de Shewhart en 1938, et leur diffusion au Japon à partir de 1950."
+    }
+  ],
+  "pour_aller_plus_loin": [],
+  "illustration": {
+    "prompt": "Composition sur grille 8×8 modules, opération « répétition & écart ». Une ligne horizontale de petits points identiques alignés sur une bande centrale délimitée par deux traits fins parallèles, tous les points restant dans la bande sauf un seul, nettement décalé au-dessus, qui déborde du cadre en haut. Aplats pleins uniquement, aucun dégradé. Deux encres : #AC936E (statistiques) et noir.",
+    "alt": "Une ligne de points alignés dans une bande, sauf un seul qui en sort par le haut du cadre",
+    "url": null,
+    "statut": "a_generer"
+  },
+  "quiz": {
+    "question": "Que signale un point qui sort des limites d'une carte de contrôle, au sens de Shewhart ?",
+    "choix": [
+      "Une erreur de mesure qu'il faut systématiquement ignorer",
+      "Une variation due au hasard, inhérente à tout processus et qu'aucune intervention ne corrigera",
+      "Une cause assignable, un dérèglement précis qui mérite qu'on recherche son origine",
+      "Un signe que le processus doit être arrêté définitivement"
+    ],
+    "bonne_reponse": 2,
+    "explication": "Shewhart distingue la variation due au hasard, qui ne mérite aucune intervention, de la variation due à une cause assignable, un dérèglement identifiable. Un point qui franchit les limites de la carte de contrôle signale cette seconde catégorie : une cause précise à chercher, pas un bruit normal du processus.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": [],
+  "statut": "brouillon",
+  "date_publication_prevue": null,
+  "validation": {
+    "decide_par": null,
+    "decide_le": null,
+    "historique": []
+  },
+  "controle": null,
+  "meta": {
+    "genere_le": "2026-12-11",
+    "genere_par": "claude-code",
+    "version": 1
+  }
+}

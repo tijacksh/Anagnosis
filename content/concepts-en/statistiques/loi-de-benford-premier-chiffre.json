@@ -1,0 +1,38 @@
+{
+  "id": "sta-loi-de-benford-premier-chiffre",
+  "slug": "loi-de-benford-premier-chiffre",
+  "langue": "en",
+  "empreinte_fr": "55fbe6657f998126",
+  "traduit_le": "2026-12-11",
+  "moteur": "claude-code",
+  "relu": false,
+  "drapeaux": [],
+  "titre": "The Worn Pages of a Logarithm Book",
+  "accroche": "In 1881, an astronomer noticed that the pages of his logarithm book beginning with 1 were far dirtier than those beginning with 9.",
+  "contenu_vulgarise": "In nineteenth-century American university libraries, logarithm tables were consulted by hand, every day, by generations of calculators. A curious detail escaped almost everyone, except the astronomer Simon Newcomb: in his own copy, the early pages, those for numbers beginning with the digit 1, were visibly more worn, darker with fingerprints, than the later ones, those for numbers beginning with 9. Newcomb published the observation in 1881, in a two-page note in the American Journal of Mathematics: if the pages wore unevenly, it was because calculators looked up numbers beginning with 1 more often than numbers beginning with 9.\n\n## One Digit Dominates, Then the Next, in Cascade\n\nNewcomb proposed a precise law: in a collection of numbers drawn from real life (city populations, river lengths, bills, stock prices), the first digit does not have a one-in-nine chance of being 1, 2, or any other digit from 1 to 9. It is 1 in about 30% of cases, 2 in 17.6%, and so on down to 9, which shows up only 4.6% of the time. The reason lies in how a quantity grows: to go from a leading digit of 1 (like 100) to a leading digit of 2 (200), it must double; to go from a leading digit of 9 (900) back to 1 (1,000), it only needs to grow by 11%. A quantity that grows by successive multiplications, as most natural and economic phenomena do, therefore spends proportionally more time with a small leading digit than with a large one.\n\nNewcomb's note drew no reaction and fell into oblivion. Fifty-seven years later, in 1938, the physicist Frank Benford stumbled on the same regularity, apparently without knowing Newcomb's work. He tested it on 20,229 numbers drawn from twenty domains that had nothing in common with each other: the areas of 335 rivers, the populations of 3,259 American cities, 104 physical constants, death rates, baseball statistics, and even the numbers printed in an issue of Reader's Digest magazine. Each time, the same curve appeared. Benford published his article under the title “The Law of Anomalous Numbers,” and it is his name, not Newcomb's, that would remain attached to the discovery.\n\n## A Detector for Invented Numbers\n\nThis regularity has a precise practical use: numbers fabricated or falsified by a human being almost never follow it, because people tend to spread the digits they invent roughly evenly between 1 and 9, or to favor certain ones out of habit. Accounting auditors compare the distribution of first digits in a batch of invoices or expense reports to the expected curve: a marked deviation flags a batch for closer scrutiny. Economists have extended the same test to the statistics that states report to international institutions. A study published in 2011 tested the budget deficit figures that eurozone countries reported to Eurostat against Benford's law: of all the eurozone countries, Greece showed the sharpest deviation from the expected distribution, years before the extent of the manipulation of its public accounts became established fact. An observation about worn library pages had become, a century later, a tool for spotting doctored government figures.",
+  "citation": null,
+  "repere": {
+    "texte": "According to the law formulated by Newcomb in 1881 and rediscovered by Benford in 1938 from 20,229 observations across twenty domains, the digit 1 is the leading digit of about 30.1% of numbers drawn from natural collections of data, against only 4.6% for the digit 9.",
+    "source": "Benford, F., “The Law of Anomalous Numbers,” Proceedings of the American Philosophical Society, vol. 78, no. 4, 1938",
+    "url": "https://www.jstor.org/stable/984802"
+  },
+  "carte": {
+    "punch": "An astronomer noticed that the pages of his logarithm book beginning with 1 were more worn than those beginning with 9.",
+    "idee": "In 1881, astronomer Simon Newcomb noted that in logarithm tables, the pages for numbers beginning with 1 were far more worn than those for numbers beginning with 9. In most real-world data, the first digit is 1 about 30% of the time, against 4.6% for the digit 9. This detail is now used to spot fabricated accounting or economic figures.",
+    "source_courte": "Newcomb, 1881; Benford, 1938"
+  },
+  "pour_aller_plus_loin": [],
+  "quiz": {
+    "question": "Why does the digit 1 appear far more often than the digit 9 as the leading digit in most real-world data?",
+    "choix": [
+      "Because modern measuring instruments are calibrated to display small leading digits more often",
+      "Because a quantity that grows by multiplication must double to go from a leading 1 to a leading 2, but not to leave a leading 9",
+      "Because humans unconsciously prefer to write numbers beginning with 1",
+      "Because the digit 9 is statistically reserved for rare, very large quantities, unlike the digit 1"
+    ],
+    "bonne_reponse": 1,
+    "explication": "A quantity that grows by successive multiplications, as most natural and economic phenomena do, spends proportionally more time with a small leading digit: it must double to go from 100 to 200, but only grow by 11% to go from 900 to 1,000. This imbalance produces the logarithmic distribution of leading digits, not a human preference or an instrument bias.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": []
+}

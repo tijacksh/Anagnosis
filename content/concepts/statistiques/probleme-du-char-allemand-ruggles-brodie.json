@@ -1,0 +1,82 @@
+{
+  "id": "sta-probleme-du-char-allemand-ruggles-brodie",
+  "slug": "probleme-du-char-allemand-ruggles-brodie",
+  "titre": "Cinq numéros de série en disaient plus que les espions",
+  "accroche": "En 1943, le renseignement allié estime la production de chars allemands à 1 550 par mois. Des statisticiens, partis des numéros de série, tombent sur 327.",
+  "discipline": "statistiques",
+  "theme": null,
+  "theme_ordre": null,
+  "niveau": "intermediaire",
+  "duree_lecture_min": 3,
+  "contenu_vulgarise": "Sur les boîtes de vitesses, les roues et les châssis des chars allemands capturés ou détruits, les Alliés relèvent systématiquement un détail qui ne devrait rien dire d'important : un numéro de série. En 1943, l'armée américaine confie le problème à deux économistes, Richard Ruggles et Henry Brodie, qui travaillent alors pour l'état-major interarmées. Leur question : peut-on, à partir d'une poignée de numéros, remonter au nombre total de chars que l'Allemagne a produits chaque mois ?\n\n## Le plus grand numéro observé ne suffit pas\n\nL'intuition la plus simple consiste à retenir le plus grand numéro de série capturé : si le char n° 327 existe, l'Allemagne en a produit au moins 327. Mais cette estimation est systématiquement trop basse, parce qu'il est peu probable que l'armée capture justement le char qui porte le numéro le plus élevé de toute la série. Ruggles et Brodie corrigent ce biais d'une façon simple : ils ajoutent au plus grand numéro observé l'écart moyen qui sépare les numéros déjà capturés entre eux. Si quatre chars portent les numéros 19, 40, 42 et 60, l'écart moyen entre eux vaut environ 13, ce qui porte l'estimation à 74 plutôt qu'à 60. L'idée se généralise à toute pièce numérotée en série : boîtes de vitesses, pneus, moteurs d'avion.\n\nAppliquée aux chars, roues et véhicules allemands capturés sur le front, la méthode donne des résultats qui tranchent nettement avec ceux du renseignement classique, fondé sur les rapports d'espions, les photographies aériennes et les interrogatoires de prisonniers. Pour juin 1941, l'estimation statistique donne 244 chars produits dans le mois, contre 1 550 pour le renseignement classique. Pour août 1942, l'écart se maintient : 327 contre 1 550. Les deux méthodes ne pouvaient pas avoir raison à la fois, et l'écart entre elles portait sur un facteur cinq.\n\n## Les archives allemandes ont tranché après la guerre\n\nLa réponse n'arrive qu'après la capitulation, quand les Alliés mettent la main sur les propres registres de production du ministère de l'Armement d'Albert Speer. Pour juin 1941, l'Allemagne a réellement produit 271 chars, un chiffre à quelques dizaines d'unités de l'estimation statistique de 244, et à plus d'un facteur cinq de celle du renseignement. Pour août 1942, les archives donnent 342, contre 327 pour la méthode des numéros de série. L'écart entre méthode statistique et réalité ne dépasse jamais 10 %, pendant que le renseignement classique surestime la production allemande d'un facteur quatre à six selon les mois.\n\nCet écart n'est pas qu'une curiosité de méthode. Le renseignement allié, convaincu par la propagande de la puissance industrielle du Reich, préférait un chiffre élevé, qui confirmait ce qu'il croyait déjà savoir. La statistique, elle, ne croyait rien : elle comptait des numéros. L'épisode deviendra plus tard un cas d'école pour un résultat de théorie de l'estimation, celui de l'estimateur sans biais de variance minimale, mais son intérêt dépasse la formule : une poignée de numéros, correctement traités, en a dit plus sur l'ennemi que des réseaux entiers d'espionnage.",
+  "citation": null,
+  "repere": {
+    "texte": "Production mensuelle de chars allemands, estimation statistique contre estimation du renseignement classique contre chiffres réels retrouvés après guerre : juin 1941, 244 contre 1 550 contre 271 ; août 1942, 327 contre 1 550 contre 342.",
+    "source": "Ruggles, R. & Brodie, H., « An Empirical Approach to Economic Intelligence in World War II », Journal of the American Statistical Association, vol. 42, n° 237, 1947",
+    "url": "https://doi.org/10.1080/01621459.1947.10501915"
+  },
+  "carte": {
+    "punch": "1 550 chars par mois selon les espions, 327 selon les numéros de série.",
+    "idee": "Pendant la Seconde Guerre mondiale, le renseignement allié estimait la production mensuelle de chars allemands à 1 550, sur la foi d'espions. Des statisticiens, partis des seuls numéros de série capturés, tombaient sur 327. Les archives allemandes leur donneront raison, à moins de 5 % près.",
+    "source_courte": "Ruggles & Brodie, JASA, 1947"
+  },
+  "sources": [
+    {
+      "type": "article",
+      "auteur": "Ruggles, Richard & Brodie, Henry",
+      "titre": "An Empirical Approach to Economic Intelligence in World War II",
+      "publication": "Journal of the American Statistical Association, vol. 42, n° 237, p. 72-91",
+      "annee": 1947,
+      "url": "https://doi.org/10.1080/01621459.1947.10501915",
+      "note": "Article fondateur : les auteurs ont dirigé l'équipe de l'état-major interarmées américain chargée de l'estimation statistique pendant la guerre. Les chiffres comparés (statistique, renseignement, archives allemandes retrouvées) y sont détaillés mois par mois."
+    },
+    {
+      "type": "web",
+      "auteur": "Weisstein, Eric W.",
+      "titre": "German Tank Problem",
+      "publication": "Wolfram MathWorld",
+      "annee": 2024,
+      "url": "https://mathworld.wolfram.com/GermanTankProblem.html",
+      "note": "Formule de l'estimateur sans biais de variance minimale et exemple numérique (numéros 19, 40, 42, 60 donnant une estimation de 74), avec renvoi à l'article de Ruggles et Brodie."
+    }
+  ],
+  "pour_aller_plus_loin": [
+    {
+      "titre": "Scientific American — comment les mathématiques ont aidé les Alliés à gagner la Seconde Guerre mondiale",
+      "url": "https://www.scientificamerican.com/article/how-math-helped-the-allies-win-world-war-ii/",
+      "note": "Replace l'épisode des numéros de série dans l'ensemble des usages du renseignement statistique pendant la guerre."
+    }
+  ],
+  "illustration": {
+    "prompt": "Composition sur grille 8×8 modules, opération « rapport ». Une rangée de petits rectangles pleins alignés, portant chacun une encoche distinctive, qui s'arrête nettement avant le bord droit du cadre ; une grande forme rectangulaire translucide, nettement plus large, déborde du cadre à droite et englobe la rangée visible, suggérant un ensemble plus vaste que ce qui est montré. Aplats pleins uniquement, aucun dégradé. Deux encres : #AC936E (statistiques) et noir.",
+    "alt": "Une rangée de petits rectangles alignés, englobée par une forme plus large qui déborde du cadre",
+    "url": null,
+    "statut": "a_generer"
+  },
+  "quiz": {
+    "question": "Pourquoi le plus grand numéro de série observé sous-estime-t-il systématiquement le nombre total de chars produits ?",
+    "choix": [
+      "Parce que les numéros de série allemands n'étaient pas attribués dans l'ordre de fabrication",
+      "Parce qu'il est peu probable que le char capturé porte justement le numéro le plus élevé de toute la série produite",
+      "Parce que les chars détruits au combat n'étaient jamais comptés dans les numéros capturés",
+      "Parce que l'armée allemande changeait régulièrement de système de numérotation en cours de guerre"
+    ],
+    "bonne_reponse": 1,
+    "explication": "Le numéro le plus élevé observé dans un échantillon de numéros capturés est presque toujours inférieur au numéro le plus élevé réellement produit, puisque capturer précisément ce char-là serait un coup de chance. Ruggles et Brodie corrigent ce biais en ajoutant l'écart moyen entre les numéros déjà observés, ce qui donne une estimation plus proche de la réalité.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": [],
+  "statut": "brouillon",
+  "date_publication_prevue": null,
+  "validation": {
+    "decide_par": null,
+    "decide_le": null,
+    "historique": []
+  },
+  "controle": null,
+  "meta": {
+    "genere_le": "2026-12-11",
+    "genere_par": "claude-code",
+    "version": 1
+  }
+}

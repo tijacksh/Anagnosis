@@ -1,0 +1,45 @@
+{
+  "id": "sta-shewhart-carte-de-controle-hawthorne-1924",
+  "slug": "shewhart-carte-de-controle-hawthorne-1924",
+  "langue": "en",
+  "empreinte_fr": "a29144628f6ebbd9",
+  "traduit_le": "2026-12-11",
+  "moteur": "claude-code",
+  "relu": false,
+  "drapeaux": [
+    {
+      "chemin": "citation",
+      "type": "citation-originale-anglaise",
+      "note": "La citation de Joseph Juran est déjà en anglais dans la source (Best & Neuhauser, 2006) ; recopiée mot pour mot, non traduite."
+    }
+  ],
+  "titre": "The Factory That Invented Quality Control Without Using It",
+  "accroche": "On May 16, 1924, an engineer proposed to his superiors a tool that would become a pillar of quality control. By 1941, his own factory displayed not a single one.",
+  "contenu_vulgarise": "On May 16, 1924, at the Hawthorne Works of Western Electric in Cicero, Illinois, a 33-year-old engineer named Walter Shewhart handed his superiors a memo about a page long. A third of the page was taken up by a simple diagram: a center line, two lines framing it, a few scattered points. George Edwards, his superior, would later recall this little memo. That diagram would become, under the name control chart, one of the most widely used tools in the history of industry.\n\n## Two Kinds of Variation, Only One to Fix\n\nShewhart worked in the inspection department of Western Electric, which manufactured Bell's telephone equipment. Until then, quality control had been limited to sorting finished parts, good ones on one side and defective ones on the other, once manufacturing was done. Shewhart proposed a different distinction, upstream of the sorting: any variation observed in a manufacturing process has two possible origins. Variation due to chance cause, inherent in any process and which no intervention will make disappear. And variation due to an assignable cause, a specific malfunction, a machine drifting out of calibration, a different batch of raw material, which, on the contrary, deserves intervention. The control chart serves to tell the two apart: as long as successive measurements stay within limits calculated from the process's own past variation, the process is said to be “under statistical control,” and nothing should be changed. A measurement that crosses those limits, on the other hand, signals a specific cause to be sought.\n\nThe question put to the production engineer then changes in nature: no longer “is this result good or bad,” but “does this result belong to the process's normal noise, or to a real problem that needs fixing.” Reacting to every fluctuation as though it had a specific cause wears out teams for nothing; ignoring every fluctuation until it becomes a major problem amounts to controlling nothing at all. The control chart provides the threshold between the two.\n\n## Forgotten at Home, Adopted Elsewhere Under Another Name\n\nAt Hawthorne itself, the factory where it was born, the method nonetheless barely took hold. Joseph Juran, who worked there until 1941, would recall that one could then walk through the plant, the very birthplace of the method, without seeing a single control chart posted. Shewhart's ideas traveled better elsewhere: in 1938, the statistician W. Edwards Deming learned of them, took them up and developed them, then carried them starting in 1950 to Japanese industrialists, where statistical quality control became a pillar of postwar industrial reconstruction, before flowing back decades later to irrigate Western factories. Deming would always call his method of continuous revision the “Shewhart cycle”; posterity preferred to attach its own name to it, and today speaks of the Deming cycle. The man who had told apart a process's normal noise from the signal that matters experienced, on his own invention, the reverse: signaled at home without being heard, it became, once relayed elsewhere, the background noise of an entire industry.",
+  "citation": {
+    "texte": "you could walk through this plant, the seed bed of the quality revolution, without seeing any control charts",
+    "auteur": "Joseph M. Juran",
+    "source": "quoted in Best, M. & Neuhauser, D., “Walter A Shewhart, 1924, and the Hawthorne factory,” Quality and Safety in Health Care, vol. 15, no. 2, 2006, pp. 142-143",
+    "url": "https://doi.org/10.1136/qshc.2006.018093"
+  },
+  "repere": null,
+  "carte": {
+    "punch": "By 1941, the factory that had invented quality control still displayed no control chart.",
+    "idee": "On May 16, 1924, Walter Shewhart proposed the control chart to Western Electric, a tool that tells a process's normal fluctuations apart from those signaling a real problem. His own factory barely adopted it. It was in Japan, from 1950 on, that it became a pillar, under the name of Deming, not his own.",
+    "source_courte": "Best & Neuhauser, 2006"
+  },
+  "pour_aller_plus_loin": [],
+  "quiz": {
+    "question": "What does a point that falls outside the limits of a control chart signal, in Shewhart's sense?",
+    "choix": [
+      "A measurement error that should always be ignored",
+      "A chance variation, inherent in any process, which no intervention will fix",
+      "An assignable cause, a specific malfunction whose origin deserves to be investigated",
+      "A sign that the process must be shut down for good"
+    ],
+    "bonne_reponse": 2,
+    "explication": "Shewhart distinguishes chance variation, which deserves no intervention, from variation due to an assignable cause, an identifiable malfunction. A point that crosses the control chart's limits signals this second category: a specific cause to look for, not the process's normal noise.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": []
+}

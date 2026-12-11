@@ -1,0 +1,82 @@
+{
+  "id": "sta-recherche-bayesienne-uss-scorpion-1968",
+  "slug": "recherche-bayesienne-uss-scorpion-1968",
+  "titre": "Un théorème du dix-huitième siècle retrouve un sous-marin perdu",
+  "accroche": "En 1968, un sous-marin nucléaire américain disparaît en Atlantique. Ni sonar ni espionnage ne le retrouvent, mais une carte de probabilités bayésienne.",
+  "discipline": "statistiques",
+  "theme": null,
+  "theme_ordre": null,
+  "niveau": "intermediaire",
+  "duree_lecture_min": 3,
+  "contenu_vulgarise": "Le 22 mai 1968, le sous-marin nucléaire américain USS Scorpion cesse d'émettre en plein Atlantique, alors qu'il rentre d'une mission en Méditerranée vers son port d'attache de Norfolk, en Virginie. La Marine lance d'abord une recherche classique vers l'ouest, le long de la route prévue du sous-marin. Elle ne trouve rien, et l'été passe sans qu'aucune trace de l'épave ne remonte.\n\n## Combiner des avis contradictoires plutôt que ratisser au hasard\n\nJohn Craven, le scientifique en chef du programme Special Projects de la Marine, avait déjà appliqué deux ans plus tôt une méthode inhabituelle pour retrouver une bombe thermonucléaire perdue en mer au large de Palomares, en Espagne, après une collision aérienne en 1966. La méthode ne consiste pas à ratisser une zone uniformément, mais à réunir plusieurs scénarios plausibles de ce qui a pu se produire, proposés par des experts dont les avis se contredisent parfois, à attribuer une probabilité à chacun, puis à combiner ces probabilités en une seule carte du fond marin, découpée en cases. Chaque case reçoit ainsi une probabilité de départ que l'épave s'y trouve. La recherche se concentre d'abord sur les cases les plus probables, et chaque heure passée sans résultat dans une case permet de réviser à la baisse sa probabilité et à la hausse celle des cases encore inexplorées. Cette révision continue, à mesure que l'absence de résultat devient elle-même une information, applique directement le théorème publié en 1763 par Richard Price à partir des travaux du pasteur Thomas Bayes : la probabilité d'une hypothèse se met à jour à la lumière de chaque observation nouvelle, y compris une observation négative.\n\nPour la Scorpion, Craven réunit une petite équipe de consultants, dont les statisticiens Henry Richardson et Lawrence Stone, et construit la carte de probabilités à partir de plusieurs scénarios de la disparition, combinés par des simulations de Monte-Carlo. Le calcul oriente la recherche vers une zone restreinte, loin à l'est de celle que balayait la recherche classique.\n\n## Une méthode qui retrouvera une autre épave, quarante-trois ans plus tard\n\nFin octobre 1968, après que la Marine a pratiquement renoncé, le navire océanographique USS Mizar localise des sections de l'épave par plus de 3 000 mètres de fond, à plusieurs centaines de kilomètres au sud-ouest des Açores, à moins de 240 mètres de la case du quadrillage à laquelle la méthode avait assigné la probabilité la plus forte. La cause de la perte du sous-marin, elle, ne sera jamais établie avec certitude.\n\nLa méthode, formalisée depuis sous le nom de recherche bayésienne, ne s'arrête pas à la Scorpion. En 2011, affinée par certains des mêmes chercheurs, dont Lawrence Stone, elle permet de retrouver l'épave du vol Air France 447, disparu dans l'Atlantique deux ans plus tôt, après seulement une semaine de recherche supplémentaire concentrée sur la zone que le modèle désignait comme la plus probable. Un théorème conçu au dix-huitième siècle pour raisonner sur des causes et des effets ordinaires avait fini par devenir l'outil de référence pour chercher ce que personne ne voit, au fond de l'océan.",
+  "citation": null,
+  "repere": {
+    "texte": "L'épave du sous-marin USS Scorpion, disparu le 22 mai 1968, a été localisée en octobre 1968 à moins de 260 yards (environ 240 mètres) de la case du quadrillage à laquelle la méthode de recherche bayésienne avait assigné, avant toute recherche, la probabilité la plus forte.",
+    "source": "Richardson, H. R. & Stone, L. D., « Operations Analysis during the Underwater Search for Scorpion », Naval Research Logistics Quarterly, vol. 18, n° 2, 1971, p. 141-157",
+    "url": "https://ideas.repec.org/a/wly/navlog/v18y1971i2p141-157.html"
+  },
+  "carte": {
+    "punch": "Un sous-marin disparu en 1968, retrouvé à moins de 240 mètres d'une carte de probabilités.",
+    "idee": "En 1968, le sous-marin USS Scorpion disparaît en Atlantique. La recherche classique échoue. John Craven combine plusieurs scénarios en une carte de probabilités bayésienne et retrouve l'épave à 240 mètres de la case jugée la plus probable. La même méthode retrouvera, en 2011, l'épave du vol AF 447.",
+    "source_courte": "Richardson & Stone, 1971"
+  },
+  "sources": [
+    {
+      "type": "article",
+      "auteur": "Richardson, Henry R. & Stone, Lawrence D.",
+      "titre": "Operations Analysis during the Underwater Search for Scorpion",
+      "publication": "Naval Research Logistics Quarterly, vol. 18, n° 2, p. 141-157",
+      "annee": 1971,
+      "url": "https://ideas.repec.org/a/wly/navlog/v18y1971i2p141-157.html",
+      "note": "Publié par deux des statisticiens ayant participé à la recherche. Donne la distribution de probabilité a priori obtenue par simulations de Monte-Carlo et la distance finale entre l'épave et la case la plus probable (260 yards)."
+    },
+    {
+      "type": "article",
+      "auteur": "Stone, Lawrence D. ; Keller, Colleen M. ; Kratzke, Thomas M. & Strumpfer, Johan P.",
+      "titre": "Search for the Wreckage of Air France Flight AF 447",
+      "publication": "Statistical Science, vol. 29, n° 1, p. 69-80",
+      "annee": 2014,
+      "url": "https://doi.org/10.1214/13-STS420",
+      "note": "Applique la même méthode de recherche bayésienne, par certains des mêmes chercheurs, à la localisation de l'épave du vol AF 447, retrouvée en avril 2011."
+    }
+  ],
+  "pour_aller_plus_loin": [
+    {
+      "titre": "Naval History and Heritage Command — USS Scorpion (SSN-589)",
+      "url": "https://history.navy.mil/research/histories/ship-histories/danfs/s/scorpion-ssn-589-vi.html",
+      "note": "Historique officiel de la Marine américaine sur la perte et la localisation du sous-marin."
+    }
+  ],
+  "illustration": {
+    "prompt": "Composition sur grille 8×8 modules, opération « densité graduée ». Un quadrillage de petites cases carrées pleines, chacune remplie d'un aplat dont la taille diminue progressivement en spirale depuis une case dense en haut à gauche jusqu'à des cases presque vides en bas à droite, une case isolée, pleine et bien plus dense que ses voisines immédiates, placée en marge du dégradé et débordant légèrement du cadre. Aplats pleins uniquement, aucun dégradé de couleur. Deux encres : #AC936E (statistiques) et noir.",
+    "alt": "Un quadrillage de cases de densité décroissante en spirale, avec une case isolée plus dense en marge",
+    "url": null,
+    "statut": "a_generer"
+  },
+  "quiz": {
+    "question": "En quoi la méthode employée pour chercher l'USS Scorpion différait-elle d'un ratissage classique ?",
+    "choix": [
+      "Elle utilisait des sonars plus puissants que ceux déployés lors des recherches précédentes",
+      "Elle combinait plusieurs scénarios contradictoires en une carte de probabilités, révisée à chaque heure de recherche sans résultat",
+      "Elle s'appuyait sur des informations obtenues par l'espionnage des communications soviétiques",
+      "Elle attendait que des débris soient rejetés par les courants pour en déduire la position de l'épave"
+    ],
+    "bonne_reponse": 1,
+    "explication": "La méthode de Craven combine plusieurs scénarios proposés par des experts, chacun assorti d'une probabilité, en une seule carte du fond marin. Chaque heure de recherche infructueuse dans une case fait baisser sa probabilité et monter celle des cases voisines, ce qui concentre peu à peu la recherche sans dépendre de meilleurs sonars ni d'espionnage.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": [],
+  "statut": "brouillon",
+  "date_publication_prevue": null,
+  "validation": {
+    "decide_par": null,
+    "decide_le": null,
+    "historique": []
+  },
+  "controle": null,
+  "meta": {
+    "genere_le": "2026-12-11",
+    "genere_par": "claude-code",
+    "version": 1
+  }
+}

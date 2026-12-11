@@ -1,0 +1,44 @@
+{
+  "id": "sta-recherche-bayesienne-uss-scorpion-1968",
+  "slug": "recherche-bayesienne-uss-scorpion-1968",
+  "langue": "en",
+  "empreinte_fr": "0a6598bb73df627e",
+  "traduit_le": "2026-12-11",
+  "moteur": "claude-code",
+  "relu": false,
+  "drapeaux": [],
+  "titre": "An 18th-Century Theorem Finds a Lost Submarine",
+  "accroche": "In 1968, an American nuclear submarine vanished in the Atlantic. Neither sonar nor espionage found it, but a Bayesian probability map did.",
+  "contenu_vulgarise": "On May 22, 1968, the American nuclear submarine USS Scorpion stopped transmitting in the middle of the Atlantic, while returning from a Mediterranean deployment to its home port of Norfolk, Virginia. The Navy first launched a conventional search to the west, along the submarine's planned route. It found nothing, and the summer passed without any trace of the wreck surfacing.\n\n## Combining Conflicting Opinions Instead of Sweeping at Random\n\nJohn Craven, the Navy's Special Projects chief scientist, had already applied an unusual method two years earlier to find a thermonuclear bomb lost at sea off Palomares, Spain, after a 1966 mid-air collision. The method does not consist of sweeping an area uniformly, but of gathering several plausible scenarios of what might have happened, proposed by experts whose opinions sometimes contradict one another, assigning a probability to each, then combining these probabilities into a single map of the seabed, divided into cells. Each cell thus receives a starting probability that the wreck lies there. The search focuses first on the most probable cells, and each hour spent without a result in a cell allows its probability to be revised downward and that of still-unexplored cells upward. This continuous revision, as the absence of a result becomes information in itself, directly applies the theorem published in 1763 by Richard Price from the work of the reverend Thomas Bayes: the probability of a hypothesis is updated in light of each new observation, including a negative one.\n\nFor the Scorpion, Craven assembled a small team of consultants, including statisticians Henry Richardson and Lawrence Stone, and built the probability map from several scenarios of the loss, combined through Monte Carlo simulations. The calculation pointed the search toward a narrow zone, far to the east of the one the conventional search had been sweeping.\n\n## A Method That Would Find Another Wreck, Forty-Three Years Later\n\nIn late October 1968, after the Navy had nearly given up, the oceanographic research ship USS Mizar located sections of the wreck in more than 3,000 meters of water, several hundred kilometers southwest of the Azores, within 240 meters of the grid cell to which the method had assigned the highest probability. The cause of the submarine's loss, however, would never be established with certainty.\n\nThe method, since formalized under the name Bayesian search, did not stop with the Scorpion. In 2011, refined by some of the same researchers, including Lawrence Stone, it helped find the wreckage of Air France flight 447, which had vanished in the Atlantic two years earlier, after only one additional week of searching concentrated on the zone the model designated as most probable. A theorem devised in the eighteenth century to reason about ordinary causes and effects had ended up becoming the go-to tool for searching for what no one can see, at the bottom of the ocean.",
+  "citation": null,
+  "repere": {
+    "texte": "The wreck of the submarine USS Scorpion, which vanished on May 22, 1968, was located in October 1968 within 260 yards (about 240 meters) of the grid cell to which the Bayesian search method had assigned, before any search took place, the highest probability.",
+    "source": "Richardson, H. R. & Stone, L. D., “Operations Analysis during the Underwater Search for Scorpion,” Naval Research Logistics Quarterly, vol. 18, no. 2, 1971, pp. 141-157",
+    "url": "https://ideas.repec.org/a/wly/navlog/v18y1971i2p141-157.html"
+  },
+  "carte": {
+    "punch": "A submarine lost in 1968, found within 240 meters of a probability map.",
+    "idee": "In 1968, the submarine USS Scorpion vanished in the Atlantic. The conventional search failed. John Craven combined several scenarios into a Bayesian probability map and found the wreck within 240 meters of the cell judged most probable. The same method would find the wreckage of flight AF 447 in 2011.",
+    "source_courte": "Richardson & Stone, 1971"
+  },
+  "pour_aller_plus_loin": [
+    {
+      "titre": "Naval History and Heritage Command — USS Scorpion (SSN-589)",
+      "url": "https://history.navy.mil/research/histories/ship-histories/danfs/s/scorpion-ssn-589-vi.html",
+      "note": "Official US Navy history of the submarine's loss and location."
+    }
+  ],
+  "quiz": {
+    "question": "How did the method used to search for the USS Scorpion differ from a conventional sweep?",
+    "choix": [
+      "It used more powerful sonar than that deployed in previous searches",
+      "It combined several conflicting scenarios into a probability map, revised with every hour of search that found nothing",
+      "It relied on information obtained by spying on Soviet communications",
+      "It waited for debris to wash up to infer the wreck's position"
+    ],
+    "bonne_reponse": 1,
+    "explication": "Craven's method combines several scenarios proposed by experts, each assigned a probability, into a single map of the seabed. Every hour of fruitless search in a cell lowers its probability and raises that of neighboring cells, which gradually concentrates the search without depending on better sonar or espionage.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": []
+}

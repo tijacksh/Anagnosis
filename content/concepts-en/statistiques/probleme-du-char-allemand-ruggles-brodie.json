@@ -1,0 +1,44 @@
+{
+  "id": "sta-probleme-du-char-allemand-ruggles-brodie",
+  "slug": "probleme-du-char-allemand-ruggles-brodie",
+  "langue": "en",
+  "empreinte_fr": "703fc84b8446cb20",
+  "traduit_le": "2026-12-11",
+  "moteur": "claude-code",
+  "relu": false,
+  "drapeaux": [],
+  "titre": "Five Serial Numbers Said More Than the Spies",
+  "accroche": "In 1943, Allied intelligence estimated German tank production at 1,550 a month. Statisticians, starting from serial numbers, arrived at 327.",
+  "contenu_vulgarise": "On the gearboxes, wheels, and chassis of captured or destroyed German tanks, the Allies systematically noted a detail that should mean nothing important: a serial number. In 1943, the US Army handed the problem to two economists, Richard Ruggles and Henry Brodie, then working for the joint chiefs of staff. Their question: starting from a handful of numbers, can one work back to the total number of tanks Germany produced each month?\n\n## The Highest Number Observed Is Not Enough\n\nThe simplest intuition is to take the highest captured serial number: if tank no. 327 exists, Germany produced at least 327. But this estimate is systematically too low, because it is unlikely that the army would capture precisely the tank bearing the highest number in the whole series. Ruggles and Brodie correct this bias in a simple way: they add to the highest number observed the average gap separating the numbers already captured from one another. If four tanks bear the numbers 19, 40, 42, and 60, the average gap between them is about 13, which raises the estimate to 74 rather than 60. The idea generalizes to any serially numbered part: gearboxes, tires, aircraft engines.\n\nApplied to German tanks, wheels, and vehicles captured on the front, the method gave results that sharply contradicted those of conventional intelligence, based on spy reports, aerial photographs, and prisoner interrogations. For June 1941, the statistical estimate gave 244 tanks produced that month, against 1,550 for conventional intelligence. For August 1942, the gap held: 327 against 1,550. The two methods could not both be right, and the gap between them amounted to a factor of five.\n\n## German Records Settled It After the War\n\nThe answer came only after the surrender, when the Allies got hold of the actual production records of Albert Speer's Ministry of Armaments. For June 1941, Germany had really produced 271 tanks, a figure within a few dozen units of the statistical estimate of 244, and more than five times off from the intelligence estimate. For August 1942, the records give 342, against 327 for the serial-number method. The gap between the statistical method and reality never exceeds 10%, while conventional intelligence overestimated German production by a factor of four to six depending on the month.\n\nThis gap is not merely a curiosity of method. Allied intelligence, convinced by propaganda of the Reich's industrial might, preferred a high figure, one that confirmed what it already believed. Statistics, for its part, believed nothing: it counted numbers. The episode would later become a textbook case for a result in estimation theory, the minimum-variance unbiased estimator, but its interest goes beyond the formula: a handful of numbers, correctly handled, said more about the enemy than entire spy networks.",
+  "citation": null,
+  "repere": {
+    "texte": "Monthly German tank production, statistical estimate versus conventional intelligence estimate versus real figures found after the war: June 1941, 244 versus 1,550 versus 271; August 1942, 327 versus 1,550 versus 342.",
+    "source": "Ruggles, R. & Brodie, H., “An Empirical Approach to Economic Intelligence in World War II,” Journal of the American Statistical Association, vol. 42, no. 237, 1947",
+    "url": "https://doi.org/10.1080/01621459.1947.10501915"
+  },
+  "carte": {
+    "punch": "1,550 tanks a month according to the spies. 327 according to the serial numbers.",
+    "idee": "During the Second World War, Allied intelligence estimated German monthly tank production at 1,550, based on spies. Statisticians, starting only from captured serial numbers, arrived at 327. German records would later prove them right, within 5%.",
+    "source_courte": "Ruggles & Brodie, JASA, 1947"
+  },
+  "pour_aller_plus_loin": [
+    {
+      "titre": "Scientific American — How Math Helped the Allies Win World War II",
+      "url": "https://www.scientificamerican.com/article/how-math-helped-the-allies-win-world-war-ii/",
+      "note": "Places the serial-number episode within the broader use of statistical intelligence during the war."
+    }
+  ],
+  "quiz": {
+    "question": "Why does the highest serial number observed systematically underestimate the total number of tanks produced?",
+    "choix": [
+      "Because German serial numbers were not assigned in order of manufacture",
+      "Because it is unlikely that the captured tank happens to bear the highest number in the entire series produced",
+      "Because tanks destroyed in combat were never counted among the captured numbers",
+      "Because the German army regularly changed its numbering system during the war"
+    ],
+    "bonne_reponse": 1,
+    "explication": "The highest number observed in a sample of captured numbers is almost always lower than the highest number actually produced, since capturing precisely that tank would be a stroke of luck. Ruggles and Brodie correct this bias by adding the average gap between the numbers already observed, which gives an estimate closer to reality.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": []
+}

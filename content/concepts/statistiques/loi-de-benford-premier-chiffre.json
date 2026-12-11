@@ -1,0 +1,85 @@
+{
+  "id": "sta-loi-de-benford-premier-chiffre",
+  "slug": "loi-de-benford-premier-chiffre",
+  "titre": "Les pages usées d'un livre de logarithmes",
+  "accroche": "En 1881, un astronome remarque que les pages de son livre de logarithmes commençant par 1 sont bien plus sales que celles commençant par 9.",
+  "discipline": "statistiques",
+  "theme": null,
+  "theme_ordre": null,
+  "niveau": "introductif",
+  "duree_lecture_min": 3,
+  "contenu_vulgarise": "Dans les bibliothèques universitaires américaines du dix-neuvième siècle, les tables de logarithmes se consultent à la main, tous les jours, par des générations de calculateurs. Un détail curieux échappe à presque tout le monde, sauf à l'astronome Simon Newcomb : dans son exemplaire, les premières pages, celles des nombres commençant par le chiffre 1, sont visiblement plus usées, plus sombres de doigts, que les dernières, celles des nombres commençant par 9. Newcomb publie l'observation en 1881, dans une note de deux pages de l'American Journal of Mathematics : si les pages s'usent inégalement, c'est que les calculateurs y cherchent plus souvent des nombres qui commencent par 1 que des nombres qui commencent par 9.\n\n## Un chiffre domine, puis le suivant, en cascade\n\nNewcomb avance une loi précise : dans une collection de nombres issus de la vie réelle (populations de villes, longueurs de rivières, factures, cours de bourse), le premier chiffre n'a pas une chance sur neuf de valoir 1, 2, ou n'importe quel autre chiffre de 1 à 9. Il vaut 1 dans environ 30 % des cas, 2 dans 17,6 %, et ainsi de suite jusqu'à 9, qui ne se présente que 4,6 % du temps. La raison tient à la façon dont une grandeur grossit : pour passer d'un premier chiffre 1 (comme 100) à un premier chiffre 2 (200), elle doit doubler ; pour passer d'un premier chiffre 9 (900) à repasser par 1 (1 000), il lui suffit de croître de 11 %. Une grandeur qui grossit par multiplications successives, comme le font la plupart des phénomènes naturels et économiques, passe donc proportionnellement plus de temps avec un premier chiffre petit qu'avec un premier chiffre grand.\n\nLa note de Newcomb ne suscite aucune réaction et tombe dans l'oubli. Cinquante-sept ans plus tard, en 1938, le physicien Frank Benford retombe sur la même régularité, apparemment sans connaître le travail de Newcomb. Il la teste sur 20 229 nombres puisés dans vingt domaines qui n'ont rien en commun entre eux : les superficies de 335 rivières, la population de 3 259 villes américaines, 104 constantes physiques, des taux de mortalité, des statistiques de baseball, et jusqu'aux nombres imprimés dans un numéro du magazine Reader's Digest. Chaque fois, la même courbe apparaît. Benford publie son article sous le titre « The Law of Anomalous Numbers » (la loi des nombres anormaux), et c'est son nom, pas celui de Newcomb, qui restera attaché à la découverte.\n\n## Un détecteur de chiffres inventés\n\nCette régularité a un usage pratique précis : des nombres fabriqués ou falsifiés par un être humain ne la respectent presque jamais, parce qu'on a tendance à répartir les chiffres qu'on invente de façon à peu près égale entre 1 et 9, ou à en favoriser certains par habitude. Des auditeurs comptables comparent ainsi la distribution des premiers chiffres d'un lot de factures ou de notes de frais à la courbe attendue : un écart marqué signale un lot à vérifier de plus près. Des économistes ont étendu le même test aux statistiques que les États transmettent aux institutions internationales. Une étude publiée en 2011 a confronté les chiffres de déficit public que les pays de la zone euro déclaraient à Eurostat à la loi de Benford : parmi tous les pays de la zone euro, c'est la Grèce qui présentait l'écart le plus marqué avec la distribution attendue, des années avant que l'ampleur du maquillage de ses comptes publics ne devienne un fait établi. Une observation sur des pages de bibliothèque usées était devenue, un siècle plus tard, un instrument pour repérer des chiffres d'État qu'on a arrangés.",
+  "citation": null,
+  "repere": {
+    "texte": "Selon la loi formulée par Newcomb en 1881 et retrouvée par Benford en 1938 à partir de 20 229 observations dans vingt domaines, le chiffre 1 est le premier chiffre d'environ 30,1 % des nombres issus de collections naturelles de données, contre seulement 4,6 % pour le chiffre 9.",
+    "source": "Benford, F., « The Law of Anomalous Numbers », Proceedings of the American Philosophical Society, vol. 78, n° 4, 1938",
+    "url": "https://www.jstor.org/stable/984802"
+  },
+  "carte": {
+    "punch": "Les pages d'un livre de logarithmes commençant par 1 sont plus usées que celles commençant par 9.",
+    "idee": "En 1881, l'astronome Simon Newcomb note que les pages de ses tables de logarithmes commençant par 1 sont bien plus usées que celles commençant par 9. Dans la plupart des données, le premier chiffre vaut 1 environ 30 % du temps, contre 4,6 % pour 9, un écart qui aide à repérer des chiffres fabriqués.",
+    "source_courte": "Newcomb, 1881 ; Benford, 1938"
+  },
+  "sources": [
+    {
+      "type": "article",
+      "auteur": "Newcomb, Simon",
+      "titre": "Note on the Frequency of Use of the Different Digits in Natural Numbers",
+      "publication": "American Journal of Mathematics, vol. 4, n° 1, p. 39-40",
+      "annee": 1881,
+      "url": "https://www.jstor.org/stable/2369148",
+      "note": "Note originale de deux pages, à l'origine de l'observation sur l'usure inégale des tables de logarithmes."
+    },
+    {
+      "type": "article",
+      "auteur": "Benford, Frank",
+      "titre": "The Law of Anomalous Numbers",
+      "publication": "Proceedings of the American Philosophical Society, vol. 78, n° 4, p. 551-572",
+      "annee": 1938,
+      "url": "https://www.jstor.org/stable/984802",
+      "note": "Redécouverte indépendante de la loi de Newcomb, testée sur 20 229 observations réparties en vingt domaines (rivières, populations, constantes physiques, baseball, Reader's Digest)."
+    },
+    {
+      "type": "article",
+      "auteur": "Rauch, Bernhard ; Göttsche, Max ; Engel, Stefan & Brähler, Gernot",
+      "titre": "Fact and Fiction in EU-Governmental Economic Data",
+      "publication": "German Economic Review, vol. 12, n° 3, p. 243-255",
+      "annee": 2011,
+      "url": "https://ideas.repec.org/a/bpj/germec/v12y2011i3p243-255.html",
+      "note": "Test de la loi de Benford sur les données de déficit public déclarées par les États de la zone euro à Eurostat ; la Grèce y présente l'écart le plus marqué de tous les pays testés."
+    }
+  ],
+  "pour_aller_plus_loin": [],
+  "illustration": {
+    "prompt": "Composition sur grille 8×8 modules, opération « densité graduée ». Neuf colonnes verticales d'aplats pleins alignées de gauche à droite, la première très haute et occupant près d'un tiers de la hauteur du cadre, chaque colonne suivante nettement plus basse que la précédente selon une courbe décroissante nette, la dernière colonne réduite à un simple trait. Aplats pleins uniquement, aucun dégradé. Deux encres : #AC936E (statistiques) et noir.",
+    "alt": "Neuf colonnes verticales de hauteur décroissante, de la plus haute à gauche à la plus basse à droite",
+    "url": null,
+    "statut": "a_generer"
+  },
+  "quiz": {
+    "question": "Pourquoi le chiffre 1 apparaît-il bien plus souvent que le chiffre 9 comme premier chiffre dans la plupart des collections de données réelles ?",
+    "choix": [
+      "Parce que les instruments de mesure modernes sont calibrés pour afficher plus souvent de petits chiffres en tête",
+      "Parce qu'une grandeur qui grossit par multiplications doit doubler pour passer d'un chiffre 1 à un chiffre 2, pas pour quitter un chiffre 9",
+      "Parce que les humains préfèrent inconsciemment écrire des nombres commençant par 1",
+      "Parce que le chiffre 9 est statistiquement réservé aux très grandes quantités rares, contrairement au chiffre 1"
+    ],
+    "bonne_reponse": 1,
+    "explication": "Une grandeur qui croît par multiplications successives, comme la plupart des phénomènes naturels et économiques, passe proportionnellement plus de temps avec un premier chiffre petit : il lui faut doubler pour passer de 100 à 200, mais seulement croître de 11 % pour passer de 900 à 1 000. C'est ce déséquilibre qui donne la distribution logarithmique des premiers chiffres, et non une préférence humaine ni un biais des instruments.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": [],
+  "statut": "brouillon",
+  "date_publication_prevue": null,
+  "validation": {
+    "decide_par": null,
+    "decide_le": null,
+    "historique": []
+  },
+  "controle": null,
+  "meta": {
+    "genere_le": "2026-12-11",
+    "genere_par": "claude-code",
+    "version": 1
+  }
+}
