@@ -2,17 +2,17 @@
   "id": "sta-bootstrap-efron-1979",
   "slug": "bootstrap-efron-1979",
   "langue": "en",
-  "empreinte_fr": "75b74b83291d4683",
+  "empreinte_fr": "5eaaf591176597cb",
   "traduit_le": "2026-12-11",
   "moteur": "claude-code",
   "relu": false,
   "drapeaux": [],
   "titre": "The Bootstrap, or How to Make a Single Sample Talk",
   "accroche": "In 1977, Bradley Efron proposed estimating a measurement's reliability by resampling it thousands of times, with no theoretical formula at all.",
-  "contenu_vulgarise": "An astronomer has measured a star's radiation ten times. Ten numbers, not one more, and they want to know how reliable their average is. Nineteenth-century textbooks give a formula for that, but it assumes conditions their ten measurements may not meet. In 1977, the statistician Bradley Efron proposed another solution, almost brutal in its simplicity: draw, at random and with replacement, ten new measurements from the ten already obtained, and repeat the operation hundreds, then thousands of times.\n\n## Pulling Yourself Up by Your Own Bootstraps\n\nEach draw, a resample the same size as the original, may pick some measurements more than once and leave others out entirely. On each one, you recalculate the quantity of interest, a mean, a median, any other indicator. The thousands of recalculated values that result trace out a distribution, which lets you estimate the standard error and a confidence interval without ever assuming anything about the theoretical distribution behind the data. Efron presents the method at the 1977 Rietz Lecture, then publishes it in 1979 in the Annals of Statistics, under the name “bootstrap”: the English expression for someone who lifts themselves up by pulling on their own bootstraps, and that is exactly what the method does, since the single sample on hand starts producing, all by itself, information about its own reliability.\n\n## What the Jackknife Could Not Do\n\nThe bootstrap is not the first resampling method: the older jackknife removes one observation at a time to measure the effect of its absence. Efron shows in his paper that the bootstrap succeeds where the jackknife fails, in particular when estimating the variability of a median, a quantity the older method handles poorly. The price is paid in computation: for a sample of just twenty observations, there are already about 68.9 billion distinct possible resamples. No statistician ever explores more than a fraction of them, a few thousand are enough in practice, but even that fraction was out of reach before computers capable of repeating a calculation thousands of times without error.\n\n## A Method That Became Routine\n\nEfron himself announces, in a paper titled “Computers and Statistics: Thinking the Unthinkable,” that methods once dismissed as absurd because of the sheer number of calculations they required would become standard as computing power grew. The bootstrap has since made its way into political polling, evolutionary trees in biology, clinical trials too small for a classical formula, and economic and climate forecasts. What once looked like a statistical sleight of hand, getting a sample to speak about its own margin of error without knowing anything about the population it came from, has become an ordinary tool, within reach of the first computer at hand.",
+  "contenu_vulgarise": "An astronomer has measured a star's radiation ten times. Ten numbers, not one more, and they want to know how reliable their average is. Classical methods, largely inherited from the nineteenth century, assume the data follow a known type of distribution, such as the bell curve, which their ten measurements do not guarantee. In 1977, the statistician Bradley Efron proposed another solution, almost brutal in its simplicity: draw, at random and with replacement, ten new measurements from the ten already obtained, and repeat the operation hundreds, then thousands of times.\n\n## Pulling Yourself Up by Your Own Bootstraps\n\nEach draw, a resample the same size as the original, may pick some measurements more than once and leave others out entirely. On each one, you recalculate the quantity of interest, a mean, a median, any other indicator. The thousands of recalculated values that result trace out a distribution, which lets you estimate the standard error and a confidence interval without ever assuming anything about the theoretical distribution behind the data. Efron develops the method in 1977, then publishes it in 1979 in the Annals of Statistics, under the name “bootstrap”: the English expression for someone who lifts themselves up by pulling on their own bootstraps, and that is exactly what the method does, since the single sample on hand starts producing, all by itself, information about its own reliability.\n\n## The Jackknife, Its Elder\n\nThe bootstrap is not the first resampling method: the jackknife is older, and it works without replacement. In his paper, Efron shows that the bootstrap performs well on a whole series of problems, from the variance of a sample median to the estimation of a ratio or of regression parameters, and that the jackknife is only a linear approximation of it. The price is paid in computation: for a sample of just twenty observations, there are already about 68.9 billion distinct possible resamples. No statistician ever explores more than a fraction of them, hundreds or thousands are enough in practice, but even that fraction was out of reach before computers capable of repeating a calculation thousands of times without error.\n\n## A Method That Became Routine\n\nEfron himself announces, in a paper titled “Computers and Statistics: Thinking the Unthinkable,” that methods once dismissed as absurd because of the sheer number of calculations they required would become standard as computing power grew. The bootstrap has since made its way into political polling, evolutionary trees in biology, clinical trials too small for a classical formula, and economic and climate forecasts. What once looked like a statistical sleight of hand, getting a sample to speak about its own margin of error without knowing anything about the population it came from, has become an ordinary tool, within reach of the first computer at hand.",
   "citation": null,
   "repere": {
-    "texte": "For a sample of just twenty observations, there are already about 68.9 billion distinct possible bootstrap resamples. In practice, a few thousand are enough to estimate a standard error, but even that fraction was out of reach before computers.",
+    "texte": "For a sample of just twenty observations, there are already about 68.9 billion distinct possible bootstrap resamples. In practice, hundreds or thousands are enough to estimate a standard error, but even that fraction was out of reach before computers.",
     "source": "Based on Efron (1979), Bootstrap Methods: Another Look at the Jackknife, Annals of Statistics",
     "url": "https://en.wikipedia.org/wiki/Bootstrapping_(statistics)"
   },
@@ -46,15 +46,15 @@
       "explication": "Efron chose this name as an allusion to the English expression for someone who lifts themselves up by pulling on their own bootstraps: the single sample on hand produces, through resampling, information about its own reliability, without outside help."
     },
     {
-      "question": "In which case does Efron show, in his 1979 paper, that the bootstrap succeeds where the jackknife fails?",
+      "question": "Which of these examples appears in Efron's 1979 paper?",
       "choix": [
-        "In estimating the variability of a median",
-        "In calculating the mean of a very large sample",
-        "In detecting outliers in raw data",
-        "In comparing two samples of very different sizes"
+        "The variance of a sample median",
+        "A ten-day weather forecast",
+        "Counting an election in real time",
+        "Calculating a comet's trajectory"
       ],
       "bonne_reponse": 0,
-      "explication": "The 1979 paper shows that the bootstrap correctly estimates the variability of a median, a case where the older jackknife is known to fail. The other three uses are not the ones the paper highlights."
+      "explication": "The paper's abstract lists, among its examples, the variance of the sample median, error rates in a linear discriminant analysis, ratio estimation, and the estimation of regression parameters. The other three subjects are not ones it mentions."
     },
     {
       "question": "Why does a sample of twenty observations illustrate the bootstrap's dependence on computing power?",
@@ -65,7 +65,7 @@
         "Because twenty observations require exactly twenty thousand resamples to be reliable"
       ],
       "bonne_reponse": 0,
-      "explication": "With just twenty observations, the number of distinct possible resamples already reaches about 68.9 billion: in practice a few thousand are enough, but exploring even that fraction remained out of reach before computers capable of repeating a calculation thousands of times."
+      "explication": "With just twenty observations, the number of distinct possible resamples already reaches about 68.9 billion: in practice hundreds or thousands are enough, but exploring even that fraction remained out of reach before computers capable of repeating a calculation thousands of times."
     }
   ]
 }
