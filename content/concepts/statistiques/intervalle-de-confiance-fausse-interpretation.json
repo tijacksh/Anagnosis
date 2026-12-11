@@ -117,10 +117,10 @@
   },
   "controle": {
     "fait_le": "2026-12-11",
-    "verdict": "a_revoir",
-    "empreinte": "568a7f504f1ea226",
+    "verdict": "ok",
+    "empreinte": "a1b8cc78fd097607",
     "notes": [
-      "Erreur de chiffre dans contenu_vulgarise et quiz_supplementaire[0] : la fiche dit que dans le second cas de l'exemple du sous-marin (Morey et al. 2016), les deux bulles sont « écartées de neuf mètres et demi ». Or dans l'article (PMC4742505, fig. 1b), les positions sont x1=0,5 et x2=9,5 : l'écart réel est x2-x1=9 mètres, pas 9,5. Le chiffre 9,5 est la position de la seconde bulle, pas l'écart entre les deux. À corriger en « neuf mètres » (ou reformuler en position plutôt qu'écart) dans contenu_vulgarise (section « Le piège du sous-marin ») et dans quiz_supplementaire[0] (question et explication). Reste correct par ailleurs (cas à 0,5 m confirmé : x1=1, x2=1,5, écart=0,5 ; définition de Neyman 1937 et Fundamental Confidence Fallacy confirmées ; chiffres de Hoekstra et al. 2014 et García-Pérez & Alcalá-Quintana 2016 confirmés)."
+      "Sources rouvertes le 2026-12-11 (PMC4742505 : sous-marin 10 m, bulles 0,5 et 9,5, Neyman 1937, FCF ; PMC4937803 : 442/34/120, moyennes 3,51/3,24/3,45). Contenu conforme après la correction de l'écart (neuf mètres)."
     ]
   },
   "controle_juridique": null
