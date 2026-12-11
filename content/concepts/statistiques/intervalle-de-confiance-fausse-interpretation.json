@@ -8,7 +8,7 @@
   "theme_ordre": null,
   "niveau": "intermediaire",
   "duree_lecture_min": 3,
-  "contenu_vulgarise": "Un sauveteur cherche une trappe de secours au milieu d'un sous-marin de dix mètres, dont il ne connaît que la position de deux bulles remontées à la surface. S'il calcule, à partir de ces deux bulles, un intervalle qui a « 50 % de chances de contenir la trappe », peut-il annoncer que cette trappe précise s'y trouve une fois sur deux ? La réponse, d'après la théorie même qui a inventé les intervalles de confiance, est non.\n\n## Une probabilité qui porte sur la méthode, pas sur le résultat\n\nEn 1937, le statisticien Jerzy Neyman formalise la théorie des intervalles de confiance. Sa définition porte sur la procédure, pas sur le résultat qu'elle produit un jour donné : un intervalle de confiance à 95 % est un intervalle construit par une méthode qui, répétée indéfiniment sur des échantillons différents, capture la vraie valeur dans 95 % des cas. Une fois les données observées et l'intervalle calculé, celui-ci contient la vraie valeur ou ne la contient pas : il n'y a plus de probabilité à proprement parler, seulement un fait encore inconnu de celui qui regarde.\n\n## Le piège du sous-marin\n\nL'exemple du sous-marin, décrit par Richard Morey et ses collègues en 2016, le montre sans ambiguïté. Deux bulles espacées de seulement un demi-mètre ne permettent, logiquement, de localiser la trappe qu'à l'intérieur d'une marge large. Mais si les deux bulles sont écartées de neuf mètres et demi, presque toute la longueur du sous-marin, elles ne peuvent venir que de la proue et de la poupe : la trappe, nécessairement entre les deux, est localisée avec certitude. Dans ce second cas, un intervalle calculé par une procédure de « confiance à 50 % » contient en réalité la trappe à coup sûr. La même étiquette, « 50 % », recouvre donc une fois une vraie incertitude et une fois une certitude totale : le pourcentage colle à la méthode utilisée sur le long terme, jamais à l'intervalle qu'on a sous les yeux ce jour-là.\n\n## Une confusion qui touche jusqu'aux chercheurs\n\nCette interprétation erronée, que Morey et ses collègues appellent la « Fundamental Confidence Fallacy », n'est pas réservée aux débutants. En 2014, Rink Hoekstra et ses collègues soumettent à 442 étudiants de première année, 34 étudiants de master et 120 chercheurs en psychologie six affirmations sur les intervalles de confiance, toutes fausses selon la théorie de Neyman. Les chercheurs, en moyenne, en approuvent 3,45 sur 6 ; les étudiants de première année 3,51, ceux de master 3,24. Le malentendu n'épargne donc pas les publications scientifiques elles-mêmes : la formule « 95 % de chances que la vraie valeur s'y trouve » continue d'y circuler, alors que la théorie qui a donné naissance à l'intervalle de confiance ne l'a jamais autorisée.",
+  "contenu_vulgarise": "Un sauveteur cherche une trappe de secours au milieu d'un sous-marin de dix mètres, dont il ne connaît que la position de deux bulles remontées à la surface. S'il calcule, à partir de ces deux bulles, un intervalle qui a « 50 % de chances de contenir la trappe », peut-il annoncer que cette trappe précise s'y trouve une fois sur deux ? La réponse, d'après la théorie même qui a inventé les intervalles de confiance, est non.\n\n## Une probabilité qui porte sur la méthode, pas sur le résultat\n\nEn 1937, le statisticien Jerzy Neyman formalise la théorie des intervalles de confiance. Sa définition porte sur la procédure, pas sur le résultat qu'elle produit un jour donné : un intervalle de confiance à 95 % est un intervalle construit par une méthode qui, répétée indéfiniment sur des échantillons différents, capture la vraie valeur dans 95 % des cas. Une fois les données observées et l'intervalle calculé, celui-ci contient la vraie valeur ou ne la contient pas : il n'y a plus de probabilité à proprement parler, seulement un fait encore inconnu de celui qui regarde.\n\n## Le piège du sous-marin\n\nL'exemple du sous-marin, décrit par Richard Morey et ses collègues en 2016, le montre sans ambiguïté. Deux bulles espacées de seulement un demi-mètre ne permettent, logiquement, de localiser la trappe qu'à l'intérieur d'une marge large. Mais si les deux bulles sont écartées de neuf mètres, presque toute la longueur du sous-marin, elles ne peuvent venir que de la proue et de la poupe : la trappe, nécessairement entre les deux, est localisée avec certitude. Dans ce second cas, un intervalle calculé par une procédure de « confiance à 50 % » contient en réalité la trappe à coup sûr. La même étiquette, « 50 % », recouvre donc une fois une vraie incertitude et une fois une certitude totale : le pourcentage colle à la méthode utilisée sur le long terme, jamais à l'intervalle qu'on a sous les yeux ce jour-là.\n\n## Une confusion qui touche jusqu'aux chercheurs\n\nCette interprétation erronée, que Morey et ses collègues appellent la « Fundamental Confidence Fallacy », n'est pas réservée aux débutants. En 2014, Rink Hoekstra et ses collègues soumettent à 442 étudiants de première année, 34 étudiants de master et 120 chercheurs en psychologie six affirmations sur les intervalles de confiance, que les auteurs jugent toutes fausses selon la théorie de Neyman. Les chercheurs, en moyenne, en approuvent 3,45 sur 6 ; les étudiants de première année 3,51, ceux de master 3,24. Le malentendu n'épargne donc pas les publications scientifiques elles-mêmes : la formule « 95 % de chances que la vraie valeur s'y trouve » continue d'y circuler, alors que la théorie qui a donné naissance à l'intervalle de confiance ne l'a jamais autorisée.",
   "citation": null,
   "repere": {
     "texte": "En 2014, sur six affirmations fausses proposées à propos de l'intervalle de confiance, 120 chercheurs en psychologie en approuvent 3,45 en moyenne, et 442 étudiants de première année 3,51, à peine plus que leurs enseignants.",
@@ -28,7 +28,7 @@
       "publication": "Psychonomic Bulletin & Review, vol. 23, n° 1",
       "annee": 2016,
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4742505/",
-      "note": "Texte intégral rouvert le 2026-12-11 (PubMed Central). Définition de Neyman confirmée (probabilité portant sur la procédure répétée, pas sur l'intervalle observé), nom de la « Fundamental Confidence Fallacy » confirmé, exemple du sous-marin confirmé en détail (bulles à 0,5 m : intervalle UMP [1 ; 1,5], compatible avec des jeux de bulles très différents ; bulles à 9,5 m : intervalles de 50 % contenant la trappe avec certitude), attribution à Neyman (1937) confirmée."
+      "note": "Texte intégral rouvert le 2026-12-11 (PubMed Central). Bulles du cas 1b : x1 = 0,5 et x2 = 9,5, soit un écart de 9 m (sous-marin de 10 m). Définition de Neyman confirmée (probabilité portant sur la procédure répétée, pas sur l'intervalle observé), nom de la « Fundamental Confidence Fallacy » confirmé, exemple du sous-marin confirmé en détail (bulles à 0,5 m : intervalle UMP [1 ; 1,5], compatible avec des jeux de bulles très différents ; bulles à 0,5 et 9,5 m : intervalles de 50 % contenant la trappe avec certitude), attribution à Neyman (1937) confirmée."
     },
     {
       "type": "article",
@@ -61,7 +61,7 @@
   },
   "quiz_supplementaire": [
     {
-      "question": "Dans l'exemple du sous-marin décrit par Morey et ses collègues, que montre le cas où les deux bulles sont espacées de neuf mètres et demi ?",
+      "question": "Dans l'exemple du sous-marin décrit par Morey et ses collègues, que montre le cas où les deux bulles sont espacées de neuf mètres ?",
       "choix": [
         "Qu'un intervalle de « confiance à 50 % » peut, dans ce cas précis, contenir la trappe avec une certitude de 100 %",
         "Que la méthode statistique devient inutilisable dès que les bulles sont trop écartées",
@@ -94,7 +94,7 @@
       "explication": "Hoekstra et ses collègues (2014) trouvent que les chercheurs en psychologie approuvent en moyenne 3,45 affirmations fausses sur les six proposées, soit à peine moins que les étudiants de première année (3,51) : le malentendu touche aussi les publications scientifiques."
     }
   ],
-  "statut": "en_retouche",
+  "statut": "valide",
   "date_publication_prevue": null,
   "meta": {
     "genere_le": "2026-12-11",
@@ -102,9 +102,18 @@
     "version": 1
   },
   "validation": {
-    "decide_par": null,
-    "decide_le": null,
-    "historique": []
+    "decide_par": "routine-reparation",
+    "decide_le": "2026-12-11T16:59:54.945Z",
+    "historique": [
+      {
+        "action": "valider",
+        "de": "en_retouche",
+        "vers": "valide",
+        "par": "routine-reparation",
+        "le": "2026-12-11T16:59:54.945Z",
+        "note": "Sources rouvertes: Morey et al. 2016 (PMC4742505: sous-marin de 10 m, bulles x1=0,5 et x2=9,5 donc écart 9 m; Neyman 1937; Fundamental Confidence Fallacy; intervalle de 50 % contenant la trappe à coup sûr) et García-Pérez & Alcalá-Quintana 2016 (PMC4937803: 442/34/120, moyennes 3,51/3,24/3,45). Corrigé: neuf mètres et demi devient neuf mètres (corps et quiz supplémentaire 0); les six affirmations sont dites jugées fausses par les auteurs de l'étude (García-Pérez conteste que toutes le soient)."
+      }
+    ]
   },
   "controle": {
     "fait_le": "2026-12-11",
