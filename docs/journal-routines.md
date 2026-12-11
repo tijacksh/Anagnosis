@@ -884,3 +884,4 @@ Bloc ajouté aux consignes de produire, contrôler, contrôler-droit, réparer, 
 | 2026-12-11 16:25 | controle-en | arnaud | Rien à faire : 5 fiches à vérifier, toutes en droit_* (voie de Vincent) ; aucune fiche touchée |
 | 2026-12-11 18:00 | reparer | arnaud | 1 fiche réparée et revalidée : sta-intervalle-de-confiance-fausse-interpretation (écart des bulles 9 m et non 9,5 m, affirmations de Hoekstra dites jugées fausses par les auteurs) ; version EN mise à jour |
 | 2026-12-11 18:12 | controler | arnaud | 1 fiche contrôlée : sta-intervalle-de-confiance-fausse-interpretation, verdict ok (sources PMC4742505 et PMC4937803 rouvertes, correction de l'écart des bulles confirmée) ; aucune fiche signalée en retouche ; version EN déjà à jour |
+| 2026-12-11 20:03 | questionner | arnaud | RIEN À FAIRE : 1036 fiches servies, toutes avec au moins 2 questions de plus ; aucune fiche touchée |
