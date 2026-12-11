@@ -2,13 +2,13 @@
   "id": "sta-bootstrap-efron-1979",
   "slug": "bootstrap-efron-1979",
   "titre": "Le bootstrap, ou comment faire parler un seul échantillon",
-  "accroche": "En 1977, Bradley Efron propose d'estimer la fiabilité d'une mesure en la ré-échantillonnant elle-même des milliers de fois, sans aucune formule théorique.",
+  "accroche": "En 1979, Bradley Efron propose d'estimer la fiabilité d'une mesure en la ré-échantillonnant elle-même des milliers de fois, sans aucune formule théorique.",
   "discipline": "statistiques",
   "theme": null,
   "theme_ordre": null,
   "niveau": "intermediaire",
   "duree_lecture_min": 3,
-  "contenu_vulgarise": "Un astronome a mesuré dix fois le rayonnement d'une étoile. Dix nombres, pas un de plus, et il voudrait savoir à quel point leur moyenne est fiable. Les méthodes classiques, héritées en grande partie du dix-neuvième siècle, supposent que les données suivent un type de loi connu, comme la courbe en cloche, ce que ses dix mesures ne garantissent pas. En 1977, le statisticien Bradley Efron propose une autre solution, presque brutale dans sa simplicité : tirer, au hasard et avec remise, dix nouvelles mesures parmi les dix déjà obtenues, et recommencer l'opération des centaines, puis des milliers de fois.\n\n## Se hisser par ses propres lacets\n\nChaque tirage, un ré-échantillon de même taille que l'original, peut reprendre une mesure plusieurs fois et en laisser d'autres de côté. Sur chacun, on recalcule la quantité qui intéresse, une moyenne, une médiane, n'importe quel autre indicateur. L'ensemble de ces milliers de valeurs recalculées dessine une distribution, qui permet d'estimer l'erreur type et un intervalle de confiance sans jamais poser d'hypothèse sur la loi théorique sous-jacente aux données. Efron met la méthode au point en 1977, puis la publie en 1979 dans les Annals of Statistics, sous le nom de « bootstrap » : l'expression anglaise désigne celui qui se hisse en tirant sur ses propres lacets de bottes, et c'est bien ce que fait la méthode, puisque l'échantillon unique dont on dispose se met à produire, à lui seul, de l'information sur sa propre fiabilité.\n\n## Le jackknife, son aîné\n\nLe bootstrap n'est pas la première méthode de ré-échantillonnage : le jackknife est plus ancien, et il procède sans remise. Dans son article, Efron montre que le bootstrap donne de bons résultats sur toute une série de problèmes, de la variance d'une médiane d'échantillon à l'estimation d'un rapport ou de paramètres de régression, et que le jackknife n'en est qu'une approximation linéaire. Le prix à payer se mesure en calcul : pour un échantillon de seulement vingt observations, il existe déjà environ 68,9 milliards de ré-échantillons distincts possibles. Aucun statisticien n'en explore jamais qu'une fraction, des centaines ou des milliers suffisent en pratique, mais cette seule fraction restait hors de portée avant l'arrivée d'ordinateurs capables de répéter un calcul des milliers de fois sans se tromper.\n\n## Une méthode devenue courante\n\nEfron annonce lui-même, dans un article intitulé « Computers and Statistics: Thinking the Unthinkable », que des méthodes jugées jusque-là absurdes à cause du nombre de calculs qu'elles exigent allaient devenir la norme à mesure que la puissance de calcul augmenterait. Le bootstrap a fini par s'intégrer aux sondages politiques, aux arbres évolutifs en biologie, aux essais cliniques trop restreints pour une formule classique, ainsi qu'aux prévisions économiques et climatiques. Ce qui semblait un tour de passe-passe statistique, faire parler un échantillon sur sa propre marge d'erreur sans rien connaître de la population dont il vient, est devenu un outil ordinaire, à la portée du premier ordinateur venu.",
+  "contenu_vulgarise": "Un astronome a mesuré dix fois le rayonnement d'une étoile. Dix nombres, pas un de plus, et il voudrait savoir à quel point leur moyenne est fiable. Les méthodes classiques, héritées en grande partie du dix-neuvième siècle, supposent que les données suivent un type de loi connu, comme la courbe en cloche, ce que ses dix mesures ne garantissent pas. En 1979, le statisticien Bradley Efron propose une autre solution, presque brutale dans sa simplicité : tirer, au hasard et avec remise, dix nouvelles mesures parmi les dix déjà obtenues, et recommencer l'opération des centaines, puis des milliers de fois.\n\n## Se hisser par ses propres lacets\n\nChaque tirage, un ré-échantillon de même taille que l'original, peut reprendre une mesure plusieurs fois et en laisser d'autres de côté. Sur chacun, on recalcule la quantité qui intéresse, une moyenne, une médiane, n'importe quel autre indicateur. L'ensemble de ces milliers de valeurs recalculées dessine une distribution, qui permet d'estimer l'erreur type et un intervalle de confiance sans jamais poser d'hypothèse sur la loi théorique sous-jacente aux données. Efron met au point la méthode et la publie en 1979 dans les Annals of Statistics, sous le nom de « bootstrap » : l'expression anglaise désigne celui qui se hisse en tirant sur ses propres lacets de bottes, et c'est bien ce que fait la méthode, puisque l'échantillon unique dont on dispose se met à produire, à lui seul, de l'information sur sa propre fiabilité.\n\n## Le jackknife, son aîné\n\nLe bootstrap n'est pas la première méthode de ré-échantillonnage : le jackknife est plus ancien, et il procède sans remise. Dans son article, Efron montre que le bootstrap donne de bons résultats sur toute une série de problèmes, de la variance d'une médiane d'échantillon à l'estimation d'un rapport ou de paramètres de régression, et que le jackknife n'en est qu'une approximation linéaire. Le prix à payer se mesure en calcul : pour un échantillon de seulement vingt observations, il existe déjà environ 68,9 milliards de ré-échantillons distincts possibles. Aucun statisticien n'en explore jamais qu'une fraction, des centaines ou des milliers suffisent en pratique, mais cette seule fraction restait hors de portée avant l'arrivée d'ordinateurs capables de répéter un calcul des milliers de fois sans se tromper.\n\n## Une méthode devenue courante\n\nEfron annonce lui-même, dans un article intitulé « Computers and Statistics: Thinking the Unthinkable », que des méthodes jugées jusque-là absurdes à cause du nombre de calculs qu'elles exigent allaient devenir la norme à mesure que la puissance de calcul augmenterait. Le bootstrap a fini par s'intégrer aux sondages politiques, aux arbres évolutifs en biologie, aux essais cliniques trop restreints pour une formule classique, ainsi qu'aux prévisions économiques et climatiques. Ce qui semblait un tour de passe-passe statistique, faire parler un échantillon sur sa propre marge d'erreur sans rien connaître de la population dont il vient, est devenu un outil ordinaire, à la portée du premier ordinateur venu.",
   "citation": null,
   "repere": {
     "texte": "Pour un échantillon de seulement vingt observations, il existe environ 68,9 milliards de ré-échantillons bootstrap distincts possibles. En pratique, des centaines ou des milliers suffisent à estimer une erreur type, mais cette seule fraction restait hors de portée avant l'ordinateur.",
@@ -17,7 +17,7 @@
   },
   "carte": {
     "punch": "Un seul échantillon peut révéler, à lui seul, à quel point il faut s'en méfier.",
-    "idee": "En 1977, Bradley Efron propose d'estimer l'erreur type d'une mesure en tirant, avec remise, des milliers de ré-échantillons dans l'échantillon lui-même. Le nom « bootstrap » vient de l'expression qui désigne celui qui se hisse en tirant sur ses propres lacets de bottes.",
+    "idee": "En 1979, Bradley Efron propose d'estimer l'erreur type d'une mesure en tirant, avec remise, des milliers de ré-échantillons dans l'échantillon lui-même. Le nom « bootstrap » vient de l'expression qui désigne celui qui se hisse en tirant sur ses propres lacets de bottes.",
     "source_courte": "Efron, Annals of Statistics, 1979"
   },
   "sources": [
@@ -64,7 +64,7 @@
     ],
     "bonne_reponse": 1,
     "explication": "Le bootstrap ne pose aucune hypothèse sur la loi des données : il ré-échantillonne l'échantillon lui-même, des milliers de fois, et mesure l'erreur type ou l'intervalle de confiance directement sur la distribution des valeurs ainsi obtenues, sans comparaison à une loi tabulée ni second échantillon.",
-    "statut": "valide"
+    "statut": "en_retouche"
   },
   "quiz_supplementaire": [
     {
@@ -101,7 +101,7 @@
       "explication": "Avec seulement vingt observations, le nombre de ré-échantillons distincts possibles avoisine déjà 68,9 milliards : en pratique des centaines ou des milliers suffisent, mais explorer même cette fraction restait hors de portée avant l'arrivée d'ordinateurs capables de répéter un calcul des milliers de fois."
     }
   ],
-  "statut": "brouillon",
+  "statut": "en_retouche",
   "date_publication_prevue": null,
   "meta": {
     "genere_le": "2026-12-11",
@@ -109,9 +109,18 @@
     "version": 1
   },
   "validation": {
-    "decide_par": null,
-    "decide_le": null,
-    "historique": []
+    "decide_par": "routine-relecture",
+    "decide_le": "2026-12-11T22:13:28.528Z",
+    "historique": [
+      {
+        "action": "retoucher",
+        "de": "brouillon",
+        "vers": "en_retouche",
+        "par": "routine-relecture",
+        "le": "2026-12-11T22:13:28.528Z",
+        "note": "Sources rouvertes : Wikipedia Bootstrapping (statistics) (nombres de ré-échantillons 126/92378/6,89e10 confirmés), Encyclopedia.com (nom bootstrap, article Computers and Statistics confirmé mot pour mot, exemple astronome confirmé), résumé Crossref de l'article d'Efron (jackknife = approximation linéaire, confirmé par ailleurs via recherche web). Point corrigé : la fiche datait la mise au point du bootstrap à 1977 (accroche, corps, carte FR et EN), mais aucune des trois sources citées n'établit cette date — seule 1979 y est confirmée. Une recherche complémentaire confirme l'existence d'une conférence Rietz de 1977 à l'origine de la méthode, mais sans source ouvrable dans ce passage pour l'ajouter proprement. Texte ramené à 1979 partout (FR et EN), empreinte FR recalculée (636d855bf4ef14cb) et répercutée dans la fiche anglaise. Comme le texte a changé, elle doit repasser par un contrôle indépendant avant d'être validée — ne pas auto-valider dans la même passe."
+      }
+    ]
   },
   "controle": {
     "fait_le": "2026-12-11",

@@ -92,7 +92,7 @@
       "explication": "L'analyse des listes officielles de 2014 montre que 16 des 32 équipes, toutes composées de 23 joueurs, comptaient au moins une paire de joueurs nés le même jour, et que cinq d'entre elles en comptaient même deux : un résultat proche de ce que prédit le calcul."
     }
   ],
-  "statut": "brouillon",
+  "statut": "valide",
   "date_publication_prevue": null,
   "meta": {
     "genere_le": "2026-12-11",
@@ -100,9 +100,18 @@
     "version": 1
   },
   "validation": {
-    "decide_par": null,
-    "decide_le": null,
-    "historique": []
+    "decide_par": "routine-relecture",
+    "decide_le": "2026-12-11T22:12:49.417Z",
+    "historique": [
+      {
+        "action": "valider",
+        "de": "brouillon",
+        "vers": "valide",
+        "par": "routine-relecture",
+        "le": "2026-12-11T22:12:49.417Z",
+        "note": "Sources rouvertes : Wikipedia Birthday problem (Davenport ~1927 non publié confirmé mot pour mot, von Mises 1939 Istanbul confirmé, 253 paires, 49,3%/50,7% exacts confirmés, 6,1% et 253 personnes pour son propre anniversaire confirmés, Coupe du monde 2014 16/32 et 5 équipes à deux paires -Argentine/France/Iran/Corée du Sud/Suisse- confirmées), Scientific American 2012 (253 comparaisons, ~50% confirmé par méthode approchée, cohérent avec le calcul exact cité). Carte et quiz conformes. Aucune correction nécessaire."
+      }
+    ]
   },
   "controle": {
     "fait_le": "2026-12-11",
