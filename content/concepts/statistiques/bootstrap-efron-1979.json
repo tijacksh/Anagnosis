@@ -8,10 +8,10 @@
   "theme_ordre": null,
   "niveau": "intermediaire",
   "duree_lecture_min": 3,
-  "contenu_vulgarise": "Un astronome a mesuré dix fois le rayonnement d'une étoile. Dix nombres, pas un de plus, et il voudrait savoir à quel point leur moyenne est fiable. Les manuels du dix-neuvième siècle donnent une formule pour cela, mais elle suppose des conditions que ses dix mesures ne remplissent peut-être pas. En 1977, le statisticien Bradley Efron propose une autre solution, presque brutale dans sa simplicité : tirer, au hasard et avec remise, dix nouvelles mesures parmi les dix déjà obtenues, et recommencer l'opération des centaines, puis des milliers de fois.\n\n## Se hisser par ses propres lacets\n\nChaque tirage, un ré-échantillon de même taille que l'original, peut reprendre une mesure plusieurs fois et en laisser d'autres de côté. Sur chacun, on recalcule la quantité qui intéresse, une moyenne, une médiane, n'importe quel autre indicateur. L'ensemble de ces milliers de valeurs recalculées dessine une distribution, qui permet d'estimer l'erreur type et un intervalle de confiance sans jamais poser d'hypothèse sur la loi théorique sous-jacente aux données. Efron présente la méthode à la Rietz Lecture de 1977, puis la publie en 1979 dans les Annals of Statistics, sous le nom de « bootstrap » : l'expression anglaise désigne celui qui se hisse en tirant sur ses propres lacets de bottes, et c'est bien ce que fait la méthode, puisque l'échantillon unique dont on dispose se met à produire, à lui seul, de l'information sur sa propre fiabilité.\n\n## Ce que le jackknife ne savait pas faire\n\nLe bootstrap n'est pas la première méthode de ré-échantillonnage : le jackknife, plus ancien, retire une observation à la fois pour mesurer l'effet de son absence. Efron montre dans son article que le bootstrap réussit là où le jackknife échoue, en particulier pour estimer la variabilité d'une médiane, une quantité que la méthode plus ancienne traite mal. Le prix à payer se mesure en calcul : pour un échantillon de seulement vingt observations, il existe déjà environ 68,9 milliards de ré-échantillons distincts possibles. Aucun statisticien n'en explore jamais qu'une fraction, quelques milliers suffisent en pratique, mais cette seule fraction restait hors de portée avant l'arrivée d'ordinateurs capables de répéter un calcul des milliers de fois sans se tromper.\n\n## Une méthode devenue courante\n\nEfron annonce lui-même, dans un article intitulé « Computers and Statistics: Thinking the Unthinkable », que des méthodes jugées jusque-là absurdes à cause du nombre de calculs qu'elles exigent allaient devenir la norme à mesure que la puissance de calcul augmenterait. Le bootstrap a fini par s'intégrer aux sondages politiques, aux arbres évolutifs en biologie, aux essais cliniques trop restreints pour une formule classique, ainsi qu'aux prévisions économiques et climatiques. Ce qui semblait un tour de passe-passe statistique, faire parler un échantillon sur sa propre marge d'erreur sans rien connaître de la population dont il vient, est devenu un outil ordinaire, à la portée du premier ordinateur venu.",
+  "contenu_vulgarise": "Un astronome a mesuré dix fois le rayonnement d'une étoile. Dix nombres, pas un de plus, et il voudrait savoir à quel point leur moyenne est fiable. Les méthodes classiques, héritées en grande partie du dix-neuvième siècle, supposent que les données suivent un type de loi connu, comme la courbe en cloche, ce que ses dix mesures ne garantissent pas. En 1977, le statisticien Bradley Efron propose une autre solution, presque brutale dans sa simplicité : tirer, au hasard et avec remise, dix nouvelles mesures parmi les dix déjà obtenues, et recommencer l'opération des centaines, puis des milliers de fois.\n\n## Se hisser par ses propres lacets\n\nChaque tirage, un ré-échantillon de même taille que l'original, peut reprendre une mesure plusieurs fois et en laisser d'autres de côté. Sur chacun, on recalcule la quantité qui intéresse, une moyenne, une médiane, n'importe quel autre indicateur. L'ensemble de ces milliers de valeurs recalculées dessine une distribution, qui permet d'estimer l'erreur type et un intervalle de confiance sans jamais poser d'hypothèse sur la loi théorique sous-jacente aux données. Efron met la méthode au point en 1977, puis la publie en 1979 dans les Annals of Statistics, sous le nom de « bootstrap » : l'expression anglaise désigne celui qui se hisse en tirant sur ses propres lacets de bottes, et c'est bien ce que fait la méthode, puisque l'échantillon unique dont on dispose se met à produire, à lui seul, de l'information sur sa propre fiabilité.\n\n## Le jackknife, son aîné\n\nLe bootstrap n'est pas la première méthode de ré-échantillonnage : le jackknife est plus ancien, et il procède sans remise. Dans son article, Efron montre que le bootstrap donne de bons résultats sur toute une série de problèmes, de la variance d'une médiane d'échantillon à l'estimation d'un rapport ou de paramètres de régression, et que le jackknife n'en est qu'une approximation linéaire. Le prix à payer se mesure en calcul : pour un échantillon de seulement vingt observations, il existe déjà environ 68,9 milliards de ré-échantillons distincts possibles. Aucun statisticien n'en explore jamais qu'une fraction, des centaines ou des milliers suffisent en pratique, mais cette seule fraction restait hors de portée avant l'arrivée d'ordinateurs capables de répéter un calcul des milliers de fois sans se tromper.\n\n## Une méthode devenue courante\n\nEfron annonce lui-même, dans un article intitulé « Computers and Statistics: Thinking the Unthinkable », que des méthodes jugées jusque-là absurdes à cause du nombre de calculs qu'elles exigent allaient devenir la norme à mesure que la puissance de calcul augmenterait. Le bootstrap a fini par s'intégrer aux sondages politiques, aux arbres évolutifs en biologie, aux essais cliniques trop restreints pour une formule classique, ainsi qu'aux prévisions économiques et climatiques. Ce qui semblait un tour de passe-passe statistique, faire parler un échantillon sur sa propre marge d'erreur sans rien connaître de la population dont il vient, est devenu un outil ordinaire, à la portée du premier ordinateur venu.",
   "citation": null,
   "repere": {
-    "texte": "Pour un échantillon de seulement vingt observations, il existe environ 68,9 milliards de ré-échantillons bootstrap distincts possibles. En pratique, quelques milliers suffisent à estimer une erreur type, mais cette seule fraction restait hors de portée avant l'ordinateur.",
+    "texte": "Pour un échantillon de seulement vingt observations, il existe environ 68,9 milliards de ré-échantillons bootstrap distincts possibles. En pratique, des centaines ou des milliers suffisent à estimer une erreur type, mais cette seule fraction restait hors de portée avant l'ordinateur.",
     "source": "D'après Efron (1979), Bootstrap Methods: Another Look at the Jackknife, Annals of Statistics",
     "url": "https://en.wikipedia.org/wiki/Bootstrapping_(statistics)"
   },
@@ -28,7 +28,7 @@
       "publication": "The Annals of Statistics, vol. 7, n° 1, p. 1-26",
       "annee": 1979,
       "url": "https://doi.org/10.1214/aos/1176344552",
-      "note": "Référence primaire de la méthode, présentée à la Rietz Lecture de 1977. Le texte intégral n'a pas pu être consulté depuis cette session (Project Euclid hors des domaines accessibles) ; référence bibliographique exacte, mécanisme et résultat sur la médiane confirmés par recoupement avec les deux sources suivantes."
+      "note": "Référence primaire de la méthode. Texte intégral non consulté (Project Euclid refuse l'accès automatisé) ; référence bibliographique (vol. 7, n° 1, p. 1-26, 1979) et résumé rouverts via Crossref le 2026-12-11 : le résumé cite la variance de la médiane d'échantillon parmi ses exemples et dit que le jackknife est une approximation linéaire du bootstrap."
     },
     {
       "type": "web",
@@ -36,7 +36,7 @@
       "titre": "Bootstrapping (statistics)",
       "annee": 2026,
       "url": "https://en.wikipedia.org/wiki/Bootstrapping_(statistics)",
-      "note": "Page rouverte le 2026-12-11 : mécanisme du ré-échantillonnage avec remise confirmé, résultat d'Efron sur la variabilité de la médiane (cas où le jackknife échoue) confirmé, nombre de ré-échantillons distincts possibles confirmé (126 pour n=5, 92378 pour n=10, environ 6,89×10¹⁰ pour n=20), ainsi que la note de bas de page citant les autres noms proposés par les collègues d'Efron (Swiss Army Knife, Meat Axe, Swan-Dive, Jack-Rabbit, Shotgun) pour la méthode."
+      "note": "Page rouverte le 2026-12-11 : mécanisme du ré-échantillonnage avec remise confirmé, performance favorable du bootstrap face au jackknife confirmée, nombre de ré-échantillons distincts possibles confirmé (126 pour n=5, 92378 pour n=10, environ 6,89×10¹⁰ pour n=20), ainsi que la note de bas de page citant les autres noms proposés par les collègues d'Efron (Swiss Army Knife, Meat Axe, Swan-Dive, Jack-Rabbit, Shotgun) pour la méthode."
     },
     {
       "type": "web",
@@ -79,15 +79,15 @@
       "explication": "Efron choisit ce nom par allusion à l'expression anglaise qui désigne celui qui se hisse en tirant sur ses propres lacets de bottes : l'échantillon unique dont on dispose produit, par ré-échantillonnage, de l'information sur sa propre fiabilité, sans aide extérieure."
     },
     {
-      "question": "Dans quel cas Efron montre-t-il, dans son article de 1979, que le bootstrap réussit là où le jackknife échoue ?",
+      "question": "Parmi ces exemples, lequel figure dans l'article d'Efron de 1979 ?",
       "choix": [
-        "Pour estimer la variabilité d'une médiane",
-        "Pour calculer la moyenne d'un échantillon de très grande taille",
-        "Pour détecter des valeurs aberrantes dans les données brutes",
-        "Pour comparer deux échantillons de tailles très différentes"
+        "La variance de la médiane d'un échantillon",
+        "La prévision de la météo à dix jours",
+        "Le dépouillement d'une élection en temps réel",
+        "Le calcul de la trajectoire d'une comète"
       ],
       "bonne_reponse": 0,
-      "explication": "L'article de 1979 montre que le bootstrap estime correctement la variabilité d'une médiane, un cas où le jackknife, plus ancien, est connu pour échouer. Les trois autres usages ne sont pas ceux que l'article met en avant."
+      "explication": "Le résumé de l'article cite, parmi ses exemples, la variance de la médiane d'un échantillon, les taux d'erreur d'une analyse discriminante linéaire, l'estimation d'un rapport et celle de paramètres de régression. Les trois autres sujets ne sont pas ceux qu'il cite."
     },
     {
       "question": "Pourquoi un échantillon de vingt observations illustre-t-il la dépendance du bootstrap à la puissance de calcul ?",
@@ -98,7 +98,7 @@
         "Parce que vingt observations exigent très exactement vingt mille ré-échantillons pour être fiables"
       ],
       "bonne_reponse": 0,
-      "explication": "Avec seulement vingt observations, le nombre de ré-échantillons distincts possibles avoisine déjà 68,9 milliards : en pratique quelques milliers suffisent, mais explorer même cette fraction restait hors de portée avant l'arrivée d'ordinateurs capables de répéter un calcul des milliers de fois."
+      "explication": "Avec seulement vingt observations, le nombre de ré-échantillons distincts possibles avoisine déjà 68,9 milliards : en pratique des centaines ou des milliers suffisent, mais explorer même cette fraction restait hors de portée avant l'arrivée d'ordinateurs capables de répéter un calcul des milliers de fois."
     }
   ],
   "statut": "brouillon",

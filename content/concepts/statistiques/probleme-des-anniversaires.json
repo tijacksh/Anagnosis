@@ -2,13 +2,13 @@
   "id": "sta-probleme-des-anniversaires",
   "slug": "probleme-des-anniversaires",
   "titre": "Il suffit de 23 personnes pour qu'un anniversaire se répète",
-  "accroche": "Dans une salle de 23 personnes, la probabilité que deux d'entre elles soient nées le même jour dépasse déjà 50 %, contre toute intuition.",
+  "accroche": "Dans une salle de 23 personnes, la probabilité que deux d'entre elles soient nées le même jour dépasse déjà 50 %, un résultat qui paraît paradoxal.",
   "discipline": "statistiques",
   "theme": null,
   "theme_ordre": null,
   "niveau": "introductif",
   "duree_lecture_min": 3,
-  "contenu_vulgarise": "Dans une salle de 23 personnes, il y a plus d'une chance sur deux que deux d'entre elles soient nées le même jour. La plupart des gens, interrogés, avancent un chiffre bien plus grand : la moitié de 365, soit 183, leur semble un minimum raisonnable. L'écart entre cette intuition et le calcul réel est devenu un classique des probabilités, au point de porter un nom : le problème des anniversaires.\n\n## Compter les paires, pas les personnes\n\nL'erreur d'intuition vient d'une confusion entre deux questions différentes. « Quelqu'un dans la salle partage-t-il mon anniversaire ? » a une réponse faible : avec 23 personnes, la probabilité n'est que d'environ 6 %. Mais « deux personnes de la salle, n'importe lesquelles, partagent-elles un anniversaire ? » change tout, parce que le nombre de paires possibles grandit bien plus vite que le nombre de personnes. Avec 23 personnes, il existe 253 paires distinctes à comparer, chacune avec sa petite chance de coïncidence. Le calcul passe par l'inverse : la probabilité qu'aucune des 253 paires ne coïncide tombe à environ 49,3 %, ce qui laisse 50,7 % de chances qu'au moins une coïncidence existe.\n\n## Une attribution incertaine, un calcul qui ne l'est pas\n\nL'historique du problème reste flou sur un point, net sur l'autre. Selon les sources rassemblées par Wikipédia, le mathématicien britannique Harold Davenport aurait posé le problème vers 1927, sans le publier, et sans jamais s'en revendiquer l'inventeur, parce qu'il ne pouvait pas croire que personne ne l'ait formulé plus tôt. La première publication connue d'une version du problème revient à Richard von Mises, en 1939, dans la Revue de la faculté des sciences de l'Université d'Istanbul. Le calcul lui-même, en revanche, ne dépend d'aucune attribution : il se vérifie sur n'importe quel groupe réel.\n\n## Vérifié sur le terrain, au mondial de football\n\nUne analyse des listes officielles de la Coupe du monde 2014 l'a confirmé en pratique. Chacune des 32 équipes qualifiées comptait 23 joueurs, exactement le seuil du problème : 16 des 32 équipes comptaient au moins une paire de joueurs nés le même jour, et cinq d'entre elles, l'Argentine, la France, l'Iran, la Corée du Sud et la Suisse, en comptaient même deux. Ce n'est pas un hasard particulièrement favorable : c'est, presque exactement, ce que prédit le calcul pour un échantillon de cette taille. Ce qui surprend dans le problème des anniversaires n'est donc pas la coïncidence elle-même, mais la vitesse à laquelle les paires s'accumulent dès qu'on compare tout le monde à tout le monde, et non plus chacun à soi seul.",
+  "contenu_vulgarise": "Dans une salle de 23 personnes, il y a plus d'une chance sur deux que deux d'entre elles soient nées le même jour. Ce résultat paraît si paradoxal qu'on parle aussi du paradoxe des anniversaires : c'est un classique des probabilités, connu sous le nom de problème des anniversaires.\n\n## Compter les paires, pas les personnes\n\nLe paradoxe tient à deux questions différentes, que l'on confond facilement. « Quelqu'un dans la salle partage-t-il mon anniversaire ? » a une réponse faible : avec 23 autres personnes, la probabilité n'est que d'environ 6 %, et il en faudrait au moins 253 pour dépasser une chance sur deux, bien plus que 365 / 2 = 182,5. Mais « deux personnes de la salle, n'importe lesquelles, partagent-elles un anniversaire ? » change tout, parce que le nombre de paires possibles grandit bien plus vite que le nombre de personnes. Avec 23 personnes, il existe 253 paires distinctes à comparer, chacune avec sa petite chance de coïncidence. Le calcul passe par l'inverse : la probabilité qu'aucune coïncidence n'existe dans le groupe est d'environ 49,3 %, ce qui laisse 50,7 % de chances qu'il y en ait au moins une.\n\n## Une attribution incertaine, un calcul qui ne l'est pas\n\nL'historique du problème reste flou sur un point, net sur l'autre. Selon les sources rassemblées par Wikipédia, le mathématicien britannique Harold Davenport aurait posé le problème vers 1927, sans le publier, et sans jamais s'en revendiquer l'inventeur, parce qu'il ne pouvait pas croire que personne ne l'ait formulé plus tôt. La première publication connue d'une version du problème revient à Richard von Mises, en 1939, dans la Revue de la faculté des sciences de l'Université d'Istanbul. Le calcul lui-même, en revanche, ne dépend d'aucune attribution : il se vérifie sur n'importe quel groupe réel.\n\n## Vérifié sur le terrain, au mondial de football\n\nUne analyse des listes officielles de la Coupe du monde 2014 l'a confirmé en pratique. Chacune des 32 équipes qualifiées comptait 23 joueurs, exactement le seuil du problème : 16 des 32 équipes comptaient au moins une paire de joueurs nés le même jour, et cinq d'entre elles, l'Argentine, la France, l'Iran, la Corée du Sud et la Suisse, en comptaient même deux. Ce n'est pas un hasard particulièrement favorable : c'est, presque exactement, ce que prédit le calcul pour un échantillon de cette taille. Ce qui surprend dans le problème des anniversaires n'est donc pas la coïncidence elle-même, mais la vitesse à laquelle les paires s'accumulent dès qu'on compare tout le monde à tout le monde, et non plus chacun à soi seul.",
   "citation": null,
   "repere": {
     "texte": "Sur les 32 équipes de 23 joueurs inscrites à la Coupe du monde 2014, 16 comptaient au moins une paire de joueurs nés le même jour, et cinq en comptaient deux, proche de ce que prédit le calcul pour un groupe de cette taille.",
@@ -17,7 +17,7 @@
   },
   "carte": {
     "punch": "23 personnes dans une salle, et déjà plus d'une chance sur deux qu'un anniversaire s'y répète.",
-    "idee": "Avec seulement 23 personnes, la probabilité que deux d'entre elles soient nées le même jour dépasse déjà 50 %. L'intuition réclame une salle bien plus grande, parce qu'elle confond deux questions : partager son propre anniversaire, ou le partager entre deux personnes quelconques.",
+    "idee": "Avec seulement 23 personnes, la probabilité que deux d'entre elles soient nées le même jour dépasse déjà 50 %. Le résultat paraît paradoxal parce que ce sont 253 paires qui comptent, et non 23 personnes : partager son propre anniversaire est bien moins probable, environ 6 %.",
     "source_courte": "Wikipédia ; Scientific American, 2012"
   },
   "sources": [
@@ -27,7 +27,7 @@
       "titre": "Birthday problem",
       "annee": 2026,
       "url": "https://en.wikipedia.org/wiki/Birthday_problem",
-      "note": "Page rouverte le 2026-12-11 : attribution à Harold Davenport vers 1927 confirmée mot pour mot (« he could not believe that it had not been stated earlier »), référence bibliographique de von Mises (1939, Revue de la faculté des sciences de l'Université d'Istanbul, vol. 4, p. 145-163) confirmée, calcul exact pour 23 personnes confirmé (253 paires, probabilité de non-coïncidence ≈ 49,3 %, probabilité de coïncidence ≈ 50,7 %), analyse de la Coupe du monde 2014 confirmée (16 équipes sur 32 avec au moins une paire, 5 avec deux paires : Argentine, France, Iran, Corée du Sud, Suisse), initialement rapportée par la BBC."
+      "note": "Page rouverte le 2026-12-11 : attribution à Harold Davenport vers 1927 confirmée mot pour mot (« he could not believe that it had not been stated earlier »), référence bibliographique de von Mises (1939, Revue de la faculté des sciences de l'Université d'Istanbul, vol. 4, p. 145-163) confirmée, calcul exact pour 23 personnes confirmé (253 paires, probabilité de non-coïncidence ≈ 49,3 %, probabilité de coïncidence ≈ 50,7 %), analyse de la Coupe du monde 2014 confirmée (16 équipes sur 32 avec au moins une paire, 5 avec deux paires : Argentine, France, Iran, Corée du Sud, Suisse), initialement rapportée par la BBC ; probabilité de partager son propre anniversaire : environ 6,1 % avec 23 autres personnes, 253 autres personnes nécessaires pour dépasser 50 %."
     },
     {
       "type": "web",
@@ -46,15 +46,15 @@
     "statut": "a_generer"
   },
   "quiz": {
-    "question": "Pourquoi la plupart des gens sous-estiment-ils fortement la probabilité que deux personnes, dans un groupe de 23, partagent un anniversaire ?",
+    "question": "Pourquoi 23 personnes suffisent-elles à dépasser une chance sur deux de coïncidence ?",
     "choix": [
-      "Ils calculent la chance de partager leur propre anniversaire, plus faible que celle d'une paire quelconque",
-      "Ils ignorent l'existence des années bissextiles et de leur 366e jour",
-      "Ils confondent la probabilité d'une coïncidence avec celle d'une double coïncidence",
-      "Ils supposent, à tort, que les naissances ne sont jamais réparties également sur l'année"
+      "Parce que le nombre de paires à comparer, 253, croît bien plus vite que le nombre de personnes",
+      "Parce que chaque personne a une chance sur deux de partager sa date avec l'une des 22 autres",
+      "Parce que les années bissextiles ajoutent un 366e jour qui double les chances de coïncidence",
+      "Parce que les naissances se concentrent, par construction, sur seulement 23 dates de l'année"
     ],
     "bonne_reponse": 0,
-    "explication": "La probabilité qu'un membre du groupe partage précisément votre date de naissance reste faible avec seulement 23 personnes, autour de 6 %. Mais la question porte en réalité sur une coïncidence entre deux personnes quelconques, ce qui fait grimper le nombre de paires à comparer à 253, et la probabilité à plus de 50 %.",
+    "explication": "La probabilité qu'un membre du groupe partage précisément votre date reste faible, autour de 6 %. Mais la coïncidence peut survenir entre deux personnes quelconques : 23 personnes forment 253 paires, et la probabilité de coïncidence atteint 50,7 %.",
     "statut": "valide"
   },
   "quiz_supplementaire": [
