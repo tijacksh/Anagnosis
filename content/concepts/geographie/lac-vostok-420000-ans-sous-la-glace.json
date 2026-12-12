@@ -75,10 +75,27 @@
     "statut": "valide"
   },
   "quiz_supplementaire": [],
-  "statut": "brouillon",
+  "statut": "en_retouche",
   "date_publication_prevue": null,
-  "validation": { "decide_par": null, "decide_le": null, "historique": [] },
-  "controle": null,
+  "validation": {
+    "decide_par": null,
+    "decide_le": null,
+    "historique": []
+  },
+  "controle": {
+    "fait_le": "2026-12-12",
+    "verdict": "a_revoir",
+    "empreinte": "5549c9464a5d61fb",
+    "notes": [
+      "Mécanisme : la fiche attribue la confirmation de 1993 à une « altimétrie laser du satellite européen ERS-1 ». ERS-1 est équipé d'un altimètre radar (RA), pas d'un instrument laser — l'altimétrie laser spatiale (type ICESat) n'existait pas encore en 1993. Wikipedia « Lake Vostok », source citée, est elle-même incohérente sur ce point (emploie « laser altimetry » à deux endroits et « radar altimetry » ailleurs) : la fiche a repris la version erronée.",
+      "Date : la fiche dit que le forage « atteint la surface de l'eau le 5 février 2012 ». Wikipedia (source citée) situe la fin de la carotte de 3768 m le 5 février et l'atteinte de la surface de l'eau le 6 février 2012 — deux événements distincts, à vérifier avant de choisir la date à retenir.",
+      "À corriger après vérification (ERS-1 : radar, pas laser ; date exacte d'atteinte de l'eau) avant de revalider."
+    ]
+  },
   "controle_juridique": null,
-  "meta": { "genere_le": "2026-12-12", "genere_par": "claude-code", "version": 1 }
+  "meta": {
+    "genere_le": "2026-12-12",
+    "genere_par": "claude-code",
+    "version": 1
+  }
 }

@@ -75,10 +75,27 @@
     "statut": "valide"
   },
   "quiz_supplementaire": [],
-  "statut": "brouillon",
+  "statut": "en_retouche",
   "date_publication_prevue": null,
-  "validation": { "decide_par": null, "decide_le": null, "historique": [] },
-  "controle": null,
+  "validation": {
+    "decide_par": null,
+    "decide_le": null,
+    "historique": []
+  },
+  "controle": {
+    "fait_le": "2026-12-12",
+    "verdict": "a_revoir",
+    "empreinte": "8f202d2213157270",
+    "notes": [
+      "repere : la source USGS « Exploding Lakes in Cameroon » citée ne confirme ni une caldeira « profonde de plus de 200 mètres » (le 200 m de la page désigne la longueur du tuyau de dégazage, pas la profondeur du lac — aucune mention de caldeira), ni une « vague d'eau provoquée par le dégazage submergeant un promontoire haut de 80 mètres ».",
+      "Wikipedia « Lake Nyos disaster », pourtant déjà citée en source 3, mentionne une vague différente et sourcée autrement : une colonne d'eau de 100 m ayant produit une vague d'« au moins 25 mètres » qui a balayé une rive, sans mention de promontoire ni de 80 m. Le repere semble donc confondre ou inventer des chiffres absents des deux sources citées.",
+      "À reformuler ou sourcer correctement avant de revalider ; ne pas republier le repere tel quel."
+    ]
+  },
   "controle_juridique": null,
-  "meta": { "genere_le": "2026-12-12", "genere_par": "claude-code", "version": 1 }
+  "meta": {
+    "genere_le": "2026-12-12",
+    "genere_par": "claude-code",
+    "version": 1
+  }
 }
