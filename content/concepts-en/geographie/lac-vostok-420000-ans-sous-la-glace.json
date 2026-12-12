@@ -2,7 +2,7 @@
   "id": "ggr-lac-vostok-420000-ans-sous-la-glace",
   "slug": "lac-vostok-420000-ans-sous-la-glace",
   "langue": "en",
-  "empreinte_fr": "7a90d341d7080dfd",
+  "empreinte_fr": "651e52f7ae55318a",
   "traduit_le": "2026-12-12",
   "moteur": "claude-code",
   "relu": false,
@@ -39,5 +39,42 @@
     "explication": "The nearly 4,000 meters of ice above the lake act as an insulating blanket: they keep the bedrock's geothermal heat from escaping and, through their weight, slightly lower the water's freezing point. No active volcanism has been identified beneath the lake, the water is not unusually salty, and no ocean current can rise beneath several kilometers of continental ice sheet.",
     "statut": "valide"
   },
-  "quiz_supplementaire": []
+  "quiz_supplementaire": [
+    {
+      "question": "Why did the Russian team halt drilling at 3,623 meters, about a hundred meters from the lake, in the late 1990s?",
+      "choix": [
+        "Because drilling had reached the technical limits of the equipment at the time",
+        "To avoid contaminating water isolated for hundreds of thousands of years",
+        "Because an international agreement banned drilling beyond 3,000 meters in Antarctica",
+        "Because the drilling fluid, a mix of kerosene and freon, had run out"
+      ],
+      "bonne_reponse": 1,
+      "explication": "The text says the team halted drilling about a hundred meters from the lake to avoid contaminating water isolated for hundreds of thousands of years, with no mention of a technical limit, an international agreement, or a fluid shortage.",
+      "statut": "valide"
+    },
+    {
+      "question": "What is the approximate surface area of Lake Vostok, beneath the Antarctic ice?",
+      "choix": [
+        "About 1,250 km²",
+        "About 125 km²",
+        "About 12,500 km²",
+        "About 50,000 km²"
+      ],
+      "bonne_reponse": 2,
+      "explication": "The text states that Lake Vostok stretches over about 12,500 km², with an estimated volume of 5,400 km³, and the other figures match no data cited in the entry.",
+      "statut": "valide"
+    },
+    {
+      "question": "Why is NASA interested in Lake Vostok, beyond Antarctica itself?",
+      "choix": [
+        "Because it serves as a proving ground for the techniques used to explore the liquid oceans beneath the ice of Europa and Enceladus",
+        "Because it is said to hold traces of a Martian meteorite found in the accretion ice",
+        "Because its extreme temperature allows testing spacesuits ahead of lunar missions",
+        "Because its water would serve as a reference for calibrating instruments that measure the age of polar ice"
+      ],
+      "bonne_reponse": 0,
+      "explication": "The text states that NASA sees Lake Vostok as a proving ground for the techniques used to explore the liquid oceans beneath the ice of Europa and Enceladus, with no mention of a meteorite, a spacesuit, or instrument calibration.",
+      "statut": "valide"
+    }
+  ]
 }
