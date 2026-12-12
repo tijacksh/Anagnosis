@@ -2,7 +2,7 @@
   "id": "ggr-lac-nyos-1986-nuage-co2-cameroun",
   "slug": "lac-nyos-1986-nuage-co2-cameroun",
   "langue": "en",
-  "empreinte_fr": "cccfbcb3e281bdb6",
+  "empreinte_fr": "f7dd7effb5019609",
   "traduit_le": "2026-12-12",
   "moteur": "claude-code",
   "relu": false,
@@ -39,5 +39,39 @@
     "explication": "Carbon dioxide is denser than air: released in large amounts, it forms a layer that stays at ground level instead of dispersing upward. It was this layer, about 50 meters thick, that suffocated residents and livestock without ever rising high enough to damage the roofs. There was no radioactivity, no direct volcanic eruption, and no experimental gas deliberately released.",
     "statut": "valide"
   },
-  "quiz_supplementaire": []
+  "quiz_supplementaire": [
+    {
+      "question": "What event, two years before the Lake Nyos disaster, should have served as a warning?",
+      "choix": [
+        "A classic volcanic eruption had destroyed the same villages in 1984",
+        "Lake Monoun, near Nyos, had released the same gas and killed 37 people in 1984",
+        "An earthquake had already emptied Lake Nyos's deep water in 1984",
+        "Cameroonian authorities had already installed degassing pipes in 1984"
+      ],
+      "bonne_reponse": 1,
+      "explication": "Two years before Nyos, in 1984, Lake Monoun had experienced the same phenomenon and caused 37 deaths, without the lesson being learned in time to prevent the disaster that followed."
+    },
+    {
+      "question": "How does the solution installed since 2001 prevent a new dangerous buildup of CO2 in Lake Nyos?",
+      "choix": [
+        "A chemical filter neutralizes the dissolved CO2 before it reaches the deep water",
+        "The lake is completely drained every year to start over with gas-free water",
+        "A dam now prevents the deep water from rising to the surface",
+        "Pipes continuously draw up the gas-laden deep water to degas it in small amounts at the surface"
+      ],
+      "bonne_reponse": 3,
+      "explication": "Since 2001, pipes have drawn up the deep water loaded with CO2 and let it degas in small amounts at the surface, through a self-sustaining siphon principle, before the gas can build up again to the dangerous threshold."
+    },
+    {
+      "question": "How much CO2 escaped from Lake Nyos within minutes on August 21, 1986?",
+      "choix": [
+        "About 50 km³",
+        "About 12 km³",
+        "About 1.2 km³",
+        "About 0.012 km³"
+      ],
+      "bonne_reponse": 2,
+      "explication": "The text states that about 1.2 km³ of CO2 escaped within minutes, forming a gas layer roughly 50 meters thick that rolled down the surrounding valleys."
+    }
+  ]
 }
