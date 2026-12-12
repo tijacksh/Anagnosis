@@ -896,3 +896,4 @@ Bloc ajouté aux consignes de produire, contrôler, contrôler-droit, réparer, 
 | 2026-12-12 08:04 | questionner | arnaud | RIEN À FAIRE : 1039 fiches servies, toutes avec au moins 2 questions de plus ; aucune fiche touchée |
 | 2026-12-12 08:34 | relire | arnaud | RIEN À FAIRE : aucun brouillon décidable (2 en attente de contrôle) ; aucune fiche touchée |
 | 2026-12-12 09:12 | controler | arnaud | 1 fiche contrôlée, ok : sta-bootstrap-efron-1979 (revalidée après retrait de « dix-neuvième siècle » ; Crossref, Wikipedia, Encyclopedia.com rouverts, chiffres et quiz conformes) ; aucune fiche signalée ; version anglaise à jour (146665690b742b90) |
+| 2026-12-12 11:58 | reparer | arnaud | RIEN À FAIRE : aucune fiche en retouche ; aucune fiche touchée |
