@@ -23,16 +23,16 @@
   "sources": [
     {
       "type": "institution",
-      "auteur": "Jack Lockwood — USGS",
+      "auteur": "Volcano Hazards Program — USGS",
       "titre": "Exploding Lakes in Cameroon",
       "publication": "USGS",
-      "annee": null,
+      "annee": 2016,
       "url": "https://www.usgs.gov/media/images/exploding-lakes-cameroon",
-      "note": "Page rouverte le 2026-12-12. Confirme le bilan arrondi de 1986 (1 700 personnes, 3 500 têtes de bétail) et le tuyau de dégazage de 200 m de long suspendu à un radeau. Ne donne ni profondeur du lac, ni caldeira, ni vague ou promontoire : ces éléments ont été retirés de la fiche."
+      "note": "Page rouverte le 2026-12-12 (publiée le 14 mars 2016 par le Volcano Hazards Program ; l'auteur « Jack Lockwood » n'y figure pas). Confirme le bilan arrondi de 1986 (1 700 personnes, 3 500 têtes de bétail) et le tuyau de dégazage de 200 m de long suspendu à un radeau. Ne donne ni profondeur du lac, ni caldeira, ni vague ou promontoire : ces éléments ont été retirés de la fiche."
     },
     {
       "type": "institution",
-      "auteur": "USGS",
+      "auteur": "Volcano Hazards Program — USGS",
       "titre": "Exploding Lakes in Cameroon (image complémentaire, lac Monoun)",
       "publication": "USGS",
       "annee": null,
@@ -75,11 +75,11 @@
     "statut": "valide"
   },
   "quiz_supplementaire": [],
-  "statut": "valide",
+  "statut": "en_retouche",
   "date_publication_prevue": null,
   "validation": {
-    "decide_par": "routine-reparation",
-    "decide_le": "2026-12-12T17:00:47.429Z",
+    "decide_par": "routine-controle",
+    "decide_le": "2026-12-12T18:30:00.000Z",
     "historique": [
       {
         "action": "valider",
@@ -88,17 +88,23 @@
         "par": "routine-reparation",
         "le": "2026-12-12T17:00:47.429Z",
         "note": "Sources rouvertes 2026-12-12 : USGS (deux pages) et Wikipedia Lake Nyos disaster. Retrait de la caldeira de plus de 200 m et du promontoire de 80 m (absents des sources ; les 200 m sont la longueur du tuyau), de la distance Monoun, de la stratification non vue. Repere réécrit sur le texte USGS (1 700 morts, 3 500 bétail). Ajouts sourcés : vague d'au moins 25 m, 20 à 50 km/h, tuyaux 2001/2011/2019. Quiz vérifié."
+      },
+      {
+        "action": "retoucher",
+        "de": "valide",
+        "vers": "en_retouche",
+        "par": "routine-controle",
+        "le": "2026-12-12T18:30:00.000Z",
+        "note": "Contrôle : « huttes et toits intacts » non soutenu par les sources citées (voir controle.notes)."
       }
     ]
   },
   "controle": {
     "fait_le": "2026-12-12",
     "verdict": "a_revoir",
-    "empreinte": "8f202d2213157270",
+    "empreinte": "c9374753bf96153b",
     "notes": [
-      "repere : la source USGS « Exploding Lakes in Cameroon » citée ne confirme ni une caldeira « profonde de plus de 200 mètres » (le 200 m de la page désigne la longueur du tuyau de dégazage, pas la profondeur du lac — aucune mention de caldeira), ni une « vague d'eau provoquée par le dégazage submergeant un promontoire haut de 80 mètres ».",
-      "Wikipedia « Lake Nyos disaster », pourtant déjà citée en source 3, mentionne une vague différente et sourcée autrement : une colonne d'eau de 100 m ayant produit une vague d'« au moins 25 mètres » qui a balayé une rive, sans mention de promontoire ni de 80 m. Le repere semble donc confondre ou inventer des chiffres absents des deux sources citées.",
-      "À reformuler ou sourcer correctement avant de revalider ; ne pas republier le repere tel quel."
+      "Chiffres et dates confirmés (USGS x2, Wikipedia : 1 746 morts, 845 blessés, 1,2 km³, 50 m, 25 km, 20-50 km/h, vague 25 m, tuyaux 2001/2011/2019, Monoun 37 morts). Référence corrigée : l'auteur « Jack Lockwood » n'apparaît pas sur la page USGS (Volcano Hazards Program, 2016). À vérifier : aucune des trois sources n'établit que les huttes, les toits et les jardins sont restés intacts, ce qui porte le titre, l'accroche, la carte et le quiz ; Wikipedia ne le dit pas et signale des arbres abattus près du lac. Trouver une source (témoignages, article scientifique) ou adoucir. Autre point : la couche d'eau chaude séparant le réservoir profond n'est pas dans les sources (Wikipedia parle d'une stratification due à la diffusion différentielle du CO2 et de la chaleur)."
     ]
   },
   "controle_juridique": null,
