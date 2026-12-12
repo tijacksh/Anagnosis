@@ -898,3 +898,4 @@ Bloc ajouté aux consignes de produire, contrôler, contrôler-droit, réparer, 
 | 2026-12-12 09:12 | controler | arnaud | 1 fiche contrôlée, ok : sta-bootstrap-efron-1979 (revalidée après retrait de « dix-neuvième siècle » ; Crossref, Wikipedia, Encyclopedia.com rouverts, chiffres et quiz conformes) ; aucune fiche signalée ; version anglaise à jour (146665690b742b90) |
 | 2026-12-12 11:58 | reparer | arnaud | RIEN À FAIRE : aucune fiche en retouche ; aucune fiche touchée |
 | 2026-12-12 12:26 | corriger-cartes | arnaud | liste terminée : 147 fiches de l'audit déjà au suivi, rien à corriger ; routine désactivée |
+| 2026-12-12 13:12 | controler | arnaud | RIEN À FAIRE : 1086 fiches, toutes contrôlées et inchangées depuis ; aucune fiche touchée |
