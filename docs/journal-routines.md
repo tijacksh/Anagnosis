@@ -889,3 +889,4 @@ Bloc ajouté aux consignes de produire, contrôler, contrôler-droit, réparer, 
 | 2026-12-11 22:20 | controler | arnaud | 3 fiches contrôlées, toutes ok : sta-bootstrap-efron-1979, sta-chars-allemands-numeros-de-serie-1943, sta-probleme-des-anniversaires (relues après la retouche de 21:39 : Crossref, Wikipedia, Scientific American rouvertes, chiffres et attributions confirmés) ; aucune fiche signalée en retouche, aucune version anglaise à refaire (empreintes à jour) |
 | 2026-12-12 00:34 | relire | arnaud | RIEN À FAIRE : aucun brouillon décidable (2 en attente de contrôle) ; aucune fiche touchée |
 | 2026-12-12 02:04 | questionner | arnaud | RIEN À FAIRE : 1038 fiches servies, toutes avec au moins 2 questions de plus ; aucune fiche touchée |
+| 2026-12-12 02:26 | corriger-cartes | arnaud | liste terminée : les 147 fiches de l'audit 2026-10-07 sont toutes au suivi, aucune fiche touchée |
