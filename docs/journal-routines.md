@@ -909,3 +909,4 @@ Bloc ajouté aux consignes de produire, contrôler, contrôler-droit, réparer, 
 | 2026-12-12 22:13 | controler | arnaud | 3 fiches contrôlées : ggr-lac-nyos-1986-nuage-co2-cameroun (ok), ggr-erta-ale-lac-de-lave-danakil-depuis-1906 et ggr-structure-richat-oeil-du-sahara-dome-erode (a_revoir, restent en_retouche : affirmations non sourcées confirmées, mécanisme du quiz pour Erta Ale, preuves d'impact absentes et âge crétacé pour Richat) ; aucun texte français modifié, pas d'EN à refaire |
 | 2026-12-13 00:34 | relire | arnaud | RIEN À FAIRE : aucun brouillon décidable, 2 en attente de contrôle ; aucune fiche touchée |
 | 2026-12-13 02:05 | questionner | arnaud | 1 fiche complétée : ggr-lac-nyos-1986-nuage-co2-cameroun (2 questions supplémentaires, FR + EN) ; aucune fiche signalée ; rattrapage à 1041 fiches servies, 1040 avec 2 questions de plus |
+| 2026-12-13 02:26 | corriger-cartes | arnaud | liste terminée : 147 fiches de l'audit déjà au suivi, rien à corriger |
