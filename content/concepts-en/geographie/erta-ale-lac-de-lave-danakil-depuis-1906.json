@@ -2,7 +2,7 @@
   "id": "ggr-erta-ale-lac-de-lave-danakil-depuis-1906",
   "slug": "erta-ale-lac-de-lave-danakil-depuis-1906",
   "langue": "en",
-  "empreinte_fr": "1b7b4148e9795520",
+  "empreinte_fr": "09a81a1aa65167a4",
   "traduit_le": "2026-12-13",
   "moteur": "claude-code",
   "relu": false,
@@ -39,5 +39,32 @@
     "explication": "According to NASA, three tectonic plates pulling apart from one another let magma rise to the surface and feed several active volcanoes. Erta Ale sits at the Afar triple junction, in a zone of separation, not of collision or subduction.",
     "statut": "valide"
   },
-  "quiz_supplementaire": []
+  "quiz_supplementaire": [
+    {
+      "question": "According to Wikipedia, cited by the entry, where does the Danakil Depression rank among the lowest points in Africa?",
+      "choix": ["Third", "First", "Tenth", "Twentieth"],
+      "bonne_reponse": 0,
+      "explication": "The Danakil Depression lies about 100 to 125 meters below sea level according to Wikipedia, which makes it the third-lowest point on the African continent.",
+      "statut": "valide"
+    },
+    {
+      "question": "According to Wikipedia, how many volcanoes in the world had an active lava lake in 2019?",
+      "choix": ["About thirty", "Two", "Eight", "About a hundred"],
+      "bonne_reponse": 2,
+      "explication": "Wikipedia states that in 2019, only eight volcanoes in the world had an active lava lake, which makes it a global rarity according to the entry.",
+      "statut": "valide"
+    },
+    {
+      "question": "What did NASA detect by satellite, starting in mid-September 2023, in Erta Ale's summit crater?",
+      "choix": [
+        "A major eruption that destroyed the lava lake",
+        "New thermal anomalies, likely small lava flows",
+        "A complete and lasting cooling of the lake",
+        "The opening of a second lake several kilometers away"
+      ],
+      "bonne_reponse": 1,
+      "explication": "NASA detected new thermal anomalies likely corresponding to the eruption of small spatter cones and small lava flows inside the summit crater.",
+      "statut": "valide"
+    }
+  ]
 }
