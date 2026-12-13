@@ -589,6 +589,10 @@ peut rouvrir directement le texte du décret.)*
 | Littérature | Robinson Crusoé (1719) et Alexander Selkirk : l'île chilienne rebaptisée Robinson Crusoé en 1966 n'est pas celle du roman | fait | routine-production-arnaud | 2026-11-01 |
 | Littérature | Beowulf : un manuscrit unique, sauvé de l'incendie de la bibliothèque Cotton (Ashburnham House, 23 octobre 1731) | fait | routine-production-arnaud | 2026-11-01 |
 | Littérature | Les Voyages de Gulliver (1726) : l'éditeur Motte coupe et modifie le texte de Swift, rétabli par Faulkner en 1735 | fait | routine-production-arnaud | 2026-11-01 |
+| Littérature | Jane Austen (1811-1817) : jamais signée de son nom de son vivant, révélée par son frère Henry après sa mort | fait | routine-production | 2026-12-13 |
+| Littérature | Alice au pays des merveilles (1865) : le premier tirage retiré par Carroll après la plainte de Tenniel sur l'impression | fait | routine-production | 2026-12-13 |
+| Littérature | Agatha Christie, onze jours de disparition (décembre 1926) : Conan Doyle, un médium, et une amnésie jamais pleinement expliquée | fait | routine-production | 2026-12-13 |
+| Littérature | Shakespeare et Cervantès (1616) : pas morts le même jour, onze jours réels séparent les deux dates selon les calendriers | fait | routine-production | 2026-12-13 |
 | Musique | Le phonautographe d'Édouard-Léon Scott de Martinville (1857-1860) : un enregistrement fait pour être lu à l'œil, écouté en 2008 | fait | routine-production-arnaud | 2026-11-02 |
 | Musique | « Langage universel » : ce que Savage et al. (PNAS, 2015) et Mehr et al. (Science, 2019) ont mesuré sur la musique des sociétés du monde | fait | routine-production-arnaud | 2026-11-02 |
 | Musique | Les nouveau-nés détectent le temps fort : Winkler et al. (PNAS, 2009) | fait | routine-production-arnaud | 2026-11-02 |
