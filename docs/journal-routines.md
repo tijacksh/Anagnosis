@@ -921,3 +921,4 @@ Bloc ajouté aux consignes de produire, contrôler, contrôler-droit, réparer, 
 | 2026-12-13 13:14 | controler | arnaud | 4 fiches contrôlées, toutes ok (sources rouvertes) : ggr-erta-ale-lac-de-lave-danakil-depuis-1906, ggr-structure-richat-oeil-du-sahara-dome-erode (réserve mineure : phrase sur les vallées = déduction), lit-austen-anonyme, lit-christie-disparition-1926 ; aucune correction, aucune fiche en retouche ; pas de fiche EN à toucher |
 | 2026-12-13 14:04 | questionner | arnaud | RIEN À FAIRE : 1046 fiches servies, toutes avec au moins 2 questions de plus ; aucune fiche touchée, rattrapage terminé |
 | 2026-12-13 14:34 | relire | arnaud | RIEN À FAIRE : aucun brouillon décidable (2 en attente de contrôle) ; aucune fiche touchée |
+| 2026-12-13 16:25 | controle-en | arnaud | RIEN À FAIRE : 5 fiches signalées, toutes en droit_* (voie de Vincent : droit_pi_ia, droit_preuve x3, droit_social) ; aucune fiche touchée |
