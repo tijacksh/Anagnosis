@@ -923,3 +923,4 @@ Bloc ajouté aux consignes de produire, contrôler, contrôler-droit, réparer, 
 | 2026-12-13 14:34 | relire | arnaud | RIEN À FAIRE : aucun brouillon décidable (2 en attente de contrôle) ; aucune fiche touchée |
 | 2026-12-13 16:25 | controle-en | arnaud | RIEN À FAIRE : 5 fiches signalées, toutes en droit_* (voie de Vincent : droit_pi_ia, droit_preuve x3, droit_social) ; aucune fiche touchée |
 | 2026-12-13 18:00 | reparer | arnaud | 1 fiche réparée et revalidée : lit-shakespeare-cervantes-calendriers (UNESCO ne cite plus Cervantès comme motif, 1752 et « dix jours » retirés, Garcilaso resourcé sur sa page Wikipedia, source OUP retirée car 403, quiz harmonisé) ; EN mise à jour |
+| 2026-12-13 18:13 | controler | arnaud | 1 fiche contrôlée, ok (sources rouvertes) : lit-shakespeare-cervantes-calendriers (revalidée par la réparation de 18:00, tout concorde avec les 3 pages Wikipedia) ; aucune correction, aucune fiche en retouche ; EN inchangée (empreinte identique) |
