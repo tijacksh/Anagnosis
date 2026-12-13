@@ -2,8 +2,8 @@
   "id": "ggr-lac-nyos-1986-nuage-co2-cameroun",
   "slug": "lac-nyos-1986-nuage-co2-cameroun",
   "langue": "en",
-  "empreinte_fr": "cccfbcb3e281bdb6",
-  "traduit_le": "2026-12-12",
+  "empreinte_fr": "809a67499eca057c",
+  "traduit_le": "2026-12-13",
   "moteur": "claude-code",
   "relu": false,
   "drapeaux": [],
@@ -39,5 +39,28 @@
     "explication": "Carbon dioxide is denser than air: released in large amounts, it forms a layer that stays at ground level instead of dispersing upward. It was this layer, about 50 meters thick, that suffocated residents and livestock without ever rising high enough to damage the roofs. There was no radioactivity, no direct volcanic eruption, and no experimental gas deliberately released.",
     "statut": "valide"
   },
-  "quiz_supplementaire": []
+  "quiz_supplementaire": [
+    {
+      "question": "How did engineers reduce the risk of another gas release at Lake Nyos?",
+      "choix": [
+        "By releasing all the gas at once to prevent any buildup",
+        "By keeping pipes continuously drawing the deep, gas-laden water so it degasses at the surface",
+        "By intervening only after each new gas release",
+        "By letting the gas rise on its own, with no human intervention"
+      ],
+      "bonne_reponse": 1,
+      "explication": "Since 2001, pipes have continuously drawn up the deep water loaded with CO2 and let it degas at the surface, in small, controlled amounts. The gas is therefore neither released all at once nor left to build up to the dangerous threshold."
+    },
+    {
+      "question": "How fast did the gas cloud from Lake Nyos flow down the valleys?",
+      "choix": [
+        "More than 100 kilometers per hour",
+        "About 10 kilometers per hour",
+        "Less than 2 kilometers per hour",
+        "Between 20 and 50 kilometers per hour"
+      ],
+      "bonne_reponse": 3,
+      "explication": "The text gives a speed of 20 to 50 kilometers per hour, fast enough to race down the valleys for nearly 25 kilometers. The other orders of magnitude are contradicted by that figure."
+    }
+  ]
 }
