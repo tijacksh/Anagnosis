@@ -8,7 +8,7 @@
   "theme_ordre": null,
   "niveau": "intermediaire",
   "duree_lecture_min": 3,
-  "contenu_vulgarise": "Le 3 février 1976, le laboratoire de l'État du New Jersey envoie au CDC, le centre fédéral de contrôle des maladies, des prélèvements venus de la base militaire de Fort Dix, où plusieurs recrues sont malades. Le 10 février, le CDC identifie la souche : un virus A/New Jersey/76, de type H1N1, proche de celui qui a causé la pandémie de 1918. Un soldat en meurt. Des tests sérologiques suggèrent qu'au moins deux cents recrues ont été infectées, avec transmission entre elles.\n\n## Vacciner avant de savoir\n\nLe 10 mars 1976, le comité consultatif du CDC recommande une campagne nationale. Le président Gerald Ford l'annonce en conférence de presse, flanqué des deux pionniers des vaccins contre la polio, Albert Sabin et Jonas Salk. Le raisonnement qui prévaut, résumé par un membre du comité, tient en une idée simple : si l'on croit à la prévention, mieux vaut proposer la vaccination à toute la population que d'attendre une confirmation qui viendrait trop tard. Faute de certitude sur l'ampleur de la menace, l'État choisit d'agir avant la preuve plutôt qu'après elle. Le programme national d'immunisation vaccine près de quarante-cinq millions d'Américains en dix semaines, pour un budget de 137 millions de dollars.\n\nPendant ce temps, la souche de Fort Dix ne se propage nulle part ailleurs : aucune épidémie ne suit. Mais des médecins commencent à signaler des cas de syndrome de Guillain-Barré, une maladie auto-immune rare qui paralyse progressivement les membres, chez des personnes vaccinées depuis peu. Le 16 décembre 1976, le programme est suspendu, moins de dix mois après son lancement.\n\n## Un risque réel, mais minuscule\n\nUne étude publiée en 1979 par Lawrence Schonberger et ses collègues confirme le lien : chez l'adulte, le risque de Guillain-Barré attribuable au vaccin était d'un peu moins d'un cas supplémentaire pour cent mille vaccinations, concentré surtout dans les cinq semaines suivant l'injection. Le signal n'était donc pas une illusion statistique, mais un risque réel, mesurable, et très faible rapporté au nombre de personnes vaccinées.\n\nLe déplacement de cet épisode ne tient pas à son issue, un vaccin arrêté pour une pandémie qui n'a jamais eu lieu : il tient à ce qu'il révèle sur une décision prise dans l'incertitude. Agir vite sur un risque mal connu, comme l'a fait le CDC en mars 1976, n'est ni une précaution excessive ni une anticipation parfaite. C'est un pari qui peut révéler, après coup, un coût réel que l'urgence initiale n'avait pas permis de mesurer.",
+  "contenu_vulgarise": "Le 3 février 1976, le service de santé de l'État du New Jersey envoie au CDC, le centre fédéral de contrôle des maladies, des prélèvements venus de la base militaire de Fort Dix, où plusieurs recrues sont malades. Le 10 février, le CDC identifie la souche : un virus A/New Jersey/76, de type H1N1, proche de celui qui a causé la pandémie de 1918. Des études sérologiques menées à Fort Dix suggèrent que plus de deux cents soldats ont été infectés, avec une transmission de personne à personne.\n\n## Vacciner avant de savoir\n\nLe 10 mars 1976, le comité consultatif du CDC recommande une campagne nationale. Le président Gerald Ford l'annonce en conférence de presse, flanqué des deux pionniers des vaccins contre la polio, Albert Sabin et Jonas Salk. Le raisonnement qui prévaut, résumé par un membre du comité, tient en une idée simple : si l'on croit à la prévention, mieux vaut proposer la vaccination à toute la population que d'attendre une confirmation qui viendrait trop tard. Faute de certitude sur l'ampleur de la menace, l'État choisit d'agir avant la preuve plutôt qu'après elle. Le programme national d'immunisation vaccine près de quarante-cinq millions d'Américains en dix semaines, pour un budget de 137 millions de dollars.\n\nPendant ce temps, la souche de Fort Dix ne se propage nulle part ailleurs : aucune épidémie ne suit. Mais des médecins commencent à signaler des cas de syndrome de Guillain-Barré, une maladie auto-immune rare qui paralyse progressivement les membres, chez des personnes vaccinées depuis peu. Le 16 décembre 1976, le programme est suspendu, moins de dix mois après son lancement.\n\n## Un risque réel, mais minuscule\n\nUne étude publiée en 1979 par Lawrence Schonberger et ses collègues confirme le lien : chez l'adulte, le risque de Guillain-Barré attribuable au vaccin était d'un peu moins d'un cas supplémentaire pour cent mille vaccinations, concentré surtout dans les cinq semaines suivant l'injection. Le signal n'était donc pas une illusion statistique, mais un risque réel, mesurable, et très faible rapporté au nombre de personnes vaccinées.\n\nLe déplacement de cet épisode ne tient pas à son issue, un vaccin arrêté pour une pandémie qui n'a jamais eu lieu : il tient à ce qu'il révèle sur une décision prise dans l'incertitude. Agir vite sur un risque mal connu, comme l'a fait le CDC en mars 1976, n'est ni une précaution excessive ni une anticipation parfaite. C'est un pari qui peut révéler, après coup, un coût réel que l'urgence initiale n'avait pas permis de mesurer.",
   "citation": null,
   "repere": {
     "texte": "Chez l'adulte, le risque de syndrome de Guillain-Barré attribuable au vaccin de 1976 était d'un peu moins d'un cas supplémentaire pour cent mille vaccinations, concentré dans les cinq semaines suivant l'injection.",
@@ -60,12 +60,21 @@
     "statut": "valide"
   },
   "quiz_supplementaire": [],
-  "statut": "en_retouche",
+  "statut": "valide",
   "date_publication_prevue": null,
   "validation": {
-    "decide_par": null,
-    "decide_le": null,
-    "historique": []
+    "decide_par": "routine-reparation",
+    "decide_le": "2026-12-14T05:07:27.919Z",
+    "historique": [
+      {
+        "action": "valider",
+        "de": "en_retouche",
+        "vers": "valide",
+        "par": "routine-reparation",
+        "le": "2026-12-14T05:07:27.919Z",
+        "note": "Sources rouvertes via NCBI (texte intégral Sencer & Millar PMC3291400 ; résumé Schonberger PubMed 463869). Retiré « un soldat en meurt » (absent des deux sources) ; « laboratoire » corrigé en service de santé de l'État ; sérologie reformulée selon Sencer (plus de 200 soldats infectés, transmission interpersonnelle). Confirmés : 3 et 10 février, ACIP 10 mars et citation, Salk/Sabin, 45 M en 10 semaines, 137 M$, 16 décembre, Schonberger juste sous 1 cas pour 100 000, 5 semaines."
+      }
+    ]
   },
   "controle": {
     "fait_le": "2026-12-14",
