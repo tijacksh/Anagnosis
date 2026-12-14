@@ -597,6 +597,10 @@ peut rouvrir directement le texte du décret.)*
 | Musique | « Langage universel » : ce que Savage et al. (PNAS, 2015) et Mehr et al. (Science, 2019) ont mesuré sur la musique des sociétés du monde | fait | routine-production-arnaud | 2026-11-02 |
 | Musique | Les nouveau-nés détectent le temps fort : Winkler et al. (PNAS, 2009) | fait | routine-production-arnaud | 2026-11-02 |
 | Musique | Snowball, le cacatoès qui danse en mesure (Patel et al., Current Biology, 2009) et l'hypothèse de l'apprentissage vocal | fait | routine-production-arnaud | 2026-11-02 |
+| Musique | L'effet Mozart : la lettre de Rauscher, Shaw et Ky (Nature, 1993) et la méta-analyse de Pietschnig et al. (Intelligence, 2010) | fait | routine-production | 2026-12-14 |
+| Musique | Le métronome : l'invention de Winkel (1814) et le brevet pris par Mälzel (1816) | fait | routine-production | 2026-12-14 |
+| Musique | Death Magnetic de Metallica (2008) sonnant mieux dans Guitar Hero III que sur CD, et la guerre du volume | fait | routine-production | 2026-12-14 |
+| Musique | Oreille absolue et langues à tons : l'étude de Diana Deutsch comparant Pékin et Rochester (2004) | fait | routine-production | 2026-12-14 |
 | Neurosciences | L'homoncule de Penfield et Boldrey (Brain, 1937) : 126 patients stimulés, des zones qui se recouvrent, et une figure plus nette que ses données | fait | routine-production-arnaud | 2026-11-02 |
 | Neurosciences | Melzack et Wall (Science, 1965), la théorie du portillon : un circuit faux dans le détail, une analgésie par stimulation que Wall et Sweet testent dès 1967 | fait | routine-production-arnaud | 2026-11-02 |
 | Neurosciences | Le mode par défaut (Shulman 1997, Raichle 2001) : ce que le cerveau fait quand on ne lui demande rien, et pourquoi un état de repos n'est pas un zéro | fait | routine-production-arnaud | 2026-11-02 |
