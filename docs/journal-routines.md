@@ -939,3 +939,4 @@ Bloc ajouté aux consignes de produire, contrôler, contrôler-droit, réparer, 
 | 2026-12-14 09:10 | controler | arnaud | 4 fiches contrôlées (med-apgar-score-note-du-nouveau-ne, med-grippe-porcine-1976-guillain-barre, med-mary-mallon-porteuse-saine-typhoide, med-takotsubo-syndrome-coeur-brise), toutes ok après réparation : sources rouvertes (NLM, Sencer, Schonberger, Marineli, Ghadri, Napp), aucune correction, aucune fiche signalée. Réserve notée sur Mallon : autopsie contestée par certains selon Marineli |
 | 2026-12-14 11:59 | reparer | arnaud | Rien à faire : aucune fiche en retouche |
 | 2026-12-14 12:26 | corriger-cartes | arnaud | liste terminée : 147 fiches de l'audit toutes présentes au suivi, rien à corriger |
+| 2026-12-14 13:12 | controler | arnaud | Rien à faire : 1098 fiches, toutes contrôlées et inchangées depuis |
