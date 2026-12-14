@@ -946,3 +946,4 @@ Bloc ajouté aux consignes de produire, contrôler, contrôler-droit, réparer, 
 | 2026-12-14 17:59 | reparer | arnaud | Rien à faire : aucune fiche en retouche (1098 en base) |
 | 2026-12-14 18:12 | controler | arnaud | rien à faire : 1098 fiches en base, 0 à contrôler (955 ok, 84 corrigées, 59 à revoir) |
 | 2026-12-14 20:04 | questionner | arnaud | Rien à faire : 1051 fiches servies, toutes avec au moins 2 questions de plus |
+| 2026-12-14 21:35 | relire | arnaud | Rien à faire (0 brouillon décidable, 2 en attente de contrôle) |
