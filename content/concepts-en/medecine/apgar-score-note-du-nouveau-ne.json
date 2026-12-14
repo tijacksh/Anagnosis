@@ -2,7 +2,7 @@
  "id": "med-apgar-score-note-du-nouveau-ne",
  "slug": "apgar-score-note-du-nouveau-ne",
  "langue": "en",
- "empreinte_fr": "ea67e9165d544fd1",
+ "empreinte_fr": "fb4be563469e0bc3",
  "traduit_le": "2026-12-14",
  "moteur": "claude-code",
  "relu": false,
@@ -41,5 +41,30 @@
   "explication": "Heart rate, respiratory effort, tone, reflex response and color each receive 0, 1 or 2 points, and the sum gives the score. It does not rely on a blood draw, it replaces an impression with a shared score, and it was studied in 17,221 babies.",
   "statut": "valide"
  },
- "quiz_supplementaire": []
+ "quiz_supplementaire": [
+  {
+   "question": "When is the Apgar score traditionally taken?",
+   "choix": [
+    "Only once, immediately after birth",
+    "At one minute, then at five minutes",
+    "Every hour during the first day",
+    "Only if the baby seems to be in distress"
+   ],
+   "bonne_reponse": 1,
+   "explication": "The one-minute score, meant as a guide for resuscitation, and the five-minute score, meant to judge the response to that resuscitation, gradually became the standard, and remain so.",
+   "statut": "valide"
+  },
+  {
+   "question": "What does the Collaborative Project, carried out across twelve institutions with 17,221 babies, show?",
+   "choix": [
+    "That the five-minute Apgar score predicts a newborn's survival and neurological development",
+    "That the Apgar score does not depend on heart rate",
+    "That a baby's color has no bearing on its health",
+    "That the Apgar score entirely replaces blood tests"
+   ],
+   "bonne_reponse": 0,
+   "explication": "The study establishes that the Apgar score, especially the five-minute one, can predict a newborn's survival and neurological development.",
+   "statut": "valide"
+  }
+ ]
 }

@@ -2,7 +2,7 @@
  "id": "med-grippe-porcine-1976-guillain-barre",
  "slug": "grippe-porcine-1976-guillain-barre",
  "langue": "en",
- "empreinte_fr": "c56eed5f6be116d9",
+ "empreinte_fr": "619080ecff63fc33",
  "traduit_le": "2026-12-14",
  "moteur": "claude-code",
  "relu": false,
@@ -34,5 +34,30 @@
   "explication": "Doctors reported an excess of Guillain-Barré cases among recently vaccinated people, which a 1979 study would confirm. The Fort Dix strain never spread anywhere else, the budget was not the issue, and no second virus was ever detected.",
   "statut": "valide"
  },
- "quiz_supplementaire": []
+ "quiz_supplementaire": [
+  {
+   "question": "Which virus does the CDC identify on February 10, 1976, from the Fort Dix samples?",
+   "choix": [
+    "An A/New Jersey/76 virus, of the H1N1 type, close to the one behind the 1918 pandemic",
+    "A coronavirus never seen before",
+    "The same virus as the 1957 Asian flu",
+    "A bacterial virus resistant to antibiotics"
+   ],
+   "bonne_reponse": 0,
+   "explication": "The CDC identifies an A/New Jersey/76 virus, of the H1N1 type, close to the strain behind the 1918 pandemic, after samples arrive from the Fort Dix military base.",
+   "statut": "valide"
+  },
+  {
+   "question": "How many people does the national immunization program vaccinate, and in how long?",
+   "choix": [
+    "About 10 million people in a year",
+    "About 45 million people in ten weeks",
+    "The entire American population in a month",
+    "About 45 million people in ten months"
+   ],
+   "bonne_reponse": 1,
+   "explication": "The text states that the program vaccinates nearly forty-five million Americans in ten weeks, for a budget of 137 million dollars.",
+   "statut": "valide"
+  }
+ ]
 }

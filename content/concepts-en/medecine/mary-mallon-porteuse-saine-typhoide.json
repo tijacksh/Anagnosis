@@ -2,7 +2,7 @@
  "id": "med-mary-mallon-porteuse-saine-typhoide",
  "slug": "mary-mallon-porteuse-saine-typhoide",
  "langue": "en",
- "empreinte_fr": "7bb52fb72c112722",
+ "empreinte_fr": "f6057b5673526a21",
  "traduit_le": "2026-12-14",
  "moteur": "claude-code",
  "relu": false,
@@ -34,5 +34,30 @@
   "explication": "Mallon was a healthy carrier: she harbored and transmitted Salmonella typhi while denying she was ill, a category medicine was only beginning to identify. She did not flee the country, and Soper identified her through an investigation of the households where she had cooked, with no conviction involved.",
   "statut": "valide"
  },
- "quiz_supplementaire": []
+ "quiz_supplementaire": [
+  {
+   "question": "In total, how long does Mary Mallon spend in quarantine on North Brother Island?",
+   "choix": [
+    "Six months",
+    "Five years",
+    "Twenty-six years, counting both periods of confinement",
+    "She was never placed in quarantine"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Between her first confinement in 1907 and her death in 1938, counting the period when she briefly regained her freedom before being caught again under the name Mary Brown, her two quarantines add up to twenty-six years.",
+   "statut": "valide"
+  },
+  {
+   "question": "What does Mary Mallon's 1938 autopsy reveal?",
+   "choix": [
+    "That the typhoid bacterium was still present in her gallstones",
+    "That she had never been a carrier of the bacterium",
+    "That she died of a heart attack unrelated to typhoid",
+    "That her gallbladder had been removed years earlier"
+   ],
+   "bonne_reponse": 0,
+   "explication": "The autopsy shows that the bacterium was still present in her gallstones, which raises the question of what would have happened had she accepted the gallbladder removal she was offered.",
+   "statut": "valide"
+  }
+ ]
 }

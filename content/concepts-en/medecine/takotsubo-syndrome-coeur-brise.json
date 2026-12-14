@@ -2,7 +2,7 @@
  "id": "med-takotsubo-syndrome-coeur-brise",
  "slug": "takotsubo-syndrome-coeur-brise",
  "langue": "en",
- "empreinte_fr": "dd160b5ef6f4bd87",
+ "empreinte_fr": "d6361c13ba386985",
  "traduit_le": "2026-12-14",
  "moteur": "claude-code",
  "relu": false,
@@ -34,5 +34,30 @@
   "explication": "A classic spasm would affect the territory of a single coronary artery, which is not what the affected area shows. Most patients, on the contrary, have acute chest pain, physical shocks are a common trigger, and cases have been described from newborns to a 101-year-old woman.",
   "statut": "valide"
  },
- "quiz_supplementaire": []
+ "quiz_supplementaire": [
+  {
+   "question": "Where does the name \"takotsubo,\" given to this syndrome by Sato's team in 1990, come from?",
+   "choix": [
+    "From the name of the first patient diagnosed in Hiroshima",
+    "From an acronym naming the affected coronary arteries",
+    "From the resemblance between the deformed left ventricle and the octopus traps Japanese fishermen use",
+    "From a Japanese deity associated with heart disease"
+   ],
+   "bonne_reponse": 2,
+   "explication": "The left ventricle, ballooned at the base and narrowed at the top during systole, resembles the clay pots Japanese fishermen use to trap octopus, which is why the team chose this name in 1990.",
+   "statut": "valide"
+  },
+  {
+   "question": "What is the best-supported explanation today for takotsubo syndrome?",
+   "choix": [
+    "A simultaneous spasm of several large coronary arteries",
+    "A sudden surge of catecholamines that acts directly on heart-muscle cells",
+    "A viral infection that progressively destroys the heart muscle",
+    "A congenital malformation of the left ventricle"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Studies have ruled out the large-artery spasm hypothesis, pointing instead to a surge of catecholamines that disrupts microcirculation and acts in a toxic way on the heart muscle.",
+   "statut": "valide"
+  }
+ ]
 }

@@ -60,7 +60,32 @@
     "explication": "Fréquence cardiaque, effort respiratoire, tonus, réponse réflexe et couleur reçoivent chacun 0, 1 ou 2 points, et la somme donne la note. Le score ne repose pas sur une prise de sang, il remplace une impression par une note commune, et il a été étudié sur 17 221 bébés.",
     "statut": "valide"
   },
-  "quiz_supplementaire": [],
+  "quiz_supplementaire": [
+    {
+      "question": "À quels moments le score d'Apgar est-il traditionnellement relevé ?",
+      "choix": [
+        "Une seule fois, immédiatement après la naissance",
+        "À une minute, puis à cinq minutes",
+        "Toutes les heures pendant la première journée",
+        "Uniquement si le bébé semble en détresse"
+      ],
+      "bonne_reponse": 1,
+      "explication": "La note à une minute, pensée comme guide pour la réanimation, puis celle à cinq minutes, pour juger la réponse à cette réanimation, sont peu à peu devenues la norme, et elles le restent.",
+      "statut": "valide"
+    },
+    {
+      "question": "Que montre le Collaborative Project, mené dans douze établissements auprès de 17 221 bébés ?",
+      "choix": [
+        "Que le score d'Apgar à cinq minutes prédit la survie et le développement neurologique du bébé",
+        "Que le score d'Apgar ne dépend pas de la fréquence cardiaque",
+        "Que la couleur du bébé n'a aucun rapport avec son état de santé",
+        "Que le score d'Apgar remplace totalement les analyses de sang"
+      ],
+      "bonne_reponse": 0,
+      "explication": "L'étude établit que le score d'Apgar, surtout celui de la cinquième minute, permet de prédire la survie du nouveau-né et son développement neurologique.",
+      "statut": "valide"
+    }
+  ],
   "statut": "valide",
   "date_publication_prevue": null,
   "validation": {
