@@ -937,3 +937,4 @@ Bloc ajouté aux consignes de produire, contrôler, contrôler-droit, réparer, 
 | 2026-12-14 08:04 | questionner | arnaud | rien à faire : `npm run aquestionner` indique 1051 fiches servies, toutes à au moins 2 questions de plus ; aucune fiche touchée (rattrapage terminé) |
 | 2026-12-14 08:35 | relire | arnaud | rien à faire : aucun brouillon décidable (2 en attente de contrôle), aucune fiche touchée |
 | 2026-12-14 09:10 | controler | arnaud | 4 fiches contrôlées (med-apgar-score-note-du-nouveau-ne, med-grippe-porcine-1976-guillain-barre, med-mary-mallon-porteuse-saine-typhoide, med-takotsubo-syndrome-coeur-brise), toutes ok après réparation : sources rouvertes (NLM, Sencer, Schonberger, Marineli, Ghadri, Napp), aucune correction, aucune fiche signalée. Réserve notée sur Mallon : autopsie contestée par certains selon Marineli |
+| 2026-12-14 11:59 | reparer | arnaud | Rien à faire : aucune fiche en retouche |
