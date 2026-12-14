@@ -948,3 +948,4 @@ Bloc ajouté aux consignes de produire, contrôler, contrôler-droit, réparer, 
 | 2026-12-14 20:04 | questionner | arnaud | Rien à faire : 1051 fiches servies, toutes avec au moins 2 questions de plus |
 | 2026-12-14 21:35 | relire | arnaud | Rien à faire (0 brouillon décidable, 2 en attente de contrôle) |
 | 2026-12-14 22:12 | controler | arnaud | Rien à faire : 1098 fiches en base, 0 à contrôler (955 ok, 84 corrigées, 59 à revoir) |
+| 2026-12-15 00:35 | relire | arnaud | rien à faire (0 brouillon décidable, 2 en attente de contrôle) |
