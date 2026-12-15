@@ -597,6 +597,10 @@ peut rouvrir directement le texte du décret.)*
 | Musique | « Langage universel » : ce que Savage et al. (PNAS, 2015) et Mehr et al. (Science, 2019) ont mesuré sur la musique des sociétés du monde | fait | routine-production-arnaud | 2026-11-02 |
 | Musique | Les nouveau-nés détectent le temps fort : Winkler et al. (PNAS, 2009) | fait | routine-production-arnaud | 2026-11-02 |
 | Musique | Snowball, le cacatoès qui danse en mesure (Patel et al., Current Biology, 2009) et l'hypothèse de l'apprentissage vocal | fait | routine-production-arnaud | 2026-11-02 |
+| Musique | Les auditions à l'aveugle dans les orchestres américains (Goldin & Rouse, American Economic Review, 2000) et la limite révélée par le cas Abbie Conant (Munich, 1980-1984) | fait | routine-production | 2026-12-15 |
+| Musique | La règle des dix mille heures (Ericsson et al., 1993, violonistes de Berlin) et sa réplication en double aveugle qui ne retrouve pas l'écart (Macnamara & Maitra, Royal Society Open Science, 2019) | fait | routine-production | 2026-12-15 |
+| Musique | Le métronome : l'invention du pendule à double poids par Dietrich Nikolaus Winkel (1814) et le brevet pris par Johann Maelzel (1815) qui lui a donné son nom | fait | routine-production | 2026-12-15 |
+| Musique | Les castrats : trois siècles d'une pratique vocale, de Farinelli aux seuls enregistrements solistes laissés par Alessandro Moreschi (1902, 1904) | fait | routine-production | 2026-12-15 |
 | Neurosciences | L'homoncule de Penfield et Boldrey (Brain, 1937) : 126 patients stimulés, des zones qui se recouvrent, et une figure plus nette que ses données | fait | routine-production-arnaud | 2026-11-02 |
 | Neurosciences | Melzack et Wall (Science, 1965), la théorie du portillon : un circuit faux dans le détail, une analgésie par stimulation que Wall et Sweet testent dès 1967 | fait | routine-production-arnaud | 2026-11-02 |
 | Neurosciences | Le mode par défaut (Shulman 1997, Raichle 2001) : ce que le cerveau fait quand on ne lui demande rien, et pourquoi un état de repos n'est pas un zéro | fait | routine-production-arnaud | 2026-11-02 |
