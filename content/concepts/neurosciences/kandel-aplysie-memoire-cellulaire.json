@@ -57,10 +57,10 @@
     ],
     "bonne_reponse": 0,
     "explication": "Le petit nombre de neurones de l'aplysie, dont certains gros et identifiables, permet d'observer directement une synapse précise pendant l'apprentissage. L'aplysie n'a pas d'hippocampe ni une mémoire supérieure à celle d'un mammifère, et les expériences sur mammifères étaient bien autorisées : ce n'est pas la raison du choix.",
-    "statut": "valide"
+    "statut": "en_retouche"
   },
   "quiz_supplementaire": [],
-  "statut": "brouillon",
+  "statut": "en_retouche",
   "date_publication_prevue": null,
   "meta": {
     "genere_le": "2026-12-15",
@@ -73,6 +73,20 @@
     "empreinte": "5eef71392628e550",
     "notes": [
       "Wang 2011 lu en texte intégral : 4 impulsions de sérotonine, plus de 24 h, PKA vers noyau, CREB, inhibiteur à 2 h sans effet, Nobel. Antonov 1999 (PMC6782414) non ouvert, bloqué anti-bot : Pinsker/Castellucci 1970 non revérifiés à la source."
+    ]
+  },
+  "validation": {
+    "decide_par": "routine-relecture",
+    "decide_le": "2026-12-15T20:35:50.366Z",
+    "historique": [
+      {
+        "action": "retoucher",
+        "de": "brouillon",
+        "vers": "en_retouche",
+        "par": "routine-relecture",
+        "le": "2026-12-15T20:35:50.366Z",
+        "note": "Non rouvert par cette relecture (budget) : Wang 2011 (PMC3117410) et Antonov 1999 (PMC6782414). Le contrôle précédent n'a pas pu ouvrir Antonov (anti-bot), donc Pinsker/Castellucci/Kupfermann/Kandel 1970 (habituation, dépression synaptique, facilitation par AMPc/sérotonine) et le Nobel 2000 partagé avec Carlsson et Greengard ne sont pas revérifiés à la source. À lever : ouvrir Antonov 1999 ou les articles Science 167 (1970) et vérifier le nombre de neurones « quelques dizaines de milliers » et la date de 1962."
+      }
     ]
   }
 }
