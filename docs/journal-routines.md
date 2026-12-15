@@ -958,3 +958,4 @@ Bloc ajouté aux consignes de produire, contrôler, contrôler-droit, réparer, 
 | 2026-12-15 08:35 | relire | arnaud | Rien à faire : 0 brouillon décidable (2 en attente de contrôle) |
 | 2026-12-15 09:16 | controler | arnaud | 4 fiches contrôlées, toutes ok après réparation du matin (mus-auditions-aveugle-orchestres-biais-genre, mus-castrats-derniere-voix-moreschi, mus-dix-mille-heures-violonistes-replication-2019, mus-metronome-winkel-maelzel-brevet-1815) : sources rouvertes (texte intégral Macnamara & Maitra via Europe PMC), aucune signalée en retouche ; EN inchangés, français non modifié |
 | 2026-12-15 11:59 | reparer | arnaud | Rien à faire : aucune fiche en retouche |
+| 2026-12-15 12:27 | corriger-cartes | arnaud | Liste terminée : les 147 fiches de l'audit sont au suivi, rien à corriger |
