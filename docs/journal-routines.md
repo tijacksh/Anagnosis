@@ -951,3 +951,4 @@ Bloc ajouté aux consignes de produire, contrôler, contrôler-droit, réparer, 
 | 2026-12-15 00:35 | relire | arnaud | rien à faire (0 brouillon décidable, 2 en attente de contrôle) |
 | 2026-12-15 02:04 | questionner | arnaud | Rien à faire : 1051 fiches servies, toutes avec au moins 2 questions de plus |
 | 2026-12-15 02:27 | corriger-cartes | arnaud | Liste terminée : 147 fiches de l'audit déjà au suivi, rien à corriger ; routine désactivée |
+| 2026-12-15 03:25 | controle-en | arnaud | Rien à faire : 5 fiches à vérifier, toutes en droit_* (voie de Vincent), aucune traitée |
