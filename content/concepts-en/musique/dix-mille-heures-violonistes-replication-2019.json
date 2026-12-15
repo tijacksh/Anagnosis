@@ -2,7 +2,7 @@
   "id": "mus-dix-mille-heures-violonistes-replication-2019",
   "slug": "dix-mille-heures-violonistes-replication-2019",
   "langue": "en",
-  "empreinte_fr": "12a2112bf4bde46a",
+  "empreinte_fr": "5649b922cd688aaf",
   "traduit_le": "2026-12-15",
   "moteur": "claude-code",
   "relu": false,
@@ -40,5 +40,39 @@
     "explication": "The replication does find a clear gap between the least accomplished and the two top groups, but not between the best and the good themselves: both practice about the same amount, sometimes the good even more. Practice still matters, but it no longer explains, on its own, who ranks among the best rather than among the good.",
     "statut": "valide"
   },
-  "quiz_supplementaire": []
+  "quiz_supplementaire": [
+    {
+      "question": "In the 1993 study, how many cumulative hours of solitary practice had the best violinists logged by age eighteen?",
+      "choix": [
+        "5,301 hours",
+        "3,420 hours",
+        "8,224 hours",
+        "7,410 hours"
+      ],
+      "bonne_reponse": 3,
+      "explication": "The 1993 study measures 7,410 cumulative hours for the best violinists by age eighteen, against 5,301 for the good and 3,420 for the least accomplished; 8,224 hours is the 2019 replication's figure, not the original study's."
+    },
+    {
+      "question": "In the 2019 replication, who did not know which group each violinist belonged to?",
+      "choix": [
+        "The violinists themselves",
+        "A committee outside the university",
+        "The experimenters who collected the data",
+        "The director of the Cleveland Institute of Music"
+      ],
+      "bonne_reponse": 2,
+      "explication": "The text specifies that the experimenters did not know which group each violinist belonged to; the violinists, for their part, were kept from knowing the study's purpose and that there were several groups, not their own group."
+    },
+    {
+      "question": "What does the 2014 meta-analysis covering dozens of studies conclude?",
+      "choix": [
+        "Deliberate practice explains only about 21% of performance differences in music",
+        "It confirms exactly the 48% found by the 1993 study",
+        "It shows practice has no measurable effect on musical performance",
+        "It covers only the Cleveland violinists studied in 2019"
+      ],
+      "bonne_reponse": 0,
+      "explication": "The text cites a 2014 meta-analysis of dozens of studies, which places the share explained by deliberate practice at about 21% of performance differences in music, a figure distinct from the 48% and 26% found in the two violinist studies."
+    }
+  ]
 }

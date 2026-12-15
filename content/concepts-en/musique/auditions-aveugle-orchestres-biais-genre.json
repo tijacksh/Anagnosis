@@ -2,7 +2,7 @@
   "id": "mus-auditions-aveugle-orchestres-biais-genre",
   "slug": "auditions-aveugle-orchestres-biais-genre",
   "langue": "en",
-  "empreinte_fr": "c04e7139c38854f8",
+  "empreinte_fr": "32b69922e75912d2",
   "traduit_le": "2026-12-15",
   "moteur": "claude-code",
   "relu": false,
@@ -45,5 +45,39 @@
     "explication": "There is no quota or mandated parity on the jury: the screen only affects the judgment made during the audition itself, by preventing the jury from knowing who is playing. Nothing suggests that women musicians play differently behind a screen; it is the evaluation that changes, not the performance.",
     "statut": "valide"
   },
-  "quiz_supplementaire": []
+  "quiz_supplementaire": [
+    {
+      "question": "According to Goldin and Rouse's study, by how much does the screen raise the probability that a female candidate advances past the preliminary round?",
+      "choix": [
+        "Thirty percentage points",
+        "Six percentage points",
+        "Eleven percentage points",
+        "Twenty-one percentage points"
+      ],
+      "bonne_reponse": 2,
+      "explication": "The study measures an eleven-percentage-point rise at the preliminary round, distinct from the 30% rise observed at the final round."
+    },
+    {
+      "question": "Why was Abbie Conant demoted to second trombone in 1982?",
+      "choix": [
+        "She failed a technical evaluation imposed two years after her hiring",
+        "She herself asked to switch chairs for personal reasons",
+        "The orchestra eliminated the principal trombone chair for budget reasons",
+        "Music director Celibidache decided the principal trombone chair needed a man"
+      ],
+      "bonne_reponse": 3,
+      "explication": "The text explicitly attributes the demotion to Celibidache, who believed a man should hold the chair, once the winner's gender was known."
+    },
+    {
+      "question": "What role did jazz bassist Art Davis's lawsuit against the New York Philharmonic play in the 1970s?",
+      "choix": [
+        "It led to the elimination of the audition jury at that orchestra",
+        "It is credited with paving the way for blind auditions",
+        "It made Art Davis the first musician ever hired through a blind audition",
+        "It imposed a quota of Black musicians at American orchestras"
+      ],
+      "bonne_reponse": 1,
+      "explication": "The text notes that this racial discrimination lawsuit is credited with paving the way for blind auditions, conceived first as a safeguard against a jury's arbitrariness."
+    }
+  ]
 }
