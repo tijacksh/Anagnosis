@@ -965,3 +965,4 @@ Bloc ajouté aux consignes de produire, contrôler, contrôler-droit, réparer, 
 | 2026-12-15 16:25 | controle-en | arnaud | Rien à faire : les 5 fiches signalées sont toutes en droit_* (voie de Vincent), aucune touchée |
 | 2026-12-15 17:59 | reparer | arnaud | Rien à faire : aucune fiche en retouche (1106 en base) |
 | 2026-12-15 18:20 | controler | arnaud | 4 fiches contrôlées (neurosciences) : 2 ok (cellules-de-grille-moser-2005, kandel-aplysie), 2 signalées en retouche : gall-phrenologie-organologie (« six volumes 1810-1825 » faux, 1822-1825) et okeefe-dostrovsky-cellules-de-lieu-1971 (sources PMC illisibles, citation et chiffres non vérifiés) |
+| 2026-12-15 20:04 | questionner | arnaud | Rien à faire : 1055 fiches servies, toutes avec au moins 2 questions de plus |
