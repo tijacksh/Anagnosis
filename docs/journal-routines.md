@@ -970,3 +970,4 @@ Bloc ajouté aux consignes de produire, contrôler, contrôler-droit, réparer, 
 | 2026-12-15 22:16 | controler | arnaud | 2 fiches contrôlées (neurosciences), 2 signalées en retouche : cellules-de-grille-moser-2005 (« sans régularité apparente » et « pavent la totalité » plus forts que Burgess, date 1971 non littérale) et kandel-aplysie-memoire-cellulaire (1962, nombre de neurones et partage du Nobel 2000 non soutenus par les sources ; Science 1970 et Wang 2011 confirmés) |
 | 2026-12-16 00:35 | relire | arnaud | rien à faire (0 brouillon décidable, 2 en attente de contrôle) |
 | 2026-12-16 02:04 | questionner | arnaud | Rien à faire : 1055 fiches servies, toutes avec au moins 2 questions de plus |
+| 2026-12-16 02:27 | corriger-cartes | arnaud | liste terminée (143 fiches signalées, toutes au suivi), routine désactivée |
