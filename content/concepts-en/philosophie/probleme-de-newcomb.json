@@ -1,0 +1,44 @@
+{
+ "id": "phi-probleme-de-newcomb",
+ "slug": "probleme-de-newcomb",
+ "langue": "en",
+ "empreinte_fr": "0188a034bd0bc683",
+ "traduit_le": "2026-12-16",
+ "moteur": "claude-code",
+ "relu": false,
+ "drapeaux": [],
+ "titre": "Newcomb's Problem",
+ "accroche": "Two boxes, a visible thousand dollars, and a hidden million your choice can no longer change. Philosophers have been split since 1969.",
+ "contenu_vulgarise": "In front of you, two boxes. Box A is transparent: it holds a thousand dollars, which you can see. Box B is opaque. You have two options: take only B, or take both.\n\nHere is the rule of the game. An extraordinarily reliable predictor filled B before you arrived. If it predicted you would take both boxes, B is empty. If it predicted you would take only B, it put a million dollars inside. It has already made its choice. Nothing you do now can change it.\n\nThe philosopher Robert Nozick formulated this puzzle in 1969, in an essay written for a collection in honor of Carl Hempel, building on an idea from the physicist William Newcomb. He notes something strange: almost everyone finds their own answer obvious, and people split almost evenly, each side judging the other absurd.\n\n## Two reasonings, one disagreement\n\nThe first reasoning says: take only B. The predictor is reliable, so if you are the kind of person who takes both boxes, B will be empty; if you are the kind who takes only one, B will hold the million. Statistically, taking only B pays off far better.\n\nThe second says the opposite: take both. At the moment you choose, the contents of B are already fixed, for good. Whatever it contains, taking A as well always gives you a thousand dollars more than if you hadn't taken it. Refusing that certain money in the name of a prediction already played out amounts to punishing yourself for nothing.\n\nBoth reasonings seem equally sound, and they lead to opposite conclusions. That is the whole problem: sometimes good logic runs up against other good logic, and neither gives way.\n\n## What this shifts\n\nThe disagreement is not a side note. In 2020, a survey of more than a thousand professional philosophers familiar with the problem found thirty-nine percent for two boxes, thirty-one percent for one, and the rest with no clear lean. More than half a century after Nozick, the discipline that made this its testing ground still has not settled the question.\n\nThe problem touches something larger than the game itself: can one freely decide on an act if its outcome depends on a prediction already made about what one is? Any situation where a promise, a contract, or a reputation commits us in advance, before we even get the chance to break it, repeats this same structure. Newcomb's predictor is only an extreme version of a very ordinary question: how far does our character, predictable by others, precede our choices rather than follow them.",
+ "citation": null,
+ "repere": {
+  "texte": "In 2020, among more than a thousand professional philosophers familiar with the problem, thirty-nine percent chose both boxes, thirty-one percent chose one: more than half a century after Nozick, the discipline remains split in two.",
+  "source": "2020 PhilPapers Survey, reported by the article “Newcomb's paradox,” Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Newcomb%27s_paradox"
+ },
+ "carte": {
+  "punch": "A million dollars sits in a box already filled or already empty: your choice can no longer change it.",
+  "idee": "Two flawless chains of reasoning lead to two opposite choices when facing a reliable predictor. Since Nozick's 1969 essay, philosophers have split almost evenly between them, with neither side giving way.",
+  "source_courte": "Nozick, 1969; SEP, Causal Decision Theory"
+ },
+ "pour_aller_plus_loin": [
+  {
+   "titre": "Stanford Encyclopedia of Philosophy — Causal Decision Theory",
+   "url": "https://plato.stanford.edu/entries/decision-causal/",
+   "note": "How causal decision theory settles the problem, and why not everyone accepts it."
+  }
+ ],
+ "quiz": {
+  "question": "Why does dominance reasoning recommend taking both boxes in Newcomb's problem?",
+  "choix": [
+   "Because the predictor is usually wrong about rational players",
+   "Because the transparent box always holds more money than the opaque one",
+   "Because a single box cannot legally hold more than a thousand dollars",
+   "Because the opaque box is already fixed, and taking both always pays a thousand dollars more"
+  ],
+  "bonne_reponse": 3,
+  "explication": "By the time you choose, the predictor has already filled or emptied the opaque box: nothing the player does can change its contents. Taking the transparent box as well therefore always adds a thousand dollars, whatever the other box already holds.",
+  "statut": "valide"
+ },
+ "quiz_supplementaire": []
+}

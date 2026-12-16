@@ -726,3 +726,7 @@ peut rouvrir directement le texte du décret.)*
 | Géographie | La structure de Richat (« Œil du Sahara »), Mauritanie : longtemps prise pour un cratère d'impact, c'est un dôme érodé soulevé par une intrusion magmatique crétacée (NASA, USGS) | fait | routine-production | 2026-12-12 |
 | Géographie | Erta Ale (Éthiopie), le lac de lave sommital qui bouillonne depuis au moins 1967 et peut-être 1906, alimenté par l'écartement des trois plaques du triple point de l'Afar | fait | routine-production | 2026-12-12 |
 | Géographie | Le lac Nyos (Cameroun, 21 août 1986) : 1 746 morts par un nuage de CO2 plus dense que l'air, précédé par le lac Monoun (1984) et traité depuis par dégazage en tuyau autonome | fait | routine-production | 2026-12-12 |
+| Philosophie | Le problème de Newcomb (Nozick, 1969) : deux boîtes, un prédicteur fiable, et un désaccord entre philosophes qui n'a jamais tranché | fait | routine-production | 2026-12-16 |
+| Philosophie | Le zombie philosophique (Chalmers, The Conscious Mind, 1996) : l'argument de concevabilité contre le matérialisme, et le hard problem de la conscience | fait | routine-production | 2026-12-16 |
+| Philosophie | L'argument du troisième homme (Platon, Parménide 132a-b) : Platon met lui-même en pièces sa théorie des Idées, avant qu'Aristote ne lui donne son nom | fait | routine-production | 2026-12-16 |
+| Philosophie | La machine à expériences (Nozick, Anarchy, State, and Utopia, 1974) : pourquoi le refus de s'y brancher réfute l'hédonisme | fait | routine-production | 2026-12-16 |
