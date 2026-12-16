@@ -973,3 +973,4 @@ Bloc ajouté aux consignes de produire, contrôler, contrôler-droit, réparer, 
 | 2026-12-16 02:27 | corriger-cartes | arnaud | liste terminée (143 fiches signalées, toutes au suivi), routine désactivée |
 | 2026-12-16 03:28 | controle-en | arnaud | rien à faire : 5 fiches à vérifier, toutes en droit_* (voie de Vincent), aucune touchée |
 | 2026-12-16 04:13 | controler | arnaud | rien à faire : 1106 fiches en base, 0 à contrôler (959 ok, 84 corrigées, 63 à revoir déjà au suivi) |
+| 2026-12-16 06:14 | reparer | arnaud | 4 fiches neurosciences réparées et revalidées (grille Moser, Gall, Kandel aplysie, O'Keefe lieu) : chiffres, dates et formulations ramenés à ce que Burgess 2014, Cureus 2017/2026, communiqué Nobel 2000, Broca 1861 soutiennent ; sources illisibles retirées (Best-White, Sane, Antonov) ; anglais mis à jour pour les 4 |
