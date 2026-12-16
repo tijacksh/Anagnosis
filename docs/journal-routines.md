@@ -981,3 +981,4 @@ Bloc ajouté aux consignes de produire, contrôler, contrôler-droit, réparer, 
 | 2026-12-16 11:58 | reparer | arnaud | rien à faire : aucune fiche en retouche (1106 en base) |
 | 2026-12-16 12:26 | corriger-cartes | arnaud | liste terminée : 147 fiches signalées, toutes au suivi, rien à corriger ; routine désactivée |
 | 2026-12-16 13:13 | controler | arnaud | 4 fiches contrôlées, toutes ok (sources rouvertes via Europe PMC, Nobel, Broca, archive.org) : neu-cellules-de-grille-moser-2005, neu-gall-phrenologie-organologie, neu-kandel-aplysie-memoire-cellulaire, neu-okeefe-dostrovsky-cellules-de-lieu-1971. Aucune correction, aucune retouche ; solde des 4 fiches laissées en attente à 09:14 |
+| 2026-12-16 14:03 | questionner | arnaud | Rien à faire : 1059 fiches servies, toutes avec au moins 2 questions de plus |
