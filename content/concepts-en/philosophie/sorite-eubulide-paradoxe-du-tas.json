@@ -1,0 +1,81 @@
+{
+ "id": "phi-sorite-eubulide-paradoxe-du-tas",
+ "slug": "sorite-eubulide-paradoxe-du-tas",
+ "langue": "en",
+ "empreinte_fr": "3cfa2d1bc1c58651",
+ "traduit_le": "2026-12-16",
+ "moteur": "claude-code",
+ "relu": false,
+ "drapeaux": [
+  {
+   "chemin": "repere/texte",
+   "type": "citation-originale-anglaise",
+   "note": "The French repere paraphrases Diogenes Laertius. The primary source is read here in C. D. Yonge's 1853 English translation, so the seven argument names (the Lying one, the Concealed one, the Electra, the Veiled one, the Sorites, the Horned one, the Bald one) are given in his own published wording rather than freshly translated from the French paraphrase."
+  }
+ ],
+ "titre": "Eubulides' Sorites: At What Grain Does a Heap Become a Heap",
+ "accroche": "A single grain of sand is not a heap. Add one more, it still is not. Keep going, and you will end up with a heap all the same.",
+ "contenu_vulgarise": "A single grain of sand is not a heap. Add a second one: it is still not a heap. One more grain cannot reasonably tip a non-heap into a heap, since it changes almost nothing in what is in front of you. Yet repeat this addition as many times as needed, grain after grain, and you will certainly end up with a heap, a million grains piled together. Somewhere in this reasoning, a step must have been wrong, since the conclusion contradicts the starting point: if every addition is harmless, no quantity of grains should ever form a heap.\n\nThis argument, the sorites, comes from the Greek *sôros*, “heap.” Diogenes Laertius, in his *Lives of Eminent Philosophers*, attributes it to Eubulides of Miletus, a Greek logician of the fourth century BCE, a contemporary of Aristotle and a successor of Euclid of Megara. He credits him with seven arguments of this kind, posed as questions: the Lying one, the Concealed one, the Electra, the Veiled one, the Sorites, the Horned one, and the Bald one, this last built on exactly the same principle: one less hair never tips a hairy man into baldness.\n\n## The Logical Mechanism\n\nThe sorites rests on two apparently harmless premises. The first: a single grain does not make a heap. The second, general one: if a given number of grains does not make a heap, adding just one more is not enough to make one either. Applying this second premise as many times as you like, from one grain to two, from two to three, and so on, you get the result that a thousand grains, a million grains, never make a heap. The conclusion is absurd, but each step of the reasoning, taken on its own, seems impossible to deny: no single grain can reasonably bear, by itself, the entire responsibility for the tipping point.\n\nAccording to the Stanford Encyclopedia of Philosophy, Greek philosophers used it as a dialectical weapon, notably the Skeptics against the Stoics' claims to certain knowledge. The paradox then drew little attention until the late nineteenth century.\n\n## What Remains Open\n\nThe sorites is not a curiosity resolved long ago: it sits at the heart of a still-disputed philosophical problem, that of vagueness, which touches every word without a sharp boundary, bald, tall, rich, heap. Several solutions have been proposed, and none commands a consensus. Epistemicism holds that boundaries really exist but remain unknowable, a view whose own defenders grant its intuitive implausibility. Other approaches accept giving up certain principles of classical logic, or the idea that a vague term has a perfectly determinate meaning. The Stanford Encyclopedia notes this without choosing between them: every solution gives up something that common sense took for granted, and none has ended the discussion since the Greeks opened it.",
+ "citation": null,
+ "repere": {
+  "texte": "Diogenes Laertius credits Eubulides of Miletus with seven dialectical arguments, posed as questions, among them the Sorites: the Lying one, the Concealed one, the Electra, the Veiled one, the Sorites, the Horned one, and the Bald one.",
+  "source": "Diogenes Laertius, Lives of Eminent Philosophers, Book II, IV (trans. C. D. Yonge, 1853)",
+  "url": "https://www.gutenberg.org/files/57342/57342-h/57342-h.htm"
+ },
+ "carte": {
+  "punch": "One grain of sand never tips a non-heap into a heap. And yet a heap exists.",
+  "idee": "The sorites of Eubulides of Miletus (4th century BCE) shows that seemingly harmless premises lead, step by tiny step, to an absurd conclusion. It is not resolved: it underlies the still-disputed philosophical problem of vagueness, which touches every word without a sharp boundary.",
+  "source_courte": "Diogenes Laertius, Lives, Book II"
+ },
+ "pour_aller_plus_loin": [
+  {
+   "titre": "Stanford Encyclopedia of Philosophy — Sorites Paradox",
+   "url": "https://plato.stanford.edu/entries/sorites-paradox/",
+   "note": "A detailed look at the proposed solutions to the problem of vagueness, and why each comes at a cost."
+  }
+ ],
+ "quiz": {
+  "question": "Why does the sorites argument lead to an absurd conclusion, even though each of its steps seems acceptable?",
+  "choix": [
+   "Because the general premise, applied as many times as you like, wrongly rules out any single grain ever changing the heap's status",
+   "Because Eubulides of Miletus supposedly introduced a deliberate calculation error into his reasoning",
+   "Because the word “heap” has strictly no meaning at all, whatever the number of grains considered",
+   "Because the Greek word sôros actually referred to something other than a heap of sand"
+  ],
+  "bonne_reponse": 0,
+  "explication": "The paradox applies, as many times as one likes, a premise that seems obvious, one more grain never tips a non-heap into a heap, and derives from it that no quantity of grains ever forms one, which is absurd. The entry mentions no deliberate calculation error, and “heap” does have a meaning, only a fuzzy boundary; the Greek word sôros, moreover, means exactly a heap.",
+  "statut": "valide"
+ },
+ "quiz_supplementaire": [
+  {
+   "question": "To whom does Diogenes Laertius attribute the sorites, among six other dialectical arguments?",
+   "choix": [
+    "To Eubulides of Miletus, a successor of Euclid of Megara",
+    "To Socrates, in a dialogue reported by Plato",
+    "To Aristotle, in his treatises on formal logic"
+   ],
+   "bonne_reponse": 0,
+   "explication": "The entry cites Diogenes Laertius, who attributes the sorites, along with six other arguments, to Eubulides of Miletus, a Greek logician and successor of Euclid of Megara. Neither Socrates nor Aristotle is credited as the author in this source."
+  },
+  {
+   "question": "Which of Eubulides' other seven arguments rests on exactly the same principle as the sorites?",
+   "choix": [
+    "The Veiled one, which turns on a hidden identity",
+    "The Bald one, where one less hair never tips a hairy man into baldness",
+    "The Lying one, which turns on a statement that contradicts itself"
+   ],
+   "bonne_reponse": 1,
+   "explication": "The entry notes that the Bald one is built on exactly the same principle as the sorites: removing a single hair should never tip a hairy man into baldness, and yet baldness exists. The Veiled one and the Lying one rest on different mechanisms, hidden identity and self-contradiction."
+  },
+  {
+   "question": "According to the Stanford Encyclopedia of Philosophy, which still-disputed philosophical problem is the sorites tied to today?",
+   "choix": [
+    "The problem of vagueness, which touches every word without a sharp boundary",
+    "The problem of free will versus physical determinism",
+    "The problem of induction, concerning the validity of empirical generalizations"
+   ],
+   "bonne_reponse": 0,
+   "explication": "The entry ties the sorites to the problem of vagueness, which concerns every term without a sharp boundary, such as bald, tall, or rich, and notes that none of the proposed solutions, epistemicism included, commands a consensus. Free will and induction are distinct problems, not covered here."
+  }
+ ]
+}

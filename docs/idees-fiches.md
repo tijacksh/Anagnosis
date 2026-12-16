@@ -726,3 +726,7 @@ peut rouvrir directement le texte du décret.)*
 | Géographie | La structure de Richat (« Œil du Sahara »), Mauritanie : longtemps prise pour un cratère d'impact, c'est un dôme érodé soulevé par une intrusion magmatique crétacée (NASA, USGS) | fait | routine-production | 2026-12-12 |
 | Géographie | Erta Ale (Éthiopie), le lac de lave sommital qui bouillonne depuis au moins 1967 et peut-être 1906, alimenté par l'écartement des trois plaques du triple point de l'Afar | fait | routine-production | 2026-12-12 |
 | Géographie | Le lac Nyos (Cameroun, 21 août 1986) : 1 746 morts par un nuage de CO2 plus dense que l'air, précédé par le lac Monoun (1984) et traité depuis par dégazage en tuyau autonome | fait | routine-production | 2026-12-12 |
+| Philosophie | Le sorite d'Eubulide de Milet (Diogène Laërce, Livre II) : le paradoxe du tas, encore disputé sous le nom de problème du vague | fait | routine-production | 2026-12-16 |
+| Philosophie | La machine à expérience de Nozick (Anarchy, State, and Utopia, 1974) contre l'hédonisme éthique | fait | routine-production | 2026-12-16 |
+| Philosophie | Confucius, Entretiens XV, 23 : la réciprocité (shu), et ce que la traduction de Couvreur (1895) y ajoute d'absent chez Legge (1861) | fait | routine-production | 2026-12-16 |
+| Philosophie | La chance morale de Thomas Nagel (1976) : juger ce qui échappe au contrôle de l'agent | fait | routine-production | 2026-12-16 |
