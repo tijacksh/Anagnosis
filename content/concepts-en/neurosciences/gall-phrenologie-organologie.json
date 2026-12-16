@@ -2,7 +2,7 @@
  "id": "neu-gall-phrenologie-organologie",
  "slug": "gall-phrenologie-organologie",
  "langue": "en",
- "empreinte_fr": "5290306f33458364",
+ "empreinte_fr": "0c0908d19dd444b5",
  "traduit_le": "2026-12-16",
  "moteur": "claude-code",
  "relu": false,
@@ -34,5 +34,42 @@
   "explication": "Gall started from people already known for a talent or flaw and noted the bump that seemed to match, without fixing the boundaries of his organs: a theory built this way cannot be reproduced. The idea of localized functions was confirmed later, notably by Broca; Gall observed real people, and Spurzheim dissected brains during their joint lectures.",
   "statut": "valide"
  },
- "quiz_supplementaire": []
+ "quiz_supplementaire": [
+  {
+   "question": "How many mental faculties does Spurzheim distinguish, against Gall's twenty-seven?",
+   "choix": [
+    "Nineteen",
+    "Twenty-seven",
+    "Thirty-five",
+    "Eight"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Spurzheim departs from his teacher and distinguishes thirty-five faculties, against twenty-seven for Gall, eight of them exclusive to the human species.",
+   "statut": "valide"
+  },
+  {
+   "question": "On what point does Spurzheim break with Gall?",
+   "choix": [
+    "He refuses to treat a bad inclination as innate and fatally determining behavior",
+    "He rejects the idea that the brain is divided into several distinct organs",
+    "He refuses to perform the dissections himself during their joint lectures",
+    "He refuses any link at all between mental faculties and the brain"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Spurzheim refuses to treat a bad inclination as innate and fatally determining behavior, where Gall saw in it what makes a murderer or a thief.",
+   "statut": "valide"
+  },
+  {
+   "question": "Whom does Paul Broca examine at autopsy in 1861, in the case that will carry the idea of cerebral localization forward by other means?",
+   "choix": [
+    "Franz Joseph Gall himself",
+    "Johann Gaspar Spurzheim",
+    "A criminal examined by Gall",
+    "His patient Leborgne"
+   ],
+   "bonne_reponse": 3,
+   "explication": "In 1861, Broca presents the case of his patient Leborgne, whose brain he examines at autopsy, the starting point of another demonstration of localization.",
+   "statut": "valide"
+  }
+ ]
 }

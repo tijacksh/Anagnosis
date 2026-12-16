@@ -2,7 +2,7 @@
  "id": "neu-okeefe-dostrovsky-cellules-de-lieu-1971",
  "slug": "okeefe-dostrovsky-cellules-de-lieu-1971",
  "langue": "en",
- "empreinte_fr": "9e284b75324c9dea",
+ "empreinte_fr": "ed9c3e7a043d852d",
  "traduit_le": "2026-12-16",
  "moteur": "claude-code",
  "relu": false,
@@ -34,5 +34,42 @@
   "explication": "Only eight cells out of seventy-six responded to position, uncontrolled local stimuli such as odors were suspected, and the interpretation as a cognitive map seemed too abstract next to more classic forms of learning: that is what fed the initial skepticism. The authors did use electrodes, the rats moved freely, and the hippocampus had already been studied before 1971.",
   "statut": "valide"
  },
- "quiz_supplementaire": []
+ "quiz_supplementaire": [
+  {
+   "question": "How does O'Keefe and Dostrovsky's 1971 article itself describe its result?",
+   "choix": [
+    "As a definitive, irrefutable demonstration",
+    "As “preliminary evidence”",
+    "As a confirmation of grid cells already known at the time",
+    "As a result already validated by the scientific community"
+   ],
+   "bonne_reponse": 1,
+   "explication": "The article, titled “The hippocampus as a spatial map,” carries the subtitle “Preliminary evidence,” a caution that O'Keefe's bold interpretation does not reflect.",
+   "statut": "valide"
+  },
+  {
+   "question": "What does the 1978 book by O'Keefe and Lynn Nadel contribute?",
+   "choix": [
+    "It disproves the existence of the place cells described in 1971",
+    "It moves the discovery of place cells to the entorhinal cortex",
+    "It makes the hippocampus the seat of an abstract, flexible cognitive map of space",
+    "It announces the Mosers' discovery of grid cells"
+   ],
+   "bonne_reponse": 2,
+   "explication": "In 1978, with Lynn Nadel, the book The Hippocampus as a Cognitive Map makes the hippocampus the seat of an abstract, flexible representation of space.",
+   "statut": "valide"
+  },
+  {
+   "question": "What does a single place cell lack, which the grid cells discovered in 2005 will go on to supply?",
+   "choix": [
+    "It signals a presence at only one spot, with no distance or direction",
+    "It fires only while the animal sleeps, never while awake",
+    "It is found only in the entorhinal cortex, never in the hippocampus",
+    "It fires only in the presence of one specific, recognizable odor"
+   ],
+   "bonne_reponse": 0,
+   "explication": "A place cell signals only a presence, at the right place, with no distance or direction to another point, which the Mosers' grid cells will supply.",
+   "statut": "valide"
+  }
+ ]
 }

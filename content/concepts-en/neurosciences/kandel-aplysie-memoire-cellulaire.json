@@ -2,7 +2,7 @@
  "id": "neu-kandel-aplysie-memoire-cellulaire",
  "slug": "kandel-aplysie-memoire-cellulaire",
  "langue": "en",
- "empreinte_fr": "46e88b1eed33aca0",
+ "empreinte_fr": "4c728b8bba7faf62",
  "traduit_le": "2026-12-16",
  "moteur": "claude-code",
  "relu": false,
@@ -34,5 +34,42 @@
   "explication": "Kandel had first studied memory in mammals, but the conditions there were too complex; Aplysia's small number of neurons, many of them large, makes it possible to observe a specific synapse directly during learning. He did not choose Aplysia for a memory superior to mammals' or because studying them was forbidden.",
   "statut": "valide"
  },
- "quiz_supplementaire": []
+ "quiz_supplementaire": [
+  {
+   "question": "What does Kandel's team show in 1970, in the journal Science, about the gill-withdrawal reflex?",
+   "choix": [
+    "The reflex weakens if the harmless touch is repeated: this is habituation",
+    "The reflex disappears permanently after a single touch to the siphon",
+    "The reflex depends on no identifiable synapse between two specific neurons",
+    "The reflex can be neither strengthened nor weakened by any repeated stimulation"
+   ],
+   "bonne_reponse": 0,
+   "explication": "In 1970, in Science, the team shows that the reflex weakens if the harmless touch is repeated, the most elementary form of learning: habituation.",
+   "statut": "valide"
+  },
+  {
+   "question": "What is needed for the reflex's facilitation to last more than twenty-four hours, rather than a few minutes?",
+   "choix": [
+    "A single electric shock to the animal's tail, and nothing more",
+    "At least four repeated pulses of serotonin, which trigger the manufacture of new proteins",
+    "The siphon's complete withdrawal for the whole duration of the experiment",
+    "A decrease in the amount of cyclic AMP in the sensory neuron"
+   ],
+   "bonne_reponse": 1,
+   "explication": "A single shock produces only a brief sensitization; at least four repeated pulses of serotonin are needed to trigger a facilitation lasting more than twenty-four hours.",
+   "statut": "valide"
+  },
+  {
+   "question": "Who shares the 2000 Nobel Prize in Physiology or Medicine with Eric Kandel?",
+   "choix": [
+    "John O'Keefe and Edvard Moser",
+    "Ladislav Tauc and Harold Pinsker",
+    "Paul Greengard and Arvid Carlsson",
+    "Vincent Castellucci and Irving Kupfermann"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Kandel receives the Nobel Prize in Physiology or Medicine in 2000 for this body of work, shared with Arvid Carlsson and Paul Greengard.",
+   "statut": "valide"
+  }
+ ]
 }

@@ -2,7 +2,7 @@
  "id": "neu-cellules-de-grille-moser-2005",
  "slug": "cellules-de-grille-moser-2005",
  "langue": "en",
- "empreinte_fr": "0f7e76102467e9b0",
+ "empreinte_fr": "49f118418789c426",
  "traduit_le": "2026-12-16",
  "moteur": "claude-code",
  "relu": false,
@@ -34,5 +34,42 @@
   "explication": "A place cell signals a single spot; a grid cell fires at several regular points forming a grid, which encodes a constant distance rather than a simple marker. The regions are swapped in the second option, and the other two contradict the observed behavior of these cells.",
   "statut": "valide"
  },
- "quiz_supplementaire": []
+ "quiz_supplementaire": [
+  {
+   "question": "Who suggests to the Mosers that they record in larger arenas, which reveals the triangular grid?",
+   "choix": [
+    "Torkel Hafting",
+    "Bill Skaggs",
+    "John O'Keefe",
+    "Marianne Fyhn"
+   ],
+   "bonne_reponse": 1,
+   "explication": "It is a suggestion from their colleague Bill Skaggs, to record in larger arenas, that reveals the regular triangular pattern they were looking for.",
+   "statut": "valide"
+  },
+  {
+   "question": "How does the 2014 Nobel Prize in Physiology or Medicine reward these discoveries?",
+   "choix": [
+    "A third each to O'Keefe and to the two Mosers",
+    "Entirely to the Mosers, for the discovery of grid cells",
+    "Half to O'Keefe and half jointly to the Mosers",
+    "Half to the Mosers, half to their colleague Bill Skaggs"
+   ],
+   "bonne_reponse": 2,
+   "explication": "The text says the 2014 prize rewards O'Keefe for half, for his discovery of place cells, and the Mosers jointly for the other half.",
+   "statut": "valide"
+  },
+  {
+   "question": "What changes depending on a grid cell's position within the entorhinal cortex?",
+   "choix": [
+    "The scale of the grid, tighter on the dorsal side and wider on the ventral side",
+    "The shape of the grid, square on the dorsal side and triangular on the ventral side",
+    "The number of grid cells active at the same time in the animal",
+    "The speed at which the animal must move to activate the cell"
+   ],
+   "bonne_reponse": 0,
+   "explication": "The text specifies that the scale of the grid changes with the cell's position: tighter on the dorsal side, it widens toward the ventral side.",
+   "statut": "valide"
+  }
+ ]
 }
