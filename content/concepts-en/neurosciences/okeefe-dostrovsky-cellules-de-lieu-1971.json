@@ -2,42 +2,36 @@
  "id": "neu-okeefe-dostrovsky-cellules-de-lieu-1971",
  "slug": "okeefe-dostrovsky-cellules-de-lieu-1971",
  "langue": "en",
- "empreinte_fr": "7f2fbdb0e1fd8792",
- "traduit_le": "2026-12-15",
+ "empreinte_fr": "9e284b75324c9dea",
+ "traduit_le": "2026-12-16",
  "moteur": "claude-code",
  "relu": false,
- "drapeaux": [
-  {
-   "chemin": "repere/texte",
-   "type": "citation-originale-anglaise",
-   "note": "Le repère reprend verbatim la phrase originale anglaise de O'Keefe & Dostrovsky (1971), citée par Best & White (1998) ; le texte français en est la traduction, pas l'original."
-  }
- ],
+ "drapeaux": [],
  "titre": "Place Cells: A Map Made of Neurons, Found in 1971",
- "accroche": "In 1971, electrodes placed in a rat's hippocampus reveal cells that fire only at one precise spot. The hippocampus might be a map.",
- "contenu_vulgarise": "In 1971, two researchers at University College London implant electrodes in the hippocampus of rats left free to move about a small platform. They expected firing tied to movement, attention, or reward. They find something else: cells that fire only when the animal is at a precise spot, and nowhere else.\n\n## A Map Made of Neurons\n\nJohn O'Keefe and Jonathan Dostrovsky publish this result in a short communication in the journal Brain Research. For certain hippocampal cells, they write, activity is maximal when the animal is in a small, well-defined region of the environment, facing a given direction. The authors immediately propose a bold interpretation: the hippocampus would provide the rest of the brain with a spatial reference map, rather than a simple record of movements or rewards.\n\nThe idea meets with skepticism. At the time, most neuroscientists credit the hippocampus with a role in memory in general, not in space specifically, and a handful of cells observed on a cramped platform is not enough to convince. O'Keefe persists. In 1975, with his colleagues, he shows that hippocampal lesions specifically disrupt spatial learning in the rat, without abolishing other forms of learning. Taken up and expanded, this work becomes, in 1978, with Lynn Nadel, an entire book, *The Hippocampus as a Cognitive Map*: the hippocampus becomes the place where the brain builds a representation of space, usable even far from any immediate visual landmark.\n\n## What a Place Cell Says, and What It Doesn't\n\nA place cell can fire more than twenty times a second when the animal enters its field, and less than once a minute elsewhere: the contrast is sharp, almost binary. But a single place cell, however sharp, gives neither the distance nor the direction to another spot in the room; it signals only a presence, at the right place, at the right time.\n\nIt is another discovery, thirty-four years later, in the neighboring entorhinal cortex, that will supply the missing piece: the grid cells of the Mosers, active at several points arranged in a regular grid, which will provide the equivalent of a coordinate system. In 2014, the Nobel Prize in Physiology or Medicine will bring the two discoveries together, O'Keefe's pointwise map and the Mosers' grid, for a single question: how does a brain know where it is, with no GPS and no map posted anywhere, from nothing more than the firing of a few neurons.",
+ "accroche": "In 1971, electrodes in a rat's hippocampus reveal cells active in a small portion of space, silent elsewhere. A map, then?",
+ "contenu_vulgarise": "In 1971, two researchers at University College London record neurons in the hippocampus of rats left free to move about. Many respond to arousal, attention, or movement, or in inconsistent ways. But a few, eight out of seventy-six, respond to the animal's position: they fire when it is in a small portion of its environment.\n\n## A Map Made of Neurons\n\nJohn O'Keefe and Jonathan Dostrovsky publish this result in a short article in the journal Brain Research, titled “The hippocampus as a spatial map,” with the subtitle “Preliminary evidence.” O'Keefe immediately sees neurons that tell where the animal is relative to its environment, and he christens them place cells. The interpretation is bold, and it rests on a thin sample: the last seven cells recorded are all place cells, which convinces him that they dominate, once the electrodes are in the right spot.\n\nThese first results arouse great skepticism, about the finding itself as much as about its interpretation. Uncontrolled local sensory stimuli, odors for example, are suspected, and the idea of a cognitive map seems too abstract next to more classic forms of learning, such as conditioned responses. O'Keefe answers these objections with new experiments. They lead, in 1978, with Lynn Nadel, to an entire book, *The Hippocampus as a Cognitive Map*: the hippocampus becomes the seat of an abstract, flexible representation of space, which allows new inferences, such as the direction of a trip.\n\n## What a Place Cell Says, and What It Doesn't\n\nLater experiments show that the majority of the principal cells active in a given region of the hippocampus (CA1 and CA3) are place cells: they fire at a high rate when the animal enters a small portion of its environment and stay silent elsewhere. But a single place cell, however sharp, gives neither the distance nor the direction to another spot in the room; it signals only a presence, at the right place, at the right time.\n\nIt is another discovery, thirty-four years later, in the neighboring entorhinal cortex, that will supply the missing piece: the grid cells of the Mosers, active at several points arranged in a regular grid, which will provide the equivalent of a coordinate system. In 2014, the Nobel Prize in Physiology or Medicine will bring the two discoveries together, O'Keefe's pointwise map and the Mosers' grid, for a single question: how does a brain know where it is, with no GPS and no map posted anywhere, from the firing of neurons.",
  "citation": null,
  "repere": {
-  "texte": "In their founding paper, O'Keefe and Dostrovsky describe hippocampal cells in the rat that “fired maximally when the animal was in a rather small, well-defined region of the environment”: the first published description of what would be called a place cell.",
-  "source": "O'Keefe, J.; Dostrovsky, J., “The hippocampus as a spatial map. Preliminary evidence from unit activity in the freely-moving rat,” Brain Research, 1971, vol. 34, no. 1, pp. 171-175, quoted by Best, P. J.; White, A. M., “Hippocampal cellular activity: A brief history of space,” PNAS, 1998, 95(6), pp. 2717-2719",
-  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC33842"
+  "texte": "In their founding paper of 1971, O'Keefe and Dostrovsky describe, among seventy-six hippocampal neurons in the rat, eight whose firing depends on the animal's position: the first published description of what would be called a place cell.",
+  "source": "O'Keefe, J.; Dostrovsky, J., “The hippocampus as a spatial map. Preliminary evidence from unit activity in the freely-moving rat,” Brain Research, 1971, vol. 34, no. 1, pp. 171-175, described by Burgess, N., “The 2014 Nobel Prize in Physiology or Medicine: A Spatial Model for Cognitive Neuroscience,” Neuron, 2014, 84(6), pp. 1120-1125",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4276740"
  },
  "carte": {
-  "punch": "A cell in a rat's brain fires only at one spot in the room, never anywhere else.",
-  "idee": "In 1971, O'Keefe and Dostrovsky discover place cells in the rat hippocampus, firing only at one precise spot in the environment. Met with skepticism, the idea becomes, in 1978, the theory of the hippocampus as a cognitive map, confirmed by lesion studies.",
+  "punch": "A cell in a rat's brain fires in a small portion of the room and stays silent elsewhere.",
+  "idee": "In 1971, O'Keefe and Dostrovsky discover place cells in the rat hippocampus, firing in a small portion of the environment. Met with skepticism, the idea becomes, in 1978, with Lynn Nadel, the theory of the hippocampus as a cognitive map.",
   "source_courte": "O'Keefe & Dostrovsky, 1971"
  },
  "pour_aller_plus_loin": [],
  "quiz": {
   "question": "Why was the 1971 discovery of place cells first met with skepticism?",
   "choix": [
-   "The hippocampus was credited with a role in memory in general, not a spatial role, and few cells had been observed",
+   "The finding rested on few cells and on uncontrolled local stimuli, and the idea of a map seemed too abstract",
    "Because the authors had used no electrodes at all to record the activity of the hippocampal neurons",
    "Because the experiment had been carried out on rats that were fully asleep and not moving in their cage",
    "Because the hippocampus had never before been studied in a single animal before this 1971 experiment"
   ],
   "bonne_reponse": 0,
-  "explication": "The hippocampus was linked to general memory, not to space, and the sample of cells observed remained modest: that is what fed the initial skepticism. The authors did use electrodes, the rats moved freely, and the hippocampus had already been studied before 1971.",
+  "explication": "Only eight cells out of seventy-six responded to position, uncontrolled local stimuli such as odors were suspected, and the interpretation as a cognitive map seemed too abstract next to more classic forms of learning: that is what fed the initial skepticism. The authors did use electrodes, the rats moved freely, and the hippocampus had already been studied before 1971.",
   "statut": "valide"
  },
  "quiz_supplementaire": []
