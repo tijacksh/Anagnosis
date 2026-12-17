@@ -97,7 +97,7 @@
   "theme": null,
   "theme_ordre": null,
   "discipline": "archeologie",
-  "statut": "brouillon",
+  "statut": "valide",
   "date_publication_prevue": null,
   "illustration": {
     "prompt": "Un cylindre long et fin en aplat noir, extrait en diagonale d'un bloc rectangulaire en réserve qui sort du cadre. Une pastille jaune marque l'extrémité du cylindre, hors-repérage constant. Aucun visage.",
@@ -120,8 +120,17 @@
   },
   "controle_juridique": null,
   "validation": {
-    "decide_par": null,
-    "decide_le": null,
-    "historique": []
+    "decide_par": "routine-relecture",
+    "decide_le": "2026-12-17T22:10:28.530Z",
+    "historique": [
+      {
+        "action": "valider",
+        "de": "brouillon",
+        "vers": "valide",
+        "par": "routine-relecture",
+        "le": "2026-12-17T22:10:28.530Z",
+        "note": "Sources rouvertes : Nash et al. 2020 (PMC7439454) et Wikipédia (en, Stonehenge). Vérifiés mot pour mot : forage 1958 sur montant 58 (fractures longitudinales, Van Moppes, 3 trous, tirants), chute en 1797 des montants 57/58 et linteau 158 du fer à cheval des trilithes, carotte 1,08 m/25 mm complète mais fragmentée, retour par Robert Phillips (ex-employé Van Moppes présent au chantier) en 2018, tronçon de 18 cm trouvé à Salisbury en 2019, 50/52 sarsens de chimie commune (260 mesures PXRF), West Woods à 25 km au nord et 3 km au sud de la zone classique, 5 des 6 sites des Marlborough Downs écartés, 20 zones de référence du Devon au Norfolk, poids typique des montants ~20 tonnes, datation vers 2500 av. notre ère (Nash) / cercle extérieur 2600-2400 av. J.-C. (Wikipédia). Carte et quiz fidèles aux sources, aucune citation fabriquée (repère à bon escient). Aucune correction nécessaire."
+      }
+    ]
   }
 }
