@@ -2,7 +2,7 @@
   "id": "phi-paradoxe-du-tas-sorite",
   "slug": "paradoxe-du-tas-sorite",
   "langue": "en",
-  "empreinte_fr": "b5139bf2b0a09de2",
+  "empreinte_fr": "bab64c4075393acd",
   "traduit_le": "2026-12-17",
   "moteur": "claude-code",
   "relu": false,
@@ -40,5 +40,39 @@
     "explication": "For epistemicists, an exact boundary between non-heap and heap does exist, but it is necessarily unknowable. Many-valued logics offer another route, and philosophers remain divided.",
     "statut": "valide"
   },
-  "quiz_supplementaire": []
+  "quiz_supplementaire": [
+    {
+      "question": "Who is credited with the sorites paradox, according to Diogenes Laërtius?",
+      "choix": [
+        "Aristotle, who supposedly devised it to refute the sophists",
+        "Eubulides of Miletus, a logician of the Megarian school active in the fourth century BCE",
+        "Bertrand Russell, in his twentieth century study of vague language",
+        "Timothy Williamson, in his defense of epistemicism"
+      ],
+      "bonne_reponse": 1,
+      "explication": "Diogenes Laërtius credits Eubulides of Miletus, a logician of the Megarian school and a declared opponent of Aristotle, with the Sorites and six other paradoxes."
+    },
+    {
+      "question": "What is the variant of the sorites known as the Bald Man?",
+      "choix": [
+        "Removing a single hair instantly makes anyone bald",
+        "Two bald men put together never make one man with hair",
+        "Adding a single hair never, by itself, makes a bald man stop being bald",
+        "A bald man can never grow his hair back, not even one strand at a time"
+      ],
+      "bonne_reponse": 2,
+      "explication": "The Bald Man applies the same reasoning as the Sorites to hair: adding a single hair never, by itself, makes a bald man stop being bald."
+    },
+    {
+      "question": "What is the sorites paradox actually about, according to the entry?",
+      "choix": [
+        "The exact amount of sand needed to fill a heap",
+        "Logicians' ability to count large numbers of grains",
+        "The distinction between natural heaps and man-made ones",
+        "The words we use to describe the world, and the lack of a sharp boundary in their ordinary use"
+      ],
+      "bonne_reponse": 3,
+      "explication": "The entry notes that the sorites is not about sand but about words, heap, bald, old, rich, and about the lack of a sharp boundary in their ordinary use."
+    }
+  ]
 }
