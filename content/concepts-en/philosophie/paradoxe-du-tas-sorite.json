@@ -2,7 +2,7 @@
   "id": "phi-paradoxe-du-tas-sorite",
   "slug": "paradoxe-du-tas-sorite",
   "langue": "en",
-  "empreinte_fr": "b5139bf2b0a09de2",
+  "empreinte_fr": "88cfddb4e675b8a3",
   "traduit_le": "2026-12-17",
   "moteur": "claude-code",
   "relu": false,
@@ -40,5 +40,39 @@
     "explication": "For epistemicists, an exact boundary between non-heap and heap does exist, but it is necessarily unknowable. Many-valued logics offer another route, and philosophers remain divided.",
     "statut": "valide"
   },
-  "quiz_supplementaire": []
+  "quiz_supplementaire": [
+    {
+      "question": "In the sorites, which statement serves as the second premise?",
+      "choix": [
+        "A single grain of sand already makes a heap",
+        "A heap minus one grain is still a heap",
+        "A million grains never form a heap",
+        "A heap vanishes as soon as you remove the first grain"
+      ],
+      "bonne_reponse": 1,
+      "explication": "The second premise says a heap minus one grain is still a heap. Applied a million times to the first, it leads to the absurd conclusion that one grain makes a heap."
+    },
+    {
+      "question": "According to the sheet, what is the sorites about?",
+      "choix": [
+        "The exact mass of grains a sand pile must reach to count",
+        "Proof that a real sand heap does not exist",
+        "A single word, \"heap,\" whose use would be perfectly sharp",
+        "The words we use to describe the world, with no sharp boundary"
+      ],
+      "bonne_reponse": 3,
+      "explication": "The sheet says the sorites is not about sand, but about words such as \"heap,\" \"old\" or \"rich,\" and about the lack of a sharp boundary in how they are used."
+    },
+    {
+      "question": "What objection does the sheet raise against three-valued logics?",
+      "choix": [
+        "They remove every boundary between the words of natural language",
+        "They leave no room for an \"indeterminate\" value at all",
+        "They keep two dividing lines between heap, indeterminate and non-heap",
+        "They prove that the word \"heap\" refers to no real thing"
+      ],
+      "bonne_reponse": 2,
+      "explication": "The sheet reports the objection: a dividing line remains between \"heap\" and \"indeterminate,\" then between \"indeterminate\" and \"non-heap.\" The remedy does not dissolve the paradox."
+    }
+  ]
 }
