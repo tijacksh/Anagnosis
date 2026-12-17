@@ -2,17 +2,17 @@
   "id": "phi-paradoxe-du-tas-sorite",
   "slug": "paradoxe-du-tas-sorite",
   "langue": "en",
-  "empreinte_fr": "b2af0ae9d0236a20",
+  "empreinte_fr": "e24fa2b216843297",
   "traduit_le": "2026-12-17",
   "moteur": "claude-code",
   "relu": false,
   "drapeaux": [],
   "titre": "The Sorites Paradox",
   "accroche": "One grain of sand is not a heap. Adding one more never changes that. Keep going long enough, and you still end up with a heap.",
-  "contenu_vulgarise": "One grain of sand, alone, is not a heap. If you add a single grain to what is not a heap, the result does not become a heap for that reason alone: one more grain changes nothing at that point. Repeat the operation a million times, and you still end up, before your eyes, with a real heap of sand.\n\n## The Paradox\n\nThis reasoning has carried a name since antiquity, the sorites, from the Greek sôros, \"heap.\" It is attributed to Eubulides of Miletus, a logician of the Megarian school active in the fourth century BCE, a contemporary and declared opponent of Aristotle. Diogenes Laërtius, in his Lives of the Philosophers, credits him with seven arguments of this kind, including the Sorites and its best-known variant, the Bald Man: pulling out a single hair never makes bald a man who was not.\n\nThe paradox's mechanics are deceptively simple. Two premises, taken separately, seem beyond dispute: a million grains form a heap, and a heap minus one grain remains a heap. Applying the second premise a million times to the first, one ends up accepting that a single grain, or even none, still forms a heap. The conclusion is absurd, yet each step of the reasoning, taken on its own, seemed valid.\n\n## What This Shifts\n\nThe sorites is not about sand: it is about the words we use to describe the world, \"heap,\" \"bald,\" \"old,\" \"rich,\" and about the absence, in their ordinary use, of a sharp boundary between what falls under the word and what does not. No single grain tips a non-heap into a heap; yet the word \"heap\" does apply somewhere, and not just anywhere.\n\nContemporary logicians remain divided on the answer. One school, known as epistemicism and defended notably by Timothy Williamson, holds that an exact boundary does exist, a precise number of grains at which the tipping point occurs, but that this boundary remains forever unknowable to us. Others prefer degree-based logics, where a statement can be half true rather than wholly true or wholly false. None of these solutions commands unanimous agreement, twenty-four centuries after Eubulides posed the question to embarrass his contemporaries, Aristotle first among them.\n\nLaw, which must draw a sharp line exactly where ordinary thinking tolerates vagueness, sets an arbitrary threshold wherever it can, the age of majority, the blood alcohol limit, the speed limit: a way of refusing the sorites rather than solving it.",
+  "contenu_vulgarise": "One grain of sand, alone, is not a heap. If you add a single grain to what is not a heap, the result does not become a heap for that reason alone: one more grain changes nothing at that point. Repeat the operation a million times, and you still end up, before your eyes, with a real heap of sand.\n\n## The Paradox\n\nThis reasoning has carried a name since antiquity, the sorites, from the Greek sôros, \"heap.\" It is attributed to Eubulides of Miletus, a logician of the Megarian school active in the fourth century BCE, a contemporary and declared opponent of Aristotle. Diogenes Laërtius, in his Lives of the Philosophers, credits him with seven arguments of this kind, including the Sorites and the Bald Man, a version of the same reasoning: adding a single hair never makes a bald man stop being bald.\n\nThe paradox's mechanics are deceptively simple. Two premises, taken separately, seem beyond dispute: a million grains form a heap, and a heap minus one grain remains a heap. Applying the second premise a million times to the first, one ends up having to accept that a single grain still forms a heap. The conclusion is absurd, yet each step of the reasoning, taken on its own, seemed valid.\n\n## What This Shifts\n\nThe sorites is not about sand: it is about the words we use to describe the world, \"heap,\" \"bald,\" \"old,\" \"rich,\" and about the absence, in their ordinary use, of a sharp boundary between what falls under the word and what does not. No single grain tips a non-heap into a heap; yet the word \"heap\" does apply somewhere, and not just anywhere.\n\nContemporary logicians remain divided on the answer. One school, known as epistemicism and defended notably by Timothy Williamson, holds that an exact boundary does exist, a precise number of grains at which the tipping point occurs, but that this boundary remains forever unknowable to us. Others prefer many-valued logics, where a statement is not simply true or false: a third value, \"indeterminate,\" is added, for example. One objection answers that this remedy does not dissolve the paradox, since a dividing line remains between \"heap\" and \"indeterminate,\" and then between \"indeterminate\" and \"non-heap.\" None of these solutions commands unanimous agreement, twenty-four centuries after Eubulides.\n\nThe reasoning applies just as well to many other words than \"heap\": \"tall,\" \"rich,\" \"old,\" \"blue.\" Bertrand Russell argued that all of natural language, even logical connectives, is vague, which makes the sorites more than a curiosity about sand.",
   "citation": null,
   "repere": {
-    "texte": "Diogenes Laërtius credits Eubulides of Miletus with seven dialectical arguments of this kind, including the Sorites and the Bald Man, and notes that Eubulides, a contemporary of Aristotle, attacked him relentlessly.",
+    "texte": "Diogenes Laërtius credits Eubulides of Miletus with seven dialectical arguments of this kind, including the Sorites and the Bald Man, and notes that Eubulides quarreled with Aristotle and kept attacking him.",
     "source": "Diogenes Laërtius, Lives of the Eminent Philosophers, Book II, §108 (trans. Charles Duke Yonge, 1853)",
     "url": "https://gutenberg.org/cache/epub/57342/pg57342-images.html"
   },
@@ -29,15 +29,15 @@
     }
   ],
   "quiz": {
-    "question": "Why does the sorites reasoning lead to an absurd conclusion (a single grain would form a heap), even though each of its steps seems valid?",
+    "question": "What do epistemicists, such as Timothy Williamson, claim about the sorites paradox?",
     "choix": [
-      "Because the premise \"a heap minus one grain remains a heap\" is false, and always false",
-      "Because the word \"heap,\" in ordinary use, has no sharp boundary between what falls under it and what does not",
-      "Because Eubulides deliberately rigged his reasoning to deceive Aristotle",
-      "Because sand, as a material, cannot be counted with precision"
+      "That there is a precise number of grains at which the tipping point occurs, but we cannot know it",
+      "That no heap exists, since only grains of sand really exist",
+      "That Eubulides deliberately rigged his reasoning to deceive Aristotle",
+      "That a statement about a heap can be only half true, somewhere between true and false"
     ],
-    "bonne_reponse": 1,
-    "explication": "The paradox comes from the lack, in ordinary usage, of a sharp boundary for words like \"heap\": no single step of the reasoning is clearly false, yet their accumulation leads to an absurd conclusion. Philosophers still disagree on the answer, some even defending the existence of an exact but unknowable boundary.",
+    "bonne_reponse": 0,
+    "explication": "For epistemicists, an exact boundary between non-heap and heap does exist, but it is necessarily unknowable. Many-valued logics offer another route, and philosophers remain divided.",
     "statut": "valide"
   },
   "quiz_supplementaire": []
