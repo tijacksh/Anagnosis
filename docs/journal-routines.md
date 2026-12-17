@@ -1002,3 +1002,4 @@ Bloc ajouté aux consignes de produire, contrôler, contrôler-droit, réparer, 
 | 2026-12-17 12:27 | corriger-cartes | arnaud | liste terminée : les 147 fiches de la liste d audit 2026-10-07 sont au suivi, rien à traiter ; routine désactivée |
 | 2026-12-17 13:12 | controler | arnaud | 3 fiches de Philosophie contrôlées, sources rouvertes : phi-machine-a-experiences-nozick (ok), phi-paradoxe-du-tas-sorite (ok), phi-tractatus-silence-wittgenstein (ok) ; aucune signalée en retouche ; EN à jour (empreintes identiques) |
 | 2026-12-17 14:05 | questionner | arnaud | 3 fiches de Philosophie, 3 questions supplémentaires chacune (quiz_supplementaire, EN à jour) : phi-machine-a-experiences-nozick, phi-paradoxe-du-tas-sorite, phi-tractatus-silence-wittgenstein ; aucune signalée |
+| 2026-12-17 14:34 | relire | arnaud | rien à faire : aucun brouillon décidable (6 fiches en attente de contrôle) |
