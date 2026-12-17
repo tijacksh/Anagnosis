@@ -1006,3 +1006,4 @@ Bloc ajouté aux consignes de produire, contrôler, contrôler-droit, réparer, 
 | 2026-12-17 16:24 | controle-en | arnaud | rien à faire : 5 fiches signalées, toutes droit_* (voie de Vincent), laissées intactes (1 texte-officiel-a-verifier, 4 erreur-possible-fr) |
 | 2026-12-17 18:00 | reparer | arnaud | 2 fiches revalidées : arc-qin-shi-huang-rivieres-de-mercure (argument sismique rétabli côté partisans, moyennes de sol 205/169/190, versant ouest et datations non sourcés retirés, quiz refait), arc-tollund-man-victime-presumee-recente (écolier de Copenhague et détails non sourcés retirés) ; EN mises à jour |
 | 2026-12-17 18:13 | controler | arnaud | 2 fiches contrôlées, 2 ok : arc-qin-shi-huang-rivieres-de-mercure, arc-tollund-man-victime-presumee-recente ; aucune signalée en retouche |
+| 2026-12-17 20:03 | questionner | arnaud | rien à faire : 1065 fiches servies, toutes ont au moins 2 questions de plus ; aucune fiche modifiée |
