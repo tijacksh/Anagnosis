@@ -97,7 +97,7 @@
   "theme": null,
   "theme_ordre": null,
   "discipline": "archeologie",
-  "statut": "brouillon",
+  "statut": "en_retouche",
   "date_publication_prevue": null,
   "illustration": {
     "prompt": "Un tumulus en coupe schématique, triangle large en aplat noir, traversé de lignes fines et sinueuses en réserve qui évoquent des cours d'eau. Une pastille en aplat jaune au sommet, hors-repérage constant. Aucun visage.",
@@ -110,7 +110,15 @@
     "genere_par": "claude-code",
     "version": 1
   },
-  "controle": null,
+  "controle": {
+    "fait_le": "2026-12-17",
+    "verdict": "a_revoir",
+    "empreinte": "759f5bc9c9962b69",
+    "notes": [
+      "Risque sismique inversé : la fiche (et la bonne réponse du quiz principal) donne le risque sismique comme raison de NE PAS fouiller. La source citée (Wikipédia EN, Mausoleum of the First Qin Emperor) dit le contraire : la zone sismique est l'argument des PARTISANS de la fouille (dégager les vestiges pour les protéger d'un séisme). Les vraies raisons avancées contre la fouille sont les limites technologiques actuelles et la dégradation rapide de la peinture de l'armée de terre cuite à l'air libre. À reformuler dans contenu_vulgarise et à revoir le quiz.",
+      "Moyennes de mercure au sol trompeuses : contenu_vulgarise dit « des moyennes autour de 190 à 205 parties par milliard sur l'ensemble des points mesurés ». La source (Zhao et al. 2020) cite deux études aux moyennes distinctes — 205 ppb et 169 ppb — et retient 190 ppb comme valeur représentative dans l'article. La fourchette « 190-205 » omet la moyenne de 169 ppb et suggère une convergence qui n'existe pas."
+    ]
+  },
   "controle_juridique": null,
   "validation": {
     "decide_par": null,
