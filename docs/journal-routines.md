@@ -993,3 +993,4 @@ Bloc ajouté aux consignes de produire, contrôler, contrôler-droit, réparer, 
 | 2026-12-17 02:03 | questionner | arnaud | Rien à faire : 1059 fiches servies, toutes avec au moins 2 questions de plus (rattrapage terminé) |
 | 2026-12-17 02:26 | corriger-cartes | arnaud | Liste terminée : 147 fiches de l'audit déjà au suivi, rien à corriger |
 | 2026-12-17 03:24 | controle-en | arnaud | Rien à faire : les 5 fiches à vérifier sont toutes en droit_* (voie de Vincent), non touchées |
+| 2026-12-17 04:13 | controler | arnaud | 4 fiches contrôlées (Philosophie) : 3 ok (phi-machine-a-experiences-nozick, phi-paradoxe-du-tas-sorite, phi-tractatus-silence-wittgenstein), 1 signalée en retouche : phi-anneau-de-gyges (Hérodote dit « antérieur de plusieurs siècles » à Platon alors que l'écart est d'environ 60 ans ; « vers 680 » et « historien le plus ancien sur la Lydie » absents des sources citées) |
