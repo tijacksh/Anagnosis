@@ -86,7 +86,11 @@
   "quiz_supplementaire": [
     {
       "question": "Combien de transferts nucléaires ont été nécessaires pour obtenir la naissance de Dolly ?",
-      "choix": ["29", "277", "434"],
+      "choix": [
+        "29",
+        "277",
+        "434"
+      ],
       "bonne_reponse": 1,
       "explication": "277 transferts nucléaires de noyaux de cellules mammaires ont donné une seule naissance viable, selon le compte rendu de Scientific American publié en mars 1997."
     },
@@ -111,14 +115,23 @@
       "explication": "L'autopsie a révélé un adénocarcinome pulmonaire ovin dû au rétrovirus JSRV, une maladie que contractent aussi des brebis jamais clonées du même troupeau ; les chercheurs de Roslin n'y voient pas de lien avec le clonage."
     }
   ],
-  "statut": "brouillon",
+  "statut": "en_retouche",
   "date_publication_prevue": null,
   "meta": {
     "genere_le": "2026-12-18",
     "genere_par": "claude-code",
     "version": 1
   },
-  "controle": null,
+  "controle": {
+    "fait_le": "2026-12-18",
+    "verdict": "a_revoir",
+    "empreinte": "c0a8fde9ad8ddc6c",
+    "notes": [
+      "Contenu : « Nature parue cinq jours avant l'annonce » contredit les sources (annonce publique le 22 février 1997, Nature le 27 février) et l'explication du quiz supplémentaire ; à corriger dans le contenu.",
+      "Megan et Morag : cellules dites « indifférenciées » alors que la page Wikipédia des sources parle de first mammals cloned from differentiated cells (cellules de blastocyste cultivées) ; l'embryon de neuf jours n'apparaît pas dans la page relue. Carte et quiz reprennent l'opposition embryonnaire/différenciée : à reformuler avec précision.",
+      "Dolly « meurt » d'une maladie pulmonaire : Wikipédia indique une euthanasie (maladie pulmonaire progressive et arthrite sévère) ; le lien JSRV et l'origine du nom par suggestion du personnel de la ferme ne sont pas retrouvés dans les pages relues (Wilmut cite seulement Dolly Parton). Sources vérifiées : SciAm (277 transferts, brebis de 6 ans, jeûne de 5 jours) OK ; DOI Nature OK."
+    ]
+  },
   "controle_juridique": null,
   "validation": {
     "decide_par": null,
