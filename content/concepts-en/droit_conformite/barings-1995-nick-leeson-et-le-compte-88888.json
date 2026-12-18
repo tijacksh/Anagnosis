@@ -1,0 +1,67 @@
+{
+  "id": "dro-barings-1995-nick-leeson-et-le-compte-88888",
+  "slug": "barings-1995-nick-leeson-et-le-compte-88888",
+  "langue": "en",
+  "empreinte_fr": "779ad11004efb0e2",
+  "traduit_le": "2026-12-18",
+  "moteur": "claude-code",
+  "relu": false,
+  "drapeaux": [],
+  "titre": "Barings (1995): An Error Account Sinks the Bank",
+  "accroche": "On February 26, 1995, London's oldest merchant bank collapses: in Singapore, one man held both the orders and their check.",
+  "contenu_vulgarise": "On February 26, 1995, Barings, London's oldest merchant bank, founded in 1762 and historic banker to the British crown, is placed into administration. The Dutch group ING buys it the same day for £1. The cause comes down to one name: Nick Leeson, 28, head of Barings' Singapore office.\n\n## The mechanism\n\nLeeson runs both the trading desk at Barings Futures Singapore, which places orders on the futures markets, and the settlements desk, which confirms that those orders correspond to real transactions. These are, in principle, two separate functions: one commits the bank's money, the other checks what has been committed. In Singapore, one person holds both.\n\nOn July 3, 1992, Leeson opens account \"88888\", originally meant to hold the entry errors of inexperienced staff. He uses it to hide unauthorized positions on Nikkei 225 futures contracts, the Tokyo Stock Exchange index. The losses held in that one account grow from 8.8 million Singapore dollars in September 1992 to 373.9 million by December 1994, according to the inquiry report of the Board of Banking Supervision, the banking oversight body then attached to the Bank of England, published on July 18, 1995. To cover them, Leeson demands ever larger margin calls from London, presented as necessary for trades on behalf of clients who do not exist. For more than two years, the head office funds them without ever having a third party check what those positions actually represented, even as the profits Leeson reported elsewhere accounted, by themselves, for a significant share of the whole group's annual results.\n\nThe Kobe earthquake, on January 17, 1995, sends the Tokyo Stock Exchange tumbling. Leeson's bets, built to pay off if the market stayed stable, collapse along with it. He leaves Singapore on February 23, 1995. The final losses reach about £827 million, more than twice the bank's available capital. Arrested in Frankfurt on March 2, 1995, and extradited to Singapore, Leeson is sentenced to six and a half years in prison.\n\n## The shift\n\nBarings was not sunk by a dishonest trader: dishonest traders exist at all times in every bank, and no rule will stop all of them from trying. It was sunk by an architecture that could not detect him, since the only person positioned to check Leeson was Leeson himself. The Board of Banking Supervision's report does not, in fact, fault Barings' management for poorly overseeing a complex business: it finds that management never asked the simplest question of all, namely why a 28-year-old was posting, month after month, profits out of all proportion to the size of the operation they thought he was running.\n\nThat is where the most basic rule of banking compliance in every internal-control doctrine since 1995 comes from: whoever executes a transaction must never also be the one who confirms it happened. It does not protect against anyone's dishonesty; it protects against the absence of a third party able to see it in time.",
+  "citation": null,
+  "repere": {
+    "texte": "The losses held in the ‘88888’ account alone grow from 8.8 million Singapore dollars in September 1992 to 373.9 million by December 1994, before a final total of about £827 million, more than twice the bank's capital.",
+    "source": "Board of Banking Supervision, Report into the Circumstances of the Collapse of Barings, July 18, 1995",
+    "url": "https://assets.publishing.service.gov.uk/media/5a7ca783ed915d6969f46688/0673.pdf"
+  },
+  "carte": {
+    "punch": "An account opened to hold errors sank London's oldest bank.",
+    "idee": "In 1992, Nick Leeson opens an account in Singapore meant to fix entry errors. He uses it to hide losses that grow from 8.8 to 373.9 million dollars in two years. On February 26, 1995, Barings, founded in 1762, is sold for £1.",
+    "source_courte": "Board of Banking Supervision, July 18, 1995"
+  },
+  "pour_aller_plus_loin": [
+    {
+      "titre": "Report into the Circumstances of the Collapse of Barings (full text, gov.uk)",
+      "url": "https://www.gov.uk/government/publications/report-into-the-collapse-of-barings-bank",
+      "note": "The complete report of the Board of Banking Supervision, commissioned by the House of Commons."
+    }
+  ],
+  "quiz": {
+    "question": "Why does Barings' management in London fail to detect Nick Leeson's losses for more than two years?",
+    "choix": [
+      "British law at the time did not require banks to audit their Asian subsidiaries",
+      "Leeson ran both the trading desk and the settlements desk, so no one else checked his trades",
+      "Leeson bribed Barings' internal auditors to overlook account 88888",
+      "London headquarters did not yet have a compliance department in 1992"
+    ],
+    "bonne_reponse": 1,
+    "explication": "The Board of Banking Supervision's report finds neither a lack of law, nor bribed auditors, nor the absence of a compliance department: it finds that Leeson combined trading and settlement, the very function meant to check his own trades, which made any real control structurally impossible.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": [
+    {
+      "question": "What outside event, in January 1995, triggers the collapse of the positions Nick Leeson had hidden?",
+      "choix": [
+        "The 1994 U.S. bond market crash",
+        "The Kobe earthquake, which sends the Tokyo Stock Exchange tumbling",
+        "The devaluation of the Mexican peso",
+        "A merger between Barings and a Japanese bank"
+      ],
+      "bonne_reponse": 1,
+      "explication": "The entry pinpoints the trigger to January 17, 1995: the Kobe earthquake sends the Tokyo Stock Exchange tumbling, and Leeson's bets, built to pay off if the market stayed stable, collapse along with it."
+    },
+    {
+      "question": "Who buys Barings the same day it is placed into administration, on February 26, 1995, and for how much?",
+      "choix": [
+        "The British government, for £100 million",
+        "The Dutch group ING, for £1",
+        "The Japanese bank Nomura, for £50 million",
+        "A consortium of Barings shareholders, for no payment at all"
+      ],
+      "bonne_reponse": 1,
+      "explication": "The entry specifies that the Dutch group ING buys Barings the same day it is placed into administration, for the symbolic sum of £1."
+    }
+  ]
+}

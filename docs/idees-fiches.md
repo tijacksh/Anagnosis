@@ -743,3 +743,7 @@ peut rouvrir directement le texte du décret.)*
 | Cinéma | Les deux brevets d'Edison déposés le 24 août 1891 : visionneuse délivrée en 1893, caméra en 1897, et un écran de projection déjà décrit dans le texte | fait | routine-production-arnaud | 2026-12-18 |
 | Cinéma | Les brevets de Muybridge (1878-1879) : l'objectif déclaré est la posture des membres du cheval, ni pari ni cinéma | fait | routine-production-arnaud | 2026-12-18 |
 | Cinéma | Le combat Corbett-Fitzsimmons (17 mars 1897) : plus ancien long métrage par la durée, et presque entièrement perdu, face au Story of the Kelly Gang (1906) | fait | routine-production-arnaud | 2026-12-18 |
+| Conformité | Barings (1995) : Nick Leeson cumule négociation et règlement à Singapour, le compte « 88888 » et l'origine de la séparation des fonctions | fait | routine-production | 2026-12-18 |
+| Conformité | La convention de l'OCDE contre la corruption d'agents publics étrangers (17 décembre 1997), qui généralise le Foreign Corrupt Practices Act de 1977 | fait | routine-production | 2026-12-18 |
+| Conformité | Le programme de primes aux lanceurs d'alerte de la SEC créé par la section 922 du Dodd-Frank Act (21 juillet 2010) | fait | routine-production | 2026-12-18 |
+| Conformité | Siemens (15 décembre 2008) : 1,6 milliard de dollars de règlement et le « programme de papier » relevé par les procureurs américains | fait | routine-production | 2026-12-18 |
