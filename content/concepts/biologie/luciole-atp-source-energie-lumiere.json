@@ -97,7 +97,15 @@
     "genere_par": "claude-code",
     "version": 1
   },
-  "controle": null,
+  "controle": {
+    "fait_le": "2026-12-18",
+    "verdict": "ok",
+    "empreinte": "ad49935b69634e7a",
+    "notes": [
+      "Sources 1 (McElroy 1947, PNAS 33(11):342-345) et 2 (Inouye, CMLS 67(3):387-404, 2009/2010) rouvertes et confirmées : métadonnées exactes, mécanisme en deux temps (adénylation de la luciférine par ATP/Mg2+ puis oxygénation), isolement luciférase 1956 et luciférine 1957 chez Photinus pyralis.",
+      "Source 3 (nasonline.org, mémoire Hastings) bloquée par le réseau de cette session (hors liste blanche), non rouverte. Chiffres du repère vérifiés indépendamment : hydrolyse ATP ~7,3 kcal/mol (valeur de référence en biochimie) et photon jaune à 565 nm ~50,6 kcal/mol par calcul (E=hc.N_A/lambda) — cohérents avec le texte. A rouvrir si l'accès réseau est élargi."
+    ]
+  },
   "controle_juridique": null,
   "validation": {
     "decide_par": null,
