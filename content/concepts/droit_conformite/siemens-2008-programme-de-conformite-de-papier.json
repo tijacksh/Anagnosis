@@ -66,7 +66,7 @@
     ],
     "bonne_reponse": 1,
     "explication": "Siemens disposait bien d'un code de conduite et d'un service de conformité écrits : ce que les procureurs appellent un programme de papier n'est pas l'absence de documents, ni les paiements eux-mêmes, ni un refus d'imprimer, mais l'écart entre des règles affichées et l'absence de budget, de contrôle et de remontée d'alerte pour les faire vivre.",
-    "statut": "valide"
+    "statut": "en_retouche"
   },
   "quiz_supplementaire": [
     {
@@ -92,14 +92,31 @@
       "explication": "La fiche précise que l'affaire éclate après une perquisition du parquet de Munich en novembre 2006, et non après un signalement interne du service de conformité."
     }
   ],
-  "statut": "brouillon",
+  "statut": "en_retouche",
   "date_publication_prevue": null,
   "validation": {
-    "decide_par": null,
-    "decide_le": null,
-    "historique": []
+    "decide_par": "routine-relecture",
+    "decide_le": "2026-12-18T17:13:40.835Z",
+    "historique": [
+      {
+        "action": "retoucher",
+        "de": "brouillon",
+        "vers": "en_retouche",
+        "par": "routine-relecture",
+        "le": "2026-12-18T17:13:40.835Z",
+        "note": "Signalée par le contrôle des sources : voir notes de contrôle (a_revoir)."
+      }
+    ]
   },
-  "controle": null,
+  "controle": {
+    "fait_le": "2026-12-18",
+    "verdict": "a_revoir",
+    "empreinte": "b5719d9e6b464811",
+    "notes": [
+      "Confirmés (SEC lr-20829) : règlement du 15 décembre 2008, 1,6 Md$, 350 M$ restitution, 450 M$ amende pénale DOJ, 395 M€ Munich, 201 M€ en octobre 2007, au moins 4283 paiements d'environ 1,4 Md$ (12 mars 2001 au 30 septembre 2007), contrôleur indépendant 4 ans, « le plus élevé jamais payé » pour corruption.",
+      "Non soutenu : l'expression « paper program » est absente du communiqué SEC et la page DOJ (403) n'a pas pu être lue, donc le cœur de la fiche (titre, accroche, carte, quiz) reste à confirmer ; perquisition du parquet de Munich en novembre 2006 introuvable (le SEC dit seulement que la direction a lancé des réformes en novembre 2006) ; plaidoyers : la SEC dit que Siemens consent au jugement sans admettre ni contester, plaidoyers de Siemens AG et des trois filiales (Argentine, Bangladesh, Venezuela) et « entente en vue de corrompre » non vérifiés ; « métro à Caracas » : le SEC dit lignes de métro au Venezuela ; « cadres jusqu'au sommet », budget, contrôle et alerte jugés absents : non sourcés ; Wikipédia donne 1,3 Md$ de pots-de-vin contre 1,4 pour le SEC."
+    ]
+  },
   "controle_juridique": null,
   "meta": {
     "genere_le": "2026-12-18",
