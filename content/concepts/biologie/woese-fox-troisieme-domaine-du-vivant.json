@@ -73,7 +73,7 @@
     ],
     "bonne_reponse": 2,
     "explication": "Woese et Fox comparent des catalogues de fragments d'ARN ribosomique 16S, une méthode indépendante de l'aspect ou du métabolisme des cellules. C'est elle, et non l'observation directe, qui révèle que les méthanogènes forment une lignée à part.",
-    "statut": "en_retouche"
+    "statut": "valide"
   },
   "quiz_supplementaire": [
     {
@@ -107,7 +107,7 @@
       "explication": "C'est seulement en 1990 que Woese et ses collègues proposent de rebaptiser ce troisième groupe « Archaea », un domaine à part entière et non plus une simple catégorie de bactéries."
     }
   ],
-  "statut": "en_retouche",
+  "statut": "valide",
   "date_publication_prevue": null,
   "meta": {
     "genere_le": "2026-12-18",
@@ -124,8 +124,8 @@
   },
   "controle_juridique": null,
   "validation": {
-    "decide_par": "routine-relecture",
-    "decide_le": "2026-12-18T07:35:10.289Z",
+    "decide_par": "routine-reparation",
+    "decide_le": "2026-12-18T19:18:21.225Z",
     "historique": [
       {
         "action": "retoucher",
@@ -134,6 +134,14 @@
         "par": "routine-relecture",
         "le": "2026-12-18T07:35:10.289Z",
         "note": "Rouverte : page Crafoord 2003 (communiqué du 12 février 2003 : « for his discovery of a third domain of life », USD 500 000, remise annoncée le 24 septembre 2003, cérémonie non confirmée par la page). Non rouvertes, PMC bloqué par reCAPTCHA : Woese & Fox 1977 (PMC 432104) et Pace, Sapp, Goldenfeld 2012 (PMC3268332). Donc non vérifiés par ce passage : la citation mot pour mot, urkaryotes, trois pages, relecteur recommandant le rejet, communiqué NASA/NSF et une du New York Times, reproches des pairs, renommage en 1990, critiques de méthode. Le contrôle précédent les dit confirmés, mais je ne peux pas en répondre. Pour lever : accès au texte des deux articles."
+      },
+      {
+        "action": "valider",
+        "de": "en_retouche",
+        "vers": "valide",
+        "par": "routine-reparation",
+        "le": "2026-12-18T19:18:21.225Z",
+        "note": "Les trois sources rouvertes avec succès cette fois (PMC bloqué par reCAPTCHA lors du passage précédent) : Woese & Fox 1977 (PMC 432104, résumé) confirme la citation exacte, la définition des urkaryotes (composante cytoplasmique des cellules eucaryotes), les 3 pages (5088-5090) et les trois lignées eubacteria/archaebacteria/urkaryotes ; Pace, Sapp, Goldenfeld 2012 (PMC3268332) confirme les critiques sévères à la soumission été 1977, le relecteur recommandant le rejet pour raisons méthodologiques, le communiqué conjoint NASA/NSF, la une du New York Times ('a third form of life'), les reproches sur la publicité et la méthode (gène unique, données ésotériques), et le renommage en Archaea en 1990 (Woese, Kandler, Wheelis) ; Crafoord 2003 (déjà confirmé par le contrôle du jour) OK. Aucune correction nécessaire : le texte était exact, seul l'accès aux sources avait manqué au passage précédent."
       }
     ]
   }
