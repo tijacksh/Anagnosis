@@ -739,3 +739,7 @@ peut rouvrir directement le texte du décret.)*
 | Biologie | Woese et Fox (PNAS, 1977) : la découverte d'un troisième domaine du vivant, les archées, par comparaison de l'ARNr 16S, d'abord rejetée par un relecteur | fait | routine-production | 2026-12-18 |
 | Biologie | McElroy (1947) et la bioluminescence des lucioles : l'ATP active la luciférine, il ne fournit pas l'énergie du photon (environ 7 kcal/mol contre 50) | fait | routine-production | 2026-12-18 |
 | Biologie | Barbara McClintock (1950-1951) et les éléments transposables du maïs : le silence du symposium de Cold Spring Harbor, le prix Nobel seule en 1983 | fait | routine-production | 2026-12-18 |
+| Cinéma | Roundhay Garden Scene (Le Prince, 1888) : le plus ancien film conservé tient en vingt photogrammes copiés sur verre par le Science Museum dans les années 1930 | en cours | routine-production-arnaud | 2026-12-18 |
+| Cinéma | Les deux brevets d'Edison déposés le 24 août 1891 : visionneuse délivrée en 1893, caméra en 1897, et un écran de projection déjà décrit dans le texte | en cours | routine-production-arnaud | 2026-12-18 |
+| Cinéma | Les brevets de Muybridge (1878-1879) : l'objectif déclaré est la posture des membres du cheval, ni pari ni cinéma | en cours | routine-production-arnaud | 2026-12-18 |
+| Cinéma | Le combat Corbett-Fitzsimmons (17 mars 1897) : plus ancien long métrage par la durée, et presque entièrement perdu, face au Story of the Kelly Gang (1906) | en cours | routine-production-arnaud | 2026-12-18 |
