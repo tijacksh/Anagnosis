@@ -1,0 +1,59 @@
+{
+  "id": "bio-luciole-atp-source-energie-lumiere",
+  "slug": "luciole-atp-source-energie-lumiere",
+  "langue": "en",
+  "empreinte_fr": "c8c1265fe1e8f55e",
+  "traduit_le": "2026-12-18",
+  "moteur": "claude-code",
+  "relu": false,
+  "drapeaux": [],
+  "titre": "What ATP Actually Does in a Firefly's Light",
+  "accroche": "In 1947, McElroy believed he had found the energy source of firefly light. ATP truly is required, but not for the reason he thought.",
+  "contenu_vulgarise": "One summer night in 1947, in a laboratory at Johns Hopkins University, William McElroy grinds up firefly lanterns to extract a cloudy fluid, unable to glow on its own. He adds ATP, a molecule only just identified in cell metabolism. The extract immediately starts emitting light again. McElroy publishes his discovery under a blunt title: “The Energy Source for Bioluminescence in an Isolated System.” The title states something inaccurate.\n\nThe work that follows, carried out by McElroy and others, details the reaction in two stages. First, the enzyme luciferase binds luciferin, a small compound isolated in 1957, in the presence of ATP and magnesium; it forms an intermediate, luciferyl adenylate, and releases pyrophosphate. This first step chemically resembles the one that activates an amino acid before it is assembled into a protein: ATP serves to activate luciferin, not to make it glow. Only afterward does this intermediate react with oxygen from the air; the resulting molecule, oxyluciferin, ends up in an excited, unstable state, and falls back to its resting state by emitting a yellow-green photon, the firefly's light.\n\nThe detail that corrects the 1947 title comes down to the arithmetic of energy. Hydrolyzing one mole of ATP releases about 7 kilocalories. A mole of yellow light photons, however, carries about 50. ATP alone cannot therefore supply the energy of the photon: it would fall seven times short. The light's energy actually comes from the oxidation reaction itself, a chemical reaction far more energetic than simply breaking a phosphate bond.\n\nThe shift lies in this distinction between activating a molecule and producing light. A firefly does not “store” light energy in its ATP: it manufactures its own light through an oxidation reaction, moment by moment, and ATP only prepares the ground for it. This is also what distinguishes bioluminescence from a phenomenon it is sometimes confused with, the fluorescence of proteins such as jellyfish GFP: fluorescence produces nothing, it merely re-emits an external light it first absorbed. A firefly, by contrast, needs no external light at all to glow in the dark.\n\nFirefly luciferase itself was only isolated in 1956, a year before luciferin, in the North American species *Photinus pyralis*, the one on which most of the research still focuses. The color of the flash it produces is not fixed: it depends on the acidity of the medium around the excited oxyluciferin, and ranges from yellow-green, around 565 nanometers, to red, around 620 nanometers, depending on the firefly species and the conditions of the reaction.",
+  "citation": null,
+  "repere": {
+    "texte": "Hydrolyzing one mole of ATP releases about 7 kilocalories, while a mole of yellow light photons carries about 50: ATP alone cannot be the energy source of the photon.",
+    "source": "Hastings, J. W., “William D. McElroy,” Biographical Memoirs, National Academy of Sciences",
+    "url": "https://www.nasonline.org/wp-content/uploads/2024/06/mcelroy-w-d.pdf"
+  },
+  "carte": {
+    "punch": "ATP doesn't power a firefly's light: it only primes the reaction.",
+    "idee": "In 1947, McElroy showed that ATP is necessary for firefly bioluminescence and titled his paper “the energy source.” ATP actually serves to activate luciferin; the light comes from the oxidation reaction that follows, far more energetic than ATP hydrolysis.",
+    "source_courte": "McElroy, PNAS, 1947"
+  },
+  "pour_aller_plus_loin": [],
+  "quiz": {
+    "question": "What is ATP's true role in the light produced by a firefly?",
+    "choix": [
+      "It directly supplies the energy of the emitted photon",
+      "It chemically activates luciferin, before oxygen produces the light",
+      "It cools the reaction to keep heat from destroying the luciferase",
+      "It carries oxygen to the light organ"
+    ],
+    "bonne_reponse": 1,
+    "explication": "ATP serves to form, with luciferase, an activated intermediate (luciferyl adenylate). The light itself then comes from the oxidation of this intermediate by oxygen, a reaction far more energetic than ATP hydrolysis.",
+    "statut": "valide"
+  },
+  "quiz_supplementaire": [
+    {
+      "question": "Why can't ATP alone be the energy source of the photon a firefly emits?",
+      "choix": [
+        "Because hydrolyzing ATP releases about 7 kilocalories per mole, against about 50 for a mole of yellow photons",
+        "Because ATP breaks down before reaching the light organ",
+        "Because ATP is present only in tiny amounts in fireflies"
+      ],
+      "bonne_reponse": 0,
+      "explication": "The energy released by hydrolyzing one mole of ATP (about 7 kcal) is far less than that carried by a mole of yellow photons (about 50 kcal). ATP therefore cannot directly supply the light's energy."
+    },
+    {
+      "question": "How does a firefly's bioluminescence differ from the fluorescence of a protein like jellyfish GFP?",
+      "choix": [
+        "A firefly produces its own light through a chemical reaction, while GFP only re-emits an external light it has already absorbed",
+        "GFP produces more intense light than a firefly, for an equal number of molecules",
+        "The two phenomena are chemically identical; only the emitted color differs"
+      ],
+      "bonne_reponse": 0,
+      "explication": "Bioluminescence manufactures its own light through an oxidation reaction; fluorescence, by contrast, must first absorb external light before re-emitting it. A firefly needs no external light at all to glow."
+    }
+  ]
+}
