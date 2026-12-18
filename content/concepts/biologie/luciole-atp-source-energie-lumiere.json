@@ -66,7 +66,7 @@
     ],
     "bonne_reponse": 1,
     "explication": "L'ATP sert à former, avec la luciférase, un intermédiaire activé (la luciféryl-adénylate). La lumière elle-même provient ensuite de la réaction d'oxydation de cet intermédiaire par l'oxygène, une réaction bien plus énergétique que l'hydrolyse de l'ATP.",
-    "statut": "valide"
+    "statut": "en_retouche"
   },
   "quiz_supplementaire": [
     {
@@ -90,7 +90,7 @@
       "explication": "La bioluminescence fabrique sa propre lumière par une réaction d'oxydation ; la fluorescence, elle, a besoin d'absorber d'abord une lumière extérieure pour la réémettre. La luciole n'a besoin d'aucune lumière extérieure pour briller."
     }
   ],
-  "statut": "brouillon",
+  "statut": "en_retouche",
   "date_publication_prevue": null,
   "meta": {
     "genere_le": "2026-12-18",
@@ -108,8 +108,17 @@
   },
   "controle_juridique": null,
   "validation": {
-    "decide_par": null,
-    "decide_le": null,
-    "historique": []
+    "decide_par": "routine-relecture",
+    "decide_le": "2026-12-18T07:35:10.076Z",
+    "historique": [
+      {
+        "action": "retoucher",
+        "de": "brouillon",
+        "vers": "en_retouche",
+        "par": "routine-relecture",
+        "le": "2026-12-18T07:35:10.076Z",
+        "note": "Rouvertes : McElroy 1947 (PMC1079070, métadonnées et affiliation Johns Hopkins confirmées, corps non lisible), Inouye 2010 (PMC11115821, 39 900 premiers caractères lus : mécanisme en deux étapes, luciférase 1956, luciférine 1957 P. pyralis, 565 nm à pH 7,6 et 620 nm à pH 5,4 confirmés). Non levé : (1) mémoire Hastings (nasonline.org) illisible, PDF non extractible : le repère 7 kcal contre 50 kcal et l'avis sur le titre de 1947 ne sont soutenus par aucune source rouverte ; (2) la conclusion de l'article de 1947 sur l'ATP n'a pas été lue ; (3) la scène d'ouverture (une nuit d'été 1947, lanternes broyées, extrait trouble) n'est soutenue par aucune source rouverte ; (4) comparaison avec l'activation d'un acide aminé et passage sur la GFP non sourcés. Pour lever : texte de la mémoire Hastings ou du PDF PNAS 1947, ou retirer la scène et le repère."
+      }
+    ]
   }
 }
