@@ -1011,3 +1011,4 @@ Bloc ajouté aux consignes de produire, contrôler, contrôler-droit, réparer, 
 | 2026-12-17 22:12 | controler | arnaud | 2 fiches contrôlées (arc-stonehenge-sarsens-west-woods : ok ; arc-altamira-mea-culpa-du-sceptique : a_revoir, passée en retouche : la fourchette « entre 20 000 et 40 000 ans » n'est pas dans la source, qui donne jusqu'à 20 000 ans de durée et environ 36 000 ans pour le plus ancien signe). EN déjà à jour. |
 | 2026-12-18 00:34 | relire | arnaud | rien à faire : aucun brouillon décidable (2 en attente de contrôle) ; aucune fiche modifiée |
 | 2026-12-18 02:03 | questionner | arnaud | rien à faire : 1066 fiches servies, toutes ont au moins 2 questions de plus ; aucune fiche modifiée |
+| 2026-12-18 02:26 | corriger-cartes | arnaud | liste terminée : les 158 fiches signalées sont au suivi ; aucune fiche modifiée |
