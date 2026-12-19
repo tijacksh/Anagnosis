@@ -62,7 +62,12 @@
   "quiz_supplementaire": [
     {
       "question": "Quel taux de bonnes identifications Turing prédit-il pour un interrogateur moyen, après cinq minutes d'échange, à l'horizon de cinquante ans ?",
-      "choix": ["50 %", "70 %", "90 %", "99 %"],
+      "choix": [
+        "50 %",
+        "70 %",
+        "90 %",
+        "99 %"
+      ],
       "bonne_reponse": 1,
       "explication": "Turing prédit qu'une machine limiterait l'interrogateur moyen à 70 % de bonnes identifications après cinq minutes, soit une tromperie trois fois sur dix."
     },
@@ -108,7 +113,7 @@
   "controle": {
     "fait_le": "2026-12-01",
     "verdict": "ok",
-    "empreinte": "14b493b77efd63f4",
+    "empreinte": "546a8b373da8bd9e",
     "notes": [
       "Sources rouvertes : Stanford Encyclopedia of Philosophy confirme le jeu de l'imitation original (homme/femme/interrogateur), la prédiction des 70% après cinq minutes à l'horizon de cinquante ans, et l'objection du Blockhead de Ned Block (« all of the intelligence of a toaster »). Wikipedia « Turing test » confirme le titre exact de l'article (« Computing Machinery and Intelligence », 1950) et le dispositif à trois joueurs (interrogateur C, homme A qui cherche à tromper, femme B qui aide). Carte, repère et quiz conformes."
     ]

@@ -31,6 +31,11 @@ export const PAR_PASSAGE = 8;
  * et les inclure ferait repasser toutes les fiches au premier changement de statut.
  */
 export function empreinte(fiche) {
+  // `quiz.statut` suit celui de la fiche (store.js, appliquerDecision) : un simple
+  // changement de statut le modifie sans que la question ait bougé. L'inclure ferait
+  // repasser au contrôle toute fiche dotée d'un quiz au premier passage en retouche —
+  // exactement la fiche qui vient d'y être envoyée par ce contrôle lui-même.
+  const { statut: _statutQuiz, ...quizSansStatut } = fiche.quiz ?? {};
   const fond = {
     titre: fiche.titre,
     accroche: fiche.accroche,
@@ -41,7 +46,7 @@ export function empreinte(fiche) {
     carte: fiche.carte,
     sources: fiche.sources,
     pour_aller_plus_loin: fiche.pour_aller_plus_loin,
-    quiz: fiche.quiz,
+    quiz: fiche.quiz ? quizSansStatut : null,
   };
   return createHash('sha256').update(JSON.stringify(fond)).digest('hex').slice(0, 16);
 }
