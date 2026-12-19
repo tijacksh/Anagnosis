@@ -1,0 +1,82 @@
+{
+  "id": "dro-alice-cls-bank-2014-apply-it-with-a-computer",
+  "slug": "alice-cls-bank-2014-apply-it-with-a-computer",
+  "langue": "en",
+  "empreinte_fr": "85ab30e101bc2180",
+  "traduit_le": "2026-12-19",
+  "moteur": "claude-code",
+  "relu": false,
+  "drapeaux": [
+    {
+      "chemin": "citation",
+      "type": "citation-originale-anglaise",
+      "note": "English original, already quoted in English in the French entry; the exact sentence was read on the cited Cornell LII page and kept word for word with the same URL."
+    }
+  ],
+  "titre": "Alice v. CLS Bank: Adding a Computer Does Not Make an Invention",
+  "accroche": "In 2014, the Supreme Court holds that an abstract idea does not become patentable by saying that a computer carries it out.",
+  "contenu_vulgarise": "Alice Corporation Pty. Ltd. holds several U.S. patents on a scheme for reducing “settlement risk”: the risk that, in an agreed financial exchange, only one of the two parties will honor its obligation. The idea is to give a computer the role of intermediary between them. The patents claim three things: a method for exchanging financial obligations, a computer system configured to carry it out, and a computer-readable medium containing a program.\n\nIn 2007, CLS Bank, which operates a global network for currency transactions, goes to court to have these claims declared invalid. Alice counterclaims for infringement. After the Supreme Court's decision in Bilski v. Kappos (2010), the district court holds that all the claims are directed to an abstract idea, which the law excludes from patent protection. The Federal Circuit, sitting en banc, affirms.\n\n## Two questions, in this order\n\nThe Supreme Court rules unanimously on June 19, 2014, after argument on March 31. Justice Thomas writes for the Court. U.S. patent law (section 101 of Title 35 of the U.S. Code) contains, the Court says, an implicit exception for laws of nature, natural phenomena and abstract ideas: these are the “building blocks of human ingenuity,” which no one should be able to appropriate. But the Court warns that the exception must be handled with care, lest it swallow all of patent law: every invention rests, one way or another, on a law of nature or an abstract idea.\n\nIt therefore applies a two-step method, borrowed from its 2012 decision in Mayo. First question: are the claims directed to an abstract idea? For Alice, yes: intermediated settlement, the use of a third party to reduce risk, is a long-established economic practice, like the hedging against price fluctuations held abstract in Bilski. Second question: do the added elements, taken one by one and in combination, supply an “inventive concept” that turns the idea into an invention? For a method that merely has a generic computer carry out the idea, no.\n\n## The word “computer” is not an ingredient\n\nThe line that stays with readers of the opinion is this: stating an abstract idea while adding the words “apply it with a computer” simply combines the two steps, with the same deficient result. The system and media claims fall with the method, because they recite a handful of generic computer components. Otherwise, the Court observes, any principle could be patented by a skilled drafter: it would be enough to describe a computer system configured to implement it.\n\nThe Court adds that it does not need to delimit the precise contours of the category of abstract ideas. It does not say that software can never be patented: it says that describing an idea and then naming a machine that carries it out is not enough to make it an invention.",
+  "citation": {
+    "texte": "Stating an abstract idea while adding the words “apply it with a computer” simply combines those two steps, with the same deficient result.",
+    "auteur": "Justice Clarence Thomas, unanimous opinion of the Court",
+    "source": "Alice Corp. v. CLS Bank International, 573 U.S. 208 (2014)",
+    "url": "https://www.law.cornell.edu/supremecourt/text/13-298"
+  },
+  "repere": null,
+  "carte": {
+    "punch": "Writing “with a computer” does not turn an abstract idea into an invention.",
+    "idee": "In 2014, the U.S. Supreme Court unanimously rejects patents on intermediated settlement of financial risk: an abstract idea does not become patentable by specifying that a generic computer carries it out.",
+    "source_courte": "Alice v. CLS Bank, 2014"
+  },
+  "pour_aller_plus_loin": [],
+  "quiz": {
+    "question": "Why does the Court hold Alice's claims unpatentable?",
+    "choix": [
+      "Because computer programs are excluded from patent protection in principle, without exception",
+      "Because the method already appeared in an earlier patent held by the CLS bank",
+      "Because financial methods are barred from patenting by U.S. law",
+      "Because intermediated settlement is an abstract idea, and a generic computer adds nothing inventive to it"
+    ],
+    "bonne_reponse": 3,
+    "explication": "The Court applies two questions: the idea is abstract, and the generic computer that carries it out supplies no “inventive concept.” It does not say that all software is excluded, does not rely on an earlier patent, and does not impose a general bar on financial methods.",
+    "statut": "brouillon"
+  },
+  "quiz_supplementaire": [
+    {
+      "question": "What was the outcome of the vote in the Supreme Court in this case?",
+      "choix": [
+        "A unanimous decision",
+        "A five-to-four decision",
+        "A seven-to-two decision",
+        "A six-to-three decision"
+      ],
+      "bonne_reponse": 0,
+      "explication": "Justice Thomas writes for a unanimous Court; Justice Sotomayor adds a concurring opinion, joined by Justices Ginsburg and Breyer.",
+      "statut": "brouillon"
+    },
+    {
+      "question": "Which financial practice does the Court compare to intermediated settlement?",
+      "choix": [
+        "Hedging against price fluctuations, held abstract in Bilski",
+        "Interest-bearing loans between two wealthy individuals",
+        "Double-entry bookkeeping",
+        "Payment by bank card"
+      ],
+      "bonne_reponse": 0,
+      "explication": "The Court finds no meaningful distinction between the risk hedging in Bilski and the intermediated settlement in Alice: two fundamental economic practices, hence two abstract ideas.",
+      "statut": "brouillon"
+    },
+    {
+      "question": "What is the second question in the Court's method?",
+      "choix": [
+        "Whether the claims are drafted in the proper regulatory form",
+        "Whether the inventor is an American national",
+        "Whether the added elements supply an inventive concept to the abstract idea",
+        "Whether the patent was filed before the Bilski decision of 2010"
+      ],
+      "bonne_reponse": 2,
+      "explication": "Having found that the claims are directed to an abstract idea, the Court asks whether the elements, taken one by one and in combination, turn it into a patentable application.",
+      "statut": "brouillon"
+    }
+  ]
+}
