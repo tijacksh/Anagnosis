@@ -1,0 +1,44 @@
+{
+ "id": "dro-people-v-collins-1968-douze-millions-contre-un",
+ "slug": "people-v-collins-1968-douze-millions-contre-un",
+ "langue": "en",
+ "empreinte_fr": "28fcd44ea4051ac0",
+ "traduit_le": "2026-12-19",
+ "moteur": "claude-code",
+ "relu": false,
+ "drapeaux": [
+  {
+   "chemin": "citation",
+   "type": "citation-originale-anglaise",
+   "note": "The quote is the English original of the California Supreme Court's opinion in People v. Collins, 68 Cal.2d 319 (1968); checked against the Wikipedia article on the case, which reproduces it verbatim."
+  }
+ ],
+ "titre": "One in twelve million, the calculation that convinced a jury, not the Supreme Court",
+ "accroche": "Los Angeles, 1964: a mathematics instructor multiplies six probabilities in court. The jury convicts. The California Supreme Court reverses.",
+ "contenu_vulgarise": "On June 18, 1964, in San Pedro, a Los Angeles neighborhood, an elderly woman is knocked down in an alley and robbed of her purse. She describes her attacker: a white woman, blonde, with her hair in a ponytail. A witness says he saw such a woman flee and get into a yellow car driven by a Black man with a beard and a mustache. A few days later, police arrest Janet and Malcolm Collins, a couple who roughly match these traits.\n\n## A mathematics instructor on the stand\n\nWith no solid physical evidence, the prosecutor calls a mathematics instructor from the state university. He has him estimate, one after another, the frequency of six traits: yellow car, one in ten; man with a mustache, one in four; woman with a ponytail, one in ten; blonde woman, one in three; bearded Black man, one in ten; interracial couple in a car, one in a thousand. He multiplies them together, following the product rule, valid when events are independent, and arrives at a one-in-twelve-million chance that any given couple would show all six traits at once. The jury convicts Malcolm Collins of second-degree robbery.\n\n## What the product rule assumes, and the prosecutor never checks\n\nOn March 11, 1968, the California Supreme Court reverses the conviction. It does not fault the instructor's math, but the way the prosecutor used it. The product rule holds only if the six traits are statistically independent of one another: yet a bearded man is, on average, more likely to also wear a mustache, and no one establishes the six figures themselves through a study rather than a guess. Worse, even taken at face value, these figures do not say what the jury believed they heard. They give the probability that a randomly chosen couple would show these traits, not the probability that Collins is innocent once those traits are observed. The Court calculates that, accounting for the number of couples who could have been in Los Angeles that day, the chance that at least one other couple also matches the description exceeds forty percent, even keeping the prosecutor's own figures. It writes that mathematics, a veritable sorcerer in our computerized society, helps the trier of fact search for the truth, but must not cast a spell over him.\n\n## The shift\n\nThe error has had a name ever since: the prosecutor's fallacy, which confuses two probabilities that look similar but point in opposite directions, the probability that traits coincide by chance, and the probability that the defendant is guilty given that they coincide. It would resurface in much later cases, whenever an impressive number stands in for proof instead of verified reasoning. Collins was never retried for lack of new evidence; the case simply lapsed. What survived it was the warning.",
+ "citation": {
+  "texte": "Mathematics, a veritable sorcerer in our computerized society, while assisting the trier of fact in the search for truth, must not cast a spell over him.",
+  "auteur": "Raymond Sullivan, Justice of the California Supreme Court",
+  "source": "People v. Collins, 68 Cal.2d 319 (1968), opinion of the Court, March 11, 1968",
+  "url": "https://en.wikipedia.org/wiki/People_v._Collins"
+ },
+ "repere": null,
+ "carte": {
+  "punch": "A mathematics instructor calculates a one-in-twelve-million chance. The jury believes it.",
+  "idee": "In 1968, a prosecutor has a mathematics instructor multiply six probabilities, arriving at a one-in-twelve-million chance that an innocent couple would match a robbery description. The California Supreme Court reverses: the probabilities were not independent.",
+  "source_courte": "People v. Collins, California Supreme Court, 1968"
+ },
+ "pour_aller_plus_loin": [],
+ "quiz": {
+  "question": "Why does the California Supreme Court overturn Malcolm Collins's conviction in 1968?",
+  "choix": [
+   "Because the mathematics instructor was not a qualified witness",
+   "Because police had arrested the couple without a valid warrant",
+   "Because the six probabilities were not independent, and answered the wrong question",
+   "Because an eyewitness had recanted before the trial"
+  ],
+  "bonne_reponse": 2,
+  "explication": "The Court does not question the witness's qualifications or any arrest irregularity, and no recantation occurs: it faults the calculation for treating dependent traits as independent, and for confusing the probability of a coincidence with that of guilt."
+ },
+ "quiz_supplementaire": []
+}
